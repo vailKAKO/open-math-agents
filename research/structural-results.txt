@@ -257,3 +257,17 @@ bound. Schedule existence and recurrence of bounded complexity remain
 unproved in general. The13-step height increase is compatible with this
 argument. Root reviewed the actual-state bridges and pigeonhole argument,
 verified both component embeddings, and compiled40 permitted-axiom audits.
+
+A000959 — oeis-a000959-third-pivot-full.lean
+For all odd pivots 7 <= p < q, the exact modified survivor after [3,p,q]
+satisfies H2 at every index. This supersedes the earlier i <= q-3 prefix
+result for this family. Exact pair compression preserves positive gaps and
+adjacent sums at least three. Every later merged gap is at most five; gaps
+four and five have explicit unchanged preceding windows supplying the
+required right-edge cells. Both orientations of the five-gap pulse are
+covered, including q=p+2. The original modified values are bridged exactly.
+Root reviewed the unbounded assembly and compiled all 52 audits with permitted
+axioms. The @uwe-schwarz archive already covers [3,p] and [3,7,q]; those
+special cases are credited. The bounded archive check found no matching
+all-p,q theorem, but establishes no wider novelty. The original lucky diagonal
+and the next-stage induction remain unresolved.
