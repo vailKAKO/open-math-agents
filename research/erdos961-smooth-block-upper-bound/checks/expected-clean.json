@@ -1,0 +1,264 @@
+{
+  "summary": {
+    "modules": {
+      "QuantTheta": 264,
+      "Block": 26,
+      "Near": 11,
+      "Far": 5,
+      "SieveWeights": 30,
+      "SieveMass": 14,
+      "Interval": 10,
+      "IntervalAsymptotic": 2,
+      "IntermediateCount": 18,
+      "Intermediate": 4,
+      "ExactPredicate": 4,
+      "Controls": 5,
+      "NativeConsumers": 9
+    },
+    "candidate_kernel": 393,
+    "candidate_private": 69,
+    "candidate_kinds": {
+      "definition": 33,
+      "theorem": 360
+    },
+    "candidate_name_patterns": {
+      "proof": 100,
+      "simp": 131,
+      "equation": 14,
+      "matcher": 1
+    },
+    "candidate_axiom_profiles": {
+      "(none)": 4,
+      "Classical.choice Quot.sound propext": 247,
+      "Quot.sound propext": 68,
+      "propext": 74
+    },
+    "kernel_with_consumers": 402,
+    "compiler_only": 9,
+    "candidate_transitive": 61397,
+    "with_consumers_transitive": 61406,
+    "root_visits": {
+      "Erdos961Gap.native_smooth_block_bound": 61197,
+      "Erdos961Gap.native_exists_short_block": 61198,
+      "Erdos961Gap.minimalLength_lt_three": 61200,
+      "Review961.literalFloor": 61198,
+      "Review961.thresholdBeforeEndpoint": 61200,
+      "Review961.attainedMinimum": 61202,
+      "Review961.sieveThresholdBeforeLocation": 42658,
+      "Review961.allWindowThresholds": 16983
+    },
+    "math_census_sha256": "a213b8cbe95aec08edfc77df3947c7a590819c5da46be06a693b29e6dc965dd7"
+  },
+  "printed_axioms": {
+    "QuantTheta": {},
+    "Block": {
+      "Erdos961Gap.native_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.hasLargeFactor_of_multiple": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.primeFactor_choose_hits_block": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.choose_le_pow_card_primeFactors": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.div_pow_le_choose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.choose_logs_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.hasLargeFactor_of_binomial_logs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "Near": {
+      "Erdos961Gap.blockLength_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.prime_in_real_Ioc_of_theta_lt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.hasLargeFactor_near": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "Far": {
+      "Erdos961Gap.theta_eventually_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.primeCount_eventually_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.hasLargeFactor_far": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "SieveWeights": {
+      "SelbergWeights.exists_bounded_weights": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "SieveMass": {
+      "Erdos961Gap.intervalSieve_nu": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.intervalMass_ge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "Interval": {
+      "Erdos961Gap.card_multiples_Ioc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.abs_multiples_Ioc_error": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.primeCount_Ioc_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "IntervalAsymptotic": {
+      "Erdos961Gap.primeCount_realIoc_eventual": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "IntermediateCount": {
+      "Erdos961Gap.choose_primeFactors_card_from_windows": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.sum_inv_divisorIndices_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.choose_card_le_of_uniform_windows": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "Intermediate": {
+      "Erdos961Gap.hasLargeFactor_intermediate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "ExactPredicate": {
+      "Erdos961Gap.native_smooth_block_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.native_exists_short_block": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961Gap.minimalLength_lt_three": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "Controls": {
+      "Erdos961GapControls.right_endpoint_is_included": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961GapControls.equal_prime_does_not_qualify": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961GapControls.shared_prime_multiplier": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos961GapControls.small_prime_addback": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "NativeConsumers": {
+      "Review961.literalFloor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Review961.thresholdBeforeEndpoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Review961.attainedMinimum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Review961.sieveThresholdBeforeLocation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Review961.allWindowThresholds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Review961.pointwiseDoesNotGiveUniform": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+$LEAN_PREFIX/lib/lean/Init.olean
+$LEAN_PREFIX/lib/lean/Init.olean
+$RUN/objects/proof/Far.olean
+$RUN/objects/proof/IntermediateCount.olean

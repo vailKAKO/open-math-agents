@@ -1,0 +1,5 @@
+'Erdos961.Erdos961Prop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961.f' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos961GapProbe.f_reflexive' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos961GapProbe.exactType_Iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos961GapProbe.flooredConsumer' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

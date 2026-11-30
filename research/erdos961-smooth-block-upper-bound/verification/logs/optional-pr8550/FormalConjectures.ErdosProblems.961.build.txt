@@ -1,0 +1,4 @@
+$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean:43:8: warning: declaration uses `sorry`
+$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean:79:8: warning: declaration uses `sorry`
+$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean:86:8: warning: declaration uses `sorry`
+$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean:95:8: warning: declaration uses `sorry`

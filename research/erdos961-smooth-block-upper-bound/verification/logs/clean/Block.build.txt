@@ -1,0 +1,13 @@
+$RUN/src/proof/Block.lean:71:37: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos961Gap.native_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.hasLargeFactor_of_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.primeFactor_choose_hits_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.choose_le_pow_card_primeFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.div_pow_le_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.choose_logs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.hasLargeFactor_of_binomial_logs' depends on axioms: [propext, Classical.choice, Quot.sound]

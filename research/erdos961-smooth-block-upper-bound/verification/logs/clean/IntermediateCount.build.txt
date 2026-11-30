@@ -1,0 +1,4 @@
+$RUN/src/proof/IntermediateCount.lean:39:26: warning: `zero_le'` has been deprecated: Use `zero_le` instead
+'Erdos961Gap.choose_primeFactors_card_from_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.sum_inv_divisorIndices_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.choose_card_le_of_uniform_windows' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,190 @@
+{
+  "scope": "Conditional consumer on the historical, single-file repair snapshot",
+  "head": "ca3b689c49da1187d8b13399637144c76a085f94",
+  "base": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+  "source_sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c",
+  "input_manifest_sha256": "e0b6aca9f1a657a106697532141ece58eeceec363d827d48c7f5ca625caed07f",
+  "elapsed_seconds": 9.229,
+  "exit": 0,
+  "printed_axioms": {
+    "Erdos961.f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PR8550Test.f_refl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PR8550Test.from_admissible_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "warnings": [
+    {
+      "module": "FormalConjectures.ErdosProblems.961",
+      "domain": "optional-pr8550",
+      "kind": "inherited FC placeholder",
+      "message": "$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean:43:8: warning: declaration uses `sorry`"
+    },
+    {
+      "module": "FormalConjectures.ErdosProblems.961",
+      "domain": "optional-pr8550",
+      "kind": "inherited FC placeholder",
+      "message": "$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean:79:8: warning: declaration uses `sorry`"
+    },
+    {
+      "module": "FormalConjectures.ErdosProblems.961",
+      "domain": "optional-pr8550",
+      "kind": "inherited FC placeholder",
+      "message": "$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean:86:8: warning: declaration uses `sorry`"
+    },
+    {
+      "module": "FormalConjectures.ErdosProblems.961",
+      "domain": "optional-pr8550",
+      "kind": "inherited FC placeholder",
+      "message": "$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean:95:8: warning: declaration uses `sorry`"
+    }
+  ],
+  "commands": [
+    {
+      "label": "FormalConjectures.ErdosProblems.961.deps",
+      "domain": "optional-pr8550",
+      "start_utc": "2026-11-30T16:56:29.696+00:00",
+      "seconds": 0.049,
+      "exit": 0,
+      "cwd": "$RUN/src/repair",
+      "argv": [
+        "$LEAN_PREFIX/bin/lean",
+        "-j1",
+        "--root=$RUN/src/repair",
+        "--deps",
+        "$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean"
+      ],
+      "LEAN_PATH": [
+        "$RUN/objects/repair",
+        "$RUN/objects/utilities",
+        "$FC/.lake/packages/mathlib/.lake/build/lib/lean",
+        "$FC/.lake/packages/plausible/.lake/build/lib/lean",
+        "$FC/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+        "$FC/.lake/packages/importGraph/.lake/build/lib/lean",
+        "$FC/.lake/packages/proofwidgets/.lake/build/lib/lean",
+        "$FC/.lake/packages/aesop/.lake/build/lib/lean",
+        "$FC/.lake/packages/Qq/.lake/build/lib/lean",
+        "$FC/.lake/packages/batteries/.lake/build/lib/lean"
+      ],
+      "log": "logs/optional-pr8550/FormalConjectures.ErdosProblems.961.deps.txt",
+      "log_sha256": "0d5b15354badc5632341ce89df782968976d0f04d2a807bd0111157a00157472"
+    },
+    {
+      "label": "FormalConjectures.ErdosProblems.961.build",
+      "domain": "optional-pr8550",
+      "start_utc": "2026-11-30T16:56:29.746+00:00",
+      "seconds": 4.199,
+      "exit": 0,
+      "cwd": "$RUN/src/repair",
+      "argv": [
+        "$LEAN_PREFIX/bin/lean",
+        "-j1",
+        "--root=$RUN/src/repair",
+        "-o",
+        "$RUN/objects/repair/FormalConjectures/ErdosProblems/961.olean",
+        "$RUN/src/repair/FormalConjectures/ErdosProblems/961.lean"
+      ],
+      "LEAN_PATH": [
+        "$RUN/objects/repair",
+        "$RUN/objects/utilities",
+        "$FC/.lake/packages/mathlib/.lake/build/lib/lean",
+        "$FC/.lake/packages/plausible/.lake/build/lib/lean",
+        "$FC/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+        "$FC/.lake/packages/importGraph/.lake/build/lib/lean",
+        "$FC/.lake/packages/proofwidgets/.lake/build/lib/lean",
+        "$FC/.lake/packages/aesop/.lake/build/lib/lean",
+        "$FC/.lake/packages/Qq/.lake/build/lib/lean",
+        "$FC/.lake/packages/batteries/.lake/build/lib/lean"
+      ],
+      "log": "logs/optional-pr8550/FormalConjectures.ErdosProblems.961.build.txt",
+      "log_sha256": "105776b79238ecdc616780a7ea9de43d0f5b7b526246c6a83a2808282ed43419",
+      "source": "optional/pr-8550/FormalConjectures/ErdosProblems/961.lean",
+      "source_sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c",
+      "object": "$RUN/objects/repair/FormalConjectures/ErdosProblems/961.olean",
+      "object_sha256": "f87fbcdb7c6a319f647799d1b8bf061a8a5391cd2901b67a056c7896d3e5d7ef",
+      "direct_imports": [
+        "$LEAN_PREFIX/lib/lean/Init.olean",
+        "$LEAN_PREFIX/lib/lean/Init.olean",
+        "$RUN/objects/utilities/FormalConjecturesUtil.olean"
+      ]
+    },
+    {
+      "label": "RepairConsumer.deps",
+      "domain": "optional-pr8550",
+      "start_utc": "2026-11-30T16:56:33.947+00:00",
+      "seconds": 0.048,
+      "exit": 0,
+      "cwd": "$RUN/src/repair",
+      "argv": [
+        "$LEAN_PREFIX/bin/lean",
+        "-j1",
+        "--root=$RUN/src/repair",
+        "--deps",
+        "$RUN/src/repair/RepairConsumer.lean"
+      ],
+      "LEAN_PATH": [
+        "$RUN/objects/repair",
+        "$RUN/objects/utilities",
+        "$FC/.lake/packages/mathlib/.lake/build/lib/lean",
+        "$FC/.lake/packages/plausible/.lake/build/lib/lean",
+        "$FC/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+        "$FC/.lake/packages/importGraph/.lake/build/lib/lean",
+        "$FC/.lake/packages/proofwidgets/.lake/build/lib/lean",
+        "$FC/.lake/packages/aesop/.lake/build/lib/lean",
+        "$FC/.lake/packages/Qq/.lake/build/lib/lean",
+        "$FC/.lake/packages/batteries/.lake/build/lib/lean"
+      ],
+      "log": "logs/optional-pr8550/RepairConsumer.deps.txt",
+      "log_sha256": "ceb990b139dc594064d15489c00d02e5cf3a4a21b6468dfff83e5af446579aef"
+    },
+    {
+      "label": "RepairConsumer.build",
+      "domain": "optional-pr8550",
+      "start_utc": "2026-11-30T16:56:33.997+00:00",
+      "seconds": 4.926,
+      "exit": 0,
+      "cwd": "$RUN/src/repair",
+      "argv": [
+        "$LEAN_PREFIX/bin/lean",
+        "-j1",
+        "--root=$RUN/src/repair",
+        "-o",
+        "$RUN/objects/repair/RepairConsumer.olean",
+        "$RUN/src/repair/RepairConsumer.lean"
+      ],
+      "LEAN_PATH": [
+        "$RUN/objects/repair",
+        "$RUN/objects/utilities",
+        "$FC/.lake/packages/mathlib/.lake/build/lib/lean",
+        "$FC/.lake/packages/plausible/.lake/build/lib/lean",
+        "$FC/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+        "$FC/.lake/packages/importGraph/.lake/build/lib/lean",
+        "$FC/.lake/packages/proofwidgets/.lake/build/lib/lean",
+        "$FC/.lake/packages/aesop/.lake/build/lib/lean",
+        "$FC/.lake/packages/Qq/.lake/build/lib/lean",
+        "$FC/.lake/packages/batteries/.lake/build/lib/lean"
+      ],
+      "log": "logs/optional-pr8550/RepairConsumer.build.txt",
+      "log_sha256": "92a4cf41bde5b34a1c2fecd6c417c2440b189ba37bd75d57d1971531923ec382",
+      "source": "optional/pr-8550/RepairConsumer.lean",
+      "source_sha256": "986ebd7840c5b7a9c667a3e023713a319391467195e709fe17fd298677db718e",
+      "object": "$RUN/objects/repair/RepairConsumer.olean",
+      "object_sha256": "9ac42b091d302af693e8639a2d2d3230417b09072240f73377174d9e89d77861",
+      "direct_imports": [
+        "$LEAN_PREFIX/lib/lean/Init.olean",
+        "$LEAN_PREFIX/lib/lean/Init.olean",
+        "$RUN/objects/repair/FormalConjectures/ErdosProblems/961.olean"
+      ]
+    }
+  ]
+}

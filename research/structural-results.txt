@@ -645,3 +645,18 @@ check640normal forms,201600conjugations and104960weak-prefix factorizations.
 Root read all six frozen proofs, review, README and full driver; verified all
 56files/24logs and reran five driver regressions. Prior1115hashes preserved.
 
+Erdos961 smooth-block upper bound — erdos961-smooth-block-upper-bound/README.md
+For all sufficiently large k, every interval[m,m+floor(11k/(4logk))) with
+m>=k+1 has a prime divisor>k. One threshold precedes all endpoints; the
+least admissible length is attained and <3k/logk. Original polylogarithmic
+conjecture remains; pinned registered f reaches sorryAx even on reflexivity.
+Sixteen fresh clean modules, three separate diagnostics and two isolated
+optional repair checks passed after relocation in321.005s,43commands total.
+The proof has393kernel declarations, plus9consumer declarations,69private
+candidate entries and9compiler-only extras. The earlier sealed full donor
+comparisons cover264theta and29Selberg declarations. Root read all frozen
+proofs, native consumers, review, README, complete replay/integrity code;
+verified99files and43logs and independently reran9129block/936signed controls.
+Source pins, prior1171indexed hashes and explicit cached-library boundary
+are preserved. Local kernel evidence only; no official or parent resolution.
+

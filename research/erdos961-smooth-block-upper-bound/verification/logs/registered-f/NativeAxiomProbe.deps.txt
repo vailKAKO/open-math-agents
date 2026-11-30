@@ -1,0 +1,3 @@
+$LEAN_PREFIX/lib/lean/Init.olean
+$LEAN_PREFIX/lib/lean/Init.olean
+$RUN/objects/fc/FormalConjectures/ErdosProblems/961.olean

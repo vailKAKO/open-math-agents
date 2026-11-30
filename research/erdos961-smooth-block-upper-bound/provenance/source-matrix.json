@@ -1,0 +1,115 @@
+{
+  "original": {
+    "sources": [
+      "fc/FormalConjectures/ErdosProblems/961.lean#L35",
+      "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/SmoothNumbers.lean#L241",
+      "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/SmoothNumbers.lean#L277",
+      "https://www.erdosproblems.com/961"
+    ],
+    "checked": "For every m >= k+1 the witness belongs to Set.Ico m (m+n), is positive, and has a prime divisor p > k."
+  },
+  "QuantTheta": {
+    "sources": [
+      "proof/QuantTheta.lean#L1094",
+      "proof/QuantTheta.lean#L1984",
+      "provenance/donor-comparisons.json"
+    ],
+    "checked": "The proved zero-free input zm discharges the premise of zR. A single C>0 works for every real x>=2 in the ordinary Chebyshev theta estimate with denominator log(x)^10. All 264 retained kernel expressions compared literally."
+  },
+  "Block": {
+    "sources": [
+      "proof/Block.lean#L14",
+      "proof/Block.lean#L50",
+      "proof/Block.lean#L60",
+      "proof/Block.lean#L94",
+      "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Choose/Factorization.lean#L196"
+    ],
+    "checked": "m=u+1 turns nat Ico into Ioc u (u+t). B divides the descending-factorial product. Each full p^v_p(B) <= u+t, and (u/t)^t <= B, giving the logarithmic count inequality."
+  },
+  "Near": {
+    "sources": [
+      "proof/Near.lean#L12",
+      "proof/Near.lean#L23",
+      "proof/Near.lean#L53",
+      "proof/Near.lean#L70"
+    ],
+    "checked": "The natural floor uses real 11/4 and is bounded below by (27/10)k/log k. With d=floor(u/k)>0, the theta increase supplies x<p<=y and so u<dp<=u+t. k<=u<=k(log k)^8."
+  },
+  "Far": {
+    "sources": [
+      "proof/Far.lean#L10",
+      "proof/Far.lean#L26",
+      "proof/Far.lean#L87"
+    ],
+    "checked": "A prime-count split at k^(99/100) gives pi(k)<=(21/20)k/log k. For every u>=k^(5/3), the upper coefficient 2121/2000 is strictly below the lower coefficient 27/25."
+  },
+  "SieveWeights": {
+    "sources": [
+      "proof/SieveWeights.lean#L28",
+      "proof/SieveWeights.lean#L185",
+      "proof/SieveWeights.lean#L248",
+      "provenance/donor-comparisons.json"
+    ],
+    "checked": "All 29 retained kernel entries match the frozen pair-sieve reference. The new existence wrapper uses positivity at gcd(d,e), multiplicativity at lcm(d,e), and vanishing off support. d,e<=z does not force lcm(d,e)<=z."
+  },
+  "SieveMass": {
+    "sources": [
+      "proof/SieveMass.lean#L17",
+      "proof/SieveMass.lean#L40",
+      "proof/SieveMass.lean#L79"
+    ],
+    "checked": "On divisors of the squarefree primorial, nu(d)=1/d and the Selberg term is at least 1/d. Coverage of n=a^2*s and nonnegative sum_image_le suffice. Sum a^-2<=2 gives log(z+1)<=2G."
+  },
+  "Interval": {
+    "sources": [
+      "proof/Interval.lean#L12",
+      "proof/Interval.lean#L31",
+      "proof/Interval.lean#L61",
+      "proof/Interval.lean#L87"
+    ],
+    "checked": "The integer floor difference has discrepancy at most one, uniformly in u. Signed pair terms are bounded using |w_d w_e|<=1. After square expansion the errors cost z^2 and small primes cost up to z."
+  },
+  "IntervalAsymptotic": {
+    "sources": [
+      "proof/IntervalAsymptotic.lean#L12",
+      "checks/NativeConsumers.lean"
+    ],
+    "checked": "The integer H=floor(x+h)-floor(x)<=h+1 works for every x>=0. With z=floor(h^(9/20)), the length-dependent errors and main term give coefficients 1/5 and 202/45, whose sum is below 5. One real threshold precedes all locations."
+  },
+  "IntermediateCount": {
+    "sources": [
+      "proof/IntermediateCount.lean#L10",
+      "proof/IntermediateCount.lean#L21",
+      "proof/IntermediateCount.lean#L51",
+      "proof/IntermediateCount.lean#L114"
+    ],
+    "checked": "Medium primes have at least one multiplier in the exact integer quotient window. Union cardinality is bounded by a sum, with no gcd(p,j) assumption. The harmonic multiplier sum is at most 1+log(2k/t)."
+  },
+  "Intermediate": {
+    "sources": [
+      "proof/Intermediate.lean#L36",
+      "proof/Intermediate.lean#L119",
+      "proof/Intermediate.lean#L141",
+      "checks/NativeConsumers.lean"
+    ],
+    "checked": "Hmin=max(1,H0) precedes k and u. For q>=1/4 and b+q<=199/100, log(t/j)>=q log k and t/j>=Hmin for every j. Pairs (6/5,3/4) and (5/3,1/4) give gaps 3/20 and 1/40 in units t log log k and t log k."
+  },
+  "ExactPredicate": {
+    "sources": [
+      "proof/ExactPredicate.lean#L9",
+      "proof/ExactPredicate.lean#L20",
+      "proof/ExactPredicate.lean#L27",
+      "checks/NativeConsumers.lean"
+    ],
+    "checked": "Intersection of the three eventual ranges precedes u. Near takes equality at k(log k)^8; far takes equality at k^(5/3) whenever the near branch has not already succeeded. In the middle, equality at k^(6/5) selects the low branch. A member makes the admissible set nonempty, and its sInf is an attained least length."
+  },
+  "Controls": {
+    "sources": [
+      "proof/Controls.lean",
+      "checks/finite.py",
+      "checks/expected-finite.json",
+      "checks/NativeConsumers.lean"
+    ],
+    "checked": "Both endpoints, strict prime comparison, shared multiplier, addback, lcm support, signs and threshold ordering have discriminators. The auxiliary uniform theorem handles every fixed real threshold and all eligible u,j independently of finite sampling."
+  }
+}

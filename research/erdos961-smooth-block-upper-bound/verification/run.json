@@ -1,0 +1,31 @@
+{
+  "exit": 0,
+  "started_utc": "2026-11-30T16:51:18.009+00:00",
+  "completed_utc": "2026-11-30T16:56:38.925+00:00",
+  "total_seconds": 320.916,
+  "primary_seconds": 311.682,
+  "primary_receipt_sha256": "34036ffddb4d84131dff8cba08c5101d1a0f8f23a9b77129dc0b1d3f320690ed",
+  "primary_builds": 19,
+  "optional_snapshot_builds": 2,
+  "total_fresh_builds": 21,
+  "dependency_commands": 21,
+  "recorded_commands": 43,
+  "failed_commands": 0,
+  "invocation": [
+    "$PYTHON",
+    "-B",
+    "$PACKAGE/replay.py",
+    "--fc",
+    "$FC",
+    "--utility-cache",
+    "$UTILITY_CACHE",
+    "--lean",
+    "$LEAN_PREFIX/bin/lean",
+    "--out",
+    "$RUN",
+    "--utility-pin",
+    "bfea6cdc3a9715d50e40e673892c5c81959885133221581669339893b6e14eac",
+    "--with-pr8550"
+  ],
+  "optional_receipt_sha256": "e4d95578da90e1d33527a48ebc7e5fbea91c0b49da77e9484ddeeb7bcd653343"
+}

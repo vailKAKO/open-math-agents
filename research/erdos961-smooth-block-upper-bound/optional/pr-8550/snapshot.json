@@ -1,0 +1,45 @@
+{
+  "time_utc": "2026-11-30T16:34:43.483379+00:00",
+  "head": "ca3b689c49da1187d8b13399637144c76a085f94",
+  "base": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+  "state": "open",
+  "merged": false,
+  "changed_files": 5,
+  "head_repository": "dumdave-tech/formal-conjectures",
+  "files": [
+    "FormalConjectures/ErdosProblems/1055.lean",
+    "FormalConjectures/ErdosProblems/697.lean",
+    "FormalConjectures/ErdosProblems/961.lean",
+    "FormalConjectures/Paper/HartshorneConjecture.lean",
+    "FormalConjectures/Wikipedia/MovingSofa.lean"
+  ],
+  "head_source": {
+    "bytes": 3417,
+    "sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c",
+    "git_blob": "397cbece47a2606233fca08ffbf40db3174f7d33"
+  },
+  "base_source": {
+    "bytes": 3224,
+    "sha256": "1eb27b1c181a9cc81b29da48ba58673b80e62bec5c25239161ffddfdf3d6da45",
+    "git_blob": "ca1d86fde8b9f1dc995a01bcaa3c0479cd0f18ed"
+  },
+  "source_url": "https://github.com/dumdave-tech/formal-conjectures/blob/ca3b689c49da1187d8b13399637144c76a085f94/FormalConjectures/ErdosProblems/961.lean",
+  "observation_url": "https://github.com/google-deepmind/formal-conjectures/pull/8550",
+  "expected_printed_axioms": {
+    "Erdos961.f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PR8550Test.f_refl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PR8550Test.from_admissible_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

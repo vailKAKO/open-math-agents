@@ -1,0 +1,2 @@
+'Erdos961Gap.intervalSieve_nu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.intervalMass_ge' depends on axioms: [propext, Classical.choice, Quot.sound]

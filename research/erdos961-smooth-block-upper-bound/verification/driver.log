@@ -1,0 +1,22 @@
+clean  FormalConjectures.ErdosProblems.961  6.395 s  exit 0
+clean  QuantTheta  69.779 s  exit 0
+clean  Block  5.274 s  exit 0
+clean  Near  6.923 s  exit 0
+clean  Far  5.608 s  exit 0
+clean  SieveWeights  5.478 s  exit 0
+clean  SieveMass  8.487 s  exit 0
+clean  Interval  6.553 s  exit 0
+clean  IntervalAsymptotic  5.219 s  exit 0
+clean  IntermediateCount  5.286 s  exit 0
+clean  Intermediate  6.750 s  exit 0
+clean  ExactPredicate  4.654 s  exit 0
+clean  Controls  4.724 s  exit 0
+clean  NativeConsumers  4.978 s  exit 0
+clean  ReviewKernel  1.171 s  exit 0
+clean  CleanAudit  142.751 s  exit 0
+registered-f  NativeAxiomProbe  5.502 s  exit 0
+registered-f  AppliedDiagnostic  5.586 s  exit 0
+registered-f  DiagnosticAudit  8.534 s  exit 0
+optional-pr8550  FormalConjectures.ErdosProblems.961  4.199 s  exit 0
+optional-pr8550  RepairConsumer  4.926 s  exit 0
+PASS. 21 fresh Lean builds in 320.916 s. Records in $RUN/records

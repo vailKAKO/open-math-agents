@@ -1,0 +1,6 @@
+'Review961.literalFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review961.thresholdBeforeEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review961.attainedMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review961.sieveThresholdBeforeLocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review961.allWindowThresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review961.pointwiseDoesNotGiveUniform' depends on axioms: [propext, Classical.choice, Quot.sound]

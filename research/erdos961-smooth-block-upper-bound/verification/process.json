@@ -1,0 +1,30 @@
+{
+  "scope": "Parent observation of the single relocated driver process",
+  "start_utc": "2026-11-30T16:51:17.928+00:00",
+  "end_utc": "2026-11-30T16:56:38.933+00:00",
+  "wall_seconds": 321.005,
+  "exit": 0,
+  "driver_sha256": "92ecb58b6095609b5e8ceb493a16cbca8497f6714b61fd79f80ebfac87d48c26",
+  "input_manifest_sha256": "d6a421b94de4625f2481fff8f3656db31ab92717944527d94358b031b9e46825",
+  "arguments": [
+    "$PYTHON",
+    "-B",
+    "$PACKAGE/replay.py",
+    "--fc",
+    "$FC",
+    "--utility-cache",
+    "$UTILITY_CACHE",
+    "--lean",
+    "$LEAN_PREFIX/bin/lean",
+    "--out",
+    "$RUN",
+    "--utility-pin",
+    "bfea6cdc3a9715d50e40e673892c5c81959885133221581669339893b6e14eac",
+    "--with-pr8550"
+  ],
+  "fc_utility_cache_argument": "$FC/.lake/build/lib/lean",
+  "working_directory": "distinct from the relocated package, external FC, utility cache and fresh output",
+  "source_and_output_path_test": "Relocated package, invocation directory and fresh output all had spaces in their names.",
+  "normalized_stdout_file": "driver.log",
+  "normalized_stdout_sha256": "d22d43c418d8cbb5374ec44f060fbcaf4de02cecbb2ba3e23085d957f71e35de"
+}

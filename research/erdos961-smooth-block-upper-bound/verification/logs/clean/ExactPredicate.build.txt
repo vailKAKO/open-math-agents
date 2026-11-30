@@ -1,0 +1,3 @@
+'Erdos961Gap.native_smooth_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.native_exists_short_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos961Gap.minimalLength_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]

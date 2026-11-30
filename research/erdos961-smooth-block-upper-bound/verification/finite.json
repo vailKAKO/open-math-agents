@@ -1,0 +1,136 @@
+{
+  "block": {
+    "blocks": 9129,
+    "prime_power_bounds": 43678,
+    "cap_equalities": 2843,
+    "medium_incidences": 13432,
+    "smooth_blocks": 1217,
+    "shared_multiplier": {
+      "k": 11,
+      "u": 47,
+      "t": 2,
+      "B": 1176,
+      "prime_exponents": {
+        "2": 3,
+        "3": 1,
+        "7": 2
+      },
+      "incidences": [
+        [
+          3,
+          16
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    "lower_only": [
+      5,
+      14,
+      2,
+      14,
+      7
+    ],
+    "right_only": [
+      10,
+      20,
+      2,
+      22,
+      11
+    ],
+    "p_equals_k": [
+      7,
+      13,
+      1,
+      14,
+      7
+    ],
+    "first_eligible": [
+      10,
+      10,
+      1,
+      11,
+      11
+    ]
+  },
+  "sieve": {
+    "integer_discrepancies": 10080,
+    "signed_errors_seen": [
+      -1,
+      0,
+      1
+    ],
+    "rational_real_intervals": 1271,
+    "squarefree_and_Q_levels": 26,
+    "signed_expansions": 936,
+    "small_prime_addback": {
+      "u": 1,
+      "H": 2,
+      "z": 3,
+      "primes": [
+        2,
+        3
+      ],
+      "coprime_survivors": [],
+      "squared_weight_sum": "1/5",
+      "Q": "2/5",
+      "lcm_truncated_Q": "6/25"
+    }
+  },
+  "thresholds": {
+    "large_integer_window_tests": [
+      {
+        "k_power_of_two": 960,
+        "sieve_thresholds": [
+          1,
+          1000,
+          100000000000000000000
+        ],
+        "positions": 10,
+        "labels": [
+          "near",
+          "near",
+          "middle-low",
+          "middle-low",
+          "middle-low",
+          "middle-high",
+          "middle-high",
+          "far",
+          "far",
+          "far"
+        ],
+        "floor_of_smallest_tested_width_digits": 92
+      },
+      {
+        "k_power_of_two": 1920,
+        "sieve_thresholds": [
+          1,
+          1000,
+          100000000000000000000
+        ],
+        "positions": 10,
+        "labels": [
+          "near",
+          "near",
+          "middle-low",
+          "middle-low",
+          "middle-low",
+          "middle-high",
+          "middle-high",
+          "far",
+          "far",
+          "far"
+        ],
+        "floor_of_smallest_tested_width_digits": 188
+      }
+    ],
+    "quantifier_negative_control": "u=k+1 for each k. NativeConsumers also proves the infinite countermodel.",
+    "strict_margins": [
+      "3/20",
+      "1/40",
+      "39/2000"
+    ]
+  }
+}

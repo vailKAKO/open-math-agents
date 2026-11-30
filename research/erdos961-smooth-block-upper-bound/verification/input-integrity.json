@@ -1,0 +1,13 @@
+{
+  "scope": "Filesystem-only precondition and allowlist controls. No Lean invocation.",
+  "results": {
+    "missing checks/NativeConsumers.lean": "rejected",
+    "missing proof/Interval.lean": "rejected",
+    "missing fc/FormalConjectures/ErdosProblems/961.lean": "rejected",
+    "changed exact predicate bytes": "rejected",
+    "extra object in frozen proof directory": "rejected",
+    "foreign FC target and proof objects in external cache": "excluded from overlay",
+    "changed private cache artifact": "fingerprint changed",
+    "missing private cache artifact": "rejected"
+  }
+}

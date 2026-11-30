@@ -7801,6 +7801,600 @@
       "sha256": "c1b23613dc3a16b4d5d5bdf42aa667cfe7956c7f3adbd351483a87b13a835adf",
       "package": "hyperbolic-sparse-small-cancellation",
       "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/INPUTS.sha256",
+      "sha256": "d6a421b94de4625f2481fff8f3656db31ab92717944527d94358b031b9e46825",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/MANIFEST.sha256",
+      "sha256": "95c74faf082be780bea13d80b967bc1a05ba3cc7c06684fa4b0cdb7361b0d867",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/PROVENANCE.md",
+      "sha256": "3f0a722f25e20f59fe03e6bbadae726bcbbddce94136c6850a28f04cbbf22dd5",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/README.md",
+      "sha256": "3dd19e249d241193cacfb648c6bf3c2419f7930b4363a83978506644c0cc81cf",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/checks/CleanAudit.lean",
+      "sha256": "9dc74aba73b413bc6a997bf920e8e94ec61c390cf5286b03721acbf9d2efc79c",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/checks/NativeConsumers.lean",
+      "sha256": "1d637064fcd02c66a26fdb821fa5b3402f179a60832eafee337379231577c31a",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/checks/ReviewKernel.lean",
+      "sha256": "9c05575807204ac4d93ace5c682ef87524e2788e2ed014eef546f776c9988b8f",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/checks/expected-clean.json",
+      "sha256": "59be58850ecad44f0b719cafd99be04e6c4178d45525d14391b9db6f242b2b4e",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/checks/expected-finite.json",
+      "sha256": "d073ac85e3bfefa7729987c04e9e847ce2b0365c7f5fe6a645393ad51c48839a",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/checks/finite.py",
+      "sha256": "08738504a3879f9cfe38eec6d426d9681e9c8e54e29e07ace860c9770cb9bc3a",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/checks/integrity.py",
+      "sha256": "e5fd9faf65ecd0ba2f85bfa918febb0b8ca96f0144d5c57879c65bd8f261a50f",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/diagnostic/AppliedDiagnostic.lean",
+      "sha256": "2b3eed64b90e1e2060907d1a0ccca6c3a297b8368b3e731764d608d9821e3d1b",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/diagnostic/DiagnosticAudit.lean",
+      "sha256": "222f06c5ee34d5b8ddbb8c2121cd2411efc6842f3966fed83aa6ca3ca93508d9",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/diagnostic/expected-walks.json",
+      "sha256": "038f453e3b32ce92b8d57882198779eb728b9bb578f1ddb9adae12c94fa9d8a3",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/fc/FormalConjectures/ErdosProblems/961.lean",
+      "sha256": "1eb27b1c181a9cc81b29da48ba58673b80e62bec5c25239161ffddfdf3d6da45",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/optional/pr-8550/FormalConjectures/ErdosProblems/961.lean",
+      "sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/optional/pr-8550/MANIFEST.sha256",
+      "sha256": "e0b6aca9f1a657a106697532141ece58eeceec363d827d48c7f5ca625caed07f",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/optional/pr-8550/README.md",
+      "sha256": "fcd0638ea18153b64b1c74f216b7265a58b21a08171f21915029888c3bdb7308",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/optional/pr-8550/RepairConsumer.lean",
+      "sha256": "986ebd7840c5b7a9c667a3e023713a319391467195e709fe17fd298677db718e",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/optional/pr-8550/check.py",
+      "sha256": "e6b617a5bf0f48aad7c45912a0f2d2d652260858a08f9990db709962949a1406",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/optional/pr-8550/snapshot.json",
+      "sha256": "9bd6086c1e657a02968cec82fcc0453664d5cb9a6f3055de28ff23ea967fb3ca",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/pins/environment.json",
+      "sha256": "fe9e059884d9bba95dd6d897b421b2cbf5e1ec3ef81740ff0b7b5794a8ceafa5",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/pins/lake-manifest.json",
+      "sha256": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/Block.lean",
+      "sha256": "24c41743075d2a28b560910f5859c9da46089b010db80979ecd670b345f7d8db",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/Controls.lean",
+      "sha256": "02c85bf1f857c02e26229d8c5098c549db692732b1796018ad37b6f327923f39",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/ExactPredicate.lean",
+      "sha256": "b254582eb58962eaa6d5863329402ecb98abdb7a1385ea04faffe2bd856a674e",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/Far.lean",
+      "sha256": "e43d0d4c02253341793cd87e0ac2830f1f38cc8ae8f3da53498b4766905d16f2",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/Intermediate.lean",
+      "sha256": "26cc0701f785e4d62c3eb9aa9ad6f78b8a116daa19d798cf065802dfc2d7b3b9",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/IntermediateCount.lean",
+      "sha256": "9ef02b88f1a58cc1cd14bb4ff8a3c23e7bb076393f74dde35129b6e39490b5fb",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/Interval.lean",
+      "sha256": "df978e0485661eedba02efb9874ff6b562a0200f3a8427360822968f6b6bfb78",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/IntervalAsymptotic.lean",
+      "sha256": "2ec9e53006635b887c02ac5c072a73c1c64885c857f4e93095a26dc8ee077f95",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/NativeAxiomProbe.lean",
+      "sha256": "3349d9489ceed06b4a842b0bb939550c05c455de9a30cfdfd42a4a29b6d40a56",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/Near.lean",
+      "sha256": "99e104a1680ffff3ad701c98934289d09ccd10ae9eeb090d8159202613a1f1fe",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/PROOF.sha256",
+      "sha256": "eb354b58e450c7daa171fdb882a4dab33059e9bfe38cbe2a5d177661619d3c43",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/QuantTheta.lean",
+      "sha256": "87b84d02627deaa6d958574ef5b51dd7fd88251d7df681dad1486960dd8e0f46",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/SieveMass.lean",
+      "sha256": "eb6cccb30c934f9f21abdad79cc672ebb81350ed84b59ae049933b2b95d9a0c3",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/SieveWeights.lean",
+      "sha256": "d058b8f1c9e943d4679b900f94480bf2621af9363634902f380ac6582814f496",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/proof/replay.sh",
+      "sha256": "ed29a657b52cf1b71e80276d2631ee891cf462d096d07c05ee73e633d43302ba",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/provenance/donor-comparisons.json",
+      "sha256": "ac7d1d1509e32d6720a779d40a234f7e476e8324b54551f5d25272bccffb0e08",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/provenance/reference/ObjectCompare.lean",
+      "sha256": "d9069b6e59bdcc10a50b14db461ea00c7e3f1031dc812cecdb882ad5728f6269",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/provenance/reference/SelbergTermBound.lean",
+      "sha256": "5a537a4cf5276003555bb26b95968183d97ef60da9ec1fa95bfcb77de13407f9",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/provenance/source-matrix.json",
+      "sha256": "d06caf1bd54ca2882c1451c133fadff13fa287be828f0fb9843574d52bd50a5a",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/replay.py",
+      "sha256": "92ecb58b6095609b5e8ceb493a16cbca8497f6714b61fd79f80ebfac87d48c26",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/VERIFICATION.md",
+      "sha256": "7b7f28a0cc152332cc8987750c32de2803b36640867b8161ea2e23c32ef1c875",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/clean-census.json",
+      "sha256": "7d30096c4c656060c042462840fbd9c0db2eb11301d481a5d8182cfb8f083c2e",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/driver.log",
+      "sha256": "d22d43c418d8cbb5374ec44f060fbcaf4de02cecbb2ba3e23085d957f71e35de",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/finite.json",
+      "sha256": "d073ac85e3bfefa7729987c04e9e847ce2b0365c7f5fe6a645393ad51c48839a",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/input-integrity.json",
+      "sha256": "76d42da3787fbe6e21d5e7f80d174a7ed0889efad2f3a928e8faef5d5fdb7ba5",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Block.build.txt",
+      "sha256": "606a7810f49899a46104f391991b0ab3b034e13098d4541146bbf1aac17890ba",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Block.deps.txt",
+      "sha256": "d27b20a20ece015e7d3fe4034b7f5dcc5861a200780e9868ae4841ccb753a2ca",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/CleanAudit.build.txt",
+      "sha256": "f3f68b6fbca4efe89191351b2d54ee010960d616c0427ee7e1747db19ceebd4f",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/CleanAudit.deps.txt",
+      "sha256": "289fc2ecad902d058bc6bf15e608862a48d42fd143775ba317f0313d26361a30",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Controls.build.txt",
+      "sha256": "6e6f07e3d1f4be93c7bf039c0e95bc11ad88fad9210f0d70369b9eb59061fdaa",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Controls.deps.txt",
+      "sha256": "752134722a2dd6c892bb10cfac33ccc8b7cecb7841496eb32d7e29232d5f0c4f",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/ExactPredicate.build.txt",
+      "sha256": "5715ad5794fef0a726bea3634aa40ec70df5f357a002d1e4f3b58e6a474f52c1",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/ExactPredicate.deps.txt",
+      "sha256": "823c1aec845919f51c92c480f8ac770494d84b0f4784590f5d297107b82f1a2a",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Far.build.txt",
+      "sha256": "fb8875fccd0d70feee0648ab5bdd00a6af7e1ccac09aa00322604c349033e1a5",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Far.deps.txt",
+      "sha256": "6796789d99d04fd24e74e90f41310614f9c0ee0365865c3fb93742cfe6615582",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/FormalConjectures.ErdosProblems.961.build.txt",
+      "sha256": "e61726884b5e34dafdf52cdf06b6027c7239a3ef9c9ad2b13e559e9fa5db456c",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/FormalConjectures.ErdosProblems.961.deps.txt",
+      "sha256": "0d5b15354badc5632341ce89df782968976d0f04d2a807bd0111157a00157472",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Intermediate.build.txt",
+      "sha256": "6128a14dd4951ff7f520392c26c98a84d913827960e201033ab70c4a49e336ba",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Intermediate.deps.txt",
+      "sha256": "a03b37662d6b70348549cf5bd20ed312fdfa981e342ff973b4a02cea0ee806f7",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/IntermediateCount.build.txt",
+      "sha256": "f566bc00a32af3551bac681a1bf24ebd274747259fe13dee0b27343da6f5d4be",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/IntermediateCount.deps.txt",
+      "sha256": "b0014d1f4b317a1f4a4577301d3f57fb9ffa307a77740db871ee6fd34c02f664",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Interval.build.txt",
+      "sha256": "6b390174dd353bc5b20258742a758d19eb969dee9686995a53ba6e375d598430",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Interval.deps.txt",
+      "sha256": "1a0d9aaabb7dcefe277bed76f99b8df94638bf804f6c70da5aea5f6174b27708",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/IntervalAsymptotic.build.txt",
+      "sha256": "ce7d94143a25b3387f0ab8bd5907a8e7162ead728a612741ea24ef7655a04a84",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/IntervalAsymptotic.deps.txt",
+      "sha256": "247d8808f64c8709da98337a78c1be0066127751f247c0fcedaee97f36ab0e4d",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/NativeConsumers.build.txt",
+      "sha256": "ff299ed68ec8ae7d5de59241829dbb2ed4e3829c152fee1d757731ab9fc3938c",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/NativeConsumers.deps.txt",
+      "sha256": "594585144c44a4b0dd65d816dc874a2eed598b0f1244f840f0b212a187a51636",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Near.build.txt",
+      "sha256": "12deb6e7a20840597800717343309bed09c1be2e7d97f854579c0cf350f138d3",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/Near.deps.txt",
+      "sha256": "bd2e0eb1da9a554cf983bbee412e0a8759ec1a48817244792ad16c3ab50335d1",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/QuantTheta.build.txt",
+      "sha256": "e345f8a3612ed06a1c3c49ade2cfb8ecbe9f17dc58767324d4c98e499bf6d164",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/QuantTheta.deps.txt",
+      "sha256": "4a55bebac620740fa90898f5f8b6046f91e0483a06292493ce11bc38a9e89ba0",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/ReviewKernel.build.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/ReviewKernel.deps.txt",
+      "sha256": "af64c65b2f647eff917bc058df94a428ebb6485009f6e21943e04152a25c41f2",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/SieveMass.build.txt",
+      "sha256": "8fc368e963de38a024a39dc575fb7244c1039e338a2fd0dae2e751a972814652",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/SieveMass.deps.txt",
+      "sha256": "4a55bebac620740fa90898f5f8b6046f91e0483a06292493ce11bc38a9e89ba0",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/SieveWeights.build.txt",
+      "sha256": "7f0966c0c1b7e051ec7ca539bce2873aeaac1b35af929fab2ae473e7d1950513",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/SieveWeights.deps.txt",
+      "sha256": "4a55bebac620740fa90898f5f8b6046f91e0483a06292493ce11bc38a9e89ba0",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/clean/finite-controls.txt",
+      "sha256": "4fa4619bf4c2018416d53494bec67d590bff7cc49aa69029bfc95ee70470f30f",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/optional-pr8550/FormalConjectures.ErdosProblems.961.build.txt",
+      "sha256": "105776b79238ecdc616780a7ea9de43d0f5b7b526246c6a83a2808282ed43419",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/optional-pr8550/FormalConjectures.ErdosProblems.961.deps.txt",
+      "sha256": "0d5b15354badc5632341ce89df782968976d0f04d2a807bd0111157a00157472",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/optional-pr8550/RepairConsumer.build.txt",
+      "sha256": "92a4cf41bde5b34a1c2fecd6c417c2440b189ba37bd75d57d1971531923ec382",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/optional-pr8550/RepairConsumer.deps.txt",
+      "sha256": "ceb990b139dc594064d15489c00d02e5cf3a4a21b6468dfff83e5af446579aef",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/registered-f/AppliedDiagnostic.build.txt",
+      "sha256": "ecc086092a3c380196c400e0dc98c2314e86e181772fed7629e4bf70519a4461",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/registered-f/AppliedDiagnostic.deps.txt",
+      "sha256": "656b222a85eb5edb62f7ee1a4af43e81ce89a4902b7e61135f283037e88729b7",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/registered-f/DiagnosticAudit.build.txt",
+      "sha256": "58f762a3160093e1b9953e2551090d4834e6d506b027f82494eacf1c73292f66",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/registered-f/DiagnosticAudit.deps.txt",
+      "sha256": "6bd20eefb4ba42dc5d0d75160061fe7a345fa01a03b44750b6150d0bb96fef1d",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/registered-f/NativeAxiomProbe.build.txt",
+      "sha256": "1ab8a06800f0ea618f5c6f15dd1e7ca190e4dbb7acbc37f8b4abfbf7a0d86533",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/logs/registered-f/NativeAxiomProbe.deps.txt",
+      "sha256": "a3640d48071cdb6826d578327136d8dafcea10ca310ddb140a6e6941582bdea3",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/optional-pr8550/receipt.json",
+      "sha256": "e4d95578da90e1d33527a48ebc7e5fbea91c0b49da77e9484ddeeb7bcd653343",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/process.json",
+      "sha256": "b86f842f242c328425d4aa0939153667464b7a0ffffc835efbc3aa7f50636bdc",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/receipt.json",
+      "sha256": "34036ffddb4d84131dff8cba08c5101d1a0f8f23a9b77129dc0b1d3f320690ed",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/registered-f.json",
+      "sha256": "15747b031544e77f49ee5769c82aa92adfd5a757de7037906eb16e56d5d40cbc",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos961-smooth-block-upper-bound/verification/run.json",
+      "sha256": "e2262f91fe74bb5946135d154313ae277bcdd8da117f7a37235b68b464265ef5",
+      "package": "erdos961-smooth-block-upper-bound",
+      "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
     }
   ]
 }
