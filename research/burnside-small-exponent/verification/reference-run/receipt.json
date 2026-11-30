@@ -1,0 +1,470 @@
+{
+  "status": "passed",
+  "stage": "complete",
+  "run_id": "run-ha2bkktl",
+  "started_utc": "2026-11-30T15:17:25+00:00",
+  "mode": "fresh packaged sources",
+  "expected_provenance_sha256": "d4e2409fff4e4bd3356b7dcbd0c794d0c1dcc68c178a4049c01e2f25073009fc",
+  "modules": [
+    {
+      "module": "FormalConjectures.Wikipedia.BoundedBurnsideProblem",
+      "source_bytes": 2384,
+      "source_sha256": "42082eb8f3c6d3ff11ad3a8d2007d9c02bdc34e283d9d838469efc2ba381a6cd",
+      "dependency_check": {
+        "log": "logs/FormalConjectures.Wikipedia.BoundedBurnsideProblem.deps",
+        "sha256": "a19f580f24467f89806a79395ec4a7cc5426eb71bace5680f29b80dc818d353c",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "FormalConjecturesUtil": "<fc>/.lake/build/lib/lean/FormalConjecturesUtil.olean"
+      },
+      "compiler": {
+        "log": "logs/FormalConjectures.Wikipedia.BoundedBurnsideProblem.log",
+        "sha256": "258eddfb64be24d2cd96f064ec44099af9822025ded735d155d2380698111119",
+        "exit": 0,
+        "seconds": 3.945
+      },
+      "object_sha256": "68c4680ca64f5baba1beafb17696e2ab8cec0eb4abae51cd53fda35469fd9377",
+      "warnings": [
+        "54:8: declaration uses `sorry`"
+      ],
+      "named_axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1",
+      "source_bytes": 1501,
+      "source_sha256": "a30d2c87b7aef287aff2ac8710b212ccf68b4e7dbfd6dc0f90b010dbf749fdd3",
+      "dependency_check": {
+        "log": "logs/OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1.deps",
+        "sha256": "16f0d07f8ae850640b9a382373b6b95bf0b45c934e2eabdc02abfa579b616833",
+        "exit": 0,
+        "seconds": 0.049
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "FormalConjectures.Wikipedia.BoundedBurnsideProblem": "<run>/lib/FormalConjectures/Wikipedia/BoundedBurnsideProblem.olean",
+        "Mathlib": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "compiler": {
+        "log": "logs/OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exit": 0,
+        "seconds": 4.69
+      },
+      "object_sha256": "c530e7f792c5dfc07b926560d7d3d46b9e4dd17006bd991b9831a8eeec7de053",
+      "warnings": [],
+      "named_axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1",
+      "source_bytes": 1853,
+      "source_sha256": "0e664cb55ff4e24c9fd82bfb5a3b06343901d993f2b44c9803801410e975302c",
+      "dependency_check": {
+        "log": "logs/OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.deps",
+        "sha256": "bae79e964037b8c82ccf88b3ebe17679565ddf426b317ba6a48499384b0c9d75",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1": "<run>/lib/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1.olean"
+      },
+      "compiler": {
+        "log": "logs/OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exit": 0,
+        "seconds": 4.999
+      },
+      "object_sha256": "1930cd97db011c7a48ede14b15ed20ac57d85b5912f6eadd6e3f13d2d3efdc68",
+      "warnings": [],
+      "named_axioms": {}
+    },
+    {
+      "module": "Core",
+      "source_bytes": 7479,
+      "source_sha256": "33d80bc3e60851176aa71d116fe8f9faa5b1b932bc717d7ca7dbb59595f13941",
+      "dependency_check": {
+        "log": "logs/Core.deps",
+        "sha256": "f708ed7e00e090fa490b768311d1fe487887bb3224fbe41182fa10dd301f4153",
+        "exit": 0,
+        "seconds": 0.053
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "Mathlib": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "compiler": {
+        "log": "logs/Core.log",
+        "sha256": "e725b4b1c85e6c874066b499316fc7b72e5a24530c674f30717318d13988bb0d",
+        "exit": 0,
+        "seconds": 6.039
+      },
+      "object_sha256": "9522e6be64a9781278929f07bc4779ea7737bb444cfdbe4ae30dfe5b55249f15",
+      "warnings": [],
+      "named_axioms": {
+        "BurnsideSmallExponent.commute_conjugate_of_cube": [
+          "propext"
+        ],
+        "BurnsideSmallExponent.finite_of_torsion_commuting_conjugates": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.finite_of_exponent_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.finite_of_small_exponent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "BurnsideCubeModel",
+      "source_bytes": 6171,
+      "source_sha256": "60e9c95163a9e774547e7af2645096b8c440d0f177a3f7af8543c4729037ffdb",
+      "dependency_check": {
+        "log": "logs/BurnsideCubeModel.deps",
+        "sha256": "f708ed7e00e090fa490b768311d1fe487887bb3224fbe41182fa10dd301f4153",
+        "exit": 0,
+        "seconds": 0.051
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "Mathlib": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "compiler": {
+        "log": "logs/BurnsideCubeModel.log",
+        "sha256": "2a79779c760f9b5b7b95613898b3866d598111cb0c8ae6351671d0ab5b2a77a3",
+        "exit": 0,
+        "seconds": 5.839
+      },
+      "object_sha256": "78093fc04a54e5c0b0af25164a2b4092a8ffa353833c7c4959c1a4ed610f0332",
+      "warnings": [],
+      "named_axioms": {
+        "BurnsideSmallExponent.CubeHeisenberg.card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.cube_eq_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.generators_do_not_commute": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.generator_word": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.closure_generators": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient_surjective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.twentySeven_le_card_literal_cube_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "BurnsideCubeUpper",
+      "source_bytes": 3108,
+      "source_sha256": "6b8a3728408ab6970474e577a32cd77cf8a358655db9a76a969e399258c58708",
+      "dependency_check": {
+        "log": "logs/BurnsideCubeUpper.deps",
+        "sha256": "f708ed7e00e090fa490b768311d1fe487887bb3224fbe41182fa10dd301f4153",
+        "exit": 0,
+        "seconds": 0.049
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "Mathlib": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "compiler": {
+        "log": "logs/BurnsideCubeUpper.log",
+        "sha256": "4d03b27ba8c9aab825c3c4d46b95f6418a9fc3d6aea2db16cfefbbfc3578cb75",
+        "exit": 0,
+        "seconds": 4.982
+      },
+      "object_sha256": "1d9505813f25eaef8daaf7eb01811ac681200efa28d5de1c72184c266f02761b",
+      "warnings": [],
+      "named_axioms": {
+        "BurnsideSmallExponent.card_le_twentySeven_of_two_generators": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "BurnsideSmallExponent",
+      "source_bytes": 21300,
+      "source_sha256": "78baddf0c016e6c24b226bf09eadefaa919b86aed0086ea9ee869a3bf3f86319",
+      "dependency_check": {
+        "log": "logs/BurnsideSmallExponent.deps",
+        "sha256": "bae79e964037b8c82ccf88b3ebe17679565ddf426b317ba6a48499384b0c9d75",
+        "exit": 0,
+        "seconds": 0.049
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1": "<run>/lib/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1.olean"
+      },
+      "compiler": {
+        "log": "logs/BurnsideSmallExponent.log",
+        "sha256": "81ce2c2151d49a669eab576cd3f98d6532fe6d7c6313a76fa87b15ecfa089a18",
+        "exit": 0,
+        "seconds": 6.411
+      },
+      "object_sha256": "cc69bb37f8a3e6f72f0c445d69167d27d5b9f3cd6458c8dd6a1e465ba83a4fe4",
+      "warnings": [],
+      "named_axioms": {
+        "BurnsideSmallExponent.commute_conjugate_of_cube": [
+          "propext"
+        ],
+        "BurnsideSmallExponent.finite_of_torsion_commuting_conjugates": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.finite_of_exponent_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.finite_of_small_exponent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.cube_eq_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.generators_do_not_commute": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.generator_word": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.closure_generators": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient_surjective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.twentySeven_le_card_literal_cube_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.card_le_twentySeven_of_two_generators": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.power_law_freeExponentQuotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.finite_freeExponentQuotient_small": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.bounded_burnside_iff_counterexample_at_least_four": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.card_freeExponentQuotient_two_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.cubeQuotientMulEquivHeisenberg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideSmallExponent.finite_at_three_using_R1_H2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Controls",
+      "source_bytes": 5000,
+      "source_sha256": "7be73a596265b4dbc69f4b96aae55438c8dab1824d98933e198830a2fc6bc89f",
+      "dependency_check": {
+        "log": "logs/Controls.deps",
+        "sha256": "44aa75fc93bb7eb173a425f576aab9ae7fdcb18cf2d4147c13eaefc361b27363",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "BurnsideSmallExponent": "<run>/lib/BurnsideSmallExponent.olean"
+      },
+      "compiler": {
+        "log": "logs/Controls.log",
+        "sha256": "60115e931ccf75ce5acf773d31603f2f491408c508fcb4c0e822845dce830046",
+        "exit": 0,
+        "seconds": 4.914
+      },
+      "object_sha256": "1857b6ebae1d1261dd07f147748fa473624024d043c875dc7a2f387775ee8b9a",
+      "warnings": [],
+      "named_axioms": {
+        "BurnsideReview.native_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideReview.literal_noncommutative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BurnsideReview.zero_rank_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Audit",
+      "source_bytes": 1524,
+      "source_sha256": "d689fe23ee80130e4a5df62876df7bdbb6ce3328332d124ab6daf0fd27b11e8a",
+      "dependency_check": {
+        "log": "logs/Audit.deps",
+        "sha256": "88dd4e890371ab1109885d1290f54f99fb77648d5638feb6435defe14e30fcc1",
+        "exit": 0,
+        "seconds": 0.049
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "Controls": "<run>/lib/Controls.olean",
+        "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1": "<run>/lib/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.olean"
+      },
+      "compiler": {
+        "log": "logs/Audit.log",
+        "sha256": "f56c1b5aeb0cfc7bd593d4e9da1c31d207d6028233ffdd5cfe0a078dbdce5833",
+        "exit": 0,
+        "seconds": 4.677
+      },
+      "object_sha256": "3ad0b632c9d7b1cf040b2be7c638595293c41a695a8ab378f6b2c6e3644ea037",
+      "warnings": [],
+      "named_axioms": {
+        "OMA.R_BoundedBurnsideProblem_bounded_burnside_problem_R1.main": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.main": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  ],
+  "driver_sha256": "b33524a5480b411427d4a958e9543cd0a72c1b9ef5e87a80d7ae0ae9e0d7517c",
+  "provenance_sha256": "d4e2409fff4e4bd3356b7dcbd0c794d0c1dcc68c178a4049c01e2f25073009fc",
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "host_files": {
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "FormalConjecturesForMathlib.lean": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+      "FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean": "42082eb8f3c6d3ff11ad3a8d2007d9c02bdc34e283d9d838469efc2ba381a6cd"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "remaining_registered_leaf": "BoundedBurnsideProblem.bounded_burnside_problem.R1.H1.R1.H2",
+  "registered_steps_closed_here": 0,
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "external_cache": [
+    "Lean standard library",
+    "pinned Lake dependencies including Mathlib",
+    "FormalConjecturesUtil and FormalConjecturesForMathlib support modules"
+  ],
+  "catalogue_placeholder_positive_control": {
+    "BoundedBurnsideProblem.bounded_burnside_problem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ]
+  },
+  "frozen_constant_audit": {
+    "count": 115,
+    "file": "all-frozen-axioms.json",
+    "sha256": "663f6b7c32059157f7e7b2541b4db8395199402b8110578d0e724e7f17dffd02"
+  },
+  "kernel_replay": {
+    "log": "logs/kernel.log",
+    "sha256": "a97812a505c6b96bd1ea925cc7210ae3b4f52976280981203355f56fb264e8d0",
+    "exit": 0,
+    "seconds": 52.624,
+    "modules": [
+      "FormalConjectures.Wikipedia.BoundedBurnsideProblem",
+      "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1",
+      "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1",
+      "BurnsideSmallExponent",
+      "Controls",
+      "Audit"
+    ]
+  },
+  "finished_utc": "2026-11-30T15:19:05+00:00",
+  "seconds": 99.695
+}

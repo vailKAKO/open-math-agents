@@ -1,0 +1,28 @@
+'BurnsideSmallExponent.commute_conjugate_of_cube' depends on axioms: [propext]
+'BurnsideSmallExponent.finite_of_torsion_commuting_conjugates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurnsideSmallExponent.finite_of_exponent_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.finite_of_small_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.cube_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.generators_do_not_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.generator_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.closure_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurnsideSmallExponent.twentySeven_le_card_literal_cube_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurnsideSmallExponent.card_le_twentySeven_of_two_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.power_law_freeExponentQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.finite_freeExponentQuotient_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.bounded_burnside_iff_counterexample_at_least_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurnsideSmallExponent.card_freeExponentQuotient_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.cubeQuotientMulEquivHeisenberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.finite_at_three_using_R1_H2' depends on axioms: [propext, Classical.choice, Quot.sound]

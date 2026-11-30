@@ -1,0 +1,7 @@
+controls: exit=0 wall=5.54s source=7be73a596265b4dbc69f4b96aae55438c8dab1824d98933e198830a2fc6bc89f olean=1857b6ebae1d1261dd07f147748fa473624024d043c875dc7a2f387775ee8b9a
+<lean-toolchain>/bin/lean --root=<independent-review>/overlay -o <independent-review>/overlay/Controls.olean <independent-review>/overlay/Controls.lean
+'BurnsideReview.native_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideReview.literal_noncommutative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideReview.zero_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedBurnsideProblem.bounded_burnside_problem' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Checked allowed transitive axioms for all 115 constants in the imported frozen module.

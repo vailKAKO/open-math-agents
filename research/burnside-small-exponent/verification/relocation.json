@@ -1,0 +1,54 @@
+{
+  "reference_replay": "verification/reference-run/receipt.json",
+  "reference_run_id": "run-ha2bkktl",
+  "source_and_driver_directory_contained_spaces": true,
+  "output_directory_contained_spaces": true,
+  "driver_invoked_from_separate_directory": true,
+  "identical_relocated_inputs": [
+    "src/Audit.lean",
+    "src/BurnsideCubeModel.lean",
+    "src/BurnsideCubeUpper.lean",
+    "src/BurnsideSmallExponent.lean",
+    "src/Controls.lean",
+    "src/Core.lean",
+    "src/FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean",
+    "src/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1.lean",
+    "src/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.lean",
+    "verification/axiom-expectations.json",
+    "verification/sealed-review.txt",
+    "verification/independent/SHA256SUMS.txt",
+    "verification/independent/controls.log",
+    "verification/independent/frozen.log",
+    "verification/independent/inputs.log",
+    "REVIEW.md",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "provenance.json",
+    "replay.py",
+    "verification/test_replay.py"
+  ],
+  "reference_sha256_before_bad_checkout": "3bc884c9b7245ff3d7af02a94fb2721e2a8be633444f36cb6dadd27169914907",
+  "reference_sha256_after_bad_checkout": "3bc884c9b7245ff3d7af02a94fb2721e2a8be633444f36cb6dadd27169914907",
+  "subsequent_failure": "verification/bad-checkout-receipt.json",
+  "subsequent_failure_sha256": "e02404ad31d6d0220fed5a32b14a329205572bd352af7e6116d23b9e0e4dff78",
+  "subsequent_failure_run_id": "run-_fn5llkj",
+  "four_regression_tests": "verification/replay-tests.txt",
+  "immutable_upstream_license_sources": {
+    "commit": "efa8dfd6fe3362de5d04b1bccefe5669912dcfa4",
+    "files": {
+      "LICENSE": {
+        "path": "LICENSE",
+        "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "bytes": 11358
+      },
+      "NOTICE": {
+        "path": "NOTICE",
+        "git_blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+        "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+        "bytes": 1415
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+'BurnsideSmallExponent.card_le_twentySeven_of_two_generators' depends on axioms: [propext, Classical.choice, Quot.sound]

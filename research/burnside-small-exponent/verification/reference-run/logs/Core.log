@@ -1,0 +1,6 @@
+'BurnsideSmallExponent.commute_conjugate_of_cube' depends on axioms: [propext]
+'BurnsideSmallExponent.finite_of_torsion_commuting_conjugates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurnsideSmallExponent.finite_of_exponent_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.finite_of_small_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]

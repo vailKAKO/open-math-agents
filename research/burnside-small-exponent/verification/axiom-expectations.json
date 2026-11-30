@@ -1,0 +1,594 @@
+{
+  "printed_research_and_conditional_reducer_axioms": {
+    "FormalConjectures.Wikipedia.BoundedBurnsideProblem": {},
+    "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1": {},
+    "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1": {},
+    "Core": {
+      "BurnsideSmallExponent.commute_conjugate_of_cube": [
+        "propext"
+      ],
+      "BurnsideSmallExponent.finite_of_torsion_commuting_conjugates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.finite_of_exponent_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.finite_of_small_exponent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BurnsideCubeModel": {
+      "BurnsideSmallExponent.CubeHeisenberg.card": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.cube_eq_one": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.generators_do_not_commute": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.generator_word": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.closure_generators": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient_surjective": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.twentySeven_le_card_literal_cube_quotient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BurnsideCubeUpper": {
+      "BurnsideSmallExponent.card_le_twentySeven_of_two_generators": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BurnsideSmallExponent": {
+      "BurnsideSmallExponent.commute_conjugate_of_cube": [
+        "propext"
+      ],
+      "BurnsideSmallExponent.finite_of_torsion_commuting_conjugates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.finite_of_exponent_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.finite_of_small_exponent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.card": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.cube_eq_one": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.generators_do_not_commute": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.generator_word": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.closure_generators": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient_surjective": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.twentySeven_le_card_literal_cube_quotient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.card_le_twentySeven_of_two_generators": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.power_law_freeExponentQuotient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.finite_freeExponentQuotient_small": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.bounded_burnside_iff_counterexample_at_least_four": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.card_freeExponentQuotient_two_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.cubeQuotientMulEquivHeisenberg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideSmallExponent.finite_at_three_using_R1_H2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Controls": {
+      "BurnsideReview.native_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideReview.literal_noncommutative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BurnsideReview.zero_rank_two": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Audit": {
+      "OMA.R_BoundedBurnsideProblem_bounded_burnside_problem_R1.main": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OMA.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.main": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "catalogue_placeholder_positive_control": {
+    "module": "Controls",
+    "name": "BoundedBurnsideProblem.bounded_burnside_problem",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ]
+  },
+  "all_frozen_constants": {
+    "BurnsideSmallExponent.CubeHeisenberg": [],
+    "BurnsideSmallExponent.CubeHeisenberg._sizeOf_1": [],
+    "BurnsideSmallExponent.CubeHeisenberg._sizeOf_inst": [],
+    "BurnsideSmallExponent.CubeHeisenberg.card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.casesOn": [],
+    "BurnsideSmallExponent.CubeHeisenberg.closure_generators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.ctorIdx": [],
+    "BurnsideSmallExponent.CubeHeisenberg.cube_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.ext": [],
+    "BurnsideSmallExponent.CubeHeisenberg.ext.match_1": [],
+    "BurnsideSmallExponent.CubeHeisenberg.ext_iff": [],
+    "BurnsideSmallExponent.CubeHeisenberg.first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.first.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient._proof_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.generator_word": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.generators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.generators_do_not_commute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_10": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_5": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_6": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_7": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_8": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.instGroup._proof_9": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.mk": [],
+    "BurnsideSmallExponent.CubeHeisenberg.mk._flat_ctor": [],
+    "BurnsideSmallExponent.CubeHeisenberg.mk.inj": [],
+    "BurnsideSmallExponent.CubeHeisenberg.mk.injEq": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.mk.noConfusion": [],
+    "BurnsideSmallExponent.CubeHeisenberg.mk.sizeOf_spec": [],
+    "BurnsideSmallExponent.CubeHeisenberg.noConfusion": [],
+    "BurnsideSmallExponent.CubeHeisenberg.noConfusionType": [],
+    "BurnsideSmallExponent.CubeHeisenberg.proxyType": [],
+    "BurnsideSmallExponent.CubeHeisenberg.proxyTypeEquiv": [],
+    "BurnsideSmallExponent.CubeHeisenberg.rec": [],
+    "BurnsideSmallExponent.CubeHeisenberg.recOn": [],
+    "BurnsideSmallExponent.CubeHeisenberg.second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.second.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.CubeHeisenberg.x": [],
+    "BurnsideSmallExponent.CubeHeisenberg.y": [],
+    "BurnsideSmallExponent.CubeHeisenberg.z": [],
+    "BurnsideSmallExponent.FreeExponentQuotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.bounded_burnside_iff_counterexample_at_least_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.bounded_burnside_iff_counterexample_at_least_four._proof_1_1": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.bounded_burnside_iff_counterexample_at_least_four._proof_1_2": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.card_freeExponentQuotient_two_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.card_le_twentySeven_of_two_generators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.card_le_twentySeven_of_two_generators._simp_1_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.card_le_twentySeven_of_two_generators._simp_1_2": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.card_le_twentySeven_of_two_generators._simp_1_3": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.commute_conjugate_of_cube": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.commute_conjugate_of_cube._simp_1_1": [],
+    "BurnsideSmallExponent.commute_conjugate_of_cube._simp_1_2": [],
+    "BurnsideSmallExponent.commute_conjugate_of_cube._simp_1_3": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.commute_conjugate_of_cube._simp_1_4": [],
+    "BurnsideSmallExponent.commute_conjugate_of_cube._simp_1_5": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.commute_conjugate_of_cube._simp_1_6": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.commute_conjugate_of_cube._simp_1_7": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.cubeQuotientMulEquivHeisenberg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.cubeQuotientMulEquivHeisenberg._proof_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.cubeQuotientMulEquivHeisenberg._proof_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.cubeQuotientMulEquivHeisenberg._proof_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.finite_at_three_using_R1_H2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.finite_freeExponentQuotient_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.finite_of_exponent_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.finite_of_small_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.finite_of_small_exponent._proof_1_1": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.finite_of_torsion_commuting_conjugates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.instDecidableEqCubeHeisenberg": [],
+    "BurnsideSmallExponent.instDecidableEqCubeHeisenberg.decEq": [],
+    "BurnsideSmallExponent.instDecidableEqCubeHeisenberg.decEq._proof_1": [],
+    "BurnsideSmallExponent.instDecidableEqCubeHeisenberg.decEq._proof_2": [],
+    "BurnsideSmallExponent.instDecidableEqCubeHeisenberg.decEq._proof_3": [],
+    "BurnsideSmallExponent.instDecidableEqCubeHeisenberg.decEq._proof_4": [],
+    "BurnsideSmallExponent.instDecidableEqCubeHeisenberg.decEq.match_1": [],
+    "BurnsideSmallExponent.instFintypeCubeHeisenberg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.instFintypeCubeHeisenberg._proof_1": [
+      "propext"
+    ],
+    "BurnsideSmallExponent.instFintypeCubeHeisenberg.match_3": [],
+    "BurnsideSmallExponent.instFintypeCubeHeisenberg.match_5": [],
+    "BurnsideSmallExponent.power_law_freeExponentQuotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BurnsideSmallExponent.twentySeven_le_card_literal_cube_quotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.centralUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.centralUnit.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.centralUnit_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.cubes_in_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.first_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.fromFreeGroup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.fromFreeGroup.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.fromFreeGroup_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.generator_commutator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.mul_x": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.mul_y": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.mul_z": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.CubeHeisenberg.second_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.closure_pair_cubeQuotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.commute_of_square": [
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.finite_with_generator_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.finite_with_generator_bound._proof_1_1": [
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.finite_with_generator_bound._proof_1_2": [
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.finite_with_generator_bound._proof_1_3": [
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.normalClosure_singleton_commutative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.normalClosure_singleton_commutative._simp_1_1": [],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.normalClosure_singleton_commutative._simp_1_2": [],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.normalClosure_singleton_commutative._simp_1_3": [
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.normalClosure_singleton_commutative._simp_1_4": [],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.normalClosure_singleton_commutative._simp_1_5": [
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.normalClosure_singleton_commutative._simp_1_6": [
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.normalClosure_singleton_commutative._simp_1_7": [
+      "propext"
+    ],
+    "_private.BurnsideSmallExponent.0.BurnsideSmallExponent.square_eq_inv": [
+      "propext"
+    ]
+  },
+  "reference_origin": "Independent review logs for the named frozen proof and controls. The publication collector enumerated individual constants against the previously independently rebuilt frozen object. The portable replay independently reconstructs that object from source and compares every row."
+}

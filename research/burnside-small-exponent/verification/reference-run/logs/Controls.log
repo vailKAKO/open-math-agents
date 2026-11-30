@@ -1,0 +1,5 @@
+'BurnsideReview.native_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideReview.literal_noncommutative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideReview.zero_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedBurnsideProblem.bounded_burnside_problem' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Checked allowed transitive axioms for all 115 constants in the imported frozen module.

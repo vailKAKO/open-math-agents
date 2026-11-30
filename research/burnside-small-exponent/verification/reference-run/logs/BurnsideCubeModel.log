@@ -1,0 +1,13 @@
+'BurnsideSmallExponent.CubeHeisenberg.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.cube_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.generators_do_not_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.generator_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.closure_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideSmallExponent.CubeHeisenberg.fromCubeQuotient_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurnsideSmallExponent.twentySeven_le_card_literal_cube_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

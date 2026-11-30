@@ -546,3 +546,14 @@ Nineteen fresh modules replayed in122.569s, with20 private import edges,
 Finite CRT-phase, conservation and size-only-complement countercontrols pass.
 Root read all new proof modules and consumer, independent review, README
 and complete portable driver, verified66 files and passed ten regressions.
+Burnside small exponents — burnside-small-exponent/README.md
+Common exponents1..3 imply finiteness in every universe. The actual B(2,3)
+quotient has27elements and its generator evaluation is a Heisenberg isomorphism.
+Native negation is equivalent to an infinite finitely generated example with
+common exponent>=4. The chosen667 word-separation obligation remains; zero
+registered steps are closed here. Nine fresh source modules plus six separate
+leanchecker targets passed in99.695s at a relocated path, with six exact private
+import edges and115 per-declaration transitive axiom checks. The catalogue
+sorryAx is an explicitly separate positive control. Root read full frozenproof,
+independent review, README and complete driver; all47files and four regression
+tests passed. Source and contributor licenses/notices are retained.

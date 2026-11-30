@@ -1,0 +1,46 @@
+OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1.lean
+<lean-toolchain>/lib/lean/Init.olean
+<lean-toolchain>/lib/lean/Init.olean
+<independent-review>/overlay/FormalConjectures/Wikipedia/BoundedBurnsideProblem.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean
+
+BurnsideSmallExponent.lean
+<lean-toolchain>/lib/lean/Init.olean
+<lean-toolchain>/lib/lean/Init.olean
+<independent-review>/overlay/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1.olean
+
+Controls.lean
+<lean-toolchain>/lib/lean/Init.olean
+<lean-toolchain>/lib/lean/Init.olean
+<independent-review>/overlay/BurnsideSmallExponent.olean
+
+Worker SHA256SUMS: 61/61 byte-matched.
+
+aux/burnside_cube_model/BurnsideCubeModel.lean: complete 60e9c95163a9e774547e7af2645096b8c440d0f177a3f7af8543c4729037ffdb
+  body 6a9a542c4d17dd9227c08147816b25b82fc8dea7f53d084ef21e8cd5369c9441, zero-based bytes [7538,13694), singleton match
+
+aux/burnside_cube_upper/BurnsideCubeUpper.lean: complete 6b8a3728408ab6970474e577a32cd77cf8a358655db9a76a969e399258c58708
+  body 7fb03faf8242a65d48e16b15d7c6824eac3f3bdafe6a9a35fdec7db1a4249a14, zero-based bytes [13694,16787), singleton match
+Archived OMA snapshot efa8dfd6fe3362de5d04b1bccefe5669912dcfa4, reductions and proofs listings complete.
+BoundedBurnsideProblem.bounded_burnside_problem.R1 archived source matches the listed object 68d8e7e5141175eed81e582f312ba5e065a36e8f
+BoundedBurnsideProblem.bounded_burnside_problem.R1.H1.R1 archived source matches the listed object b52c22677ca0971b20e9aa9052005cd35f5fc317
+BoundedBurnsideProblem.bounded_burnside_problem.R1.H1.R1.H1.lean proof object 182e3dd90dfd880526b4215e96c2cfb45793fe09
+BoundedBurnsideProblem.bounded_burnside_problem.R1.H2.lean proof object 8ea4c2b073cbd0a4a63bc833c69fddb73f629231
+BoundedBurnsideProblem.bounded_burnside_problem.lean absent from archived proofs listing
+BoundedBurnsideProblem.bounded_burnside_problem.R1.H1.lean absent from archived proofs listing
+BoundedBurnsideProblem.bounded_burnside_problem.R1.H1.R1.H2.lean absent from archived proofs listing
+
+Frozen core [74,7538) after its first import: b367659166f323e2a99be3af2e7afc95c3857dd5364d603586f878e9163b17f7
+Frozen endpoint (the last 4512 bytes): ab5857b85bd50b98b9adc695810b43ef51d224cf91c32a6a2e4ee0d28e156c24
+
+Burnside, Quarterly Journal 33 (1902). Volume contents list the paper on p. 230 and the next on p. 239.
+https://books.google.com/books/about/The_Quarterly_Journal_of_Pure_and_Applie.html?id=M8XxAAAAMAAJ
+The reviewed opening is an image of the original article, reproduced on PDF page 2 of a course handout.
+https://choum.net/~chris/cours_et_notes/COURSE_RBP.pdf
+Carrier PDF: 772272 bytes, SHA-256 a3f80a18714acc9cc5e452e17cc823752132d04aa2ab2719ed0d641cb07e53f6.
+The first embedded image from pdfimages -f 2 -l 2 -png is retained as Burnside-QJ-p230-opening.png.
+
+Burnside, Proceedings of the London Mathematical Society s1-35 (1902). Publisher record: https://doi.org/10.1112/plms/s1-35.1.28
+https://archive.org/download/proceedingsoflon3519lond/proceedingsoflon3519lond.pdf
+Volume PDF: 28148385 bytes, SHA-256 5c70ebfa05e90b78a28435eecbb3f0ed7e8b24ccb76571c0cce6a568715eb66a.
+PDF pages 36 and 45 contain printed pages 28 and 37. The rendered pages are Burnside-PLMS-p28.png and Burnside-PLMS-p37.png.

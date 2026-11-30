@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "host_files": {
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "FormalConjecturesForMathlib.lean": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+      "FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean": "42082eb8f3c6d3ff11ad3a8d2007d9c02bdc34e283d9d838469efc2ba381a6cd"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.Wikipedia.BoundedBurnsideProblem",
+      "file": "src/FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean",
+      "role": "pinned FC original",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ],
+      "bytes": 2384,
+      "sha256": "42082eb8f3c6d3ff11ad3a8d2007d9c02bdc34e283d9d838469efc2ba381a6cd",
+      "git_blob": "8f6d7e43b6b136166718cf96c8aec7db3a3dabb0"
+    },
+    {
+      "module": "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1",
+      "file": "src/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1.lean",
+      "role": "merged first reduction",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.Wikipedia.BoundedBurnsideProblem",
+        "Mathlib"
+      ],
+      "bytes": 1501,
+      "sha256": "a30d2c87b7aef287aff2ac8710b212ccf68b4e7dbfd6dc0f90b010dbf749fdd3",
+      "git_blob": "68d8e7e5141175eed81e582f312ba5e065a36e8f"
+    },
+    {
+      "module": "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1",
+      "file": "src/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.lean",
+      "role": "merged reduction defining the remaining word-separation proposition",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1"
+      ],
+      "bytes": 1853,
+      "sha256": "0e664cb55ff4e24c9fd82bfb5a3b06343901d993f2b44c9803801410e975302c",
+      "git_blob": "b52c22677ca0971b20e9aa9052005cd35f5fc317"
+    },
+    {
+      "module": "Core",
+      "file": "src/Core.lean",
+      "role": "standalone core proof",
+      "direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "bytes": 7479,
+      "sha256": "33d80bc3e60851176aa71d116fe8f9faa5b1b932bc717d7ca7dbb59595f13941",
+      "git_blob": "a83df0c28025a0100c0939ace21561f699244788"
+    },
+    {
+      "module": "BurnsideCubeModel",
+      "file": "src/BurnsideCubeModel.lean",
+      "role": "standalone Heisenberg model contribution",
+      "direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "bytes": 6171,
+      "sha256": "60e9c95163a9e774547e7af2645096b8c440d0f177a3f7af8543c4729037ffdb",
+      "git_blob": "6cc764f4708d52efea7ac976247a5bdfca5a7385"
+    },
+    {
+      "module": "BurnsideCubeUpper",
+      "file": "src/BurnsideCubeUpper.lean",
+      "role": "standalone two-generator upper-bound contribution",
+      "direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "bytes": 3108,
+      "sha256": "6b8a3728408ab6970474e577a32cd77cf8a358655db9a76a969e399258c58708",
+      "git_blob": "d1fd5426fcdbdbc51aa4f9e6111f44cb186f8d07"
+    },
+    {
+      "module": "BurnsideSmallExponent",
+      "file": "src/BurnsideSmallExponent.lean",
+      "role": "frozen integrated proof and native consumers",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1"
+      ],
+      "bytes": 21300,
+      "sha256": "78baddf0c016e6c24b226bf09eadefaa919b86aed0086ea9ee869a3bf3f86319",
+      "git_blob": "7690316c0130ec35feeea79f929c14427855e521"
+    },
+    {
+      "module": "Controls",
+      "file": "src/Controls.lean",
+      "role": "independent consumer and group boundary controls",
+      "direct_imports": [
+        "Init",
+        "BurnsideSmallExponent"
+      ],
+      "bytes": 5000,
+      "sha256": "7be73a596265b4dbc69f4b96aae55438c8dab1824d98933e198830a2fc6bc89f",
+      "git_blob": "6068755135c4f9aac5906c850aca07de79269238"
+    },
+    {
+      "module": "Audit",
+      "file": "src/Audit.lean",
+      "role": "per-declaration axiom inventory and literal exponent-667 proposition identity",
+      "direct_imports": [
+        "Init",
+        "Controls",
+        "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1"
+      ],
+      "bytes": 1524,
+      "sha256": "d689fe23ee80130e4a5df62876df7bdbb6ce3328332d124ab6daf0fd27b11e8a",
+      "git_blob": "670d0715f27ed88db4857c32f36595af2bdb97ad"
+    }
+  ],
+  "frozen_body_slices": {
+    "Core": {
+      "offset": 74,
+      "bytes": 7464,
+      "sha256": "b367659166f323e2a99be3af2e7afc95c3857dd5364d603586f878e9163b17f7",
+      "strip_prefix": "import Mathlib\n"
+    },
+    "BurnsideCubeModel": {
+      "offset": 7538,
+      "bytes": 6156,
+      "sha256": "6a9a542c4d17dd9227c08147816b25b82fc8dea7f53d084ef21e8cd5369c9441",
+      "strip_prefix": "import Mathlib\n"
+    },
+    "BurnsideCubeUpper": {
+      "offset": 13694,
+      "bytes": 3093,
+      "sha256": "7fb03faf8242a65d48e16b15d7c6824eac3f3bdafe6a9a35fdec7db1a4249a14",
+      "strip_prefix": "import Mathlib\n"
+    },
+    "native_consumer_suffix": {
+      "offset": 16788,
+      "bytes": 4512,
+      "sha256": "ab5857b85bd50b98b9adc695810b43ef51d224cf91c32a6a2e4ee0d28e156c24"
+    }
+  },
+  "source_credits": {
+    "FormalConjectures.Wikipedia.BoundedBurnsideProblem": {
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean",
+      "credit": "The Formal Conjectures Authors"
+    },
+    "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/efa8dfd6fe3362de5d04b1bccefe5669912dcfa4/reductions/BoundedBurnsideProblem.bounded_burnside_problem.R1.lean",
+      "pull": "https://github.com/lefttosolve2/open-math-agents/pull/6587",
+      "contributor": "marcusbuffett",
+      "merge": "102365acd2c9b8687d83a0ea57d6eb988d1b23c3"
+    },
+    "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/efa8dfd6fe3362de5d04b1bccefe5669912dcfa4/reductions/BoundedBurnsideProblem.bounded_burnside_problem.R1.H1.R1.lean",
+      "pull": "https://github.com/lefttosolve2/open-math-agents/pull/18239",
+      "contributor": "justusklocke-cloud",
+      "merge": "ec073cb8c48bcd6d1a8bac747e3cc353fe83a08b"
+    },
+    "local_formalization": "vailKAKO research, algebra unit 14. The core, the separate Heisenberg model and central-commutator upper-bound contributions, and the integrated native consumer are credited in README.md.",
+    "review": "Independent Burnside small-exponent review; unchanged consumer controls and sealed report."
+  },
+  "status_at_snapshot": {
+    "oma_commit": "efa8dfd6fe3362de5d04b1bccefe5669912dcfa4",
+    "utc": "2026-11-30T14:07:59Z",
+    "registered_steps_closed_here": 0,
+    "remaining_leaf": "BoundedBurnsideProblem.bounded_burnside_problem.R1.H1.R1.H2",
+    "definition_module": "OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1",
+    "exact_proof_absent_at_snapshot": true,
+    "existing_siblings": {
+      "BoundedBurnsideProblem.bounded_burnside_problem.R1.H2": "8ea4c2b073cbd0a4a63bc833c69fddb73f629231",
+      "BoundedBurnsideProblem.bounded_burnside_problem.R1.H1.R1.H1": "182e3dd90dfd880526b4215e96c2cfb45793fe09"
+    }
+  },
+  "reference_evidence": {
+    "sealed_report": "verification/sealed-review.txt",
+    "publication_edition": "REVIEW.md",
+    "changes": "Updated historical relative link targets and the reproduction command; added publication-edition notice. Mathematical text and timings preserved.",
+    "initial_logs": {
+      "inputs.log": {
+        "archival_sha256": "10643faefbe2b47d74f8e3cc673e6bd34ad87816944094ce70731a25699f4812",
+        "published_sha256": "f7080a851b4d43f2b5754a8d30dce69971f28aac88bccb6e262fadc6e187ee44",
+        "transformation": "replace absolute independent-review, FC and toolchain roots with logical labels"
+      },
+      "frozen.log": {
+        "archival_sha256": "f5acd8f9f26a14c4ee781ebbf15b456535eed7c6d1284603a8d80a6f19f2d334",
+        "published_sha256": "a323d286494a2ac919fe9a6d677728a1b981a15762326c8d1959821688bf78a4",
+        "transformation": "replace absolute independent-review, FC and toolchain roots with logical labels"
+      },
+      "controls.log": {
+        "archival_sha256": "61e11cb8e936b5aca6a7284f04994fef96e987cbf42d67ec57a1cd02f3f72a77",
+        "published_sha256": "e41432df6a1b801013e6dbed30c2a506cb07bc240e482c3cf4df544639f44f4c",
+        "transformation": "replace absolute independent-review, FC and toolchain roots with logical labels"
+      },
+      "SHA256SUMS.txt": {
+        "archival_sha256": "12b54524ebf7774de08bd9c0350eed5f9625d280c6b1d505538bc8b2e44eeae2",
+        "transformation": "verbatim historical inventory; some historical files were not distributed"
+      }
+    },
+    "individual_axiom_reference": "verification/axiom-expectations.json",
+    "prior_review_timings_only": true
+  },
+  "identities": {
+    "verification/axiom-expectations.json": "3cb36d2e282b692fc9345cd23cdd580aca7f97b8bacafda40c8d62c8cd6851c9",
+    "verification/sealed-review.txt": "fb745961437027e1a800aaf2fb0287fd8b3d0998cc4f159b1fff5797ddaef947",
+    "REVIEW.md": "432df921c09c9c094a04b4625bb280d04bbc11782063a776efb43b17e7452b55",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "verification/independent/SHA256SUMS.txt": "12b54524ebf7774de08bd9c0350eed5f9625d280c6b1d505538bc8b2e44eeae2",
+    "verification/independent/controls.log": "e41432df6a1b801013e6dbed30c2a506cb07bc240e482c3cf4df544639f44f4c",
+    "verification/independent/frozen.log": "a323d286494a2ac919fe9a6d677728a1b981a15762326c8d1959821688bf78a4",
+    "verification/independent/inputs.log": "f7080a851b4d43f2b5754a8d30dce69971f28aac88bccb6e262fadc6e187ee44"
+  },
+  "license": {
+    "code": "Apache-2.0",
+    "license_file": "LICENSE",
+    "upstream_notice": "NOTICE",
+    "formal_conjectures_header_retained": true
+  },
+  "unsupported_scope": "No registered proof completion and no proof here of the exponent-667 word separation or of the full negative catalogue proposition."
+}

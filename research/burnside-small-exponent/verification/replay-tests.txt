@@ -1,0 +1,9 @@
+test_distinct_failures_preserve_earlier_receipt (__main__.ReplayTests.test_distinct_failures_preserve_earlier_receipt) ... ok
+test_generated_declaration_omission_detected (__main__.ReplayTests.test_generated_declaration_omission_detected) ... ok
+test_placeholder_is_required_only_for_the_catalogue_constant (__main__.ReplayTests.test_placeholder_is_required_only_for_the_catalogue_constant) ... ok
+test_same_name_and_bytes_in_foreign_import_directory_rejected (__main__.ReplayTests.test_same_name_and_bytes_in_foreign_import_directory_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.130s
+
+OK

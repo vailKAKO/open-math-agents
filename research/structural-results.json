@@ -5011,6 +5011,288 @@
       "sha256": "b1a8025396f1c07e3ad96de9cbb57431dd9e2160ae18a5c63f12a27d66cf80ff",
       "package": "fuglede-saturation",
       "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "burnside-small-exponent/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/README.md",
+      "sha256": "6e7d637e8d76ad32e3d64b3107606f40c209040974d8f8a31746d92e8c2eb697",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/REVIEW.md",
+      "sha256": "432df921c09c9c094a04b4625bb280d04bbc11782063a776efb43b17e7452b55",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/SHA256SUMS",
+      "sha256": "cadfc66d269d2a2dd6bfeb2e0fb7b244a470aa7cf5a69aa0c46f7c56d996fa6b",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/provenance.json",
+      "sha256": "d4e2409fff4e4bd3356b7dcbd0c794d0c1dcc68c178a4049c01e2f25073009fc",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/replay.py",
+      "sha256": "b33524a5480b411427d4a958e9543cd0a72c1b9ef5e87a80d7ae0ae9e0d7517c",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/Audit.lean",
+      "sha256": "d689fe23ee80130e4a5df62876df7bdbb6ce3328332d124ab6daf0fd27b11e8a",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/BurnsideCubeModel.lean",
+      "sha256": "60e9c95163a9e774547e7af2645096b8c440d0f177a3f7af8543c4729037ffdb",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/BurnsideCubeUpper.lean",
+      "sha256": "6b8a3728408ab6970474e577a32cd77cf8a358655db9a76a969e399258c58708",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/BurnsideSmallExponent.lean",
+      "sha256": "78baddf0c016e6c24b226bf09eadefaa919b86aed0086ea9ee869a3bf3f86319",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/Controls.lean",
+      "sha256": "7be73a596265b4dbc69f4b96aae55438c8dab1824d98933e198830a2fc6bc89f",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/Core.lean",
+      "sha256": "33d80bc3e60851176aa71d116fe8f9faa5b1b932bc717d7ca7dbb59595f13941",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean",
+      "sha256": "42082eb8f3c6d3ff11ad3a8d2007d9c02bdc34e283d9d838469efc2ba381a6cd",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1.lean",
+      "sha256": "a30d2c87b7aef287aff2ac8710b212ccf68b4e7dbfd6dc0f90b010dbf749fdd3",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/src/OMAReductions/R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.lean",
+      "sha256": "0e664cb55ff4e24c9fd82bfb5a3b06343901d993f2b44c9803801410e975302c",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/axiom-expectations.json",
+      "sha256": "3cb36d2e282b692fc9345cd23cdd580aca7f97b8bacafda40c8d62c8cd6851c9",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/bad-checkout-receipt.json",
+      "sha256": "e02404ad31d6d0220fed5a32b14a329205572bd352af7e6116d23b9e0e4dff78",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/independent/SHA256SUMS.txt",
+      "sha256": "12b54524ebf7774de08bd9c0350eed5f9625d280c6b1d505538bc8b2e44eeae2",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/independent/controls.log",
+      "sha256": "e41432df6a1b801013e6dbed30c2a506cb07bc240e482c3cf4df544639f44f4c",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/independent/frozen.log",
+      "sha256": "a323d286494a2ac919fe9a6d677728a1b981a15762326c8d1959821688bf78a4",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/independent/inputs.log",
+      "sha256": "f7080a851b4d43f2b5754a8d30dce69971f28aac88bccb6e262fadc6e187ee44",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/all-frozen-axioms.json",
+      "sha256": "663f6b7c32059157f7e7b2541b4db8395199402b8110578d0e724e7f17dffd02",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/Audit.deps",
+      "sha256": "88dd4e890371ab1109885d1290f54f99fb77648d5638feb6435defe14e30fcc1",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/Audit.log",
+      "sha256": "f56c1b5aeb0cfc7bd593d4e9da1c31d207d6028233ffdd5cfe0a078dbdce5833",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/BurnsideCubeModel.deps",
+      "sha256": "f708ed7e00e090fa490b768311d1fe487887bb3224fbe41182fa10dd301f4153",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/BurnsideCubeModel.log",
+      "sha256": "2a79779c760f9b5b7b95613898b3866d598111cb0c8ae6351671d0ab5b2a77a3",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/BurnsideCubeUpper.deps",
+      "sha256": "f708ed7e00e090fa490b768311d1fe487887bb3224fbe41182fa10dd301f4153",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/BurnsideCubeUpper.log",
+      "sha256": "4d03b27ba8c9aab825c3c4d46b95f6418a9fc3d6aea2db16cfefbbfc3578cb75",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/BurnsideSmallExponent.deps",
+      "sha256": "bae79e964037b8c82ccf88b3ebe17679565ddf426b317ba6a48499384b0c9d75",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/BurnsideSmallExponent.log",
+      "sha256": "81ce2c2151d49a669eab576cd3f98d6532fe6d7c6313a76fa87b15ecfa089a18",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/Controls.deps",
+      "sha256": "44aa75fc93bb7eb173a425f576aab9ae7fdcb18cf2d4147c13eaefc361b27363",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/Controls.log",
+      "sha256": "60115e931ccf75ce5acf773d31603f2f491408c508fcb4c0e822845dce830046",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/Core.deps",
+      "sha256": "f708ed7e00e090fa490b768311d1fe487887bb3224fbe41182fa10dd301f4153",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/Core.log",
+      "sha256": "e725b4b1c85e6c874066b499316fc7b72e5a24530c674f30717318d13988bb0d",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/FormalConjectures.Wikipedia.BoundedBurnsideProblem.deps",
+      "sha256": "a19f580f24467f89806a79395ec4a7cc5426eb71bace5680f29b80dc818d353c",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/FormalConjectures.Wikipedia.BoundedBurnsideProblem.log",
+      "sha256": "258eddfb64be24d2cd96f064ec44099af9822025ded735d155d2380698111119",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1.deps",
+      "sha256": "16f0d07f8ae850640b9a382373b6b95bf0b45c934e2eabdc02abfa579b616833",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.deps",
+      "sha256": "bae79e964037b8c82ccf88b3ebe17679565ddf426b317ba6a48499384b0c9d75",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/OMAReductions.R_BoundedBurnsideProblem_bounded_burnside_problem_R1_H1_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/logs/kernel.log",
+      "sha256": "a97812a505c6b96bd1ea925cc7210ae3b4f52976280981203355f56fb264e8d0",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/reference-run/receipt.json",
+      "sha256": "3bc884c9b7245ff3d7af02a94fb2721e2a8be633444f36cb6dadd27169914907",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/relocation.json",
+      "sha256": "60bfc83f5713da59e15000f185e14ce378f071b35caac31405c147048b1d6fa4",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/replay-tests.txt",
+      "sha256": "767bd40f23a82d474f682201e563dbc9f2297faa80ad73516621c659737f2754",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/sealed-review.txt",
+      "sha256": "fb745961437027e1a800aaf2fb0287fd8b3d0998cc4f159b1fff5797ddaef947",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "burnside-small-exponent/verification/test_replay.py",
+      "sha256": "1ae048bc8e8e51431946efe7ab345501e05b269d679cc1804b6b40c2c1ce6765",
+      "package": "burnside-small-exponent",
+      "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
     }
   ]
 }
