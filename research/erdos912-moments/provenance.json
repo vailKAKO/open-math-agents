@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "scope": "conditional quotient-window convergence and unconditional finite truncation",
+  "registered_question": "Erdos912.erdos_912",
+  "window_leaves": [
+    "Erdos912.erdos_912.R2.H2.R1.H1",
+    "Erdos912.erdos_912.R2.H2.R1.H2"
+  ],
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_snapshot": "18d00ae0c866d264b4de74cb8497adedc19efab6",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+    "FormalConjectures/ErdosProblems/912.lean": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921"
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures/ErdosProblems/912",
+      "file": "src/FormalConjectures/ErdosProblems/912.lean",
+      "bytes": 1991,
+      "sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "role": "original pinned factorial-exponent statement",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/912.lean",
+      "git_blob": "23beef719ecfc3f6aea77738511b565e9c05382e"
+    },
+    {
+      "module": "OMAReductions/R_Erdos912_erdos_912_R2",
+      "file": "src/OMAReductions/R_Erdos912_erdos_912_R2.lean",
+      "bytes": 13380,
+      "sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "role": "registered large-prime-quotient reduction by @cj-55m",
+      "expected_import": "FormalConjectures/ErdosProblems/912",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/18d00ae0c866d264b4de74cb8497adedc19efab6/reductions/Erdos912.erdos_912.R2.lean",
+      "git_blob": "145d0163cf58cc0a144b0090f2549e0b01493d01"
+    },
+    {
+      "module": "OMAReductions/R_Erdos912_erdos_912_R2_H2_R1",
+      "file": "src/OMAReductions/R_Erdos912_erdos_912_R2_H2_R1.lean",
+      "bytes": 8921,
+      "sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "role": "registered two-window reduction by @AlfredMelson",
+      "expected_import": "OMAReductions/R_Erdos912_erdos_912_R2",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/18d00ae0c866d264b4de74cb8497adedc19efab6/reductions/Erdos912.erdos_912.R2.H2.R1.lean",
+      "git_blob": "6c8eba1c001d2bac3bd66f96988535114514af40"
+    },
+    {
+      "module": "ReviewedMoments",
+      "file": "src/ReviewedMoments.lean",
+      "bytes": 12115,
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "role": "unchanged 12,115-byte conditional research proof",
+      "expected_import": "OMAReductions/R_Erdos912_erdos_912_R2_H2_R1"
+    },
+    {
+      "module": "IndependentAudit",
+      "file": "src/IndependentAudit.lean",
+      "bytes": 3077,
+      "sha256": "7fba8dda39b814da93856b9b108a321e76d5902bd26cf42f2c329ea0b5f1b6f6",
+      "role": "exact consumer and independent kernel controls",
+      "expected_import": "ReviewedMoments"
+    }
+  ],
+  "native_spans": {
+    "statements/H1-native.txt": "e4373a39f5b9c04eadbe21f0540a5da001932ce6efd907c1f90f9170056d9141",
+    "statements/H2-native.txt": "e7d447baae9e5a552ff8e86a911811898293643f9249d8e80ad6e8597ae80079"
+  },
+  "audit_targets": [
+    "Erdos912WindowMoments.binomial_remainder",
+    "Erdos912WindowMoments.occupied_remainder",
+    "Erdos912WindowMoments.scaled_occupied_remainder",
+    "Erdos912WindowMoments.tendsto_occupied_of_moments",
+    "Erdos912WindowMoments.primeFibre_eq",
+    "Erdos912WindowMoments.primeMultiplicity_eq",
+    "Erdos912WindowMoments.window_of_moments",
+    "Erdos912WindowMoments.lower_of_moments",
+    "Erdos912WindowMoments.upper_of_moments",
+    "Erdos912WindowMoments.parent_of_moments",
+    "IndependentE912.originalWithPositiveLower",
+    "Erdos912WindowMoments.fibre_boundary_controls",
+    "Erdos912WindowMoments.first_two_moments_control",
+    "IndependentE912.duplicateWitnesses",
+    "IndependentE912.squareAndReciprocalEndpoints",
+    "IndependentE912.saturatedInterval",
+    "IndependentE912.collapsedWindow",
+    "IndependentE912.remainderPastMultiplicity"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "references": {
+    "erdos_primary": "https://combinatorica.hu/~p_erdos/1982-08.pdf",
+    "sawin_primes_in_reciprocal_bins": "https://mathoverflow.net/a/413344",
+    "gallagher_conditional_interval_average": "https://www.cambridge.org/core/journals/mathematika/article/on-the-distribution-of-primes-in-short-intervals/DCE557AC8750333E68426FCEEC11858C",
+    "cj_55m_parent_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/27957",
+    "alfredmelson_window_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/33918"
+  }
+}

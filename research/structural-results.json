@@ -1363,6 +1363,102 @@
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
       "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "erdos912-moments/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/README.md",
+      "sha256": "287e20553cd552b3409849185bfde4ca09f0bef349c9707a2ea416506e0ff007",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/SHA256SUMS",
+      "sha256": "391dce063145ac6f3617a26a8c0184eaa0f1d1694a4110528401b1a88d0913a8",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/provenance.json",
+      "sha256": "3e859ecdf2737b3cbd6da9d508e8921e3373130f108f6f72050a74317961cd16",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/replay.py",
+      "sha256": "1515ac906b86cbc3adc7fba16e918d9692b40aa557d07cda346b5e59db352a77",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/src/FormalConjectures/ErdosProblems/912.lean",
+      "sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/src/IndependentAudit.lean",
+      "sha256": "7fba8dda39b814da93856b9b108a321e76d5902bd26cf42f2c329ea0b5f1b6f6",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/src/OMAReductions/R_Erdos912_erdos_912_R2.lean",
+      "sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/src/OMAReductions/R_Erdos912_erdos_912_R2_H2_R1.lean",
+      "sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/src/ReviewedMoments.lean",
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/statements/H1-native.txt",
+      "sha256": "e4373a39f5b9c04eadbe21f0540a5da001932ce6efd907c1f90f9170056d9141",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/statements/H2-native.txt",
+      "sha256": "e7d447baae9e5a552ff8e86a911811898293643f9249d8e80ad6e8597ae80079",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/verification/finite-probe.txt",
+      "sha256": "7e283b5ce83d4c3ef564d606c1ed58e9be1b185dd0b5aacbf32a0d97f88487c7",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/verification/finite_probe.py",
+      "sha256": "01f384b857098e9bb03949d4c17288aae9f8266828f8c6f8186823974e686d27",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "erdos912-moments/verification/full-replay.json",
+      "sha256": "6bafca592c933da8a904f67a394bcf6f0bd501b0fc7d06449365bec70ed74d0a",
+      "package": "erdos912-moments",
+      "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
     }
   ]
 }

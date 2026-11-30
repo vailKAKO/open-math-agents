@@ -1,0 +1,144 @@
+{
+  "run_id": "erdos912-lpm2u390",
+  "status": "passed",
+  "started_utc": "2026-11-30T12:58:27+00:00",
+  "current_stage": "complete",
+  "machine": "arm64",
+  "system": "Darwin",
+  "stages": [
+    {
+      "module": "FormalConjectures/ErdosProblems/912",
+      "source_sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "seconds": 4.716,
+      "exit": 0,
+      "output": "<package>/src/FormalConjectures/ErdosProblems/912.lean:41:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/ErdosProblems/912.lean:50:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/ErdosProblems/912.lean:57:8: warning: declaration uses `sorry`\n"
+    },
+    {
+      "module": "OMAReductions/R_Erdos912_erdos_912_R2",
+      "source_sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "seconds": 8.409,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "OMAReductions/R_Erdos912_erdos_912_R2_H2_R1",
+      "source_sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "seconds": 7.386,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "ReviewedMoments",
+      "source_sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "seconds": 6.398,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "IndependentAudit",
+      "source_sha256": "7fba8dda39b814da93856b9b108a321e76d5902bd26cf42f2c329ea0b5f1b6f6",
+      "seconds": 7.139,
+      "exit": 0,
+      "output": "'Erdos912WindowMoments.binomial_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.occupied_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.scaled_occupied_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.tendsto_occupied_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.primeFibre_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.primeMultiplicity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.window_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.lower_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.upper_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.parent_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentE912.originalWithPositiveLower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.fibre_boundary_controls' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos912WindowMoments.first_two_moments_control' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentE912.duplicateWitnesses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentE912.squareAndReciprocalEndpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentE912.saturatedInterval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentE912.collapsedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentE912.remainderPastMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "provenance_sha256": "3e859ecdf2737b3cbd6da9d508e8921e3373130f108f6f72050a74317961cd16",
+  "driver_sha256": "1515ac906b86cbc3adc7fba16e918d9692b40aa557d07cda346b5e59db352a77",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": {
+    "Erdos912WindowMoments.binomial_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.occupied_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.scaled_occupied_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.tendsto_occupied_of_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.primeFibre_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.primeMultiplicity_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.window_of_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.lower_of_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.upper_of_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.parent_of_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentE912.originalWithPositiveLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.fibre_boundary_controls": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos912WindowMoments.first_two_moments_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentE912.duplicateWitnesses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentE912.squareAndReciprocalEndpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentE912.saturatedInterval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentE912.collapsedWindow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentE912.remainderPastMultiplicity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "finished_utc": "2026-11-30T12:59:02+00:00",
+  "elapsed_seconds": 34.368
+}

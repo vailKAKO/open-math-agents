@@ -1,0 +1,5 @@
+def H2 : Prop := ∀ M : ℕ, 1 ≤ M → ∃ c : ℝ, Tendsto (fun n : ℕ =>
+  let Y := Real.sqrt ((n : ℝ) / Real.log n)
+  let J := (((range (n+1)).filter (fun p => p.Prime ∧ n < p*p)).image (fun p => n/p))
+  (((J.filter (fun j : ℕ => Y < (j : ℝ) ∧ (j : ℝ) ≤ M * Y)).card : ℝ) / Y)) atTop (𝓝 c)
+
