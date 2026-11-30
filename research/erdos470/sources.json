@@ -1,0 +1,43 @@
+{
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean": "4.33.1",
+  "upstream": "cac900c2359d21754f8ff55f57b24dd0d75cc4e2",
+  "original_file": "FormalConjectures/ErdosProblems/470.lean",
+  "original_sha256": "579dd0c0a255040cbfc688640b953f63ded5d685bea073d229989714a2b691e0",
+  "target": "OMA.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1_H2_R1_H2_R1.H4",
+  "solution_sha256": "ee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507",
+  "reductions": [
+    {
+      "module_path": "OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1.lean",
+      "file": "sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1.lean",
+      "upstream_path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+      "sha256": "26c95b57c3f7aee1d2782df3bd881cf6f5adbf306f2072334240ab3dfe6295ea"
+    },
+    {
+      "module_path": "OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1.lean",
+      "file": "sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1.lean",
+      "upstream_path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.lean",
+      "sha256": "1a7cd4ca242078f38df61009816e9d9fb3b0558704c9b723fec3d71fc509a8ea"
+    },
+    {
+      "module_path": "OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1.lean",
+      "file": "sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1.lean",
+      "upstream_path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.lean",
+      "sha256": "422dd7a139251512f62ace85a868c6424e5fbbeed7f0b5307623055e1bc44fbf"
+    },
+    {
+      "module_path": "OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1_H2_R1.lean",
+      "file": "sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1_H2_R1.lean",
+      "upstream_path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.lean",
+      "sha256": "297c1f53bf7e5a8b847f5c75508c23320936dfd91d3df5110291bfd4c7cf64d6"
+    },
+    {
+      "module_path": "OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1_H2_R1_H2_R1.lean",
+      "file": "sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1_H2_R1_H2_R1.lean",
+      "upstream_path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "7a72b287e362a91c4bcd845f711dcf44b4cb9e9e9d689fd6d1184344e3892ae2"
+    }
+  ],
+  "scope": "One registered high-exponent H4 branch. Official accepted locally; no duplicate upstream PR after parton69 PR149992 appeared. Other branches and original theorem are not claimed closed."
+}

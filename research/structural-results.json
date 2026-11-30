@@ -928,6 +928,89 @@
       "validation": "Root read new angle, area, boundary, matrix and wrapper arguments. Independent original-source replay34.07s, 14 standard-three-axiom audits, 78 angle and54 square dependency pairs kernel-equal, authored copied blocks byte-identical. Root portable-package replay34.49s passed all14 audits, rebuilding the untouched source and both delivered proofs in fresh staging. Both owned files warning-as-error; six original placeholder warnings do not enter proof axioms.",
       "credits": "Soifer, Is There Anything Beyond the Solution?, DOI10.1007/978-0-387-74652-4_6, and Beeson, Tiling triangle ABC with congruent triangles similar to ABC, sections6-7. Accepted angle extraction by TheWaler blobfda427acdf97f3051d28a5aa30473c7e0543276a; accepted square subdivision by ArcaneSgtPepper blob183aa69f8cb84ec98039ea8c61b711ac957b8248. Credits and Apache notice retained. Sol/max main with Astra/max angle and Sol/max area auxiliaries, independent coordinator review.",
       "license": "Apache-2.0; accepted-source notices retained"
+    },
+    {
+      "file": "erdos470/README.md",
+      "sha256": "68e71385ecbbd4619534dae5a9f3a40be68820e30e0e5bc78d13e31fbf09c3db",
+      "checked_declarations": [],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
+    },
+    {
+      "file": "erdos470/Solution.lean",
+      "sha256": "ee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507",
+      "checked_declarations": [
+        "OMA.solution"
+      ],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
+    },
+    {
+      "file": "erdos470/replay.py",
+      "sha256": "a136409e68fb8a660192d7677e87c02eba12c297735832ff215354246b81ba8c",
+      "checked_declarations": [],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
+    },
+    {
+      "file": "erdos470/sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1.lean",
+      "sha256": "26c95b57c3f7aee1d2782df3bd881cf6f5adbf306f2072334240ab3dfe6295ea",
+      "checked_declarations": [],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
+    },
+    {
+      "file": "erdos470/sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1.lean",
+      "sha256": "1a7cd4ca242078f38df61009816e9d9fb3b0558704c9b723fec3d71fc509a8ea",
+      "checked_declarations": [],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
+    },
+    {
+      "file": "erdos470/sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1.lean",
+      "sha256": "422dd7a139251512f62ace85a868c6424e5fbbeed7f0b5307623055e1bc44fbf",
+      "checked_declarations": [],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
+    },
+    {
+      "file": "erdos470/sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1_H2_R1.lean",
+      "sha256": "297c1f53bf7e5a8b847f5c75508c23320936dfd91d3df5110291bfd4c7cf64d6",
+      "checked_declarations": [],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
+    },
+    {
+      "file": "erdos470/sources/OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1_H2_R1_H2_R1.lean",
+      "sha256": "7a72b287e362a91c4bcd845f711dcf44b4cb9e9e9d689fd6d1184344e3892ae2",
+      "checked_declarations": [],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
+    },
+    {
+      "file": "erdos470/sources.json",
+      "sha256": "b1899167fe0f00101e4a71cb82fc20e8507eface0949ad7126d2723101d3c053",
+      "checked_declarations": [],
+      "scope": "Complete registered high-exponent H4 branch of Erdos470 bounded odd-weird reduction; other cases separate. Independent alternative preserved after competing exact PR149992; no duplicate PR or new original-problem solution claimed.",
+      "validation": "Unmodified official checker accepted. Exact original kernel audit185.15s; root portable fresh six-input staging/full certificate262.68s. Standard three axioms. Root independently reviewed arbitrary-input coverage and all244 numerical blocks; separate host enumeration corroborates. Final proof86121bytes SHAee7321eb7bf05d9817fbbe20782fc386367b49c8b5b43f2558a59d004393b507.",
+      "credits": "Known Fang theorem2207.12906, artnoage reduction97491; five pinned upstream prerequisites retain original headers. Sol/max proof and arithmetic auxiliary, independent root review.",
+      "license": "Apache-2.0; upstream source notices retained"
     }
   ]
 }
