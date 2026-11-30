@@ -847,6 +847,18 @@
       "validation": "Official exact registered OMA.solution accepted without warnings and only standard three axioms. Root checked the monic mask polynomial, every field embedding, Kronecker step, phase identities for negative integers, large common modulus, frequency distinctness, empty-family case and actual source consumer. An independent Astra/max reviewer replayed the analytic kernel and rigidity with 16 permitted axiom audits; normalized and negative-exponent controls passed. The standalone Mathlib-only file has identical proof declarations to the checked exact wrapper and was independently recompiled by root with all five audits.",
       "credits": "Xiao-Ye Fu and Zi-Jian Song, Rational Spectra for Finite Hadamard Pairs and Bounded Spectral Sets on the real line, arXiv:2607.19858v1, Lemma4.1 and Theorems1.1–1.2. Exact H1 and its consumer by Alewawa, merged PR20031, source Git blob4a7dec96c29c8bc55d20c0fe461137924b9567f4. New Mathlib-based formal proof; no external Lean source copied beyond the attributed registered proposition.",
       "license": "Apache-2.0"
+    },
+    {
+      "file": "erdos-657-nonparallel-energy-counterexample.lean",
+      "sha256": "09bd7e164ffdc0c955ea45c79ab8917f84b1ef2a533b8ec0e761560eeb5d2a2b",
+      "checked_declarations": [
+        "Kako.Geometry.Falsification657.not_H2",
+        "OMA.disproof"
+      ],
+      "scope": "Exact disproof of Erdos657.erdos_657.variants.higher_dim.R1.H2, the proposed o(n^3) nonparallel equal-length collision estimate. For each m, an isosceles-free set of4m points in the Euclidean plane has at least m^3 such ordered collisions; t=65 contradicts the asserted eventual estimate. This does not disprove the original distinct-distance conjecture.",
+      "validation": "Root read the full irrational-radius construction, pinned-distance injectivity, cubic collision encoding and fiber count. The declaration is byte-identical to merged reduction H2. Root built the actual registered reduction from matching source SHA and independently compiled the full negation against that imported H2, with only standard3 axioms. The submission lint rejected only the disabled step-disproof feature after import/shape fixes; no official acceptance is claimed and no disproof PR was opened.",
+      "credits": "Two-ray counterfamily and triple encoding by @perturbedmuffin, higher_dim parent desk notes2026-11-30T07:06, with the coefficient correction following note622877. Registered reduction by @Pixelstorm44, PR28403, source Git blob b4c9f1c865a9bfc5222f84a976ae848b765f517c. Formalization by vailKAKO using Astra/max auxiliary and Sol/max main; root independently checked the exact source and mathematical chain.",
+      "license": "Apache-2.0"
     }
   ]
 }
