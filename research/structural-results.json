@@ -42,14 +42,28 @@
     },
     {
       "file": "oeis-a000959-stage-parity.lean",
-      "sha256": "fccd4da063f9d3462f5d4b273c32386caea7542c1991b699a64c9eb8a12a4381",
+      "sha256": "c8604234f883f576c989486c9e29e3e3b033a8f8315ad7cb46aa6ccbd6894a1b",
       "checked_declarations": [
         "stage_translate",
         "stage_half_antiperiod",
         "not_small_dyadic_period",
         "binaryDiff_dyadic",
-        "stage_dyadic_difference_nonzero"
-      ]
+        "stage_dyadic_difference_nonzero",
+        "stage_dyadic_difference_nonzero_bounded",
+        "absDiff_parity",
+        "stage_absolute_dyadic_odd"
+      ],
+      "prior_overlap": "@uwe-schwarz archive contains earlier finite-stage nonvanishing and same numerical counterexample; independently formalized here."
+    },
+    {
+      "file": "oeis-a000959-monotone-counterexample.lean",
+      "sha256": "af999f369bac502e6e6840a687bb0ea54650aa52729075fd91492696e6bcf9a0",
+      "checked_declarations": [
+        "prefix_exact",
+        "edge_exact",
+        "monotone_odd_pivots_do_not_suffice"
+      ],
+      "prior_overlap": "@uwe-schwarz archive contains earlier finite-stage nonvanishing and same numerical counterexample; independently formalized here."
     }
   ]
 }

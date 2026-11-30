@@ -4,6 +4,11 @@ import Mathlib
 Unbounded structural facts about the exact lucky-number sieve used in
 `statements/oeis-a000959.lean`. This file does not claim the Gilbreath conjecture.
 Original encoding credit: @Dugongue. Independent structural proof: @vailKAKO.
+Prior work: @uwe-schwarz's 2026-11-29 research handoff already contains
+finite-stage nonvanishing results and the same monotone-pivot witness
+(originally a Python certificate). This file is an independent formalization,
+not a new counterexample or a solution of the all-stage problem.
+Archive: https://gist.github.com/uwe-schwarz/c3d8d005badd6d46f43c60599d98c33c
 -/
 namespace LuckyStageResearch
 
@@ -114,7 +119,9 @@ theorem not_small_dyadic_period (k r : ℕ) (hr : r ≤ k) :
   have flip := stage_half_antiperiod k 0
   change halfParity k (0 + period k) = halfParity k 0 + 1 at flip
   simp only [Nat.zero_add, same] at flip
-  have : (0 : ZMod 2) = 1 := add_left_cancel (show halfParity k 0 + 0 = halfParity k 0 + 1 by simpa using flip)
+  have : (0 : ZMod 2) = 1 := add_left_cancel (calc
+    halfParity k 0 + 0 = halfParity k 0 := add_zero _
+    _ = halfParity k 0 + 1 := flip)
   exact zero_ne_one this
 
 /-- The linearized difference process, equivalent to absolute difference mod two. -/
@@ -168,9 +175,70 @@ theorem stage_dyadic_difference_nonzero (k r : ℕ) (hr : r ≤ k) :
   have z : halfParity k i + halfParity k i = 0 := CharTwo.add_self_eq_zero _
   exact add_right_cancel (hi.trans z.symm)
 
+/-- The obstruction already occurs before the explicit stage period. -/
+theorem stage_dyadic_difference_nonzero_bounded (k r : ℕ) (hr : r ≤ k) :
+    ∃ i < period k, binaryDiff (halfParity k) (2 ^ r) i ≠ 0 := by
+  by_contra! h
+  have step (i : ℕ) (hi : i < period k) :
+      halfParity k (i + 2 ^ r) = halfParity k i := by
+    have z := h i hi
+    rw [binaryDiff_dyadic] at z
+    exact CharTwo.add_eq_zero.mp z
+  have path (q : ℕ) (hq : q * 2 ^ r ≤ period k) :
+      halfParity k (q * 2 ^ r) = halfParity k 0 := by
+    induction q with
+    | zero => simp
+    | succ q ih =>
+      have hp := Nat.two_pow_pos r
+      rw [Nat.succ_mul] at hq ⊢
+      exact (step _ (by omega)).trans (ih (by omega))
+  obtain ⟨q, hq⟩ := (pow_dvd_pow 2 hr).trans (two_pow_dvd_period k)
+  have same : halfParity k (period k) = halfParity k 0 := by
+    rw [hq, Nat.mul_comm]
+    exact path q (by simp only [hq, Nat.mul_comm]; exact le_rfl)
+  have flip := stage_half_antiperiod k 0
+  change halfParity k (0 + period k) = halfParity k 0 + 1 at flip
+  simp only [Nat.zero_add, same] at flip
+  have : (0 : ZMod 2) = 1 := add_left_cancel (calc
+    halfParity k 0 + 0 = halfParity k 0 := add_zero _
+    _ = halfParity k 0 + 1 := flip)
+  exact zero_ne_one this
+
+def absDiff (f : ℕ → ℤ) : ℕ → ℕ → ℤ
+  | 0, i => f i
+  | t + 1, i => |absDiff f t (i + 1) - absDiff f t i|
+
+lemma cast_abs_two (x : ℤ) : ((|x| : ℤ) : ZMod 2) = (x : ZMod 2) := by
+  rcases le_total 0 x with hx | hx
+  · rw [abs_of_nonneg hx]
+  · rw [abs_of_nonpos hx, Int.cast_neg, CharTwo.neg_eq]
+
+/-- Parity linearization for the actual absolute-difference process. -/
+theorem absDiff_parity (f : ℕ → ℤ) (t i : ℕ) :
+    (absDiff f t i : ZMod 2) = binaryDiff (fun j => (f j : ZMod 2)) t i := by
+  induction t generalizing i with
+  | zero => rfl
+  | succ t ih =>
+    simp only [absDiff, binaryDiff, cast_abs_two, Int.cast_sub, CharTwo.sub_eq_add, ih]
+
+/-- The corresponding normalized absolute-difference row has an odd entry.
+This quantifies a property of every finite stage; it is not a lower bound on
+the right edge of the stabilized infinite lucky sequence. -/
+theorem stage_absolute_dyadic_odd (k r : ℕ) (hr : r ≤ k) :
+    ∃ i < period k,
+      (absDiff (fun j => ((s k j - 1) / 2 : ℕ)) (2 ^ r) i : ZMod 2) ≠ 0 := by
+  obtain ⟨i, hi, hz⟩ := stage_dyadic_difference_nonzero_bounded k r hr
+  refine ⟨i, hi, ?_⟩
+  rw [absDiff_parity]
+  change binaryDiff (fun j => (((s k j - 1) / 2 : ℕ) : ZMod 2)) (2 ^ r) i ≠ 0 at hz
+  simpa only [Int.cast_natCast] using hz
+
 #print axioms stage_translate
 #print axioms stage_half_antiperiod
 #print axioms not_small_dyadic_period
 #print axioms binaryDiff_dyadic
 #print axioms stage_dyadic_difference_nonzero
+#print axioms stage_dyadic_difference_nonzero_bounded
+#print axioms absDiff_parity
+#print axioms stage_absolute_dyadic_odd
 end LuckyStageResearch

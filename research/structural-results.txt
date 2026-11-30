@@ -39,7 +39,15 @@ Source: https://oeis.org/A000959
 The exact lucky sieve stage has affine translation period P_k and rise2Q_k;
 Q_k is odd and2^k divides P_k. Half-value parity has anti-period P_k and cannot
 have period2^r for r<=k. The binary difference row of depth2^r thus has a
-nonzero entry. These statements hold for all stages and relevant indices.
+nonzero entry at i<P_k, also proved for actual normalized absolute differences.
+These statements hold for all stages and relevant indices. Earlier finite-stage
+nonvanishing results appear in @uwe-schwarz's2026-11-29 research archive; no
+novelty is claimed for these independently derived structural facts.
+The companion oeis-a000959-monotone-counterexample.lean kernel-certifies the
+same prior numerical witness: increasing odd pivots3,5,7,9,11,15,19,23,27
+produce gap24 after right-edge sum20, violating24<=2+20. This is only a
+counterexample to a generalized sieve claim, not to lucky numbers.
+Prior archive: https://gist.github.com/uwe-schwarz/c3d8d005badd6d46f43c60599d98c33c
 Remaining: the witness column is uncontrolled and need not be in a stabilized
 lucky prefix. The right-edge inequality and Gilbreath conclusion remain open.
 
