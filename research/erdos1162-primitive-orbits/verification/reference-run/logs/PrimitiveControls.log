@@ -1,0 +1,2 @@
+'Unit19PrimitiveControls.cyclic_three_is_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unit19PrimitiveControls.cyclic_four_not_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Erdős 1162: primitive solvable orbit groups
+
+The package is distributed under the Apache License, Version 2.0. The original Formal Conjectures attribution and the upstream project notice are retained in the sources and UPSTREAM-NOTICE.
+
+The Formal Conjectures Authors provided the original catalogue module, including the subgroup-count function and five placeholder declarations for Erdős 1162. The four merged Left to Solve reductions were authored, in dependency order, by koolkao, tamoghnokandar, steveDOTdigital and justusklocke-cloud. Guillaume Baud and the Left to Solve contributors maintain the upstream project.
+
+The vailKAKO AI-assisted algebra effort supplied PrimitiveAffine, NativeConsumer and PrimitiveControls. The finite-group generator contribution supplied Unit19GeneratorBounds. These four source files are preserved byte for byte. The independent review supplied ReviewConsumers, the all-declaration audit, finite group controls and replay adaptations from the Apache-licensed sparse free-product package. Mathlib and Lean are external dependencies.
+
+Colva M. Roney-Dougal and Gareth Tracey proved the subgroup enumeration result and its large-orbit generator and transitive-cover inputs. Mallory Dolorfino, Luke Martin, Zachary Slonim, Yuxuan Sun and Yong Yang describe the classical affine structure in their introduction. Ignacio Rocco's merged Dixon formalization is background. The four proof modules here use the archived reduction inputs and Mathlib, and import no Dixon proof body. See provenance.json for primary sources and exact revisions.

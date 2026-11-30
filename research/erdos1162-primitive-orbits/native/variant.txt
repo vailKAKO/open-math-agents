@@ -1,0 +1,3 @@
+theorem erdos_1162.variants.roney_dougal_tracey :
+    (fun n : ℕ ↦ Real.logb 2 (f n : ℝ)) ~[atTop] fun n : ℕ ↦ (n : ℝ) ^ 2 / 16 := by
+  sorry

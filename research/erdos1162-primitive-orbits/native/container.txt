@@ -1,0 +1,4 @@
+theorem common_affine_container (n p d : ℕ) (hp : p.Prime) (hd : 0 < d) (hn : n = p ^ d) :
+    ∃ K : Subgroup (Equiv.Perm (Fin n)), Nat.card K ≤ n ^ (d + 1) ∧
+      ∀ D : Subgroup (Equiv.Perm (Fin n)), Group.IsSolvable D → MulAction.IsPreprimitive D (Fin n) →
+        ∃ g : Equiv.Perm (Fin n), D.map (MulAut.conj g).toMonoidHom ≤ K

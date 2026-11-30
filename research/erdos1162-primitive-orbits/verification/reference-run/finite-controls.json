@@ -1,0 +1,44 @@
+{
+  "regular_action_proper_blocks": {
+    "C3": [],
+    "C4": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ]
+  },
+  "C4_exponent_two_subgroup_order": 2,
+  "AGL_2_2_order": 24,
+  "diagonal_C3": {
+    "orbit_lengths": [
+      3,
+      3,
+      1
+    ],
+    "joint_order": 3,
+    "independent_product_order": 9,
+    "missing_image_tuples": 6
+  },
+  "degree_five": {
+    "fixed_affine_order": 20,
+    "labelled_C5_subgroups": 6,
+    "already_inside": 1,
+    "distinguishing_conjugator": [
+      0,
+      1,
+      3,
+      4,
+      2
+    ]
+  },
+  "degree_eight": {
+    "affine_order": 1344,
+    "linear_order": 168,
+    "distinct_linear_commutators": 168
+  }
+}

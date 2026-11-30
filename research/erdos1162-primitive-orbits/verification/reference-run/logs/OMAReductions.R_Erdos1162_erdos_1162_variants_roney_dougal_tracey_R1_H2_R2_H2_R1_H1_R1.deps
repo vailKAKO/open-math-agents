@@ -1,0 +1,4 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<run>/lib/OMAReductions/R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2_H2_R1.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Pow/Real.olean

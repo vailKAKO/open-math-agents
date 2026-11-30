@@ -1,0 +1,8 @@
+test_census_detects_omission_and_forbidden_axiom (__main__.ReplayTests.test_census_detects_omission_and_forbidden_axiom) ... ok
+test_changed_source_creates_its_own_failed_receipt (__main__.ReplayTests.test_changed_source_creates_its_own_failed_receipt) ... ok
+test_duplicate_object_in_other_directory_is_rejected (__main__.ReplayTests.test_duplicate_object_in_other_directory_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.012s
+
+OK

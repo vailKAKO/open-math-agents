@@ -1,0 +1,7 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecificLimits/Normed.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Log.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Index.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Rank.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean

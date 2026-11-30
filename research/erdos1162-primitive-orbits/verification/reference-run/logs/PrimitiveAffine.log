@@ -1,0 +1,6 @@
+'Unit19PrimitiveAffine.regular_prime_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unit19PrimitiveAffine.exists_affine_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unit19PrimitiveAffine.card_le_pow_of_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unit19PrimitiveAffine.card_le_pow_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unit19PrimitiveAffine.card_affinePermutations_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unit19PrimitiveAffine.common_affine_container' depends on axioms: [propext, Classical.choice, Quot.sound]

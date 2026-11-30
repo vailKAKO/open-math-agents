@@ -1,0 +1,3 @@
+'Unit19Native.primitive_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unit19Native.large_primitive_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unit19Native.large_primitive_orbit_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

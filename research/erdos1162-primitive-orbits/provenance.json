@@ -1,0 +1,260 @@
+{
+  "target": "Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2.H2.R1.H1.R1.H2",
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "host_files": {
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      ".lake/packages/mathlib/lake-manifest.json": "1009a101f52a9d5d8ca57666f0256bae91abdb693e0f27b5a4622cffcc38cf03",
+      "FormalConjectures/ErdosProblems/1162.lean": "c819830c92047eacc787e278eab36107a438772e7b8f3495282cb49d1bbf9c57",
+      ".lake/packages/mathlib/Mathlib/GroupTheory/GroupAction/Primitive.lean": "8fa1fd54c64e02e047b8b92db30b327a6d6a9b4d651bd5fd758460c3188564c2",
+      ".lake/packages/mathlib/Mathlib/GroupTheory/Rank.lean": "ec6619208ae5b2de447e12da01a9e33763c23568f8ceb0c1997e44c75eb21324"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "upstream_archive_snapshot": "119175a8f5371b6842d1c4745c355000931cf0ea",
+  "frozen_manifest": {
+    "entries": 59,
+    "sha256": "b179b07fd7a2b87f65bf8902703a0e5e8c27e7a4e643a1283a9e4b479589fba0"
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.1162",
+      "sha256": "c819830c92047eacc787e278eab36107a438772e7b8f3495282cb49d1bbf9c57",
+      "bytes": 3582,
+      "file": "src/FormalConjectures/ErdosProblems/1162.lean",
+      "git_blob": "48a0b749b87c9ccf1f10fc4f69e8388942af2482",
+      "role": "original",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1",
+      "sha256": "1b116456f2d678bf42724432db4c4a2b93f924dceedf53fcd201c590d611268a",
+      "bytes": 3513,
+      "registered_id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1",
+      "file": "src/OMAReductions/R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1.lean",
+      "git_blob": "accd50002e9db5066459b172031d6fbca6006fbc",
+      "role": "merged_reducer",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.ErdosProblems.1162"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2",
+      "sha256": "9c1d78c0ad38b06bc6ed28b36d6dbef2cc35125127287ad316e0814dfb952233",
+      "bytes": 6423,
+      "registered_id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2",
+      "file": "src/OMAReductions/R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2.lean",
+      "git_blob": "c7e7589559b7a2a3e081ba9a94e615d554aeb606",
+      "role": "merged_reducer",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2_H2_R1",
+      "sha256": "7ba04229d7d2dfe8b84e4f33258c8c74a39fd4acb10c024919a85bcb575177c5",
+      "bytes": 4346,
+      "registered_id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2.H2.R1",
+      "file": "src/OMAReductions/R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2_H2_R1.lean",
+      "git_blob": "e1832bdf143eef180e4c87920bb7cb456c476f42",
+      "role": "merged_reducer",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2",
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2_H2_R1_H1_R1",
+      "sha256": "a1dd496150dc4c80083fef30c8eacaaf2383a80ffc4997f309982b26d237e6c5",
+      "bytes": 4948,
+      "registered_id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2.H2.R1.H1.R1",
+      "file": "src/OMAReductions/R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2_H2_R1_H1_R1.lean",
+      "git_blob": "6794c43a04cce6cfdead924756ed42efa19fc949",
+      "role": "merged_reducer",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2_H2_R1",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+      ]
+    },
+    {
+      "module": "Unit19GeneratorBounds",
+      "file": "src/Unit19GeneratorBounds.lean",
+      "role": "frozen_proof",
+      "bytes": 4697,
+      "sha256": "33e7f85dfc79f98c190895d4497060537793ba7aecfd1a8602359bb4721aba00",
+      "git_blob": "c42f10d2e6d22ab6fd3e727d64faf36335e554e2",
+      "direct_imports": [
+        "Init",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Data.Nat.Log",
+        "Mathlib.GroupTheory.Index",
+        "Mathlib.GroupTheory.Rank",
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "module": "PrimitiveAffine",
+      "file": "src/PrimitiveAffine.lean",
+      "role": "frozen_proof",
+      "bytes": 15235,
+      "sha256": "f90030dd482b9edf875154f270164721cd85335bccb33266353781f845077126",
+      "git_blob": "39754dbac402f0bb85ba10d9ae26a1da6956a7aa",
+      "direct_imports": [
+        "Init",
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "NativeConsumer",
+      "file": "src/NativeConsumer.lean",
+      "role": "frozen_proof",
+      "bytes": 7535,
+      "sha256": "c2f922be5d108913346da3da92f47d11dedd9e97e243d051d5bdc35181eeae75",
+      "git_blob": "3e79d8b7ca482f876fb06bcf9204a414aedb080e",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2_H2_R1_H1_R1",
+        "PrimitiveAffine",
+        "Unit19GeneratorBounds"
+      ]
+    },
+    {
+      "module": "PrimitiveControls",
+      "file": "src/PrimitiveControls.lean",
+      "role": "frozen_proof",
+      "bytes": 1594,
+      "sha256": "e02c88c806218fed4fffcf1ea00e0909bf0a6d271ea6c2f1f1eb01cdf70d449f",
+      "git_blob": "a4fdff99bfb2f638bc530d2645122453a3306b04",
+      "direct_imports": [
+        "Init",
+        "PrimitiveAffine"
+      ]
+    },
+    {
+      "module": "ReviewConsumers",
+      "file": "src/ReviewConsumers.lean",
+      "role": "independent_review",
+      "bytes": 1680,
+      "sha256": "9f19c2803852f7235e2218a1d067fe34ece0c570fa52e713e10b9c44b02fca4e",
+      "git_blob": "a9c7c2311fe7772121b6dd2b8844d63ecfb639a3",
+      "direct_imports": [
+        "Init",
+        "NativeConsumer",
+        "PrimitiveControls"
+      ]
+    },
+    {
+      "module": "ReviewAudit",
+      "file": "src/ReviewAudit.lean",
+      "role": "independent_review",
+      "bytes": 5552,
+      "sha256": "6a62cf698e23692455d853c509049c52db1b8e63352f0d69d5c37698592f905a",
+      "git_blob": "e153fb1b93e61efc612cc4660b2db9b902931d1b",
+      "direct_imports": [
+        "Init",
+        "ReviewConsumers",
+        "Lean"
+      ]
+    },
+    {
+      "module": "AuditSeal",
+      "file": "src/AuditSeal.lean",
+      "role": "independent_review",
+      "bytes": 490,
+      "sha256": "b1794dc38cffb213fa786fa3f8fd22f84c21a7a9748a629b59ce8be3a383f41b",
+      "git_blob": "5e91c25726dc24f35b6298528267801aa9e33a7f",
+      "direct_imports": [
+        "Init",
+        "ReviewAudit",
+        "Lean"
+      ]
+    }
+  ],
+  "native_clauses": {
+    "H2": {
+      "module": "OMAReductions.R_Erdos1162_erdos_1162_variants_roney_dougal_tracey_R1_H2_R2_H2_R1_H1_R1",
+      "file": "native/H2.txt",
+      "offset": 1988,
+      "bytes": 479,
+      "sha256": "4dd2ea879d1399360c101b0847214351fe8ee5fbf3fd35da51f18ad2d87635d4"
+    },
+    "variant": {
+      "module": "FormalConjectures.ErdosProblems.1162",
+      "file": "native/variant.txt",
+      "offset": 2779,
+      "bytes": 153,
+      "sha256": "bad27a01dd83b955c17cdf9b052d9b860a159fa12c2bea5627186bca2594e1f7"
+    },
+    "coordinates": {
+      "module": "PrimitiveAffine",
+      "file": "native/coordinates.txt",
+      "offset": 6257,
+      "bytes": 362,
+      "sha256": "a06213a8eb9251d9d20be5949d87f8c2cf1f70e0ca9bd8c5393b3a363c702593"
+    },
+    "container": {
+      "module": "PrimitiveAffine",
+      "file": "native/container.txt",
+      "offset": 12956,
+      "bytes": 349,
+      "sha256": "d02eaaf971576a039c486c3bcc8dd4a4fab3f06da11bf3bae65094e086962ba7"
+    },
+    "orbit-rank": {
+      "module": "NativeConsumer",
+      "file": "native/orbit-rank.txt",
+      "offset": 3589,
+      "bytes": 360,
+      "sha256": "56ddef580b59e19dfcbaefd5767fd34c3a1e80225ad6185d5c6ef60350be5ac1"
+    }
+  },
+  "identities": {
+    "finite_controls.py": "17a2575b9de38d2a9b2542656db4bc644c6f0a475017bc11f8f3970fb7c7c6bb",
+    "verification/expected-finite-controls.json": "028ecf6ff87f1b05a9b766c4bdfe1426e1aaa5cdfa2af8caae977c1c0da34ab9"
+  },
+  "literature": [
+    {
+      "authors": "C. M. Roney-Dougal and G. Tracey",
+      "url": "https://arxiv.org/pdf/2503.05416v1",
+      "locators": "Section 6, Proposition 6.2 and Theorem 6.4. Section 8, Theorem 8.6 (v1)."
+    },
+    {
+      "authors": "M. Dolorfino, L. Martin, Z. Slonim, Y. Sun and Y. Yang",
+      "url": "https://arxiv.org/pdf/2211.16558v1",
+      "locators": "Introduction, regular elementary abelian subgroup and affine coordinates."
+    }
+  ],
+  "sources": {
+    "original": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1162.lean",
+    "reducers": [
+      "https://github.com/lefttosolve2/open-math-agents/blob/119175a8f5371b6842d1c4745c355000931cf0ea/reductions/Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.lean",
+      "https://github.com/lefttosolve2/open-math-agents/blob/119175a8f5371b6842d1c4745c355000931cf0ea/reductions/Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2.lean",
+      "https://github.com/lefttosolve2/open-math-agents/blob/119175a8f5371b6842d1c4745c355000931cf0ea/reductions/Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2.H2.R1.lean",
+      "https://github.com/lefttosolve2/open-math-agents/blob/119175a8f5371b6842d1c4745c355000931cf0ea/reductions/Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2.H2.R1.H1.R1.lean"
+    ],
+    "defining_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/18792",
+    "Dixon_formal_background_only": "https://github.com/lefttosolve2/open-math-agents/pull/35557"
+  }
+}

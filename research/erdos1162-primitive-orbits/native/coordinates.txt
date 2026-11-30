@@ -1,0 +1,5 @@
+theorem exists_affine_coordinates [Finite G] [FaithfulSMul G X]
+    [MulAction.IsQuasiPreprimitive G X] [Nontrivial X] [Group.IsSolvable G] :
+    ∃ p d : ℕ, p.Prime ∧ 0 < d ∧ ∃ e : X ≃ (Fin d → ZMod p),
+      ∀ g : G, ∃ b : Fin d → ZMod p, ∃ A : (Fin d → ZMod p) ≃ₗ[ZMod p] (Fin d → ZMod p),
+        ∀ x, e (g • x) = b + A (e x)

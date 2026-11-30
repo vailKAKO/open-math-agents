@@ -1,0 +1,5 @@
+theorem large_primitive_orbit_rank {ε : ℝ} (hε : 0 < ε) :
+    ∃ C : ℕ, ∀ (n : ℕ) (D : Subgroup (Equiv.Perm (Fin n))), Group.IsSolvable D →
+      (∀ o : MulAction.orbitRel.Quotient D (Fin n), Nat.card o.orbit = 1 ∨
+        (C ≤ Nat.card o.orbit ∧ MulAction.IsPreprimitive (orbitImage o) o.orbit)) →
+      (Group.rank D : ℝ) ≤ ε * n
