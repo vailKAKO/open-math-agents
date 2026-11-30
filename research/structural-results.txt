@@ -177,3 +177,12 @@ integer height is preserved under complete fiber substitution, with arbitrary
 internal graphs and unequal fiber sizes. This closes the conditional interface
 to actual lift neighborhoods; proving the obstruction for general bases or
 connecting arbitrary nonperiodic graphs still remains. Root checked10 audits.
+
+A190638 — oeis-a190638-semiprime-countermodel.lean
+The constructed n=28222585=5*5644517 has squarefree semiprime factorization,
+n=1 mod12, complementary m=11^2*683^2, the B power congruence, and order
+coprimality. Its actual A congruence fails, with residue4578271 at5644517.
+The construction follows the order chain5->11->683 and uses binary modular
+power certificates plus CRT. It refutes replacing A by order coprimality
+even for semiprimes; it is not an original-conjecture counterexample. Root
+independently reviewed and compiled the complete conjunction, allowed3axioms.

@@ -204,6 +204,14 @@
         "regular_returns_periodic"
       ],
       "scope": "Persistent three-update divisor3 returns from a valid primitive power-of3 reset state reach the known six-cycle within a rank bound; exact conditional family only."
+    },
+    {
+      "file": "oeis-a190638-semiprime-countermodel.lean",
+      "sha256": "8103eb2e12b3e57e9f39829e9d36c3aec5422b29ab7ee0340dea66df77323015",
+      "checked_declarations": [
+        "semiprime_countermodel"
+      ],
+      "scope": "Constructed semiprime28222585 satisfies B,squarefreeness,n=1mod12 and actual-order coprimality, but fails A. Refutes only a weakened semiprime criterion, not A190638."
     }
   ]
 }
