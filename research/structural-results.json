@@ -72,6 +72,24 @@
         "zero_residue_countermodel"
       ],
       "scope": "Countermodel to weakened conditions only; explicitly fails the defining first power congruence."
+    },
+    {
+      "file": "oeis-a117339-growth.lean",
+      "sha256": "eae47b759c06f3b80c6486fd4c4111dcdfb01b4944b24e01bcfa62be206f23cf",
+      "checked_declarations": [
+        "forbidden_growth_word",
+        "three_reset_nine_step_nonincrease",
+        "three_reset_three_step_nonincrease"
+      ],
+      "scope": "Specified return families only; the companion counterexample prevents extrapolation to arbitrary excursions."
+    },
+    {
+      "file": "oeis-a117339-reset-obstruction.lean",
+      "sha256": "ecc682d65558610f99cd5ea44c43cdb58d4a5f7adb200a9ac2666fb0cf2da7a9",
+      "checked_declarations": [
+        "reset_growth_counterexample"
+      ],
+      "scope": "Specified return families only; the companion counterexample prevents extrapolation to arbitrary excursions."
     }
   ]
 }

@@ -37,6 +37,14 @@ two consecutive maximal two-prime growth blocks are impossible beyond 3.
 With positive seeds, at least one odd, every eventual period is divisible by3.
 A positive orbit returning to its pair after3 steps is a fixed equal pair2^k,
 k>0. The largest-prime-factor recurrence is essential here.
+The companion oeis-a117339-growth.lean studies the divisor actually applied
+at each update. An odd divisor-3 output is a power of3. Returns after3 updates
+cannot increase that power; selected9-update returns also cannot increase it
+when the intervening divisors at phases1,4,7 are at least5. The exact divisor
+word (3,7,1,1,5,1,1,5,1,3) is impossible under the stated positive/odd hypotheses.
+The companion oeis-a117339-reset-obstruction.lean shows why this is not global:
+seeds(1,8) have coprime terms and divisor-3 outputs3 then9, thirteen updates apart.
+Every assertion above is kernel checked; none proves a global orbit bound.
 Remaining: growth between prime pairs is uncontrolled; eventual periodicity
 for every positive seed pair remains open.
 
