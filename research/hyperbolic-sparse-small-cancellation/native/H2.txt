@@ -1,0 +1,8 @@
+def H2 : Prop := ∀ (A : Type) [Group A] [Group.IsHyperbolic A]
+    (V R : Type) [Finite V] [Finite R] (tag : R → Fin 32 → V) (letter : R → Fin 32 → A),
+    (∀ r, Function.Injective (tag r)) →
+    (∀ r s j k u v, j ≠ k → tag r j = tag s u → tag r k = tag s v → r = s) →
+    (∀ r j, letter r j ≠ 1) →
+    ∃ (Q : Type) (_ : Group Q) (_ : Group.IsHyperbolic Q) (e : V → A →* Q),
+      (∀ v, Function.Injective (e v)) ∧ (⨆ v, (e v).range) = ⊤ ∧
+      ∀ r, (List.ofFn fun j => e (tag r j) (letter r j)).prod = 1

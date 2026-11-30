@@ -1,0 +1,5 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean
+<run>/lib/WeakPrefix.olean
+<run>/lib/SparsePresentation.olean

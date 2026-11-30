@@ -1,0 +1,4 @@
+theorem hyperbolic_exists_finiteIndex_ne_top :
+    ¬ ∀ (G : Type) [Group G] [Group.IsHyperbolic G] [Nontrivial G],
+      ∃ H : Subgroup G, H ≠ ⊤ ∧ H.FiniteIndex := by
+  sorry

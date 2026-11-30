@@ -1,0 +1,6 @@
+def SatisfiesCPrimeOneSixth (ρ : R → FreeProduct V A) : Prop :=
+  (∀ r, WeaklyCyclicallyReduced (Word.equiv (ρ r))) ∧
+  (∀ g ∈ symmetrized ρ, 6 < (Word.equiv g).toList.length) ∧
+  ∀ (p u : Word (fun _ : V => A)), IsPiece (symmetrized ρ) p →
+    WeaklyReduced p u → p.prod * u.prod ∈ symmetrized ρ →
+    6 * p.toList.length < (Word.equiv (p.prod * u.prod)).toList.length

@@ -1,0 +1,620 @@
+{
+  "status": "passed",
+  "stage": "complete",
+  "run_id": "run-nescx3pl",
+  "started_utc": "2026-11-30T16:49:36+00:00",
+  "mode": "fresh packaged sources",
+  "expected_provenance_sha256": "a8280958bd0d0346b2c056aee75981b8efc24b27a79fe4292e74ed8211b65338",
+  "modules": [
+    {
+      "module": "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite",
+      "source_bytes": 3921,
+      "source_sha256": "d8a5c9c44aed83aacb18c3ad52dbb2389845ea9de3a60928255300fca105d2dc",
+      "dependency_check": {
+        "log": "logs/FormalConjectures.Other.HyperbolicGroupsResiduallyFinite.deps",
+        "sha256": "a19f580f24467f89806a79395ec4a7cc5426eb71bace5680f29b80dc818d353c",
+        "exit": 0,
+        "seconds": 0.046
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "FormalConjecturesUtil": "<fc>/.lake/build/lib/lean/FormalConjecturesUtil.olean"
+      },
+      "compiler": {
+        "log": "logs/FormalConjectures.Other.HyperbolicGroupsResiduallyFinite.log",
+        "sha256": "23e6e49aae7028afd4271e7dfea85927015b045bc7af31e8759f69df5a60ff32",
+        "exit": 0,
+        "seconds": 3.948
+      },
+      "object_sha256": "6e4e9037efe3b157fff86784356cf0bb341cf8b449951c7451d921595a65dc69",
+      "warnings": [
+        "59:8: declaration uses `sorry`",
+        "73:8: declaration uses `sorry`",
+        "85:8: declaration uses `sorry`"
+      ],
+      "named_axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "source_bytes": 6895,
+      "source_sha256": "7c9d0bd2fa6deeb617cbab8bff110c85efc2541277b0dc34c6b9da429e48a4cc",
+      "dependency_check": {
+        "log": "logs/OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.deps",
+        "sha256": "53a6efc189cd2d59ff97713e49af5a78387fbd7357c5f36dbe4ea47507ed3b78",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite": "<run>/lib/FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.olean",
+        "Mathlib": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "compiler": {
+        "log": "logs/OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exit": 0,
+        "seconds": 5.121
+      },
+      "object_sha256": "7268f78e1d6d8c951954d59bc0908bbe89c7ff07c2f57c23ccdad757b3670134",
+      "warnings": [],
+      "named_axioms": {}
+    },
+    {
+      "module": "WeakPrefix",
+      "source_bytes": 5785,
+      "source_sha256": "208abb2e2d598df843bdeee27b6b5d4c408ebba0ea3e5314c293441e513adcb1",
+      "dependency_check": {
+        "log": "logs/WeakPrefix.deps",
+        "sha256": "082277dbb34680ca77a5767a5d7f2002e7f974371d08d41c5a0f9815c45ef967",
+        "exit": 0,
+        "seconds": 0.049
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "Mathlib.GroupTheory.CoprodI": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/CoprodI.olean"
+      },
+      "compiler": {
+        "log": "logs/WeakPrefix.log",
+        "sha256": "01b47092e67603c74720d930c65b13730375305b64758b865dd05432f997cd36",
+        "exit": 0,
+        "seconds": 1.461
+      },
+      "object_sha256": "ac12e55b8e4f4f426f0b06840bc5d1d92f8d40125febd0e2a9d362bdfb70e0e7",
+      "warnings": [],
+      "named_axioms": {
+        "WeakPrefix.weaklyReduced_neWord_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.weaklyReduced_same_factor_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.weaklyReduced?_eq_true": [
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.dropLast_isPrefix_mul": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.take_mul_of_weaklyReduced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.take_two_mul_of_weaklyReduced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CyclicConjugacy",
+      "source_bytes": 6276,
+      "source_sha256": "675d522684bb9268ed7738baf1d409e4714a56c11b8d2786118f9dc8b53dd4ee",
+      "dependency_check": {
+        "log": "logs/CyclicConjugacy.deps",
+        "sha256": "37df3ab16a126f92eac33ddd3cdb10cc32a3982e7c25b415e70613bbe6e73a8a",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "WeakPrefix": "<run>/lib/WeakPrefix.olean"
+      },
+      "compiler": {
+        "log": "logs/CyclicConjugacy.log",
+        "sha256": "97943305b00c541ac658cbf0d1be5139eb9890da3f4cec2a8ef99783b5c77c18",
+        "exit": 0,
+        "seconds": 1.387
+      },
+      "object_sha256": "7d027cae970d149baa62a4e36e95d86be9870d76a74554b19b28e95de1cc871d",
+      "warnings": [],
+      "named_axioms": {
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.isEndTag_neWord_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.normalForm_wrap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "SparsePresentation",
+      "source_bytes": 7275,
+      "source_sha256": "76bc24936634dee15bd1a78e993fde0367c96b1ffb2420b1342525cdd4f3acb8",
+      "dependency_check": {
+        "log": "logs/SparsePresentation.deps",
+        "sha256": "3a6f3e4ea662c492da61877153ca74e18543ed1f7ab62573c7ec9e887c903726",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2": "<run>/lib/OMAReductions/R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.olean",
+        "Mathlib": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "compiler": {
+        "log": "logs/SparsePresentation.log",
+        "sha256": "9f171068d1c2a33ea73f65953a50a4bd273d12072279cb97ac9f45ac168da8ed",
+        "exit": 0,
+        "seconds": 5.216
+      },
+      "object_sha256": "3a495ab34eaaff537eb49ff06fb6d3ffc286576169407e1b9bf797ca1592f4b6",
+      "warnings": [],
+      "named_axioms": {
+        "SparsePresentation.factorMaps_generate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparsePresentation.factorMaps_relations": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparsePresentation.factorMaps_universal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparsePresentation.canonical_injective_of_relations": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparsePresentation.repeated_tail_forces_collision": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparsePresentation.registered_implies_canonical_injectivity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparsePresentation.registered_from_canonical": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "SplitRelators",
+      "source_bytes": 27818,
+      "source_sha256": "5598f89317b35c1e94866b917f94f7b85984eed93d075659ad51c1b0932e9635",
+      "dependency_check": {
+        "log": "logs/SplitRelators.deps",
+        "sha256": "bd402f48d48b610b2c7dde7b6024141a301033c709298f7b78e099ab987e6d02",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "Mathlib": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean",
+        "WeakPrefix": "<run>/lib/WeakPrefix.olean",
+        "SparsePresentation": "<run>/lib/SparsePresentation.olean"
+      },
+      "compiler": {
+        "log": "logs/SplitRelators.log",
+        "sha256": "387eef79fcaae813595bfa0eff240a74906121fe41125a808f6bf475dba94cf8",
+        "exit": 0,
+        "seconds": 6.33
+      },
+      "object_sha256": "f6ab327c64ea249ad91f2d81021e48467573ce6e8c423e2d4cf5997f8fcbcf6c",
+      "warnings": [],
+      "named_axioms": {
+        "SplitRelators.consecutive_tags_rigid": [
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.splitWord": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.splitWord_length": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.splitWord_length_ge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.splitWord_eq_of_take_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.weak_prefix_length_le_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.splitWord_weakly_reduced_ends": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.relator_mem_splitRelatorSet": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.inv_relator_mem_splitRelatorSet": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.conjugate_at_end_mem_splitRelatorSet": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.splitRelatorSet_conjugate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SplitRelators.splitRelatorSet_normalClosure": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "SparseSmallCancellation",
+      "source_bytes": 9046,
+      "source_sha256": "8248b3286b287b9e4906dd5d8e0191dfaf6945298823e92edcb4299ed5e47500",
+      "dependency_check": {
+        "log": "logs/SparseSmallCancellation.deps",
+        "sha256": "2af0a32ca0b0791e7506536463480c216da3d62d63199c0afcb409110148bd5c",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "SplitRelators": "<run>/lib/SplitRelators.olean",
+        "CyclicConjugacy": "<run>/lib/CyclicConjugacy.olean"
+      },
+      "compiler": {
+        "log": "logs/SparseSmallCancellation.log",
+        "sha256": "c2a7e916e4ecd4f308c727b2160c19359b0e5e6701226089081451843d78800d",
+        "exit": 0,
+        "seconds": 4.871
+      },
+      "object_sha256": "b9461c39fd88fd8b3a4c42cf79382a66e525a5142e0a672444533422616bbf79",
+      "warnings": [],
+      "named_axioms": {
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseSmallCancellation.weaklyCyclicallyReduced_inv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseSmallCancellation.symmetrized_inv_closed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseSmallCancellation.symmetrized_weak_conj_closed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseSmallCancellation.symmetrized_length_ge_32": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseSmallCancellation.piece_length_le_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseSmallCancellation.symmetrized_normalClosure": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseSmallCancellation.registered_from_geometric_input": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "SparseControls",
+      "source_bytes": 3175,
+      "source_sha256": "cee484aa73b9a2c037429de74543340effb68d2b47d0f2446a03514f24ed8cba",
+      "dependency_check": {
+        "log": "logs/SparseControls.deps",
+        "sha256": "e23e937c5ce7bc857ad002f28559419b3b07f1ca3b0e64b6f3b8e67bfeccf4d7",
+        "exit": 0,
+        "seconds": 0.047
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "SparseSmallCancellation": "<run>/lib/SparseSmallCancellation.olean"
+      },
+      "compiler": {
+        "log": "logs/SparseControls.log",
+        "sha256": "27059555da442f03be071ea39abc2f2fed8674442945189562aead628ef80254",
+        "exit": 0,
+        "seconds": 4.794
+      },
+      "object_sha256": "398c0fadac143f6bf76448a1491ee3844f057493fb25215598939e95883aae62",
+      "warnings": [],
+      "named_axioms": {
+        "SparseControls.duplicated_tags_without_meet": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseControls.one_common_tag_satisfies_criterion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "NativeControls",
+      "source_bytes": 2190,
+      "source_sha256": "0f519e630410896a8aa0876fd2057041e771428841582e8bdefb176a1242fcdd",
+      "dependency_check": {
+        "log": "logs/NativeControls.deps",
+        "sha256": "ea1b4d891d3d174a9e62ad1c8d1c17e0867d7e3d1ab8cb2b283c9db90ca7607a",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "SparseControls": "<run>/lib/SparseControls.olean"
+      },
+      "compiler": {
+        "log": "logs/NativeControls.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exit": 0,
+        "seconds": 4.68
+      },
+      "object_sha256": "395de153f99488baf89103e2d88aed917ad3becb69ddd5a20ff406c399bac0c1",
+      "warnings": [],
+      "named_axioms": {}
+    },
+    {
+      "module": "ReviewAudit",
+      "source_bytes": 5962,
+      "source_sha256": "19e99ab838a2f137f97cb171a498e9193b523cbae625febc88d683f44d869b3c",
+      "dependency_check": {
+        "log": "logs/ReviewAudit.deps",
+        "sha256": "bf97b6a27dd709227ff411cad23fb1a480b64ab61ada200dc61096c8fc0dd942",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "NativeControls": "<run>/lib/NativeControls.olean",
+        "Lean": "<toolchain>/lib/lean/Lean.olean"
+      },
+      "compiler": {
+        "log": "logs/ReviewAudit.log",
+        "sha256": "b2a7424fca231628238301968517b6c75c7a3d4b45c4c2b2e3e4a16fddd2bedb",
+        "exit": 0,
+        "seconds": 6.963
+      },
+      "object_sha256": "efa9470a34e4f869271ac16764c0e661fe3b34d5f792fa6be934b63e2b732da8",
+      "warnings": [],
+      "named_axioms": {}
+    },
+    {
+      "module": "AuditSeal",
+      "source_bytes": 490,
+      "source_sha256": "b1794dc38cffb213fa786fa3f8fd22f84c21a7a9748a629b59ce8be3a383f41b",
+      "dependency_check": {
+        "log": "logs/AuditSeal.deps",
+        "sha256": "83ae1a0f6d29f409e4cb94b779a5be06692724cba9205ad6f224ee6913995b7b",
+        "exit": 0,
+        "seconds": 0.048
+      },
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "ReviewAudit": "<run>/lib/ReviewAudit.olean",
+        "Lean": "<toolchain>/lib/lean/Lean.olean"
+      },
+      "compiler": {
+        "log": "logs/AuditSeal.log",
+        "sha256": "ce7370a5d1cd91b70c0ca48e35f2edae89a4c44278176123a49acbb8b124feef",
+        "exit": 0,
+        "seconds": 4.493
+      },
+      "object_sha256": "e4e190a0c3a80e673fa45535aef5126e69a14c50f363136c25aa7a96aa801ab4",
+      "warnings": [],
+      "named_axioms": {}
+    }
+  ],
+  "driver_sha256": "f22999a1fe5c624109c2f55b9735cf5d805d3c91825c554b24f22beb3a44a752",
+  "provenance_sha256": "a8280958bd0d0346b2c056aee75981b8efc24b27a79fe4292e74ed8211b65338",
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "host_files": {
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean": "d8a5c9c44aed83aacb18c3ad52dbb2389845ea9de3a60928255300fca105d2dc",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      ".lake/packages/mathlib/lake-manifest.json": "1009a101f52a9d5d8ca57666f0256bae91abdb693e0f27b5a4622cffcc38cf03",
+      ".lake/packages/mathlib/Mathlib/GroupTheory/CoprodI.lean": "0757aac82947f754db4d1298d53eaaa1955ca33da3e055c963c1e0edbd9cc9c4",
+      "FormalConjecturesForMathlib/Geometry/Group/Hyperbolic.lean": "d50c14146f80f6095997d4e39e5770eb722b7465f8ca7524805f2eb2d549ab47",
+      "FormalConjecturesForMathlib/Topology/MetricSpace/Hyperbolic.lean": "f9b326d94ad85e2ca227f5bf3ce3bfc2335a010313cf3ae498b2db90e36b5cad"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "target": "HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top.R2.H2",
+  "affirmative_steps_closed": 0,
+  "official_checker": "unrun",
+  "research_proof_sha256": "8248b3286b287b9e4906dd5d8e0191dfaf6945298823e92edcb4299ed5e47500",
+  "frozen_proof_source_bytes": 59375,
+  "frozen_proof_modules": {
+    "WeakPrefix": "208abb2e2d598df843bdeee27b6b5d4c408ebba0ea3e5314c293441e513adcb1",
+    "CyclicConjugacy": "675d522684bb9268ed7738baf1d409e4714a56c11b8d2786118f9dc8b53dd4ee",
+    "SparsePresentation": "76bc24936634dee15bd1a78e993fde0367c96b1ffb2420b1342525cdd4f3acb8",
+    "SplitRelators": "5598f89317b35c1e94866b917f94f7b85984eed93d075659ad51c1b0932e9635",
+    "SparseSmallCancellation": "8248b3286b287b9e4906dd5d8e0191dfaf6945298823e92edcb4299ed5e47500",
+    "SparseControls": "cee484aa73b9a2c037429de74543340effb68d2b47d0f2446a03514f24ed8cba"
+  },
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "reused_support": [
+    "installed Lean standard library",
+    "pinned Lake dependencies including Mathlib",
+    "FormalConjecturesUtil and FormalConjecturesForMathlib support modules"
+  ],
+  "inventory": {
+    "file": "declarations.json",
+    "sha256": "45bc3b10f069beee8026c96344975497ae3e5f84891c07cbee1b406241e4c44c",
+    "module_counts": {
+      "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite": {
+        "kernel": 3,
+        "compiler_names": 0
+      },
+      "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2": {
+        "kernel": 5,
+        "compiler_names": 0
+      },
+      "WeakPrefix": {
+        "kernel": 23,
+        "compiler_names": 10
+      },
+      "CyclicConjugacy": {
+        "kernel": 17,
+        "compiler_names": 2
+      },
+      "SparsePresentation": {
+        "kernel": 16,
+        "compiler_names": 9
+      },
+      "SplitRelators": {
+        "kernel": 96,
+        "compiler_names": 36
+      },
+      "SparseSmallCancellation": {
+        "kernel": 17,
+        "compiler_names": 0
+      },
+      "SparseControls": {
+        "kernel": 19,
+        "compiler_names": 11
+      },
+      "NativeControls": {
+        "kernel": 13,
+        "compiler_names": 5
+      }
+    },
+    "total": 209,
+    "clean": 206,
+    "positive_controls": [
+      "HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top",
+      "HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite",
+      "HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top"
+    ],
+    "project_routes": 10
+  },
+  "finite_controls": {
+    "log": "logs/finite-controls.log",
+    "sha256": "b0d6a42d495ffa802ead3e965c586cfd2678480ce998c9ba2acd356ce726a7ff",
+    "exit": 0,
+    "seconds": 1.251,
+    "result_sha256": "b0d6a42d495ffa802ead3e965c586cfd2678480ce998c9ba2acd356ce726a7ff"
+  },
+  "kernel_replay": {
+    "log": "logs/kernel.log",
+    "sha256": "8393baff0ad0515e10c3eb8abffb1651c5db0aeae3fe6c54ae42752f324aab08",
+    "exit": 0,
+    "seconds": 54.137,
+    "modules": [
+      "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "WeakPrefix",
+      "CyclicConjugacy",
+      "SparsePresentation",
+      "SplitRelators",
+      "SparseSmallCancellation",
+      "SparseControls",
+      "NativeControls",
+      "ReviewAudit",
+      "AuditSeal"
+    ]
+  },
+  "finished_utc": "2026-11-30T16:51:21+00:00",
+  "seconds": 105.332
+}

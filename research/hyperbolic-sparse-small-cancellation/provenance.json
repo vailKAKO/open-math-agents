@@ -1,0 +1,244 @@
+{
+  "target": "HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top.R2.H2",
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "host_files": {
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean": "d8a5c9c44aed83aacb18c3ad52dbb2389845ea9de3a60928255300fca105d2dc",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      ".lake/packages/mathlib/lake-manifest.json": "1009a101f52a9d5d8ca57666f0256bae91abdb693e0f27b5a4622cffcc38cf03",
+      ".lake/packages/mathlib/Mathlib/GroupTheory/CoprodI.lean": "0757aac82947f754db4d1298d53eaaa1955ca33da3e055c963c1e0edbd9cc9c4",
+      "FormalConjecturesForMathlib/Geometry/Group/Hyperbolic.lean": "d50c14146f80f6095997d4e39e5770eb722b7465f8ca7524805f2eb2d549ab47",
+      "FormalConjecturesForMathlib/Topology/MetricSpace/Hyperbolic.lean": "f9b326d94ad85e2ca227f5bf3ce3bfc2335a010313cf3ae498b2db90e36b5cad"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite",
+      "file": "src/FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+      "bytes": 3921,
+      "sha256": "d8a5c9c44aed83aacb18c3ad52dbb2389845ea9de3a60928255300fca105d2dc",
+      "git_blob": "cc107f7a9f483b85562a6300ef37a1b0d723eb3b",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "file": "src/OMAReductions/R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.lean",
+      "bytes": 6895,
+      "sha256": "7c9d0bd2fa6deeb617cbab8bff110c85efc2541277b0dc34c6b9da429e48a4cc",
+      "git_blob": "6b285254a98a2a99af0b4750afc9202ccdbc64d7",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite",
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "WeakPrefix",
+      "file": "src/WeakPrefix.lean",
+      "bytes": 5785,
+      "sha256": "208abb2e2d598df843bdeee27b6b5d4c408ebba0ea3e5314c293441e513adcb1",
+      "git_blob": "04ceb15ec894cb298437d03197f5712c6b3e773c",
+      "direct_imports": [
+        "Init",
+        "Mathlib.GroupTheory.CoprodI"
+      ]
+    },
+    {
+      "module": "CyclicConjugacy",
+      "file": "src/CyclicConjugacy.lean",
+      "bytes": 6276,
+      "sha256": "675d522684bb9268ed7738baf1d409e4714a56c11b8d2786118f9dc8b53dd4ee",
+      "git_blob": "ccbef39abd03acf6ccdcef6e2147ab618626182b",
+      "direct_imports": [
+        "Init",
+        "WeakPrefix"
+      ]
+    },
+    {
+      "module": "SparsePresentation",
+      "file": "src/SparsePresentation.lean",
+      "bytes": 7275,
+      "sha256": "76bc24936634dee15bd1a78e993fde0367c96b1ffb2420b1342525cdd4f3acb8",
+      "git_blob": "79e1992311e7d7d7e7fe6f096558877672f2cbe6",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "SplitRelators",
+      "file": "src/SplitRelators.lean",
+      "bytes": 27818,
+      "sha256": "5598f89317b35c1e94866b917f94f7b85984eed93d075659ad51c1b0932e9635",
+      "git_blob": "926d5dbce7c279962b73f3299cf0d57c2910030a",
+      "direct_imports": [
+        "Init",
+        "Mathlib",
+        "WeakPrefix",
+        "SparsePresentation"
+      ]
+    },
+    {
+      "module": "SparseSmallCancellation",
+      "file": "src/SparseSmallCancellation.lean",
+      "bytes": 9046,
+      "sha256": "8248b3286b287b9e4906dd5d8e0191dfaf6945298823e92edcb4299ed5e47500",
+      "git_blob": "b9078c86e4682c6eec2b1fccae2954b638dc6483",
+      "direct_imports": [
+        "Init",
+        "SplitRelators",
+        "CyclicConjugacy"
+      ]
+    },
+    {
+      "module": "SparseControls",
+      "file": "src/SparseControls.lean",
+      "bytes": 3175,
+      "sha256": "cee484aa73b9a2c037429de74543340effb68d2b47d0f2446a03514f24ed8cba",
+      "git_blob": "aaf5b3164944d96e94d29b6d3bae57792c9a1add",
+      "direct_imports": [
+        "Init",
+        "SparseSmallCancellation"
+      ]
+    },
+    {
+      "module": "NativeControls",
+      "file": "src/NativeControls.lean",
+      "bytes": 2190,
+      "sha256": "0f519e630410896a8aa0876fd2057041e771428841582e8bdefb176a1242fcdd",
+      "git_blob": "82606a2f3ec20694df7751368e87a9cdcdc178ce",
+      "direct_imports": [
+        "Init",
+        "SparseControls"
+      ]
+    },
+    {
+      "module": "ReviewAudit",
+      "file": "src/ReviewAudit.lean",
+      "bytes": 5962,
+      "sha256": "19e99ab838a2f137f97cb171a498e9193b523cbae625febc88d683f44d869b3c",
+      "git_blob": "845e47685315b6d9b050c0f177fd1a23ac7fcbc3",
+      "direct_imports": [
+        "Init",
+        "NativeControls",
+        "Lean"
+      ]
+    },
+    {
+      "module": "AuditSeal",
+      "file": "src/AuditSeal.lean",
+      "bytes": 490,
+      "sha256": "b1794dc38cffb213fa786fa3f8fd22f84c21a7a9748a629b59ce8be3a383f41b",
+      "git_blob": "5e91c25726dc24f35b6298528267801aa9e33a7f",
+      "direct_imports": [
+        "Init",
+        "ReviewAudit",
+        "Lean"
+      ]
+    }
+  ],
+  "native_clauses": {
+    "H2": {
+      "module": "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "offset": 1671,
+      "bytes": 555,
+      "sha256": "a1cb46ebdaeae7b90bcc339df565043b86d8e0ff48535cbafaca7a1350349fbf",
+      "file": "native/H2.txt"
+    },
+    "original": {
+      "module": "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite",
+      "offset": 3146,
+      "bytes": 185,
+      "sha256": "fcdd769362598bbe779a40799f47f0eceae464984b7e79daf23d6247cb64946e",
+      "file": "native/original.txt"
+    },
+    "GeometricInput": {
+      "module": "SparseSmallCancellation",
+      "offset": 7535,
+      "bytes": 413,
+      "sha256": "de322a02faf0d56026c432f94c3ad0ecd724c9d7a9e684a531f234d572bbfcb1",
+      "file": "native/GeometricInput.txt"
+    },
+    "SatisfiesCPrimeOneSixth": {
+      "module": "SparseSmallCancellation",
+      "offset": 899,
+      "bytes": 396,
+      "sha256": "ec13232c943a48b1d6846fee0a449b7372cd31a2413ed4045a8a11032c4cdb34",
+      "file": "native/SatisfiesCPrimeOneSixth.txt"
+    }
+  },
+  "identities": {
+    "finite_controls.py": "fa0f4eaf914f18c182fa4e5b8b343a516727e8fc66f312c52ac4d4465202c443",
+    "verification/expected-kernel.json": "69532f5a557240d3353b7dd51d018f3b4d11f271e6c5ec31354b32fe25f258d8",
+    "verification/expected-finite-controls.json": "b0d6a42d495ffa802ead3e965c586cfd2678480ce998c9ba2acd356ce726a7ff",
+    "native/H2.txt": "a1cb46ebdaeae7b90bcc339df565043b86d8e0ff48535cbafaca7a1350349fbf",
+    "native/original.txt": "fcdd769362598bbe779a40799f47f0eceae464984b7e79daf23d6247cb64946e",
+    "native/GeometricInput.txt": "de322a02faf0d56026c432f94c3ad0ecd724c9d7a9e684a531f234d572bbfcb1",
+    "native/SatisfiesCPrimeOneSixth.txt": "ec13232c943a48b1d6846fee0a449b7372cd31a2413ed4045a8a11032c4cdb34"
+  },
+  "frozen_proof_modules": [
+    "WeakPrefix",
+    "CyclicConjugacy",
+    "SparsePresentation",
+    "SplitRelators",
+    "SparseSmallCancellation",
+    "SparseControls"
+  ],
+  "frozen_proof_bytes": 59375,
+  "frozen_source_manifest": "1ab234e8e7fec440bcd2930eba482765df6d538a419f689a79241e58e2b249e3",
+  "sources": {
+    "original": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+    "reduction": "https://github.com/lefttosolve2/open-math-agents/blob/c3b023867efb6cb5c2e0d164c326bec2e7fc8373/reductions/HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top.R2.lean",
+    "reduction_pull": "https://github.com/lefttosolve2/open-math-agents/pull/21600",
+    "reduction_author": "yuka30240",
+    "source_snapshot": "c3b023867efb6cb5c2e0d164c326bec2e7fc8373",
+    "reduction_blob": "6b285254a98a2a99af0b4750afc9202ccdbc64d7",
+    "original_blob": "cc107f7a9f483b85562a6300ef37a1b0d723eb3b",
+    "mathematical_source": {
+      "authors": [
+        "Alexandre Martin",
+        "Markus Steenbock"
+      ],
+      "title": "A combination theorem for cubulation in small cancellation theory over free products",
+      "journal": "Annales de l’Institut Fourier 67 (2017), 1613–1670",
+      "locators": "Section 2.1, pp. 1623–1624, Theorems 2.1 and 2.2. See the finite-factor discussion on p. 1625.",
+      "paper": "https://www.numdam.org/article/AIF_2017__67_4_1613_0.pdf",
+      "doi": "https://doi.org/10.5802/aif.3118"
+    },
+    "presentation_and_sparse_proofs": "vailKAKO AI-assisted algebra effort",
+    "WeakPrefix_and_CyclicConjugacy": "Separate AI-assisted free-product normal-form contribution to the algebra effort",
+    "new_validation": "vailKAKO AI-assisted independent review",
+    "driver_basis": "research/erdos402-smooth-split, adapted for this source graph",
+    "license": "Apache-2.0"
+  },
+  "status": {
+    "official_checker": "unrun",
+    "hosted_ci": "unrun",
+    "upstream_submission": "none",
+    "affirmative_steps_closed": 0,
+    "unconditional": "Canonical presentation, complete weak cyclic symmetrization, piece bound and strict C-prime-one-sixth for the sparse family.",
+    "remaining": "Canonical factor embedding and native finite-generator, four-point word-metric hyperbolicity of the quotient.",
+    "conditional_input": "GeometricInput is sufficient and quantifies over arbitrary finite relator families satisfying the criterion."
+  }
+}

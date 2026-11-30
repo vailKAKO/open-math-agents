@@ -633,3 +633,15 @@ Root read full proof, native controls, reviewer, README, replay driver and
 all43 inventory entries/16 logs; five driver regressions passed.44files
 published with original provenance. No official step-disproof verdict claimed.
 
+Hyperbolic sparse small cancellation — hyperbolic-sparse-small-cancellation/README.md
+The canonical quotient and full weak cyclic symmetrization of native 32-site
+relators satisfy strict Cprime(1/6): relator lengths32/33 and piece length<=2.
+Factor injectivity and native quotient hyperbolicity remain geometric inputs;
+parent also retains R2.H1. Zero registered steps closed. Eleven fresh modules
+passed after relocation in105.332s, including54.137s of separate kernel replay.
+All209 kernel declarations audited:206clean and three catalogue controls;
+73 compiler-only names and10native routes reconciled. Independent S3 controls
+check640normal forms,201600conjugations and104960weak-prefix factorizations.
+Root read all six frozen proofs, review, README and full driver; verified all
+56files/24logs and reran five driver regressions. Prior1115hashes preserved.
+

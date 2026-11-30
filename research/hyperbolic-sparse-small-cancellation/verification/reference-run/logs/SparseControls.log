@@ -1,0 +1,2 @@
+'SparseControls.duplicated_tags_without_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseControls.one_common_tag_satisfies_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

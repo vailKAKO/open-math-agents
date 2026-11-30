@@ -1,0 +1,68 @@
+{
+  "factor_group": "S3 in lexicographic permutation order, product a composed with b",
+  "factor_count": 63,
+  "source_relator_count": 2,
+  "shared_factor": 0,
+  "split_normal_forms": {
+    "32": 128,
+    "33": 512
+  },
+  "one_syllable_conjugations": 201600,
+  "weakly_cyclic_outputs_with_multiplicity": 3840,
+  "realized_nonempty_weak_prefix_factorizations": 104960,
+  "distinct_nonempty_piece_length_histogram": {
+    "1": 315
+  },
+  "noncommuting_endpoint": {
+    "b": 1,
+    "a": 2,
+    "b_times_inverse_a": 4,
+    "inverse_a_times_b": 3
+  },
+  "length_three_seam": {
+    "prefix": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "suffix": [
+      [
+        2,
+        1
+      ]
+    ],
+    "product": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "nonliteral_one_syllable_piece": [
+    [
+      0,
+      3
+    ]
+  ],
+  "orders_present": [
+    2,
+    3
+  ]
+}

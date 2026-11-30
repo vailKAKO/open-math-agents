@@ -1,0 +1,11 @@
+'SparseSmallCancellation.symmetrized_eq_splitRelatorSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseSmallCancellation.weaklyCyclicallyReduced_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseSmallCancellation.symmetrized_inv_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseSmallCancellation.symmetrized_weak_conj_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseSmallCancellation.symmetrized_length_ge_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseSmallCancellation.piece_length_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SparseSmallCancellation.symmetrized_normalClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseSmallCancellation.registered_from_geometric_input' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+def GeometricInput : Prop :=
+  ∀ (A : Type) [Group A] [Group.IsHyperbolic A] (V R : Type) [Finite V] [Finite R]
+    [DecidableEq V] [DecidableEq A] (ρ : R → FreeProduct V A), SatisfiesCPrimeOneSixth ρ →
+    let N := Subgroup.normalClosure (Set.range ρ)
+    Group.IsHyperbolic (FreeProduct V A ⧸ N) ∧
+      ∀ v : V, Function.Injective ((QuotientGroup.mk' N).comp (of (M := fun _ : V => A) (i := v)))

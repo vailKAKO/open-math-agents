@@ -1,0 +1,5 @@
+'WeakPrefix.weaklyCyclicallyReduced_neWord_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrefix.isEndTag_neWord_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrefix.normalForm_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrefix.not_weaklyCyclicallyReduced_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]

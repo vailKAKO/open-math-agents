@@ -1,0 +1,11 @@
+Small cancellation for sparse relators in an indexed free product
+
+Distributed under the Apache License, Version 2.0. See LICENSE and UPSTREAM-NOTICE.
+
+The Formal Conjectures Authors supplied the original 2026 HyperbolicGroupsResiduallyFinite catalogue module and the native metric hyperbolicity definitions in the external support library. The original source and copyright notice are retained.
+
+Guillaume Baud and the Left to Solve contributors supplied the upstream project. yuka30240 authored the merged reduction in pull request 21600. The package retains that source byte for byte.
+
+The vailKAKO AI-assisted algebra effort supplied SparsePresentation, SplitRelators, SparseSmallCancellation and SparseControls. A separate AI-assisted free-product normal-form contribution supplied WeakPrefix and CyclicConjugacy. The six frozen sources retain their original bytes. Independent review contributed the native consumers, dependent-factor and empty-family controls, permutation arithmetic, declaration audit, and portable replay. The driver adapts the Apache-licensed research/erdos402-smooth-split infrastructure.
+
+The free-product small-cancellation definitions and the external geometric results are credited to Alexandre Martin and Markus Steenbock, Annales de l’Institut Fourier 67 (2017), Section 2.1. They credit the underlying classical factor-embedding and relative-hyperbolicity results in Theorems 2.1 and 2.2. The paper is linked in provenance.json. This package redistributes no article or scanned pages.

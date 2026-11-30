@@ -1,0 +1,4125 @@
+{
+  "module_counts": {
+    "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite": {
+      "kernel": 3,
+      "compiler_names": 0
+    },
+    "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2": {
+      "kernel": 5,
+      "compiler_names": 0
+    },
+    "WeakPrefix": {
+      "kernel": 23,
+      "compiler_names": 10
+    },
+    "CyclicConjugacy": {
+      "kernel": 17,
+      "compiler_names": 2
+    },
+    "SparsePresentation": {
+      "kernel": 16,
+      "compiler_names": 9
+    },
+    "SplitRelators": {
+      "kernel": 96,
+      "compiler_names": 36
+    },
+    "SparseSmallCancellation": {
+      "kernel": 17,
+      "compiler_names": 0
+    },
+    "SparseControls": {
+      "kernel": 19,
+      "compiler_names": 11
+    },
+    "NativeControls": {
+      "kernel": 13,
+      "compiler_names": 5
+    }
+  },
+  "declarations": [
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": true,
+      "kind": "theorem",
+      "module": "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite",
+      "name": "HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": true,
+      "kind": "theorem",
+      "module": "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite",
+      "name": "HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": true,
+      "kind": "theorem",
+      "module": "FormalConjectures.Other.HyperbolicGroupsResiduallyFinite",
+      "name": "HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "name": "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "name": "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.line_rigidity",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "name": "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "name": "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.main",
+      "project_dependencies": [
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H1",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.cast_injective",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.line_rigidity"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2",
+      "name": "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.cast_injective",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.weaklyReduced_same_factor_iff._simp_1_1",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.weaklyReduced_neWord_iff"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.equiv_prod",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.take_mul_of_weaklyReduced._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.weaklyReduced?._sparseCasesOn_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.weaklyReduced?_eq_true",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.weaklyReduced?",
+        "WeakPrefix.weaklyReduced?.match_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.dropLast_isPrefix_mul",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.weaklyReduced_neWord_iff",
+        "_private.WeakPrefix.0.WeakPrefix.equiv_prod",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.weaklyReduced?.match_1",
+      "project_dependencies": [
+        "WeakPrefix.weaklyReduced?._sparseCasesOn_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.Controls.triple",
+      "project_dependencies": [
+        "_private.WeakPrefix.0.WeakPrefix.Controls.G",
+        "_private.WeakPrefix.0.WeakPrefix.Controls.step",
+        "_private.WeakPrefix.0.WeakPrefix.Controls.triple._proof_1",
+        "_private.WeakPrefix.0.WeakPrefix.Controls.triple._proof_2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.join_nonempty._simp_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.join_nonempty",
+      "project_dependencies": [
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty._simp_1_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.take_mul_of_weaklyReduced",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.dropLast_isPrefix_mul",
+        "WeakPrefix.take_mul_of_weaklyReduced._proof_1_1"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.Controls.triple._proof_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.weaklyReduced_neWord_iff",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.Controls.step",
+      "project_dependencies": [
+        "_private.WeakPrefix.0.WeakPrefix.Controls.G",
+        "_private.WeakPrefix.0.WeakPrefix.Controls.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.weaklyReduced_same_factor_iff",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.weaklyReduced_same_factor_iff._simp_1_1",
+        "WeakPrefix.weaklyReduced_same_factor_iff._simp_1_2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.weaklyReduced_same_factor_iff._simp_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.Controls.triple._proof_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.weaklyReduced?",
+      "project_dependencies": [
+        "WeakPrefix.weaklyReduced?.match_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.WeaklyReduced",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.take_two_mul_of_weaklyReduced",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.take_mul_of_weaklyReduced"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.Controls.G",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "WeakPrefix.WeaklyReduced.eq_1",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "WeakPrefix",
+      "name": "_private.WeakPrefix.0.WeakPrefix.Controls.step._proof_1",
+      "project_dependencies": [
+        "_private.WeakPrefix.0.WeakPrefix.Controls.G"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.WeaklyCyclicallyReduced",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "_private.CyclicConjugacy.0.WeakPrefix.prod_removeLast",
+      "project_dependencies": [
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.WeaklyCyclicallyReduced.eq_1",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.weaklyReduced_neWord_iff",
+        "WeakPrefix.WeaklyCyclicallyReduced.eq_1"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.IsEndTag",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.normalForm_wrap",
+      "project_dependencies": [
+        "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "_private.CyclicConjugacy.0.WeakPrefix.prod_normalForm",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.not_weaklyCyclicallyReduced_wrap",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.normalForm_wrap",
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap._proof_1_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.not_weaklyCyclicallyReduced_wrap._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.IsEndTag.eq_1",
+      "project_dependencies": [
+        "WeakPrefix.IsEndTag"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.isEndTag_neWord_iff",
+      "project_dependencies": [
+        "WeakPrefix.IsEndTag"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "CyclicConjugacy",
+      "name": "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate",
+      "project_dependencies": [
+        "WeakPrefix.IsEndTag",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.isEndTag_neWord_iff",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap",
+        "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_normalForm",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_removeLast",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate._proof_1_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "CyclicConjugacy",
+      "name": "_private.CyclicConjugacy.0.WeakPrefix.removeLast",
+      "project_dependencies": [
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.repeated_tail_forces_collision",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_relations",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.registered_from_canonical",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_generate",
+        "SparsePresentation.factorMaps_relations",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.canonical_injective_of_relations",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_universal",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.instNormalFreeProductRelationSubgroup",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.relator.eq_1",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.registered_implies_canonical_injectivity",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.canonical_injective_of_relations",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.relator",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.FreeProduct",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.relationSubgroup",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.factorMaps_generate",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.Presented",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relationSubgroup"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.factorMap.eq_1",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.factorMaps_universal._simp_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.factorMap",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.factorMaps_relations",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparsePresentation",
+      "name": "SparsePresentation.factorMaps_universal",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+        "_private.SplitRelators.0.SplitRelators.position_position",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_6"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_4",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_7",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_6",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord_length",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.liftLetter",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.splitWord_take_two._simp_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.signed",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.getElem_core",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.getElem_core._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "SplitRelators.position_zero"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_6",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "SplitRelators.splitWord._proof_2",
+        "SplitRelators.splitWord._proof_3"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord._proof_1",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_4",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.tailProd",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "_private.SplitRelators.0.SplitRelators.oriented"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.Controls.hnonunit",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.Controls.letter"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_7",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.inv_relator_mem_splitRelatorSet",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.core.eq_1",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.relator_mem_splitRelatorSet",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters.eq_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitRelatorSet.congr_simp",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.splitRelatorSet"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.step_injective",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.step"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitRelatorSet_normalClosure._proof_1_1",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.core",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.weak_prefix_length_le_two",
+      "project_dependencies": [
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_eq_of_take_two",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.take_two_mul_of_weaklyReduced",
+        "_private.SplitRelators.0.SplitRelators.equiv_prod"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.position_position",
+      "project_dependencies": [
+        "SplitRelators.position"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.Syllable",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.splitWord_last",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_5",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.Controls.tag",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.Controls.letter",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_3",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitRelatorSet_conjugate",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SplitRelators.position",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_shift"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.tailProd"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_8",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_9",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.position.eq_1",
+      "project_dependencies": [
+        "SplitRelators.position"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord_weakly_reduced_ends._simp_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord_weakly_reduced_ends",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.splitWord",
+        "WeakPrefix.WeaklyReduced",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_head",
+        "_private.SplitRelators.0.SplitRelators.splitWord_last",
+        "SplitRelators.splitWord_weakly_reduced_ends._simp_1_1"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "SplitRelators.position",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.splitWord_take_two",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_3",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_5",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_6"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_8",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.signed.eq_1",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.liftLetter.eq_1",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "_private.SplitRelators.0.SplitRelators.liftLetter"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_3",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.splitWord_head",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.position_zero",
+      "project_dependencies": [
+        "SplitRelators.position"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_5"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.step._proof_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord._proof_3",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "SplitRelators.position_zero",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.getElem_core",
+        "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "SplitRelators.splitWord._proof_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.orderedLetters_shift",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.position_position",
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord._proof_2",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.consecutive_tags_rigid",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "_private.SplitRelators.0.SplitRelators.position_succ",
+        "_private.SplitRelators.0.SplitRelators.step",
+        "_private.SplitRelators.0.SplitRelators.step_injective"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.endpoint.eq_1",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_3",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_5",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.position_succ",
+      "project_dependencies": [
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.step",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.Controls.hinj",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.Controls.tag"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.endpoint",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_shift",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.tailProd"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_5"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.equiv_prod",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord_length_ge",
+      "project_dependencies": [
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_length",
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_6",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_7",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_4",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitRelatorSet_normalClosure",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_conjugate",
+        "SplitRelators.splitRelatorSet_normalClosure._proof_1_1"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_8",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_5",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.position_injective",
+      "project_dependencies": [
+        "SplitRelators.position"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.getElem_core._simp_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.tailProd.eq_1",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.tailProd"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.step.eq_1",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.step",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.orderedLetters.eq_1",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.oriented"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.oriented.eq_1",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitRelatorSet",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.splitWord"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.step",
+      "project_dependencies": [
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.oriented",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.signed"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.orderedLetters",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "_private.SplitRelators.0.SplitRelators.oriented"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_6",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_7",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.splitWord_eq_of_take_two",
+      "project_dependencies": [
+        "SplitRelators.consecutive_tags_rigid",
+        "SplitRelators.position",
+        "SplitRelators.position_zero",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "SplitRelators.conjugate_at_end_mem_splitRelatorSet",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SplitRelators.position",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitWord",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last",
+        "_private.SplitRelators.0.SplitRelators.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_head",
+        "_private.SplitRelators.0.SplitRelators.splitWord_last",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SplitRelators",
+      "name": "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_4",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.symmetrized_inv_closed",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.weaklyCyclicallyReduced_inv",
+        "WeakPrefix.WeaklyCyclicallyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.symmetrized",
+        "SplitRelators.conjugate_at_end_mem_splitRelatorSet",
+        "SplitRelators.inv_relator_mem_splitRelatorSet",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_conjugate",
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_length_ge",
+        "SplitRelators.splitWord_weakly_reduced_ends",
+        "WeakPrefix.IsEndTag",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.IsPiece",
+        "SparseSmallCancellation.SatisfiesCPrimeOneSixth",
+        "SparseSmallCancellation.piece_length_le_two",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SparseSmallCancellation.symmetrized_length_ge_32",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth._proof_1_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.IsPiece",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "WeakPrefix.WeaklyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.SatisfiesCPrimeOneSixth",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparseSmallCancellation.IsPiece",
+        "SparseSmallCancellation.symmetrized",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.symmetrized_normalClosure",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_normalClosure"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.symmetrized_weak_conj_closed",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparseSmallCancellation.symmetrized",
+        "WeakPrefix.WeaklyCyclicallyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.piece_length_le_two",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.IsPiece",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitWord",
+        "SplitRelators.weak_prefix_length_le_two",
+        "WeakPrefix.WeaklyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.symmetrized",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "WeakPrefix.WeaklyCyclicallyReduced"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.symmetrized_length_ge_32",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_length_ge",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.GeometricInput._proof_1",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.GeometricInput",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparseSmallCancellation.SatisfiesCPrimeOneSixth",
+        "SparseSmallCancellation.GeometricInput._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.weaklyCyclicallyReduced_inv",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.inv_toList_length"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "SparseSmallCancellation.registered_from_geometric_input",
+      "project_dependencies": [
+        "SparsePresentation.registered_from_canonical",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.GeometricInput",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseSmallCancellation",
+      "name": "_private.SparseSmallCancellation.0.SparseSmallCancellation.inv_toList_length",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.sameTags",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag_across._proof_1_2",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.oneCommonTag"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag_injective",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.oneCommonTag",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_3",
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_4",
+        "_private.SparseControls.0.SparseControls.oneCommonTag_injective._proof_1_2",
+        "_private.SparseControls.0.SparseControls.oneCommonTag_injective._proof_1_3"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.differentAtStart._proof_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "SparseControls.duplicated_tags_without_meet",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.canonical_injective_of_relations",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.repeated_tail_forces_collision",
+        "_private.SparseControls.0.SparseControls.differentAtStart",
+        "_private.SparseControls.0.SparseControls.sameTags",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag.eq_1",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.oneCommonTag",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_3",
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_4"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag._proof_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag._proof_4",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "SparseControls.one_common_tag_satisfies_criterion",
+      "project_dependencies": [
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.SatisfiesCPrimeOneSixth",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth",
+        "_private.SparseControls.0.SparseControls.oneCommonTag",
+        "_private.SparseControls.0.SparseControls.oneCommonTag_across",
+        "_private.SparseControls.0.SparseControls.oneCommonTag_injective"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag._proof_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag._proof_3",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag_injective._proof_1_2",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.oneCommonTag"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag_injective._proof_1_3",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.oneCommonTag"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "SparseControls.duplicated_tags_without_meet._simp_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.differentAtStart.eq_1",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.differentAtStart",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.differentAtStart",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag_across",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.oneCommonTag",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_3",
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_4",
+        "_private.SparseControls.0.SparseControls.oneCommonTag_across._proof_1_2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "SparseControls",
+      "name": "_private.SparseControls.0.SparseControls.oneCommonTag",
+      "project_dependencies": [
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_3",
+        "_private.SparseControls.0.SparseControls.oneCommonTag._proof_4"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "HyperbolicSparseReview.native_parent",
+      "project_dependencies": [
+        "HyperbolicSparseReview.native_step",
+        "SparseSmallCancellation.GeometricInput",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H1",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.main"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "HyperbolicSparseReview.empty_relations_criterion",
+      "project_dependencies": [
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.SatisfiesCPrimeOneSixth",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.HyperbolicSparseReview.orderTwo",
+      "project_dependencies": [
+        "_private.NativeControls.0.HyperbolicSparseReview.Family",
+        "_private.NativeControls.0.HyperbolicSparseReview.orderTwo._proof_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.HyperbolicSparseReview.orderThree._proof_1",
+      "project_dependencies": [
+        "_private.NativeControls.0.HyperbolicSparseReview.Family"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "HyperbolicSparseReview.native_step",
+      "project_dependencies": [
+        "SparseSmallCancellation.GeometricInput",
+        "SparseSmallCancellation.registered_from_geometric_input",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.HyperbolicSparseReview.orderTwo._proof_1",
+      "project_dependencies": [
+        "_private.NativeControls.0.HyperbolicSparseReview.Family"
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "HyperbolicSparseReview.empty_sites_force_empty_relations",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "HyperbolicSparseReview.empty_relations_injective",
+      "project_dependencies": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.canonical_injective_of_relations",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "HyperbolicSparseReview.single_involution_cyclically_reduced",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "_private.NativeControls.0.HyperbolicSparseReview.Family",
+        "_private.NativeControls.0.HyperbolicSparseReview.orderTwo"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "HyperbolicSparseReview.dependent_seams._simp_1_1",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.weaklyReduced_neWord_iff"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "HyperbolicSparseReview.dependent_seams",
+      "project_dependencies": [
+        "WeakPrefix.WeaklyReduced",
+        "_private.NativeControls.0.HyperbolicSparseReview.Family",
+        "_private.NativeControls.0.HyperbolicSparseReview.orderThree",
+        "_private.NativeControls.0.HyperbolicSparseReview.orderTwo",
+        "HyperbolicSparseReview.dependent_seams._simp_1_1"
+      ]
+    },
+    {
+      "axioms": [],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.HyperbolicSparseReview.Family",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.HyperbolicSparseReview.orderThree",
+      "project_dependencies": [
+        "_private.NativeControls.0.HyperbolicSparseReview.Family",
+        "_private.NativeControls.0.HyperbolicSparseReview.orderThree._proof_1"
+      ]
+    }
+  ],
+  "compiler_names": [
+    [
+      "WeakPrefix",
+      "_private.WeakPrefix.0.WeakPrefix.Controls.triple._closed_3",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "_private.WeakPrefix.0.WeakPrefix.Controls.triple._closed_2",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "_private.WeakPrefix.0.WeakPrefix.Controls.triple._closed_1",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "_private.WeakPrefix.0.WeakPrefix.Controls.triple._closed_0",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "_private.WeakPrefix.0.WeakPrefix.Controls.step._boxed",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "_private.WeakPrefix.0.WeakPrefix.Controls.step._closed_1",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "_private.WeakPrefix.0.WeakPrefix.Controls.step._closed_0",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "WeakPrefix.weaklyReduced?._boxed",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "WeakPrefix.weaklyReduced?._redArg._boxed",
+      false
+    ],
+    [
+      "WeakPrefix",
+      "WeakPrefix.weaklyReduced?._redArg",
+      false
+    ],
+    [
+      "CyclicConjugacy",
+      "_private.CyclicConjugacy.0.WeakPrefix.removeLast._boxed",
+      false
+    ],
+    [
+      "CyclicConjugacy",
+      "_private.CyclicConjugacy.0.WeakPrefix.removeLast._redArg",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.factorMap._boxed",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.factorMap._redArg",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.relationSubgroup._boxed",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.relator._redArg",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.relator._redArg._lam_2",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.relator._redArg._lam_1._boxed",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.relator._redArg._lam_1",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.relator._redArg._lam_0._boxed",
+      false
+    ],
+    [
+      "SparsePresentation",
+      "SparsePresentation.relator._redArg._lam_0",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.Controls.letter._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.Controls.letter._closed_1",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.Controls.letter._closed_0",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.Controls.tag._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.Controls.tag._redArg._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.Controls.tag._redArg",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._redArg._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._redArg",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._redArg._lam_2._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._redArg._lam_2",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._redArg._lam_1._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._redArg._lam_1",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._redArg._lam_0._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.tailProd._redArg._lam_0",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.orderedLetters._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.orderedLetters._redArg._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.orderedLetters._redArg",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.oriented._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.oriented._redArg._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.oriented._redArg",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.liftLetter._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.liftLetter._redArg",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.core._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.core._redArg._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.core._redArg",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.core._redArg._lam_0._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.core._redArg._lam_0",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.signed._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.signed._redArg._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.signed._redArg",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.step._boxed",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.step._closed_2",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.step._closed_1",
+      false
+    ],
+    [
+      "SplitRelators",
+      "_private.SplitRelators.0.SplitRelators.step._closed_0",
+      false
+    ],
+    [
+      "SplitRelators",
+      "SplitRelators.position._boxed",
+      false
+    ],
+    [
+      "SparseControls",
+      "_private.SparseControls.0.SparseControls.oneCommonTag._boxed",
+      false
+    ],
+    [
+      "SparseControls",
+      "_private.SparseControls.0.SparseControls.differentAtStart._boxed",
+      false
+    ],
+    [
+      "SparseControls",
+      "_private.SparseControls.0.SparseControls.differentAtStart._closed_2",
+      false
+    ],
+    [
+      "SparseControls",
+      "_private.SparseControls.0.SparseControls.differentAtStart._closed_1",
+      false
+    ],
+    [
+      "SparseControls",
+      "_private.SparseControls.0.SparseControls.differentAtStart._closed_0",
+      false
+    ],
+    [
+      "SparseControls",
+      "Nat.cast._at_._private.SparseControls.0.SparseControls.differentAtStart.spec_0",
+      false
+    ],
+    [
+      "SparseControls",
+      "Nat.cast._at_._private.SparseControls.0.SparseControls.differentAtStart.spec_0._closed_1",
+      false
+    ],
+    [
+      "SparseControls",
+      "Nat.cast._at_._private.SparseControls.0.SparseControls.differentAtStart.spec_0._closed_0",
+      false
+    ],
+    [
+      "SparseControls",
+      "_private.SparseControls.0.SparseControls.sameTags._boxed",
+      false
+    ],
+    [
+      "SparseControls",
+      "_private.SparseControls.0.SparseControls.sameTags._redArg._boxed",
+      false
+    ],
+    [
+      "SparseControls",
+      "_private.SparseControls.0.SparseControls.sameTags._redArg",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.HyperbolicSparseReview.orderThree._closed_1",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.HyperbolicSparseReview.orderThree._closed_0",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.HyperbolicSparseReview.orderTwo._closed_2",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.HyperbolicSparseReview.orderTwo._closed_1",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.HyperbolicSparseReview.orderTwo._closed_0",
+      false
+    ]
+  ],
+  "routes": [
+    {
+      "closure": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_universal",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator"
+      ],
+      "root": "SparsePresentation.factorMaps_universal"
+    },
+    {
+      "closure": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.canonical_injective_of_relations",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_universal",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.registered_implies_canonical_injectivity",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2"
+      ],
+      "root": "SparsePresentation.registered_implies_canonical_injectivity"
+    },
+    {
+      "closure": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SplitRelators.conjugate_at_end_mem_splitRelatorSet",
+        "SplitRelators.inv_relator_mem_splitRelatorSet",
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "SplitRelators.position_zero",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_conjugate",
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_length",
+        "SplitRelators.splitWord_length_ge",
+        "SplitRelators.splitWord_weakly_reduced_ends",
+        "WeakPrefix.IsEndTag",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.isEndTag_neWord_iff",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate",
+        "WeakPrefix.normalForm_wrap",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap",
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+        "WeakPrefix.weaklyReduced_neWord_iff",
+        "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_normalForm",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_removeLast",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.getElem_core",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord",
+        "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_shift",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.position_position",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_head",
+        "_private.SplitRelators.0.SplitRelators.splitWord_last",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "SplitRelators.splitWord._proof_1",
+        "SplitRelators.splitWord._proof_2",
+        "SplitRelators.splitWord._proof_3",
+        "SplitRelators.splitWord_weakly_reduced_ends._simp_1_1",
+        "WeakPrefix.WeaklyCyclicallyReduced.eq_1",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate._proof_1_1",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap._proof_1_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.getElem_core._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters.eq_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ],
+      "root": "SparseSmallCancellation.symmetrized_eq_splitRelatorSet"
+    },
+    {
+      "closure": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.IsPiece",
+        "SparseSmallCancellation.piece_length_le_two",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SplitRelators.conjugate_at_end_mem_splitRelatorSet",
+        "SplitRelators.consecutive_tags_rigid",
+        "SplitRelators.inv_relator_mem_splitRelatorSet",
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "SplitRelators.position_zero",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_conjugate",
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_eq_of_take_two",
+        "SplitRelators.splitWord_length",
+        "SplitRelators.splitWord_length_ge",
+        "SplitRelators.splitWord_weakly_reduced_ends",
+        "SplitRelators.weak_prefix_length_le_two",
+        "WeakPrefix.IsEndTag",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.dropLast_isPrefix_mul",
+        "WeakPrefix.isEndTag_neWord_iff",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate",
+        "WeakPrefix.normalForm_wrap",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap",
+        "WeakPrefix.take_mul_of_weaklyReduced",
+        "WeakPrefix.take_two_mul_of_weaklyReduced",
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+        "WeakPrefix.weaklyReduced_neWord_iff",
+        "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_normalForm",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_removeLast",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.getElem_core",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord",
+        "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_shift",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.position_position",
+        "_private.SplitRelators.0.SplitRelators.position_succ",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_head",
+        "_private.SplitRelators.0.SplitRelators.splitWord_last",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two",
+        "_private.SplitRelators.0.SplitRelators.step",
+        "_private.SplitRelators.0.SplitRelators.step_injective",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "_private.WeakPrefix.0.WeakPrefix.equiv_prod",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty",
+        "SplitRelators.splitWord._proof_1",
+        "SplitRelators.splitWord._proof_2",
+        "SplitRelators.splitWord._proof_3",
+        "SplitRelators.splitWord_weakly_reduced_ends._simp_1_1",
+        "WeakPrefix.WeaklyCyclicallyReduced.eq_1",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate._proof_1_1",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap._proof_1_1",
+        "WeakPrefix.take_mul_of_weaklyReduced._proof_1_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.getElem_core._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters.eq_1",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty._simp_1_1"
+      ],
+      "root": "SparseSmallCancellation.piece_length_le_two"
+    },
+    {
+      "closure": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.IsPiece",
+        "SparseSmallCancellation.SatisfiesCPrimeOneSixth",
+        "SparseSmallCancellation.piece_length_le_two",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SparseSmallCancellation.symmetrized_length_ge_32",
+        "SplitRelators.conjugate_at_end_mem_splitRelatorSet",
+        "SplitRelators.consecutive_tags_rigid",
+        "SplitRelators.inv_relator_mem_splitRelatorSet",
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "SplitRelators.position_zero",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_conjugate",
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_eq_of_take_two",
+        "SplitRelators.splitWord_length",
+        "SplitRelators.splitWord_length_ge",
+        "SplitRelators.splitWord_weakly_reduced_ends",
+        "SplitRelators.weak_prefix_length_le_two",
+        "WeakPrefix.IsEndTag",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.dropLast_isPrefix_mul",
+        "WeakPrefix.isEndTag_neWord_iff",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate",
+        "WeakPrefix.normalForm_wrap",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap",
+        "WeakPrefix.take_mul_of_weaklyReduced",
+        "WeakPrefix.take_two_mul_of_weaklyReduced",
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+        "WeakPrefix.weaklyReduced_neWord_iff",
+        "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_normalForm",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_removeLast",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.getElem_core",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord",
+        "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_shift",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.position_position",
+        "_private.SplitRelators.0.SplitRelators.position_succ",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_head",
+        "_private.SplitRelators.0.SplitRelators.splitWord_last",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two",
+        "_private.SplitRelators.0.SplitRelators.step",
+        "_private.SplitRelators.0.SplitRelators.step_injective",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "_private.WeakPrefix.0.WeakPrefix.equiv_prod",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth._proof_1_1",
+        "SplitRelators.splitWord._proof_1",
+        "SplitRelators.splitWord._proof_2",
+        "SplitRelators.splitWord._proof_3",
+        "SplitRelators.splitWord_weakly_reduced_ends._simp_1_1",
+        "WeakPrefix.WeaklyCyclicallyReduced.eq_1",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate._proof_1_1",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap._proof_1_1",
+        "WeakPrefix.take_mul_of_weaklyReduced._proof_1_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.getElem_core._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters.eq_1",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty._simp_1_1"
+      ],
+      "root": "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth"
+    },
+    {
+      "closure": [
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SparseSmallCancellation.symmetrized_normalClosure",
+        "SplitRelators.conjugate_at_end_mem_splitRelatorSet",
+        "SplitRelators.inv_relator_mem_splitRelatorSet",
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "SplitRelators.position_zero",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_conjugate",
+        "SplitRelators.splitRelatorSet_normalClosure",
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_length",
+        "SplitRelators.splitWord_length_ge",
+        "SplitRelators.splitWord_weakly_reduced_ends",
+        "WeakPrefix.IsEndTag",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.isEndTag_neWord_iff",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate",
+        "WeakPrefix.normalForm_wrap",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap",
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+        "WeakPrefix.weaklyReduced_neWord_iff",
+        "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_normalForm",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_removeLast",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.getElem_core",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord",
+        "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_shift",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.position_position",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_head",
+        "_private.SplitRelators.0.SplitRelators.splitWord_last",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "SplitRelators.splitRelatorSet_normalClosure._proof_1_1",
+        "SplitRelators.splitWord._proof_1",
+        "SplitRelators.splitWord._proof_2",
+        "SplitRelators.splitWord._proof_3",
+        "SplitRelators.splitWord_weakly_reduced_ends._simp_1_1",
+        "WeakPrefix.WeaklyCyclicallyReduced.eq_1",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate._proof_1_1",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap._proof_1_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.getElem_core._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters.eq_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1"
+      ],
+      "root": "SparseSmallCancellation.symmetrized_normalClosure"
+    },
+    {
+      "closure": [
+        "HyperbolicSparseReview.native_step",
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_generate",
+        "SparsePresentation.factorMaps_relations",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.registered_from_canonical",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.GeometricInput",
+        "SparseSmallCancellation.IsPiece",
+        "SparseSmallCancellation.SatisfiesCPrimeOneSixth",
+        "SparseSmallCancellation.piece_length_le_two",
+        "SparseSmallCancellation.registered_from_geometric_input",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SparseSmallCancellation.symmetrized_length_ge_32",
+        "SplitRelators.conjugate_at_end_mem_splitRelatorSet",
+        "SplitRelators.consecutive_tags_rigid",
+        "SplitRelators.inv_relator_mem_splitRelatorSet",
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "SplitRelators.position_zero",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_conjugate",
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_eq_of_take_two",
+        "SplitRelators.splitWord_length",
+        "SplitRelators.splitWord_length_ge",
+        "SplitRelators.splitWord_weakly_reduced_ends",
+        "SplitRelators.weak_prefix_length_le_two",
+        "WeakPrefix.IsEndTag",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.dropLast_isPrefix_mul",
+        "WeakPrefix.isEndTag_neWord_iff",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate",
+        "WeakPrefix.normalForm_wrap",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap",
+        "WeakPrefix.take_mul_of_weaklyReduced",
+        "WeakPrefix.take_two_mul_of_weaklyReduced",
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+        "WeakPrefix.weaklyReduced_neWord_iff",
+        "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_normalForm",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_removeLast",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.getElem_core",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord",
+        "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_shift",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.position_position",
+        "_private.SplitRelators.0.SplitRelators.position_succ",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_head",
+        "_private.SplitRelators.0.SplitRelators.splitWord_last",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two",
+        "_private.SplitRelators.0.SplitRelators.step",
+        "_private.SplitRelators.0.SplitRelators.step_injective",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "_private.WeakPrefix.0.WeakPrefix.equiv_prod",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2",
+        "SparseSmallCancellation.GeometricInput._proof_1",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth._proof_1_1",
+        "SplitRelators.splitWord._proof_1",
+        "SplitRelators.splitWord._proof_2",
+        "SplitRelators.splitWord._proof_3",
+        "SplitRelators.splitWord_weakly_reduced_ends._simp_1_1",
+        "WeakPrefix.WeaklyCyclicallyReduced.eq_1",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate._proof_1_1",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap._proof_1_1",
+        "WeakPrefix.take_mul_of_weaklyReduced._proof_1_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.getElem_core._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters.eq_1",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty._simp_1_1"
+      ],
+      "root": "HyperbolicSparseReview.native_step"
+    },
+    {
+      "closure": [
+        "HyperbolicSparseReview.native_parent",
+        "HyperbolicSparseReview.native_step",
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_generate",
+        "SparsePresentation.factorMaps_relations",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.registered_from_canonical",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator",
+        "SparseSmallCancellation.GeometricInput",
+        "SparseSmallCancellation.IsPiece",
+        "SparseSmallCancellation.SatisfiesCPrimeOneSixth",
+        "SparseSmallCancellation.piece_length_le_two",
+        "SparseSmallCancellation.registered_from_geometric_input",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth",
+        "SparseSmallCancellation.symmetrized",
+        "SparseSmallCancellation.symmetrized_eq_splitRelatorSet",
+        "SparseSmallCancellation.symmetrized_length_ge_32",
+        "SplitRelators.conjugate_at_end_mem_splitRelatorSet",
+        "SplitRelators.consecutive_tags_rigid",
+        "SplitRelators.inv_relator_mem_splitRelatorSet",
+        "SplitRelators.position",
+        "SplitRelators.position_injective",
+        "SplitRelators.position_zero",
+        "SplitRelators.relator_mem_splitRelatorSet",
+        "SplitRelators.splitRelatorSet",
+        "SplitRelators.splitRelatorSet_conjugate",
+        "SplitRelators.splitWord",
+        "SplitRelators.splitWord_eq_of_take_two",
+        "SplitRelators.splitWord_length",
+        "SplitRelators.splitWord_length_ge",
+        "SplitRelators.splitWord_weakly_reduced_ends",
+        "SplitRelators.weak_prefix_length_le_two",
+        "WeakPrefix.IsEndTag",
+        "WeakPrefix.WeaklyCyclicallyReduced",
+        "WeakPrefix.WeaklyReduced",
+        "WeakPrefix.dropLast_isPrefix_mul",
+        "WeakPrefix.isEndTag_neWord_iff",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate",
+        "WeakPrefix.normalForm_wrap",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap",
+        "WeakPrefix.take_mul_of_weaklyReduced",
+        "WeakPrefix.take_two_mul_of_weaklyReduced",
+        "WeakPrefix.weaklyCyclicallyReduced_neWord_iff",
+        "WeakPrefix.weaklyReduced_neWord_iff",
+        "_private.CyclicConjugacy.0.WeakPrefix.normalForm_of_prod",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_normalForm",
+        "_private.CyclicConjugacy.0.WeakPrefix.prod_removeLast",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast",
+        "_private.SparseSmallCancellation.0.SparseSmallCancellation.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.Syllable",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last",
+        "_private.SplitRelators.0.SplitRelators.core",
+        "_private.SplitRelators.0.SplitRelators.endpoint",
+        "_private.SplitRelators.0.SplitRelators.equiv_prod",
+        "_private.SplitRelators.0.SplitRelators.getElem_core",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord",
+        "_private.SplitRelators.0.SplitRelators.last_tag_ne_first",
+        "_private.SplitRelators.0.SplitRelators.liftLetter",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_cons",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_forward",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_inverse",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_next_prod",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters_shift",
+        "_private.SplitRelators.0.SplitRelators.oriented",
+        "_private.SplitRelators.0.SplitRelators.position_position",
+        "_private.SplitRelators.0.SplitRelators.position_succ",
+        "_private.SplitRelators.0.SplitRelators.signed",
+        "_private.SplitRelators.0.SplitRelators.signed_ne_one",
+        "_private.SplitRelators.0.SplitRelators.splitWord_head",
+        "_private.SplitRelators.0.SplitRelators.splitWord_last",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod",
+        "_private.SplitRelators.0.SplitRelators.splitWord_prod_unsplit",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two",
+        "_private.SplitRelators.0.SplitRelators.step",
+        "_private.SplitRelators.0.SplitRelators.step_injective",
+        "_private.SplitRelators.0.SplitRelators.tailProd",
+        "_private.WeakPrefix.0.WeakPrefix.equiv_prod",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H1",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.H2",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.cast_injective",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.line_rigidity",
+        "OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.main",
+        "SparseSmallCancellation.GeometricInput._proof_1",
+        "SparseSmallCancellation.sparse_relators_satisfy_CPrimeOneSixth._proof_1_1",
+        "SplitRelators.splitWord._proof_1",
+        "SplitRelators.splitWord._proof_2",
+        "SplitRelators.splitWord._proof_3",
+        "SplitRelators.splitWord_weakly_reduced_ends._simp_1_1",
+        "WeakPrefix.WeaklyCyclicallyReduced.eq_1",
+        "WeakPrefix.mem_of_weaklyCyclicallyReduced_conjugate._proof_1_1",
+        "WeakPrefix.not_weaklyCyclicallyReduced_wrap._proof_1_1",
+        "WeakPrefix.take_mul_of_weaklyReduced._proof_1_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_1",
+        "_private.CyclicConjugacy.0.WeakPrefix.removeLast._proof_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.conjugate_splitWord_at_head._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.conjugate_unsplit_at_last._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.core.eq_1",
+        "_private.SplitRelators.0.SplitRelators.getElem_core._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_3",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_prod_rotate._simp_1_6",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_2",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_4",
+        "_private.SplitRelators.0.SplitRelators.isConj_to_splitWord._simp_1_5",
+        "_private.SplitRelators.0.SplitRelators.orderedLetters.eq_1",
+        "_private.SplitRelators.0.SplitRelators.splitWord_take_two._simp_1_1",
+        "_private.SplitRelators.0.SplitRelators.step._proof_1",
+        "_private.WeakPrefix.0.WeakPrefix.join_nonempty._simp_1_1"
+      ],
+      "root": "HyperbolicSparseReview.native_parent"
+    },
+    {
+      "closure": [
+        "SparseControls.duplicated_tags_without_meet",
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.canonical_injective_of_relations",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_relations",
+        "SparsePresentation.factorMaps_universal",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator",
+        "SparsePresentation.repeated_tail_forces_collision",
+        "_private.SparseControls.0.SparseControls.differentAtStart",
+        "_private.SparseControls.0.SparseControls.sameTags",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_1",
+        "_private.SparseControls.0.SparseControls.differentAtStart._proof_2"
+      ],
+      "root": "SparseControls.duplicated_tags_without_meet"
+    },
+    {
+      "closure": [
+        "HyperbolicSparseReview.empty_relations_injective",
+        "SparsePresentation.FreeProduct",
+        "SparsePresentation.Presented",
+        "SparsePresentation.canonical_injective_of_relations",
+        "SparsePresentation.factorMap",
+        "SparsePresentation.factorMaps_universal",
+        "SparsePresentation.instNormalFreeProductRelationSubgroup",
+        "SparsePresentation.relationSubgroup",
+        "SparsePresentation.relator"
+      ],
+      "root": "HyperbolicSparseReview.empty_relations_injective"
+    }
+  ],
+  "catalogue_positive_controls": [
+    "HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top",
+    "HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite",
+    "HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top"
+  ]
+}

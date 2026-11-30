@@ -1,0 +1,7 @@
+'SparsePresentation.factorMaps_generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparsePresentation.factorMaps_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparsePresentation.factorMaps_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparsePresentation.canonical_injective_of_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparsePresentation.repeated_tail_forces_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparsePresentation.registered_implies_canonical_injectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparsePresentation.registered_from_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]

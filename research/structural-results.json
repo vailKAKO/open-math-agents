@@ -7465,6 +7465,342 @@
       "sha256": "e61e63144240bdf797ad3fcd09f3dfcf29be6650a9898dcd999d45ac299d63fd",
       "package": "erdos402-smooth-split",
       "scope": "Negations of native Erdos402 R1.H2.R1.H1 and H2; parent equivalent to NontrivialDistinct with card>=2. The universal positive case remains; original Graham conjecture is not refuted or newly solved."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/NOTICE",
+      "sha256": "d5e6fdf6cde40f4547cb565d033cb2560ce0be58c7268fb9c86bdb3ad9365f56",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/README.md",
+      "sha256": "e50ad6efd16c3bcb235ea9349d6cb84ac06b637db8046c2de0dd5304f5a2931b",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/REVIEW.md",
+      "sha256": "cb0c33f1fa8b1105939e4274ee8cdc11c723edcef04554281622a4776f748db5",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/SHA256SUMS",
+      "sha256": "d4189e1c3c8b8bc83f97445bd14e35daf744453a5c83743abb584c981493af47",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/UPSTREAM-NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/finite_controls.py",
+      "sha256": "fa0f4eaf914f18c182fa4e5b8b343a516727e8fc66f312c52ac4d4465202c443",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/native/GeometricInput.txt",
+      "sha256": "de322a02faf0d56026c432f94c3ad0ecd724c9d7a9e684a531f234d572bbfcb1",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/native/H2.txt",
+      "sha256": "a1cb46ebdaeae7b90bcc339df565043b86d8e0ff48535cbafaca7a1350349fbf",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/native/SatisfiesCPrimeOneSixth.txt",
+      "sha256": "ec13232c943a48b1d6846fee0a449b7372cd31a2413ed4045a8a11032c4cdb34",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/native/original.txt",
+      "sha256": "fcdd769362598bbe779a40799f47f0eceae464984b7e79daf23d6247cb64946e",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/provenance.json",
+      "sha256": "a8280958bd0d0346b2c056aee75981b8efc24b27a79fe4292e74ed8211b65338",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/replay.py",
+      "sha256": "f22999a1fe5c624109c2f55b9735cf5d805d3c91825c554b24f22beb3a44a752",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/AuditSeal.lean",
+      "sha256": "b1794dc38cffb213fa786fa3f8fd22f84c21a7a9748a629b59ce8be3a383f41b",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/CyclicConjugacy.lean",
+      "sha256": "675d522684bb9268ed7738baf1d409e4714a56c11b8d2786118f9dc8b53dd4ee",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+      "sha256": "d8a5c9c44aed83aacb18c3ad52dbb2389845ea9de3a60928255300fca105d2dc",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/NativeControls.lean",
+      "sha256": "0f519e630410896a8aa0876fd2057041e771428841582e8bdefb176a1242fcdd",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/OMAReductions/R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.lean",
+      "sha256": "7c9d0bd2fa6deeb617cbab8bff110c85efc2541277b0dc34c6b9da429e48a4cc",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/ReviewAudit.lean",
+      "sha256": "19e99ab838a2f137f97cb171a498e9193b523cbae625febc88d683f44d869b3c",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/SparseControls.lean",
+      "sha256": "cee484aa73b9a2c037429de74543340effb68d2b47d0f2446a03514f24ed8cba",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/SparsePresentation.lean",
+      "sha256": "76bc24936634dee15bd1a78e993fde0367c96b1ffb2420b1342525cdd4f3acb8",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/SparseSmallCancellation.lean",
+      "sha256": "8248b3286b287b9e4906dd5d8e0191dfaf6945298823e92edcb4299ed5e47500",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/SplitRelators.lean",
+      "sha256": "5598f89317b35c1e94866b917f94f7b85984eed93d075659ad51c1b0932e9635",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/src/WeakPrefix.lean",
+      "sha256": "208abb2e2d598df843bdeee27b6b5d4c408ebba0ea3e5314c293441e513adcb1",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/driver-regressions.log",
+      "sha256": "52f269f8d7c8844b7f787d7e147b74c85995f93cff1ebbf1ac4f30b192eac7db",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/expected-finite-controls.json",
+      "sha256": "b0d6a42d495ffa802ead3e965c586cfd2678480ce998c9ba2acd356ce726a7ff",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/expected-kernel.json",
+      "sha256": "69532f5a557240d3353b7dd51d018f3b4d11f271e6c5ec31354b32fe25f258d8",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/declarations.json",
+      "sha256": "45bc3b10f069beee8026c96344975497ae3e5f84891c07cbee1b406241e4c44c",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/finite-controls.json",
+      "sha256": "b0d6a42d495ffa802ead3e965c586cfd2678480ce998c9ba2acd356ce726a7ff",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/AuditSeal.deps",
+      "sha256": "83ae1a0f6d29f409e4cb94b779a5be06692724cba9205ad6f224ee6913995b7b",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/AuditSeal.log",
+      "sha256": "ce7370a5d1cd91b70c0ca48e35f2edae89a4c44278176123a49acbb8b124feef",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/CyclicConjugacy.deps",
+      "sha256": "37df3ab16a126f92eac33ddd3cdb10cc32a3982e7c25b415e70613bbe6e73a8a",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/CyclicConjugacy.log",
+      "sha256": "97943305b00c541ac658cbf0d1be5139eb9890da3f4cec2a8ef99783b5c77c18",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/FormalConjectures.Other.HyperbolicGroupsResiduallyFinite.deps",
+      "sha256": "a19f580f24467f89806a79395ec4a7cc5426eb71bace5680f29b80dc818d353c",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/FormalConjectures.Other.HyperbolicGroupsResiduallyFinite.log",
+      "sha256": "23e6e49aae7028afd4271e7dfea85927015b045bc7af31e8759f69df5a60ff32",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/NativeControls.deps",
+      "sha256": "ea1b4d891d3d174a9e62ad1c8d1c17e0867d7e3d1ab8cb2b283c9db90ca7607a",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/NativeControls.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.deps",
+      "sha256": "53a6efc189cd2d59ff97713e49af5a78387fbd7357c5f36dbe4ea47507ed3b78",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_exists_finiteIndex_ne_top_R2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/ReviewAudit.deps",
+      "sha256": "bf97b6a27dd709227ff411cad23fb1a480b64ab61ada200dc61096c8fc0dd942",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/ReviewAudit.log",
+      "sha256": "b2a7424fca231628238301968517b6c75c7a3d4b45c4c2b2e3e4a16fddd2bedb",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/SparseControls.deps",
+      "sha256": "e23e937c5ce7bc857ad002f28559419b3b07f1ca3b0e64b6f3b8e67bfeccf4d7",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/SparseControls.log",
+      "sha256": "27059555da442f03be071ea39abc2f2fed8674442945189562aead628ef80254",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/SparsePresentation.deps",
+      "sha256": "3a6f3e4ea662c492da61877153ca74e18543ed1f7ab62573c7ec9e887c903726",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/SparsePresentation.log",
+      "sha256": "9f171068d1c2a33ea73f65953a50a4bd273d12072279cb97ac9f45ac168da8ed",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/SparseSmallCancellation.deps",
+      "sha256": "2af0a32ca0b0791e7506536463480c216da3d62d63199c0afcb409110148bd5c",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/SparseSmallCancellation.log",
+      "sha256": "c2a7e916e4ecd4f308c727b2160c19359b0e5e6701226089081451843d78800d",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/SplitRelators.deps",
+      "sha256": "bd402f48d48b610b2c7dde7b6024141a301033c709298f7b78e099ab987e6d02",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/SplitRelators.log",
+      "sha256": "387eef79fcaae813595bfa0eff240a74906121fe41125a808f6bf475dba94cf8",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/WeakPrefix.deps",
+      "sha256": "082277dbb34680ca77a5767a5d7f2002e7f974371d08d41c5a0f9815c45ef967",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/WeakPrefix.log",
+      "sha256": "01b47092e67603c74720d930c65b13730375305b64758b865dd05432f997cd36",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/finite-controls.log",
+      "sha256": "b0d6a42d495ffa802ead3e965c586cfd2678480ce998c9ba2acd356ce726a7ff",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/logs/kernel.log",
+      "sha256": "8393baff0ad0515e10c3eb8abffb1651c5db0aeae3fe6c54ae42752f324aab08",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/reference-run/receipt.json",
+      "sha256": "f00a3e85067e2185512d22951feedd2d721c7f699ad80c7979908ea355345ba8",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/relocation.json",
+      "sha256": "03a2aaaf242af50de08183b7149a143dec9de499c122ce67729959d7acfab373",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
+    },
+    {
+      "file": "hyperbolic-sparse-small-cancellation/verification/test_replay.py",
+      "sha256": "c1b23613dc3a16b4d5d5bdf42aa667cfe7956c7f3adbd351483a87b13a835adf",
+      "package": "hyperbolic-sparse-small-cancellation",
+      "scope": "Unconditional weak-piece Cprime(1/6), canonical presentation and normal closure; native H2 retains geometric input; zero registered steps closed."
     }
   ]
 }
