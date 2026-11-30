@@ -43,5 +43,25 @@
     "module": "LossReflection",
     "file": "LossReflection.lean",
     "sha256": "f4e9b26c9cc4a9263ff87afbf99b9b0304fdb7faefb495bc40ddbf7dedb6ddb4"
+  },
+  {
+    "module": "CatchUp.DeficitCrossing",
+    "file": "CatchUp/DeficitCrossing.lean",
+    "sha256": "feff907f597862dd51804be44748e59f98ec4239d199eb50aaac50f12181c4e7"
+  },
+  {
+    "module": "NearMaximumPort",
+    "file": "NearMaximumPort.lean",
+    "sha256": "9b5f91cff4b888b6a81e91461a44e740870048d1a1303ac1c6c5f4ceeee9ddee"
+  },
+  {
+    "module": "OneAnchorBand",
+    "file": "OneAnchorBand.lean",
+    "sha256": "8ddfbeda28672bafd5ee3da8ee4e64538bd6dbd01d0803ee7493c8cedc470cb3"
+  },
+  {
+    "module": "TransferObstruction",
+    "file": "TransferObstruction.lean",
+    "sha256": "877ceb9e0ba43154d1a4355053ae93f4de28c458b395590faa6b29ea6a162354"
   }
 ]

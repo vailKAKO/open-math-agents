@@ -387,6 +387,37 @@
       "scope": "Exact registered Sendov equality for n=3, covering N=5 through 8: 3*pi/5 at 5 and 2*pi/3 at 6,7,8. General n>=4 remains open in this work. Also proves the arbitrary finite-set lower bound pi-2*pi/k for 3<=k<=6.",
       "validation": "Root matched minimaxAngle verbatim to pinned FC, reviewed polar-sector argument, strict supporting projections, grid injection, original equality assembly and credited upper constructions; independent compilation exit 0, four standard-three audits.",
       "credits": "Erdos-Szekeres 1960-61 p54 and Sendov Acta Math Hungar 69 (1995),27-46. Upper constructions and supremum bookkeeping adapt @graydeveloper01 merged R1, blob c92ff58080b449b8e453794d233fda831432cdab. Formal Conjectures definition Apache-2.0."
+    },
+    {
+      "file": "catchup-reflection/OneAnchorBand.lean",
+      "sha256": "8ddfbeda28672bafd5ee3da8ee4e64538bd6dbd01d0803ee7493c8cedc470cb3",
+      "checked_declarations": [
+        "eight_shadow_loss_forces_anchor_win",
+        "eight_shadow_nonloss_of_anchor_nonwin",
+        "reserve_eight_nonwin",
+        "winning_pick_bound",
+        "top_seven_pick_nonwin",
+        "source_top_seven_reply_nonloss",
+        "nonwin_of_remaining_obligations",
+        "eight_shadow_nonloss_of_remaining_obligations"
+      ],
+      "scope": "One-anchor top-seven band plus explicit remaining obligations; exact sparse-support obstruction to restoration. No full H1/H2 or interval result.",
+      "validation": "Root reviewed source-value bridge, all-turn proof and finite witness; rebuilt nine dependency modules from source and both new files,13 standard-three audits.",
+      "dependency_manifest": "catchup-reflection/manifest.json"
+    },
+    {
+      "file": "catchup-reflection/TransferObstruction.lean",
+      "sha256": "877ceb9e0ba43154d1a4355053ae93f4de28c458b395590faa6b29ea6a162354",
+      "checked_declarations": [
+        "parent_loss",
+        "genuine_shadow_loss",
+        "lifted_position_win",
+        "arithmetic_premises",
+        "not_uniform_reentry_transfer"
+      ],
+      "scope": "One-anchor top-seven band plus explicit remaining obligations; exact sparse-support obstruction to restoration. No full H1/H2 or interval result.",
+      "validation": "Root reviewed source-value bridge, all-turn proof and finite witness; rebuilt nine dependency modules from source and both new files,13 standard-three audits.",
+      "dependency_manifest": "catchup-reflection/manifest.json"
     }
   ]
 }

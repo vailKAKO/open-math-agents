@@ -294,3 +294,14 @@ reviewed the lower argument and equality assembly, and independently
 compiled all four permitted-axiom audits. These values are known from
 Erdos-Szekeres and Sendov, not newly discovered mathematical bounds.
 The two sharp general lower bounds for n>=4 remain unresolved here.
+
+Catch-Up — one-anchor band and transfer obstruction
+For F_N={4} union {9,...,N}, a winning pick q>=23 at deficit4 requires
+q+7<=N. All top-seven tail counters are therefore nonwinning. This uses
+all legal completed turns and an exact original-valueAux bridge. The
+tied tail, fixed labels9..22 and genuine middle band remain unproved.
+The sparse support {4,16,20,24,36,55,69} with q=24,w=36 certifies two
+actual losing hypotheses but a winning restored position, excluding a
+generic transfer principle. It is not an interval counterexample.
+Root independently reviewed the statements and consumers, rebuilt nine
+credited dependency modules and checked all13 standard-axiom audits.
