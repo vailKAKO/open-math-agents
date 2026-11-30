@@ -1,0 +1,12 @@
+Modification notice for SnailCertificate.lean, 2026-11-30
+
+The finite checker was adapted from the accepted Left to Solve proof by
+GitHub contributor @Genbox, git blob 2da392dac7a2f80b529223f22121e608ddff694b.
+The adaptation imports CertificateStatement, keeps the two certified integers
+in its result type and exports Unit08.Erdos1070.snailCertificate with their
+exact values. The source SHA-256 is
+5437214b1c293df301cdf95b2df450395ad41ec12311d6d6290468f4e40a58ef.
+
+The 29-point construction and rational dual data are by Ákos Dúcz and
+Dániel Varga. The archived Lean header inherited a misspelling of Ákos.
+The upstream license and attribution are in ../LICENSE and ../NOTICE.

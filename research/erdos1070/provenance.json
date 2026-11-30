@@ -1,0 +1,238 @@
+{
+  "format": 1,
+  "result": "Unit08.Erdos1070.normalized_limit_upper",
+  "registered_question": "Erdos1070.erdos_1070.parts.i",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_snapshot": "9d65eb8b493bc686c3e363b4a6b4074ef23f65c8",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+    "FormalConjecturesForMathlib/Geometry/Euclidean.lean": "c3c0615b00271717acd12d0b294e54bd7b1b8b5b3d63b482d3822d0bdb923ed8",
+    "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/UnitDistancePlaneGraph.lean": "107e70f3fab3247703a1c046e20a90c9fb3636ef0354d9cc2705e1678117ea50",
+    "FormalConjectures/ErdosProblems/1070.lean": "a1bf830e1e3cc75e6cd6ddcc9e7df691d8f1ccdfcd08d19d0ecf8a82417c8448"
+  },
+  "modules": [
+    {
+      "module": "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.UnitDistancePlaneGraph",
+      "file": "src/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/UnitDistancePlaneGraph.lean",
+      "bytes": 3661,
+      "sha256": "107e70f3fab3247703a1c046e20a90c9fb3636ef0354d9cc2705e1678117ea50",
+      "stage": "core",
+      "role": "Formal Conjectures unit-distance graph definition",
+      "audits": [],
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/UnitDistancePlaneGraph.lean",
+      "git_blob": "384f7eecf0bb727b1a26381f2c1e1621926c9e96"
+    },
+    {
+      "module": "FormalConjectures.ErdosProblems.1070",
+      "file": "src/FormalConjectures/ErdosProblems/1070.lean",
+      "bytes": 5053,
+      "sha256": "a1bf830e1e3cc75e6cd6ddcc9e7df691d8f1ccdfcd08d19d0ecf8a82417c8448",
+      "stage": "core",
+      "role": "Original Formal Conjectures definition of f and the registered open question",
+      "audits": [],
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1070.lean",
+      "git_blob": "c1524aaf092ce402f39e03f73cd15615770953dd"
+    },
+    {
+      "module": "OMAReductions.R_Erdos1070_erdos_1070_variants_matolcsi_ruzsa_varga_zsamboki_R1",
+      "file": "src/OMAReductions/R_Erdos1070_erdos_1070_variants_matolcsi_ruzsa_varga_zsamboki_R1.lean",
+      "bytes": 4834,
+      "sha256": "805b0c06a9c7415ddf6cb0ec9c973e642f7875ec8b447fd5e10904a75fbbfa27",
+      "stage": "core",
+      "role": "Accepted source reduction defining the subadditivity obligation",
+      "audits": [],
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/9d65eb8b493bc686c3e363b4a6b4074ef23f65c8/reductions/Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki.R1.lean",
+      "git_blob": "5f70e2eb2765df5a20c8991309b470d1e7cb8be2"
+    },
+    {
+      "module": "AcceptedSubadditivity1070",
+      "file": "src/AcceptedSubadditivity1070.lean",
+      "bytes": 6228,
+      "sha256": "1c68c276621f1ba2cad44cfe662baedb3346b87b563df22a17da02832e0db178",
+      "stage": "core",
+      "role": "Unmodified accepted attainment and subadditivity proof by @iskan-ai",
+      "audits": [],
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/9d65eb8b493bc686c3e363b4a6b4074ef23f65c8/proofs/Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki.R1.H2.lean",
+      "git_blob": "b982f5255efcb5fe84ad49e29820931285f7f6a3"
+    },
+    {
+      "module": "CertificateStatement",
+      "file": "src/CertificateStatement.lean",
+      "bytes": 779,
+      "sha256": "220730cfae023da9e1138ed38cfcaadd9fca111b9ff9fbd1e02319fd5bb4d9f8",
+      "stage": "core",
+      "role": "Parameterized finite certificate",
+      "audits": []
+    },
+    {
+      "module": "Averaging1070",
+      "file": "src/Averaging1070.lean",
+      "bytes": 19311,
+      "sha256": "24c56876bf1412d1d060c05770b6970712809fa76de107358ad59addd93dfb63",
+      "stage": "core",
+      "role": "Finite-motion averaging at a guaranteed density",
+      "audits": [
+        "Unit08.Erdos1070.exists_complex_moments"
+      ]
+    },
+    {
+      "module": "Transfer1070",
+      "file": "src/Transfer1070.lean",
+      "bytes": 4536,
+      "sha256": "e210595d451571c8f0022fcebb8288b9b30390c515276482d0e2a7f81ad97810",
+      "stage": "core",
+      "role": "Numerical certificate to guaranteed-density bound",
+      "audits": [
+        "Unit08.Erdos1070.density_le_of_certificate"
+      ]
+    },
+    {
+      "module": "Exact1070Consumer",
+      "file": "src/Exact1070Consumer.lean",
+      "bytes": 5799,
+      "sha256": "7de1f0a128a31bf1ead8674f695e3aba04def04e715bc87ce124ba87262712d4",
+      "stage": "core",
+      "role": "Convergence, finite infimum and certificate consumer",
+      "audits": [
+        "Unit08.Erdos1070.limitValue",
+        "Unit08.Erdos1070.tendsto_normalized",
+        "Unit08.Erdos1070.limit_eq_infimum_finsets",
+        "Unit08.Erdos1070.normalized_limit_of_certificate"
+      ]
+    },
+    {
+      "module": "SnailCertificate",
+      "file": "src/SnailCertificate.lean",
+      "bytes": 519101,
+      "sha256": "5437214b1c293df301cdf95b2df450395ad41ec12311d6d6290468f4e40a58ef",
+      "stage": "full",
+      "role": "Kernel-checked integer data with explicit coefficients",
+      "audits": [
+        "Unit08.Erdos1070.snailCertificate"
+      ]
+    },
+    {
+      "module": "ExactNumerical1070",
+      "file": "src/ExactNumerical1070.lean",
+      "bytes": 2129,
+      "sha256": "58b6cfdd503c7d7512a3683e4351a71e59c9fe08f4abe05abf4c5a845b9401ef",
+      "stage": "full",
+      "role": "Unconditional quantitative endpoint and its consequences",
+      "audits": [
+        "Unit08.Erdos1070.normalized_limit_upper",
+        "Unit08.Erdos1070.not_tendsto_quarter",
+        "Unit08.Erdos1070.eventually_lt_of_ratio_lt",
+        "Unit08.Erdos1070.eventually_exists_configuration_lt"
+      ]
+    },
+    {
+      "module": "BoundaryChecks",
+      "file": "src/BoundaryChecks.lean",
+      "bytes": 2622,
+      "sha256": "99fa8772acd44b7c7fbea5dd40c5005f62b8739de7f99221a1da32da653f8337",
+      "stage": "core",
+      "role": "Independent graph, minimum and coefficient controls",
+      "audits": [
+        "GeometryRootReview.adjacency_along_axis",
+        "GeometryRootReview.actual_empty_size",
+        "GeometryRootReview.actual_closed_minimum",
+        "GeometryRootReview.actual_singleton_size",
+        "GeometryRootReview.positive_ratio_gap",
+        "GeometryRootReview.density_one_is_not_universal"
+      ]
+    },
+    {
+      "module": "CoverageAudit",
+      "file": "src/CoverageAudit.lean",
+      "bytes": 1695,
+      "sha256": "1a95a07e509a7f266890f22ff2236423e7409930fd6d232e305291ee5959756c",
+      "stage": "full",
+      "role": "Elaborated finite-certificate dependency and axiom audit",
+      "audits": [
+        "Unit08.Erdos1070.snailCertificate"
+      ]
+    }
+  ],
+  "adapted_donors": [
+    {
+      "contribution": "the finite 29-point checker",
+      "author": "Genbox",
+      "bytes": 519496,
+      "sha256": "b00f3f0154207226be77c530b51b3a37ce5c850fad614d22ad4127e4f588cec2",
+      "git_blob": "2da392dac7a2f80b529223f22121e608ddff694b",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/9d65eb8b493bc686c3e363b4a6b4074ef23f65c8/proofs/Erdos1070.erdos_1070.parts.ii.R1.H1.lean"
+    },
+    {
+      "contribution": "the finite-motion averaging proof",
+      "author": "ysanatomic",
+      "bytes": 18858,
+      "sha256": "cc65c4f36493e815ba3e68c729f3cca948d05633592d72ac4084f9ecfe334d63",
+      "git_blob": "2840f787f43c510efa3713329a545db0bfc7e83a",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/9d65eb8b493bc686c3e363b4a6b4074ef23f65c8/proofs/Erdos1070.erdos_1070.parts.ii.R1.H2.lean"
+    },
+    {
+      "contribution": "the numerical dual transfer",
+      "author": "ysanatomic",
+      "bytes": 7431,
+      "sha256": "fc1352ba2709c415b222c660cf8433128feee81796f81ba1dad37f12adc01e88",
+      "git_blob": "1b3afa07eecf34c31a870360417687eda1ee244a",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/9d65eb8b493bc686c3e363b4a6b4074ef23f65c8/reductions/Erdos1070.erdos_1070.parts.ii.R1.lean"
+    }
+  ],
+  "primary_sources": {
+    "erdos_1987_p171": "https://users.renyi.hu/~p_erdos/1987-27.pdf#page=5",
+    "matolcsi_ruzsa_varga_zsamboki": "https://arxiv.org/abs/2311.10069",
+    "ducz_varga": "https://arxiv.org/abs/2606.28157v1",
+    "supplement": "https://users.renyi.hu/~akos/ep1070/",
+    "original_data": {
+      "url": "https://users.renyi.hu/~akos/ep1070/data/snail.zip",
+      "archive_bytes": 45637428,
+      "archive_sha256": "ff6c9fc9df606ee15be9b4e3d14e7144e3d829fbd7fbeca3bc21bdd50e43667c",
+      "entries": [
+        {
+          "name": "snail_reproduction/congruences.txt",
+          "bytes": 915422,
+          "sha256": "f6374e5f79cd4565c36c613656d3b75410c9258a010bf859a1c7cff526f87110"
+        },
+        {
+          "name": "snail_reproduction/verify_data.py",
+          "bytes": 6784,
+          "sha256": "abaf8e49b5e15e3721bd1f948d28ac30cfe8778f8aebcfcc2871816cb28ef9e3"
+        },
+        {
+          "name": "snail_reproduction/rational_dual.txt",
+          "bytes": 358067,
+          "sha256": "c30e2b3d3e7b50c01fe3bcdc17df80cf7053f0e73a756ec9965088c8dd50c106"
+        }
+      ]
+    }
+  },
+  "independent_source_checks": {
+    "author_dual_and_lean_rows": {
+      "author_rows": 16859,
+      "author_nonzero": 16859,
+      "lean_rows": 16859,
+      "singleton_rows": 28,
+      "motion_groups": 122,
+      "packed_blocks": 276,
+      "exact_multiset": true,
+      "signed_orientation_multiset": true,
+      "authors_denominator_lcm": 1000000018,
+      "constant_d": 1000000018,
+      "singleton_coefficient_n": 4000716307,
+      "upper_bound": "1000000018/4000716307",
+      "strict_cross_product_gap": 716235,
+      "quarter_minus_bound": "716235/16002865228",
+      "archive_sha256": "ff6c9fc9df606ee15be9b4e3d14e7144e3d829fbd7fbeca3bc21bdd50e43667c"
+    },
+    "certificate_identical_full_line_bytes": 518489,
+    "averaging_helper_equalities": 36,
+    "certificate_local_dependencies": 1111,
+    "certificate_audited_names": 237
+  }
+}

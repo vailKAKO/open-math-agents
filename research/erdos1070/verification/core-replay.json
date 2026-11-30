@@ -1,0 +1,162 @@
+{
+  "run_id": "8018a052bb6b4b96a6f180a8ecf82b59",
+  "status": "passed",
+  "mode": "core",
+  "started_utc": "2026-11-30T12:33:04+00:00",
+  "current_stage": "complete",
+  "provenance_sha256": "7ea9ad6b015fb583a012f9aa74ffba4b9e494254fb282e6fb411b3797254c453",
+  "driver_sha256": "6468a901cc28eb6ba1058dd53dbbd16fa996e639d56825a698d37a9ce313056d",
+  "threads": 2,
+  "stages": [
+    {
+      "module": "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.UnitDistancePlaneGraph",
+      "source_sha256": "107e70f3fab3247703a1c046e20a90c9fb3636ef0354d9cc2705e1678117ea50",
+      "seconds": 1.821,
+      "exit": 0,
+      "audits": {},
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "FormalConjectures.ErdosProblems.1070",
+      "source_sha256": "a1bf830e1e3cc75e6cd6ddcc9e7df691d8f1ccdfcd08d19d0ecf8a82417c8448",
+      "seconds": 4.432,
+      "exit": 0,
+      "audits": {},
+      "output": "<package>/src/FormalConjectures/ErdosProblems/1070.lean:63:4: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/ErdosProblems/1070.lean:75:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/ErdosProblems/1070.lean:90:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/ErdosProblems/1070.lean:100:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/ErdosProblems/1070.lean:109:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/ErdosProblems/1070.lean:121:8: warning: declaration uses `sorry`\n",
+      "checks": []
+    },
+    {
+      "module": "OMAReductions.R_Erdos1070_erdos_1070_variants_matolcsi_ruzsa_varga_zsamboki_R1",
+      "source_sha256": "805b0c06a9c7415ddf6cb0ec9c973e642f7875ec8b447fd5e10904a75fbbfa27",
+      "seconds": 6.644,
+      "exit": 0,
+      "audits": {},
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "AcceptedSubadditivity1070",
+      "source_sha256": "1c68c276621f1ba2cad44cfe662baedb3346b87b563df22a17da02832e0db178",
+      "seconds": 5.52,
+      "exit": 0,
+      "audits": {},
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "CertificateStatement",
+      "source_sha256": "220730cfae023da9e1138ed38cfcaadd9fca111b9ff9fbd1e02319fd5bb4d9f8",
+      "seconds": 5.608,
+      "exit": 0,
+      "audits": {},
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "Averaging1070",
+      "source_sha256": "24c56876bf1412d1d060c05770b6970712809fa76de107358ad59addd93dfb63",
+      "seconds": 6.058,
+      "exit": 0,
+      "audits": {
+        "Unit08.Erdos1070.exists_complex_moments": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "output": "'Unit08.Erdos1070.exists_complex_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "checks": []
+    },
+    {
+      "module": "Transfer1070",
+      "source_sha256": "e210595d451571c8f0022fcebb8288b9b30390c515276482d0e2a7f81ad97810",
+      "seconds": 5.056,
+      "exit": 0,
+      "audits": {
+        "Unit08.Erdos1070.density_le_of_certificate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "output": "'Unit08.Erdos1070.density_le_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "checks": []
+    },
+    {
+      "module": "Exact1070Consumer",
+      "source_sha256": "7de1f0a128a31bf1ead8674f695e3aba04def04e715bc87ce124ba87262712d4",
+      "seconds": 6.078,
+      "exit": 0,
+      "audits": {
+        "Unit08.Erdos1070.limitValue": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Unit08.Erdos1070.tendsto_normalized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Unit08.Erdos1070.normalized_limit_of_certificate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Unit08.Erdos1070.limit_eq_infimum_finsets": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "output": "'Unit08.Erdos1070.limitValue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Unit08.Erdos1070.tendsto_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Unit08.Erdos1070.normalized_limit_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Unit08.Erdos1070.limit_eq_infimum_finsets' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "checks": []
+    },
+    {
+      "module": "BoundaryChecks",
+      "source_sha256": "99fa8772acd44b7c7fbea5dd40c5005f62b8739de7f99221a1da32da653f8337",
+      "seconds": 5.868,
+      "exit": 0,
+      "audits": {
+        "GeometryRootReview.adjacency_along_axis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometryRootReview.actual_empty_size": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometryRootReview.actual_closed_minimum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometryRootReview.actual_singleton_size": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometryRootReview.positive_ratio_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometryRootReview.density_one_is_not_universal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "output": "'GeometryRootReview.adjacency_along_axis' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeometryRootReview.actual_empty_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeometryRootReview.actual_closed_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeometryRootReview.actual_singleton_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeometryRootReview.positive_ratio_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeometryRootReview.density_one_is_not_universal' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "checks": []
+    }
+  ],
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "largest_child_peak_rss_bytes": 6178930688,
+  "finished_utc": "2026-11-30T12:33:52+00:00",
+  "seconds": 48.281
+}
