@@ -161,3 +161,19 @@ the credited pinned Catch-Up strategy library; eight dependency sources were
 independently rebuilt and the original evaluator compared with pinned FC.
 See catchup-reflection/README.txt for reproduction and the two no-op tactic
 removals needed for Lean4.33.1. All six new audits use only allowed axioms.
+
+A117339 — oeis-a117339-regular-returns.lean
+For a valid primitive reset state, if every return at the designated three-
+update interval has divisor3, the orbit reaches pair(2,3) within the proved
+rank bound and is thereafter periodic with period6. The start is at most
+3*(k + (if b=2 then0 else1)). The all-returns hypothesis is explicit and
+not asserted for general seeds. Root checked both advertised declarations.
+
+MSE4941096 — completed finite-type interface
+The lift now uses actual first/strict-second Finsets at every integer level.
+For any tight base, equality in the lift is equivalent to linear route-label
+coherence. A base obstruction saying every coherent labeling admits a monotone
+integer height is preserved under complete fiber substitution, with arbitrary
+internal graphs and unequal fiber sizes. This closes the conditional interface
+to actual lift neighborhoods; proving the obstruction for general bases or
+connecting arbitrary nonperiodic graphs still remains. Root checked10 audits.

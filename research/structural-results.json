@@ -8,7 +8,7 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "workers": "Five exclusive gpt-6-astra/max proof tracks, useful disjoint auxiliaries without a fixed cap, and a separate workflow auditor; root independently reviews and compiles snapshots.",
+  "workers": "Ten exclusive main mathematical tracks: original five gpt-6-astra/max; new portfolios three gpt-6.2-sol/max and two gpt-6.2-astra/max. Useful disjoint auxiliaries and a separate workflow auditor; root independently reviews and compiles.",
   "files": [
     {
       "file": "oeis-a190638-composite.lean",
@@ -141,15 +141,20 @@
     },
     {
       "file": "mse-4941096-finite-types.lean",
-      "sha256": "1643b82a10d998367b2e5cc1a1ca4c5d0a894c0dcd492dd24b136255b7275a49",
+      "sha256": "c2658c6693d7579cc0b86a194c3724d255315bf4698ebd9afdebe96063fe54bd",
       "checked_declarations": [
         "projection_injective_of_tight",
         "direct_two_label_eq",
         "two_two_label_eq",
+        "tight_lift_iff_routeCoherent",
+        "tight_lift_all_levels_iff_routeCoherent",
         "exists_fiber_potential",
-        "not_strong_lift_of_potential"
+        "not_strong_lift_of_potential",
+        "oneSidedLabels_fiber_substitution",
+        "not_strong_lift_of_oneSidedLabels",
+        "tight_lift_not_strong_of_oneSidedLabels"
       ],
-      "scope": "Conditional finite-type projection and fiber-potential identities, extending the credited @thehalvo counting idea. No general H2 proof."
+      "scope": "Exact lift equality iff route coherence over a tight base, and preservation of a one-sided-label obstruction under complete fiber substitution. No proof that arbitrary bases/graphs have the needed obstruction."
     },
     {
       "file": "oeis-a000959-first-change.lean",
@@ -190,6 +195,15 @@
       ],
       "scope": "Reflection of a losing deficit through an available counter gives a win at the unequal reflected deficit; conditional eight-shadow consequences. Eight pinned dependency modules independently rebuilt and credited. Original interval conjecture remains open.",
       "dependency_manifest": "catchup-reflection/manifest.json"
+    },
+    {
+      "file": "oeis-a117339-regular-returns.lean",
+      "sha256": "d737c589be65ae583dea8d5aa63feb383d1452a5b8215c05d51140d8600e195a",
+      "checked_declarations": [
+        "regular_returns_reach_cycle",
+        "regular_returns_periodic"
+      ],
+      "scope": "Persistent three-update divisor3 returns from a valid primitive power-of3 reset state reach the known six-cycle within a rank bound; exact conditional family only."
     }
   ]
 }
