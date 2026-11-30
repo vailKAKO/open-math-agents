@@ -1,11 +1,11 @@
-Checked structural results from three disjoint research tracks
+Checked structural results from disjoint research tracks
 2026-11-30, owner vailKAKO
 
 These files do not solve their parent conjectures. They import Mathlib and copy
 exact source definitions into separate namespaces. Each named result was checked
 independently by the coordinator, and its printed axioms are among propext,
 Classical.choice, Quot.sound. Original encodings and reused proofs are credited
-in the files. Research workers: gpt-6-astra / max.
+in the files. Research workers: five exclusive gpt-6-astra / max workers.
 
 A190638 — oeis-a190638-composite.lean
 Source: https://oeis.org/A190638
@@ -69,3 +69,16 @@ Reproduction: from the pinned formal-conjectures checkout with its mathlib
 cache available, run lake env lean /absolute/path/to/each/research-file.lean.
 The files end with #print axioms commands for their advertised results.
 Finite exploratory programs are not used as unbounded proof certificates.
+
+Catch-Up — catchup-exact-evaluator.lean
+Exact source definitions from FormalConjectures/Paper/CatchUpConjecture.lean
+are copied without code changes into CatchUpResearch. Root compared every
+copied definition (Player through value) with the pinned upstream source.
+The source evaluator for a<=b and isFirstMove=false is proved equal to a gap
+evaluator, then to a finite-list evaluator with sufficient fuel. Kernel-checked
+examples include the second-player win after opening4 at N=4, the losing
+position remaining{5,6,8,9} at gap2, and a winning equal-width-pair example.
+These correct an overly broad experimental comment in R1; H1/H2 themselves
+are not refuted. Prior parent notes already contain evaluator bridges and
+balanced-partition obstructions; no novelty is claimed for that general idea.
+The interval-draw conjecture and its middle/lower reply bands remain open.

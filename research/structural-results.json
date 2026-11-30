@@ -8,7 +8,7 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "workers": "three independent gpt-6-astra/max workers, root independently reviewed and compiled exact snapshots",
+  "workers": "Five exclusive gpt-6-astra/max workers (three native, two CLI); root independently reviews and compiles snapshots.",
   "files": [
     {
       "file": "oeis-a190638-composite.lean",
@@ -90,6 +90,18 @@
         "reset_growth_counterexample"
       ],
       "scope": "Specified return families only; the companion counterexample prevents extrapolation to arbitrary excursions."
+    },
+    {
+      "file": "catchup-exact-evaluator.lean",
+      "sha256": "dbbfaadb5c21f95e45867d6ca813164de2cacee6c2c1731824da3c2bf17585c1",
+      "checked_declarations": [
+        "gapValue_eq_listGap",
+        "valueAux_eq_gapValue",
+        "opening_four_wins_for_second",
+        "balanced_partition_not_sufficient",
+        "equal_gap_pairs_counterexample"
+      ],
+      "scope": "Exact copied source evaluator bridge and finite position values, not the arbitrary-interval conjecture. Earlier evaluator and balanced-partition obstruction work appears in the parent notes."
     }
   ]
 }
