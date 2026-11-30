@@ -1,0 +1,88 @@
+{
+  "order_12_weights": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11
+  ],
+  "signed_permutation_matrices": 7,
+  "anticommuting_and_disjoint_pairs": 21,
+  "skew_examples": 295,
+  "full_weight_examples": 10,
+  "orders": {
+    "1": {
+      "skew_weights": 1,
+      "full_weight": 1
+    },
+    "2": {
+      "skew_weights": 2,
+      "full_weight": 2
+    },
+    "4": {
+      "skew_weights": 4,
+      "full_weight": 4
+    },
+    "8": {
+      "skew_weights": 8,
+      "full_weight": 8
+    },
+    "16": {
+      "skew_weights": 16,
+      "full_weight": 16
+    },
+    "32": {
+      "skew_weights": 32,
+      "full_weight": 32
+    },
+    "64": {
+      "skew_weights": 64,
+      "full_weight": 64
+    },
+    "24": {
+      "skew_weights": 24,
+      "full_weight": 24
+    },
+    "48": {
+      "skew_weights": 48,
+      "full_weight": 48
+    },
+    "96": {
+      "skew_weights": 96,
+      "full_weight": 96
+    }
+  },
+  "malformed": {
+    "same_sign_offdiagonal_at_1": {
+      "ternary": true,
+      "row_gram": true,
+      "skew": false
+    },
+    "nonternary_entry_at_4": {
+      "ternary": false,
+      "row_gram": true,
+      "skew": true
+    },
+    "incorrect_parity_7_at_14": {
+      "ternary": true,
+      "row_gram": false,
+      "skew": false
+    },
+    "incorrect_parity_7_at_15": {
+      "ternary": true,
+      "row_gram": false,
+      "skew": false
+    },
+    "unused_order12_seed_at_7": {
+      "ternary": true,
+      "row_gram": false,
+      "skew": true
+    }
+  }
+}

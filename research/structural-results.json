@@ -4243,6 +4243,210 @@
       "sha256": "32bf775c8f2f485f1cc17ed4779b6328aad29af0e375af7780ec6a11335752bb",
       "package": "erdos912-collision-tail",
       "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "weighing-doubling/.gitattributes",
+      "sha256": "312ac8cfb9de6b4b16f1385daa0e07287b980d8830636b5794cdddcb82f5802d",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/README.md",
+      "sha256": "c90bb400a013898551ac51588dfea53eab9e65b76a2bcd45e23fcf6342570a33",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/SHA256SUMS",
+      "sha256": "bef2c349aa57c7df67b995834d6d61aa9e2ef6f3ea4cfbb41577a0392f9580fb",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/provenance.json",
+      "sha256": "ebc2d39b978046b7bda1a77fcd33c31e240955d605e92063e3003cc7765a29df",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/replay.py",
+      "sha256": "09a301770eaf1fe197d528954b6634a5381ea99de7797fe1e6667ae1e6028462",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/src/FormalConjectures/Wikipedia/WeighingMatrix.lean",
+      "sha256": "c76532464e84a981af4ee3d008997c9c349ed44de2aa3335b12f2236d515287a",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/src/OMAReductions/R_WeighingMatrix_weighing_matrix_conjecture_R1.lean",
+      "sha256": "ea0ac0366496abac8f59f5b4bf53f31afff931c575adc9b1a477d8b8b1d36c74",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/src/ReviewControls.lean",
+      "sha256": "6ca09d01cfc66d754287dae0a77cd649da4e41303226e694c130b9ab3762caec",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/src/WeighingDoubling.lean",
+      "sha256": "45a8b00c08424a21ec07730840b21c423c02a4301bed81e6664d76299f156c1d",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/finite_control.py",
+      "sha256": "89822747f0421c5c30b737e848c26ddc3b2813b57d498f3af4f03841bbe0a0e5",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/header-correction.json",
+      "sha256": "499eb855ce613700940c4a9022028d7e958eed17851dec410a9e3dd7efe1c4a7",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/REVIEW.md",
+      "sha256": "f50e83f3e8f1071938b6903a1a871960b6b6c26be860271d26064099eb78225f",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/ReviewControls.lean",
+      "sha256": "6ca09d01cfc66d754287dae0a77cd649da4e41303226e694c130b9ab3762caec",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/controls-receipt.json",
+      "sha256": "0c788abe0977e780830f1df34aab21bb1f25eef7173574789756391e6c35c242",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/core-receipt.json",
+      "sha256": "c4c165347d0f06dc77236c7589584d57f31efed154cecfa6e5db59ddcf4ad7d1",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/finite-results.json",
+      "sha256": "7c10f121d7c86e241f152b7a5913a994e7deff6cff139305451e021fc4be3c05",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/finite.py",
+      "sha256": "c529ce0eb1890bf3018c5041f499f725b54b5021870cc365491ef9e4f6d51f40",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/frozen-header.txt",
+      "sha256": "fbc0b8c9844ee1ddcd68211fba50aed7dd5ec002eff816115a9645733551d89d",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/recommended-header.txt",
+      "sha256": "fbd2dd7301f400df1267993557701c68bc33ac4266e0002d0642fff23d52b755",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/review-evidence.json",
+      "sha256": "e99b444fc9f3ae148b100e1b10456acaafc7c0135a05939e04238074b0a9e227",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/source-identities.json",
+      "sha256": "535f990dea4980fbed2459883c7600a4b46f60407263978518339b09d2224545",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/src/OMAReductions/R_WeighingMatrix_weighing_matrix_conjecture_R1.lean",
+      "sha256": "ea0ac0366496abac8f59f5b4bf53f31afff931c575adc9b1a477d8b8b1d36c74",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/independent/src/WeighingDoubling.lean",
+      "sha256": "45b33a777fc6e818ab1f90dedd6e55397270fa6b14c05e4e2af6aaa161d7aa1a",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/reference-run/logs/FormalConjectures.Wikipedia.WeighingMatrix.log",
+      "sha256": "18b56ea50ecc8d579eca69600f59699f3507881447bf93713074fb0b83fdf411",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/reference-run/logs/OMAReductions.R_WeighingMatrix_weighing_matrix_conjecture_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/reference-run/logs/ReviewControls.log",
+      "sha256": "67724ff214553a50d59b34b3fc77f67587a9b173be5daf78420bebb82551d415",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/reference-run/logs/WeighingDoubling.log",
+      "sha256": "ca06710055a28ef515e721a5ee83bec7f2aafddebcfda1cc82838952d6fe15a5",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/reference-run/logs/finite_control.log",
+      "sha256": "307fdde8e4840f0ed7be51fa5f71545f76974b7215e4721d791bc13c5f887517",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/reference-run/receipt.json",
+      "sha256": "f26997b86cc3924d0b50b6492ddd0e74163204bcd1bfb485e4bb96ffca6593c3",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/regression-tests.txt",
+      "sha256": "b5dd8b4a932f059058142f66db91354e0ad2989cef7b9bcd2691c4696cfce94a",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/test_replay.py",
+      "sha256": "c1ba9033f42241997bbc28fa9514b5f4a09cbc4dfa4036b0d777381e051ccb52",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "weighing-doubling/verification/wrong-checkout-example.json",
+      "sha256": "d604cdfdef855dda7aa3c35ae40885b2e7da96705a0720dd7b98b7e57d6d443b",
+      "package": "weighing-doubling",
+      "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
     }
   ]
 }

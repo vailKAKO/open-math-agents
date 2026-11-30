@@ -1,0 +1,12 @@
+test_axioms_and_checked_dependency_names_are_exact (__main__.ReplayTests.test_axioms_and_checked_dependency_names_are_exact) ... ok
+test_cached_same_name_is_not_a_fresh_private_import (__main__.ReplayTests.test_cached_same_name_is_not_a_fresh_private_import) ... ok
+test_compiler_failure_is_saved_after_a_successful_first_stage (__main__.ReplayTests.test_compiler_failure_is_saved_after_a_successful_first_stage) ... ok
+test_header_only_claim_rejects_a_rehashed_body_edit (__main__.ReplayTests.test_header_only_claim_rejects_a_rehashed_body_edit) ... ok
+test_missing_native_reduction_leaves_prior_receipt_intact (__main__.ReplayTests.test_missing_native_reduction_leaves_prior_receipt_intact) ... ok
+test_tampered_digest_and_omitted_proof_row_fail (__main__.ReplayTests.test_tampered_digest_and_omitted_proof_row_fail) ... ok
+test_wrong_fc_and_mathlib_commits_fail_before_compiler_use (__main__.ReplayTests.test_wrong_fc_and_mathlib_commits_fail_before_compiler_use) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.418s
+
+OK

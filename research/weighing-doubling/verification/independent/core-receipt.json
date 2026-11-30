@@ -1,0 +1,111 @@
+{
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "elapsed_seconds": 30.33,
+  "stages": [
+    {
+      "module": "FormalConjectures/Wikipedia/WeighingMatrix",
+      "sha256": "c76532464e84a981af4ee3d008997c9c349ed44de2aa3335b12f2236d515287a",
+      "bytes": 4598,
+      "private_imports": [],
+      "exit": 0,
+      "seconds": 5.107,
+      "warnings": 2,
+      "axioms": {}
+    },
+    {
+      "module": "OMAReductions/R_WeighingMatrix_weighing_matrix_conjecture_R1",
+      "sha256": "ea0ac0366496abac8f59f5b4bf53f31afff931c575adc9b1a477d8b8b1d36c74",
+      "bytes": 3249,
+      "private_imports": [
+        "FormalConjectures/Wikipedia/WeighingMatrix"
+      ],
+      "exit": 0,
+      "seconds": 6.14,
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "module": "WeighingDoubling",
+      "sha256": "45b33a777fc6e818ab1f90dedd6e55397270fa6b14c05e4e2af6aaa161d7aa1a",
+      "bytes": 16145,
+      "private_imports": [
+        "OMAReductions/R_WeighingMatrix_weighing_matrix_conjecture_R1"
+      ],
+      "exit": 0,
+      "seconds": 19.083,
+      "warnings": 0,
+      "axioms": {
+        "WeighingDoubling.double_skew": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.lift_skew": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.lift_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.skew_of_pow_two": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.weighing_of_pow_two": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.dyadic_dense_odd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "_private.WeighingDoubling.0.WeighingDoubling.checkSkewMatrix_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.skew_of_order_twelve": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.exceptional_skew_seed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.skew_of_order_twentyFour": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.skew_of_twentyFour_times_pow_two": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.weighing_of_twentyFour_times_pow_two": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.dense_odd_of_proved_order": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingDoubling.dense_odd_iff_remaining_orders": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ]
+}

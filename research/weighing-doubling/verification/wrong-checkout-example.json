@@ -1,0 +1,21 @@
+{
+  "run_id": "e69ac8d4c10e41ea994cd9f03933a94d",
+  "status": "failed",
+  "started_utc": "2026-11-30T14:27:11+00:00",
+  "current_stage": "environment",
+  "stages": [],
+  "threads": 1,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "driver_sha256": "09a301770eaf1fe197d528954b6634a5381ea99de7797fe1e6667ae1e6028462",
+  "provenance_sha256": "ebc2d39b978046b7bda1a77fcd33c31e240955d605e92063e3003cc7765a29df",
+  "replay_inputs_sha256": "958eeccbc3e90b25b3ae35f6864f23459c0fcb0eb1c24d7c9e41f3d5f43d4d21",
+  "corrected_proof_sha256": "45a8b00c08424a21ec07730840b21c423c02a4301bed81e6664d76299f156c1d",
+  "reviewed_source_sha256": "45b33a777fc6e818ab1f90dedd6e55397270fa6b14c05e4e2af6aaa161d7aa1a",
+  "unchanged_mathematical_suffix_sha256": "2f611fe9ac3c7f96df99f3b4219be1fed20eceaebefeb6d3d892320b288da801",
+  "error": {
+    "type": "ValueError",
+    "message": "Checkout at <fc> must be at 9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "finished_utc": "2026-11-30T14:27:11+00:00",
+  "seconds": 0.015
+}

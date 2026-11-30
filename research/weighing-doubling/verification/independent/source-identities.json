@@ -1,0 +1,38 @@
+{
+  "formal_conjectures": {
+    "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WeighingMatrix.lean",
+    "bytes": 4598,
+    "sha256": "c76532464e84a981af4ee3d008997c9c349ed44de2aa3335b12f2236d515287a",
+    "matches_frozen_bytes": true,
+    "frozen_sha256": "c76532464e84a981af4ee3d008997c9c349ed44de2aa3335b12f2236d515287a",
+    "git_blob": "73e18cc3d68d8c0c92bc69c23cdc7f29ee0ca92e"
+  },
+  "R1": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/reductions/WeighingMatrix.weighing_matrix_conjecture.R1.lean?ref=e0807e95447a30fddee935b1500e5408393f354c",
+    "bytes": 3249,
+    "sha256": "ea0ac0366496abac8f59f5b4bf53f31afff931c575adc9b1a477d8b8b1d36c74",
+    "blob_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/2f2f9980ec664feb88185b88b7c1ed255134e65f",
+    "matches_frozen_bytes": true,
+    "frozen_sha256": "ea0ac0366496abac8f59f5b4bf53f31afff931c575adc9b1a477d8b8b1d36c74",
+    "git_blob": "2f2f9980ec664feb88185b88b7c1ed255134e65f"
+  },
+  "1974": {
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4049CDF8103013F8321ABE2E42319AEE/S0004972700040703a.pdf/families_of_weighing_matrices.pdf",
+    "bytes": 116609,
+    "sha256": "7dcbafa33bbb1a9a548dbf2cad6f34f5820abc8127b9e496a3c4f05f171a0912",
+    "matches_frozen_bytes": true,
+    "frozen_sha256": "7dcbafa33bbb1a9a548dbf2cad6f34f5820abc8127b9e496a3c4f05f171a0912"
+  },
+  "1976": {
+    "url": "https://documents.uow.edu.au/~jennie/WEBPDF/048_1976.pdf",
+    "bytes": 446783,
+    "sha256": "c6d067039fe5995d7e83961296233d293e622d04bb6b7b71a7b49c67d257375d",
+    "matches_frozen_bytes": true,
+    "frozen_sha256": "c6d067039fe5995d7e83961296233d293e622d04bb6b7b71a7b49c67d257375d"
+  },
+  "1975": {
+    "url": "https://documents.uow.edu.au/~jennie/WEBPDF/043_1975.pdf",
+    "bytes": 528005,
+    "sha256": "6149b20f65815738a2041afe953940161f8d7299c18879be68b6b3b24363f567"
+  }
+}

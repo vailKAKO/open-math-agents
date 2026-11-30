@@ -1,0 +1,203 @@
+{
+  "format": 1,
+  "scope": "For n = 2^r or 24*2^r, ordinary integer weighing matrices exist for all w ≤ n and skew witnesses for w < n. The original and its unrestricted R1.H2 are not discharged.",
+  "registered_consumer": "WeighingMatrix.weighing_matrix_conjecture.R1.H2",
+  "native_type": "An integer ternary matrix W on Fin n with W * W.transpose = (w : ℤ) • 1.",
+  "remaining": "R1.H2 outside both families with all native hypotheses; R1.H1 is still needed for the registered original. (m,w)=(10,21) is a residual example in this Lean development. Order 40 is covered by the independent published existence theorem.",
+  "open_math_agents_commit": "e0807e95447a30fddee935b1500e5408393f354c",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+    "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+    "FormalConjectures/Wikipedia/WeighingMatrix.lean": "c76532464e84a981af4ee3d008997c9c349ed44de2aa3335b12f2236d515287a"
+  },
+  "upstream": {
+    "original": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WeighingMatrix.lean",
+      "bytes": 4598,
+      "sha256": "c76532464e84a981af4ee3d008997c9c349ed44de2aa3335b12f2236d515287a",
+      "matches_frozen_bytes": true,
+      "frozen_sha256": "c76532464e84a981af4ee3d008997c9c349ed44de2aa3335b12f2236d515287a",
+      "git_blob": "73e18cc3d68d8c0c92bc69c23cdc7f29ee0ca92e"
+    },
+    "R1": {
+      "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/reductions/WeighingMatrix.weighing_matrix_conjecture.R1.lean?ref=e0807e95447a30fddee935b1500e5408393f354c",
+      "bytes": 3249,
+      "sha256": "ea0ac0366496abac8f59f5b4bf53f31afff931c575adc9b1a477d8b8b1d36c74",
+      "blob_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/2f2f9980ec664feb88185b88b7c1ed255134e65f",
+      "matches_frozen_bytes": true,
+      "frozen_sha256": "ea0ac0366496abac8f59f5b4bf53f31afff931c575adc9b1a477d8b8b1d36c74",
+      "git_blob": "2f2f9980ec664feb88185b88b7c1ed255134e65f",
+      "credit": "@desenyon"
+    }
+  },
+  "corrected_proof": "src/WeighingDoubling.lean",
+  "modules": [
+    {
+      "module": "FormalConjectures.Wikipedia.WeighingMatrix",
+      "file": "src/FormalConjectures/Wikipedia/WeighingMatrix.lean",
+      "bytes": 4598,
+      "sha256": "c76532464e84a981af4ee3d008997c9c349ed44de2aa3335b12f2236d515287a",
+      "private_imports": [],
+      "audit_names": [],
+      "warnings": [
+        "97:8: declaration uses `sorry`",
+        "107:8: declaration uses `sorry`"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_WeighingMatrix_weighing_matrix_conjecture_R1",
+      "file": "src/OMAReductions/R_WeighingMatrix_weighing_matrix_conjecture_R1.lean",
+      "bytes": 3249,
+      "sha256": "ea0ac0366496abac8f59f5b4bf53f31afff931c575adc9b1a477d8b8b1d36c74",
+      "private_imports": [
+        "FormalConjectures.Wikipedia.WeighingMatrix"
+      ],
+      "audit_names": [],
+      "warnings": []
+    },
+    {
+      "module": "WeighingDoubling",
+      "file": "src/WeighingDoubling.lean",
+      "bytes": 16377,
+      "sha256": "45a8b00c08424a21ec07730840b21c423c02a4301bed81e6664d76299f156c1d",
+      "private_imports": [
+        "OMAReductions.R_WeighingMatrix_weighing_matrix_conjecture_R1"
+      ],
+      "audit_names": [
+        "WeighingDoubling.double_skew",
+        "WeighingDoubling.lift_skew",
+        "WeighingDoubling.lift_interval",
+        "WeighingDoubling.skew_of_pow_two",
+        "WeighingDoubling.weighing_of_pow_two",
+        "WeighingDoubling.dyadic_dense_odd",
+        "_private.WeighingDoubling.0.WeighingDoubling.checkSkewMatrix_sound",
+        "WeighingDoubling.skew_of_order_twelve",
+        "WeighingDoubling.exceptional_skew_seed",
+        "WeighingDoubling.skew_of_order_twentyFour",
+        "WeighingDoubling.skew_of_twentyFour_times_pow_two",
+        "WeighingDoubling.weighing_of_twentyFour_times_pow_two",
+        "WeighingDoubling.dense_odd_of_proved_order",
+        "WeighingDoubling.dense_odd_iff_remaining_orders"
+      ],
+      "warnings": []
+    },
+    {
+      "module": "ReviewControls",
+      "file": "src/ReviewControls.lean",
+      "bytes": 6687,
+      "sha256": "6ca09d01cfc66d754287dae0a77cd649da4e41303226e694c130b9ab3762caec",
+      "private_imports": [
+        "WeighingDoubling"
+      ],
+      "audit_names": [
+        "WeighingReview.skew_weight_lt_order",
+        "WeighingReview.zero_and_top",
+        "WeighingReview.empty_has_arbitrary_weight",
+        "WeighingReview.same_signs_control",
+        "WeighingReview.entry_range_control",
+        "WeighingReview.remaining_input",
+        "WeighingReview.conditional_original"
+      ],
+      "warnings": []
+    }
+  ],
+  "archived_review": "verification/independent/REVIEW.md",
+  "archived_review_sha256": "f50e83f3e8f1071938b6903a1a871960b6b6c26be860271d26064099eb78225f",
+  "frozen_proof": "verification/independent/src/WeighingDoubling.lean",
+  "changed_documentation": {
+    "record": "verification/header-correction.json",
+    "sha256": "499eb855ce613700940c4a9022028d7e958eed17851dec410a9e3dd7efe1c4a7",
+    "frozen_range": [
+      69,
+      599
+    ],
+    "corrected_range": [
+      69,
+      831
+    ],
+    "original_header": "verification/independent/frozen-header.txt",
+    "corrected_header": "verification/independent/recommended-header.txt",
+    "common_suffix_bytes": 15546,
+    "common_suffix_sha256": "2f611fe9ac3c7f96df99f3b4219be1fed20eceaebefeb6d3d892320b288da801"
+  },
+  "expected_dependencies": "verification/independent/review-evidence.json",
+  "finite_control": {
+    "file": "verification/finite_control.py",
+    "sha256": "89822747f0421c5c30b737e848c26ddc3b2813b57d498f3af4f03841bbe0a0e5",
+    "reference": "verification/independent/finite-results.json",
+    "reference_sha256": "7c10f121d7c86e241f152b7a5913a994e7deff6cff139305451e021fc4be3c05",
+    "historical_file": "verification/independent/finite.py",
+    "unchanged_computation": {
+      "bytes": 6305,
+      "historical_offset": 435,
+      "public_offset": 388,
+      "sha256": "88aa3772832f3fe11781fee03fc2f898cb8133126af9966f84fd22589d5aff93"
+    }
+  },
+  "references": {
+    "1974": {
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4049CDF8103013F8321ABE2E42319AEE/S0004972700040703a.pdf/families_of_weighing_matrices.pdf",
+      "bytes": 116609,
+      "sha256": "7dcbafa33bbb1a9a548dbf2cad6f34f5820abc8127b9e496a3c4f05f171a0912",
+      "matches_frozen_bytes": true,
+      "frozen_sha256": "7dcbafa33bbb1a9a548dbf2cad6f34f5820abc8127b9e496a3c4f05f171a0912",
+      "doi": "10.1017/S0004972700040703",
+      "authors": "Anthony V. Geramita, Norman J. Pullman and Jennifer S. Wallis",
+      "title": "Families of weighing matrices",
+      "locator": "Printed p. 121, Corollaries 2–3: ordinary existence at powers of two."
+    },
+    "1975": {
+      "url": "https://documents.uow.edu.au/~jennie/WEBPDF/043_1975.pdf",
+      "bytes": 528005,
+      "sha256": "6149b20f65815738a2041afe953940161f8d7299c18879be68b6b3b24363f567",
+      "doi": "10.1007/BF01836535",
+      "authors": "Anthony V. Geramita and Jennifer Seberry Wallis",
+      "title": "Orthogonal designs II",
+      "locator": "Printed p. 302, Theorem 3(c): n=3·2^t for t≥3, including the order-12 gap at seven, order-24 exceptions 14 and 15 and further doubling. The paper separately covers orders 40·2^r."
+    },
+    "1976": {
+      "url": "https://documents.uow.edu.au/~jennie/WEBPDF/048_1976.pdf",
+      "bytes": 446783,
+      "sha256": "c6d067039fe5995d7e83961296233d293e622d04bb6b7b71a7b49c67d257375d",
+      "matches_frozen_bytes": true,
+      "frozen_sha256": "c6d067039fe5995d7e83961296233d293e622d04bb6b7b71a7b49c67d257375d",
+      "authors": "Jennifer Seberry Wallis",
+      "title": "Orthogonal Designs V: Orders Divisible by Eight",
+      "locator": "Printed p. 265 gives the skew equivalence; pp. 266–267 credit prior families and give Corollary 1.1; §4 p. 274 credits the order-24 base to the 1975 Theorem 3."
+    }
+  },
+  "required_manifest_names": [
+    ".gitattributes",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "provenance.json",
+    "replay.py",
+    "src/FormalConjectures/Wikipedia/WeighingMatrix.lean",
+    "src/OMAReductions/R_WeighingMatrix_weighing_matrix_conjecture_R1.lean",
+    "src/ReviewControls.lean",
+    "src/WeighingDoubling.lean",
+    "verification/finite_control.py",
+    "verification/header-correction.json",
+    "verification/independent/REVIEW.md",
+    "verification/independent/ReviewControls.lean",
+    "verification/independent/controls-receipt.json",
+    "verification/independent/core-receipt.json",
+    "verification/independent/finite-results.json",
+    "verification/independent/finite.py",
+    "verification/independent/frozen-header.txt",
+    "verification/independent/recommended-header.txt",
+    "verification/independent/review-evidence.json",
+    "verification/independent/source-identities.json",
+    "verification/independent/src/OMAReductions/R_WeighingMatrix_weighing_matrix_conjecture_R1.lean",
+    "verification/independent/src/WeighingDoubling.lean",
+    "verification/test_replay.py"
+  ],
+  "license": "Apache-2.0"
+}

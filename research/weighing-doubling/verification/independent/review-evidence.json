@@ -1,0 +1,163 @@
+{
+  "frozen_source": "45b33a777fc6e818ab1f90dedd6e55397270fa6b14c05e4e2af6aaa161d7aa1a",
+  "frozen_bytes": 16145,
+  "frozen_module_doc": {
+    "range_offsets_half_open": [
+      69,
+      599
+    ],
+    "sha256": "fbc0b8c9844ee1ddcd68211fba50aed7dd5ec002eff816115a9645733551d89d"
+  },
+  "after_module_doc": {
+    "offset": 599,
+    "bytes": 15546,
+    "sha256": "2f611fe9ac3c7f96df99f3b4219be1fed20eceaebefeb6d3d892320b288da801"
+  },
+  "unchanged_prefix": {
+    "bytes": 69,
+    "sha256": "30391928092bbcf05974ec538c6a742ae887e5774cf6ae884fba897c3efe3819"
+  },
+  "recommended_module_doc_sha256": "fbd2dd7301f400df1267993557701c68bc33ac4266e0002d0642fff23d52b755",
+  "independent_project_dependency_names": {
+    "WeighingDoubling.weighing_of_pow_two": {
+      "WeighingDoubling": [
+        "WeighingDoubling.double_skew",
+        "WeighingDoubling.double_skew._abel_1_10",
+        "WeighingDoubling.double_skew._abel_1_4",
+        "WeighingDoubling.double_skew._abel_1_5",
+        "WeighingDoubling.double_skew._abel_1_6",
+        "WeighingDoubling.double_skew._abel_1_7",
+        "WeighingDoubling.double_skew._abel_1_8",
+        "WeighingDoubling.double_skew._abel_1_9",
+        "WeighingDoubling.double_skew._proof_1_1",
+        "WeighingDoubling.double_skew._proof_1_2",
+        "WeighingDoubling.double_skew._simp_1_3",
+        "WeighingDoubling.lift_interval",
+        "WeighingDoubling.lift_interval._proof_1_1",
+        "WeighingDoubling.lift_interval._proof_1_2",
+        "WeighingDoubling.lift_skew",
+        "WeighingDoubling.lift_skew._proof_1_1",
+        "WeighingDoubling.weighing_of_pow_two",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew._abel_1_2",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew._proof_1_1"
+      ],
+      "FormalConjectures.Wikipedia.WeighingMatrix": [
+        "WeighingMatrix.IsWeighingMatrix",
+        "WeighingMatrix.IsWeighingMatrix.neg",
+        "WeighingMatrix.isWeighingMatrix_zero"
+      ]
+    },
+    "WeighingDoubling.weighing_of_twentyFour_times_pow_two": {
+      "WeighingDoubling": [
+        "WeighingDoubling.double_skew",
+        "WeighingDoubling.double_skew._abel_1_10",
+        "WeighingDoubling.double_skew._abel_1_4",
+        "WeighingDoubling.double_skew._abel_1_5",
+        "WeighingDoubling.double_skew._abel_1_6",
+        "WeighingDoubling.double_skew._abel_1_7",
+        "WeighingDoubling.double_skew._abel_1_8",
+        "WeighingDoubling.double_skew._abel_1_9",
+        "WeighingDoubling.double_skew._proof_1_1",
+        "WeighingDoubling.double_skew._proof_1_2",
+        "WeighingDoubling.double_skew._simp_1_3",
+        "WeighingDoubling.exceptional_skew_seed",
+        "WeighingDoubling.exceptional_skew_seed._proof_1_1",
+        "WeighingDoubling.exceptional_skew_seed._proof_1_2",
+        "WeighingDoubling.lift_skew",
+        "WeighingDoubling.lift_skew._proof_1_1",
+        "WeighingDoubling.skew_of_order_twelve",
+        "WeighingDoubling.skew_of_order_twentyFour",
+        "WeighingDoubling.skew_of_order_twentyFour._proof_1_1",
+        "WeighingDoubling.skew_of_order_twentyFour._proof_1_2",
+        "WeighingDoubling.skew_of_order_twentyFour._proof_1_3",
+        "WeighingDoubling.skew_of_order_twentyFour._proof_1_4",
+        "WeighingDoubling.skew_of_twentyFour_times_pow_two",
+        "WeighingDoubling.weighing_of_twentyFour_times_pow_two",
+        "WeighingDoubling.weighing_of_twentyFour_times_pow_two._proof_1_1",
+        "WeighingDoubling.weighing_of_twentyFour_times_pow_two._proof_1_2",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew._abel_1_2",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew._proof_1_1",
+        "_private.WeighingDoubling.0.WeighingDoubling.checkSeedTwelve_all",
+        "_private.WeighingDoubling.0.WeighingDoubling.checkSkewMatrix",
+        "_private.WeighingDoubling.0.WeighingDoubling.checkSkewMatrix_sound",
+        "_private.WeighingDoubling.0.WeighingDoubling.exceptionalMatrix",
+        "_private.WeighingDoubling.0.WeighingDoubling.oddParity",
+        "_private.WeighingDoubling.0.WeighingDoubling.oddParity.match_1",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedRows",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedTwelve",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedTwelve._proof_1",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedTwelve._proof_2",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedTwelve.match_1",
+        "_private.WeighingDoubling.0.WeighingDoubling.signMask",
+        "_private.WeighingDoubling.0.WeighingDoubling.signMask.match_1"
+      ],
+      "FormalConjectures.Wikipedia.WeighingMatrix": [
+        "WeighingMatrix.IsWeighingMatrix",
+        "WeighingMatrix.IsWeighingMatrix.neg"
+      ]
+    },
+    "WeighingDoubling.dense_odd_iff_remaining_orders": {
+      "WeighingDoubling": [
+        "WeighingDoubling.dense_odd_iff_remaining_orders",
+        "WeighingDoubling.dense_odd_of_proved_order",
+        "WeighingDoubling.double_skew",
+        "WeighingDoubling.double_skew._abel_1_10",
+        "WeighingDoubling.double_skew._abel_1_4",
+        "WeighingDoubling.double_skew._abel_1_5",
+        "WeighingDoubling.double_skew._abel_1_6",
+        "WeighingDoubling.double_skew._abel_1_7",
+        "WeighingDoubling.double_skew._abel_1_8",
+        "WeighingDoubling.double_skew._abel_1_9",
+        "WeighingDoubling.double_skew._proof_1_1",
+        "WeighingDoubling.double_skew._proof_1_2",
+        "WeighingDoubling.double_skew._simp_1_3",
+        "WeighingDoubling.dyadic_dense_odd",
+        "WeighingDoubling.exceptional_skew_seed",
+        "WeighingDoubling.exceptional_skew_seed._proof_1_1",
+        "WeighingDoubling.exceptional_skew_seed._proof_1_2",
+        "WeighingDoubling.lift_interval",
+        "WeighingDoubling.lift_interval._proof_1_1",
+        "WeighingDoubling.lift_interval._proof_1_2",
+        "WeighingDoubling.lift_skew",
+        "WeighingDoubling.lift_skew._proof_1_1",
+        "WeighingDoubling.skew_of_order_twelve",
+        "WeighingDoubling.skew_of_order_twentyFour",
+        "WeighingDoubling.skew_of_order_twentyFour._proof_1_1",
+        "WeighingDoubling.skew_of_order_twentyFour._proof_1_2",
+        "WeighingDoubling.skew_of_order_twentyFour._proof_1_3",
+        "WeighingDoubling.skew_of_order_twentyFour._proof_1_4",
+        "WeighingDoubling.skew_of_twentyFour_times_pow_two",
+        "WeighingDoubling.weighing_of_pow_two",
+        "WeighingDoubling.weighing_of_twentyFour_times_pow_two",
+        "WeighingDoubling.weighing_of_twentyFour_times_pow_two._proof_1_1",
+        "WeighingDoubling.weighing_of_twentyFour_times_pow_two._proof_1_2",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew._abel_1_2",
+        "_private.WeighingDoubling.0.WeighingDoubling.add_identity_of_skew._proof_1_1",
+        "_private.WeighingDoubling.0.WeighingDoubling.checkSeedTwelve_all",
+        "_private.WeighingDoubling.0.WeighingDoubling.checkSkewMatrix",
+        "_private.WeighingDoubling.0.WeighingDoubling.checkSkewMatrix_sound",
+        "_private.WeighingDoubling.0.WeighingDoubling.exceptionalMatrix",
+        "_private.WeighingDoubling.0.WeighingDoubling.oddParity",
+        "_private.WeighingDoubling.0.WeighingDoubling.oddParity.match_1",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedRows",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedTwelve",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedTwelve._proof_1",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedTwelve._proof_2",
+        "_private.WeighingDoubling.0.WeighingDoubling.seedTwelve.match_1",
+        "_private.WeighingDoubling.0.WeighingDoubling.signMask",
+        "_private.WeighingDoubling.0.WeighingDoubling.signMask.match_1"
+      ],
+      "FormalConjectures.Wikipedia.WeighingMatrix": [
+        "WeighingMatrix.IsWeighingMatrix",
+        "WeighingMatrix.IsWeighingMatrix.neg",
+        "WeighingMatrix.isWeighingMatrix_zero"
+      ],
+      "OMAReductions.R_WeighingMatrix_weighing_matrix_conjecture_R1": [
+        "OMA.R_WeighingMatrix_weighing_matrix_conjecture_R1.H2"
+      ]
+    }
+  }
+}

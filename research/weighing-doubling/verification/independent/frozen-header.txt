@@ -1,0 +1,12 @@
+/-!
+# Weighing matrices at orders `2 ^ r` and `24 * 2 ^ r`
+
+Geramita, Pullman and Wallis proved the weighing matrix conjecture at these
+orders in *Families of weighing matrices* (1974), Corollaries 2 and 3,
+doi:10.1017/S0004972700040703. Here skew block doubling gives every weight
+below the order. Adding the identity gives the top weight.
+
+For the order-24 family see Seberry Wallis, *Orthogonal Designs V* (1976), §4.
+The explicit seeds below are checked by reduction, and doubling extends them
+to each order `24 * 2 ^ r`.
+-/

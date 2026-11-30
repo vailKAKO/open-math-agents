@@ -1,0 +1,14 @@
+/-!
+# Weighing matrices at orders `2 ^ r` and `24 * 2 ^ r`
+
+Geramita, Pullman and Wallis, *Families of weighing matrices* (1974),
+Corollaries 2–3, proved ordinary weighing-matrix existence at powers of two.
+Geramita and Seberry Wallis, *Orthogonal designs II* (1975), Theorem 3(c),
+proved the skew and ordinary results at orders `24 * 2 ^ r`. Their proof uses
+order-twelve seeds, doubling, and separate order-twenty-four weights 14 and 15.
+Seberry Wallis, *Orthogonal Designs V* (1976), pp. 265, 267 and 274, records
+the skew-design equivalence, the doubling result and the order-twenty-four base.
+
+Here explicit integer matrices are checked in Lean. Skew block doubling gives
+every weight below each stated order. Adding the identity gives the top weight.
+-/

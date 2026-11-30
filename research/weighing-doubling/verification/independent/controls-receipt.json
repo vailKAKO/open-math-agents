@@ -1,0 +1,54 @@
+{
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "elapsed_seconds": 5.916,
+  "stages": [
+    {
+      "module": "ReviewControls",
+      "sha256": "6ca09d01cfc66d754287dae0a77cd649da4e41303226e694c130b9ab3762caec",
+      "bytes": 6687,
+      "private_imports": [
+        "WeighingDoubling"
+      ],
+      "exit": 0,
+      "seconds": 5.916,
+      "warnings": 0,
+      "axioms": {
+        "WeighingReview.skew_weight_lt_order": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingReview.zero_and_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingReview.empty_has_arbitrary_weight": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingReview.same_signs_control": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingReview.entry_range_control": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingReview.remaining_input": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WeighingReview.conditional_original": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ]
+}

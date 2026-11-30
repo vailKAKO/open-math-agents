@@ -512,3 +512,14 @@ The33 allowed-axiom reports,20 private imports and18555 integer cutoff tests
 passed. Root read all new proofs, independent review and README/full driver,
 verified all55 files with preservedCRLF and passed8 regression tests.
 Theorem1pp25-26 gives order bounds; Eq4p27 of the original paper is conjectural.
+Weighing matrices — weighing-doubling/README.md
+All weights w<=n are constructed at n=2^r and24*2^r, with skew witnesses
+for every w<n. Native R1.H2 reduces exactly to its remaining other orders;
+that residual and separate R1.H1 still remain. Order40 is known historically.
+The corrected16377B source changes only the historical module header;
+all15546 mathematical bytes match the independently reviewed original.
+The 1975Theorem3(c)p302 is credited for the24*2^r family and14/15 seed gaps.
+Fresh final relocated replay41.304s,21standard3 audits,three exact dependency
+walks and independent integer reconstruction passed. Root read fullproof,
+independentreview,README/full driver andprimaryp302; all34hashes and7tests passed.
+

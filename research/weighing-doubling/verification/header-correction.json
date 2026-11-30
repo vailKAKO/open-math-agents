@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-30T14:19:48.929163+00:00",
+  "source_sha256": "45b33a777fc6e818ab1f90dedd6e55397270fa6b14c05e4e2af6aaa161d7aa1a",
+  "corrected_sha256": "45a8b00c08424a21ec07730840b21c423c02a4301bed81e6664d76299f156c1d",
+  "corrected_bytes": 16377,
+  "change": "Only historical module documentation; all mathematical declaration bytes unchanged",
+  "unchanged_suffix_sha256": "2f611fe9ac3c7f96df99f3b4219be1fed20eceaebefeb6d3d892320b288da801",
+  "independent_review_sha256": "f50e83f3e8f1071938b6903a1a871960b6b6c26be860271d26064099eb78225f"
+}

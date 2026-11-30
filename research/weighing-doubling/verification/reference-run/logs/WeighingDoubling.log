@@ -1,0 +1,16 @@
+'WeighingDoubling.double_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.lift_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.lift_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.skew_of_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.weighing_of_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.dyadic_dense_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.WeighingDoubling.0.WeighingDoubling.checkSkewMatrix_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeighingDoubling.skew_of_order_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.exceptional_skew_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.skew_of_order_twentyFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.skew_of_twentyFour_times_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.weighing_of_twentyFour_times_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.dense_odd_of_proved_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeighingDoubling.dense_odd_iff_remaining_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
