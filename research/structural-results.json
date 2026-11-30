@@ -150,6 +150,32 @@
         "not_strong_lift_of_potential"
       ],
       "scope": "Conditional finite-type projection and fiber-potential identities, extending the credited @thehalvo counting idea. No general H2 proof."
+    },
+    {
+      "file": "oeis-a000959-first-change.lean",
+      "sha256": "5ddb0df823c69ed08507e211a718a76690a7404c7130b648af6a1faef53d9840",
+      "checked_declarations": [
+        "stable_triangle",
+        "H2_before_first_change",
+        "H2_first_change_iff",
+        "overflow_exact",
+        "first_changed_head",
+        "first_change_obstruction"
+      ],
+      "scope": "Exact first-deletion gap and right-edge formulas for arbitrary sequences under explicit local monotonicity/head hypotheses. No proof that actual lucky stages always satisfy the needed budget."
+    },
+    {
+      "file": "oeis-a190638-compatibility.lean",
+      "sha256": "6dd27a0c06547db5becf2b09ba9ec77e1a22b31897549212d62e3462d76df520",
+      "checked_declarations": [
+        "square_of_half_square",
+        "not_term_square_three_mod_four",
+        "cross_factor_bound",
+        "three_dvd_of_large_prime_factors",
+        "balanced_semiprime_conclusion",
+        "not_term_prime_square"
+      ],
+      "scope": "Unbounded square-root and balanced-semiprime exclusions; no prime square is a term. General composite A/B compatibility remains open."
     }
   ]
 }

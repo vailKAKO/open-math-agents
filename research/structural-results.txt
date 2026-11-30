@@ -131,3 +131,23 @@ These are conditional structural lemmas, not a proof for arbitrary graphs.
 The counting idea credits @thehalvo. Root independently checked seven boundary
 and five finite-type audits; two doc-comment placements needed syntax repair
 before the finite-type file compiled with exit0. No theorem code was changed.
+
+A190638 — oeis-a190638-compatibility.lean
+For every prime p, p^2 is not a term, including hypothetical or known
+Wieferich primes. More generally, if p<=q<2p are prime and pq is a term,
+then pq=12k+5. The key arithmetic fact is that p|n, q|(2n-1), p|(q-1)
+with n odd and p,q>=2 forces n>=2p^2. Thus if n<2p^2 for every prime
+factor p of n, the least-prime order argument forces3|(2n-1). Separately,
+a square a^2 with a=3 mod4 is excluded by an explicit square-root identity
+and Jacobi reciprocity. Source isTerm was compared exactly to the accepted
+statement. Root checked six audits with allowed axioms; general composite
+terms outside these families remain open. Prior R1/R2 arguments are credited.
+
+A000959 — oeis-a000959-first-change.lean
+A positional sieve deletion preserves every triangle before its first change.
+At the first changed gap, H2 is equivalent to the sum of the two merged old
+gaps fitting within2 plus the unchanged old edge. With preceding head1,
+an overflowing merged gap gives an exact new head, and violation of that
+budget forces the new head above1. This pinpoints a necessary obstruction;
+it does not prove actual lucky pivots always avoid it. Root checked six
+audits and compared the Gilbreath recurrence up to the bound-variable name.
