@@ -1,0 +1,715 @@
+{
+  "format": 1,
+  "research_scope": {
+    "results": [
+      "FugledeMixedPrime.uniformComplement_mixedPrimes",
+      "FugledeMixedPrime.commonFamily_mixedPrimes",
+      "FugledeMixedPrime.individual_mixedPrimes"
+    ],
+    "covered_domain": "Positive cardinality m. Modulus qs.prod * p^n, p prime, n natural; qs distinct odd primes different from p, with q not dividing m for each q in qs.",
+    "order": "For fixed modulus and size m, for every K choose C before all W and families.",
+    "remaining": "For each actual registration the positive modulus/size pairs outside the covered arithmetic domain remain. An excluded factorization need not exclude another factorization of the same modulus.",
+    "common_registered": "OMA.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.H2",
+    "individual_registered": "OMA.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.H1"
+  },
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjectures/Wikipedia/Fuglede.lean": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52"
+  },
+  "open_math_agents_snapshot": "c9fa7b3e6376772822bd048083eaeb5debed11a0",
+  "registered_declaration_slices": {
+    "H2": {
+      "offset": 1205,
+      "bytes": 542,
+      "sha256": "7133498732dc5b749de020b14798a8fb8e150dba060762c09206bb77bcdf8ae0",
+      "git_blob": "4d73b0b8005c5639e7c5f6a2a27399b4ba574619"
+    },
+    "H1": {
+      "offset": 608,
+      "bytes": 429,
+      "sha256": "a4c524c1e5f105fabb3147ac908dc7860db9a94b0c35b15b39cf65c2d2e3bd3e",
+      "git_blob": "7f13c45d3a22e3defe0aab861fb96149f80a99a6"
+    }
+  },
+  "donor": {
+    "author": "Jiahui Liang",
+    "repository": "https://github.com/LingYi-Liang/squarefree-fuglede-lean",
+    "commit": "3c043465f7be7e2ab534cd5230852c18d06ab984",
+    "export": "FugledeAudit.automatic_prime_step_descent",
+    "module": "FugledeAudit.ActualTilingLift",
+    "module_sha256": "401034e8cf87c238bd7c2203f6aa27ca016154c452f03fd3132b4295580ba5b8",
+    "license_file": "LICENSES/FugledeAudit-MIT.txt",
+    "license_sha256": "834d5601a8a13822874e0134510249026040d8821650534efca3358921f5b06a",
+    "source_archive": {
+      "bytes": 46979,
+      "sha256": "1d7c81c84304bd04574e5adca4a7fba6104113a2f43b1f177e782c77820f904c",
+      "git_blob": "cc3d72979a890dc47bfce465f76bf9a3896bbcb1"
+    },
+    "verified_source_blobs": 52,
+    "reachable_modules": 30,
+    "reachable_bytes": 127810,
+    "reachable_constants": 247
+  },
+  "prime_power_base": {
+    "proof_sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+    "references": [
+      {
+        "authors": "Romanos-Diogenes Malikiosis and Mihail N. Kolountzakis",
+        "title": "Fuglede’s conjecture on cyclic groups of order pⁿq",
+        "locator": "Section 4, especially (4.1), p. 8",
+        "url": "https://arxiv.org/pdf/1612.01328v2#page=8",
+        "role": "Digit masks and orthogonal cardinality bound for an individual set."
+      },
+      {
+        "author": "Alewawa",
+        "source": "Fuglede.FugledeConjecture.variants.dim_1.R1.H4 parent note",
+        "timestamp_utc": "2026-11-28T04:35Z",
+        "archive_sha256": "f0ef92d47e8609a25e8a768308bdb647db70c6dad36e0405c414c8c56bd5b081",
+        "role": "Choose zero positions from the common spectrum to obtain one complement."
+      },
+      {
+        "author": "cole-dexter",
+        "source": "proofs/Fuglede.FugledeConjecture.variants.dim_1.R1.H2.R1.H2.R1.H1.lean",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/6e525e0f8766291a29034c0d1f26918a7ca12c43/proofs/Fuglede.FugledeConjecture.variants.dim_1.R1.H2.R1.H2.R1.H1.lean",
+        "bytes": 10715,
+        "sha256": "968c8624f530af5873736f9719cd3043a113008dafc7995472f409470725a67a",
+        "blob": "c8db6e4f3a989af0ab914f455675625e1ad6b39b",
+        "role": "Adaptation of mask, primitive-root and rational coprimality arguments; no donor object is required by the proof."
+      }
+    ]
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.Wikipedia.Fuglede",
+      "file": "src/FormalConjectures/Wikipedia/Fuglede.lean",
+      "bytes": 2728,
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "git_blob": "d51ae3086bbe4255c63169ce38d79cbcc722c70a",
+      "audits": [],
+      "origin": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Fuglede.lean",
+      "original_file": "FormalConjectures/Wikipedia/Fuglede.lean"
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1",
+      "file": "src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "bytes": 103196,
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "git_blob": "8a285582371a7103bb51ca50db65101e8fe41233",
+      "audits": [],
+      "origin": "https://github.com/lefttosolve2/open-math-agents/blob/c9fa7b3e6376772822bd048083eaeb5debed11a0/reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.lean",
+      "original_file": "reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.lean"
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+      "file": "src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "bytes": 3932,
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "git_blob": "4a7dec96c29c8bc55d20c0fe461137924b9567f4",
+      "audits": [],
+      "origin": "https://github.com/lefttosolve2/open-math-agents/blob/c9fa7b3e6376772822bd048083eaeb5debed11a0/reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.lean",
+      "original_file": "reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.lean"
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+      "file": "src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "bytes": 16099,
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "git_blob": "26ad1b254d1e3bc13a2e031ffebdfa3e6a64b4ed",
+      "audits": [],
+      "origin": "https://github.com/lefttosolve2/open-math-agents/blob/c9fa7b3e6376772822bd048083eaeb5debed11a0/reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.H2.R1.lean",
+      "original_file": "reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.H2.R1.lean"
+    },
+    {
+      "module": "FugledePrimePower",
+      "file": "src/FugledePrimePower.lean",
+      "bytes": 19317,
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "git_blob": "bbbb10d79928c90c4274eb5ed82ec42c2d1365d3",
+      "audits": []
+    },
+    {
+      "module": "FugledeAudit.BlockAlgebra",
+      "file": "src/FugledeAudit/BlockAlgebra.lean",
+      "bytes": 2356,
+      "sha256": "8abcdefcbeec97aebecb9c9b152ef3f57828b19e11ab2bd3921d452bd4f8eb08",
+      "git_blob": "a643b4a54f8e1dfade43b558a627ee46d21a4f13",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/BlockAlgebra.lean",
+      "dependencies": [],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.CoordinateLevels",
+      "file": "src/FugledeAudit/CoordinateLevels.lean",
+      "bytes": 3100,
+      "sha256": "3d2c65e8d6d03a0334e73e759066f119c94d86157de0490d365ac1a515a67f89",
+      "git_blob": "8e01ff196a4e5647270876201b7aa47fe0c561b1",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/CoordinateLevels.lean",
+      "dependencies": [],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.CoprimeCyclotomic",
+      "file": "src/FugledeAudit/CoprimeCyclotomic.lean",
+      "bytes": 4677,
+      "sha256": "a788c23af83aff48e1faf90268c9f98a44fd9c3be6ee822c550164125cd55bd9",
+      "git_blob": "c3bbe7ce54d36b565483d3c8f03b8dd2c27e0521",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/CoprimeCyclotomic.lean",
+      "dependencies": [],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.CyclicDimensions",
+      "file": "src/FugledeAudit/CyclicDimensions.lean",
+      "bytes": 2681,
+      "sha256": "c505b2e3c2371501b52874d9988882888ee0eb3d45349b506fb8e25e2a61b635",
+      "git_blob": "dfcf0e2dc9aaaaae35568a31cf132e0c8ba907e8",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/CyclicDimensions.lean",
+      "dependencies": [],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.Integrality",
+      "file": "src/FugledeAudit/Integrality.lean",
+      "bytes": 4874,
+      "sha256": "866dee39e93a28f77c2508ad07ed994ac2b286e00a5fe3a1b54469de57f2f74a",
+      "git_blob": "ba6b100ff01f828700761ef86f4ce882b2fbaa22",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/Integrality.lean",
+      "dependencies": [],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.PaperStatements",
+      "file": "src/FugledeAudit/PaperStatements.lean",
+      "bytes": 2567,
+      "sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "git_blob": "b4a6f07a6226b9ca531fb5a1bf82ab2792356201",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/PaperStatements.lean",
+      "dependencies": [],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ResidualCompression",
+      "file": "src/FugledeAudit/ResidualCompression.lean",
+      "bytes": 6531,
+      "sha256": "2babb5e0e9ce5b49208fcd984ac74ed098dd6a0c5a19a7abcea7b2f3719ee988",
+      "git_blob": "3e0328c4c73da81b3a6db132a37271113968e63a",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ResidualCompression.lean",
+      "dependencies": [],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.SparseBlockPowers",
+      "file": "src/FugledeAudit/SparseBlockPowers.lean",
+      "bytes": 5937,
+      "sha256": "4c37744f49f698e50c6d96b31500c2903d6ef2ac1fa5ef61b155a641e05ad8f7",
+      "git_blob": "51b6bed949bf506e275c08c949988ff3f708b742",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/SparseBlockPowers.lean",
+      "dependencies": [],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.CRTPairing",
+      "file": "src/FugledeAudit/CRTPairing.lean",
+      "bytes": 3396,
+      "sha256": "dbe63274ebd53210c27f1f90e3d6df98d91517829a600398f99666510d7263c5",
+      "git_blob": "6740c3cc500a97aac6c0ea4232cd9cf1013d05bf",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/CRTPairing.lean",
+      "dependencies": [
+        "FugledeAudit.PaperStatements"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.FiniteFourierBasics",
+      "file": "src/FugledeAudit/FiniteFourierBasics.lean",
+      "bytes": 5319,
+      "sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "git_blob": "ed1f90ba23543f87ea283cf97c4a6e23b59142bf",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/FiniteFourierBasics.lean",
+      "dependencies": [
+        "FugledeAudit.PaperStatements"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ProjectionBlocks",
+      "file": "src/FugledeAudit/ProjectionBlocks.lean",
+      "bytes": 5692,
+      "sha256": "7d74d3ae0118fe9651471dc3e3ef101d0ccbaab1710400afd92b31859d18f063",
+      "git_blob": "c98db4010077672f0f1a78da826fd18562025e1f",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ProjectionBlocks.lean",
+      "dependencies": [
+        "FugledeAudit.SparseBlockPowers"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ReducingSpaces",
+      "file": "src/FugledeAudit/ReducingSpaces.lean",
+      "bytes": 7590,
+      "sha256": "c1afc9ccd62fd7431af6cfbe4f6fc942dd19d7d33a373bc4c4110ad7de93151b",
+      "git_blob": "6f135e721165347326d8ac83e30cfa53c5c721cf",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ReducingSpaces.lean",
+      "dependencies": [
+        "FugledeAudit.ResidualCompression"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ResidualBlockChain",
+      "file": "src/FugledeAudit/ResidualBlockChain.lean",
+      "bytes": 6021,
+      "sha256": "789b8ea37c5ff4d0704cddf40e98cc142272246d00a698256ecc856beb15d59b",
+      "git_blob": "15515e4032bd67b50ac92c1e3a5c6d3812501c8c",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ResidualBlockChain.lean",
+      "dependencies": [
+        "FugledeAudit.ResidualCompression",
+        "FugledeAudit.CyclicDimensions",
+        "FugledeAudit.BlockAlgebra"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.FourierUnitary",
+      "file": "src/FugledeAudit/FourierUnitary.lean",
+      "bytes": 3156,
+      "sha256": "601c464ddf715c73b5572ddabff48941211213eaa35d0cd25f301448a6196283",
+      "git_blob": "1cb38151b17ed1120605c28bafa96f1991173f57",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/FourierUnitary.lean",
+      "dependencies": [
+        "FugledeAudit.FiniteFourierBasics"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.SparseProjectionRelations",
+      "file": "src/FugledeAudit/SparseProjectionRelations.lean",
+      "bytes": 3586,
+      "sha256": "a9a8d4c1e10a7cb028e52c1cc21cabf32903daacb971583f69f00bae4fee8b43",
+      "git_blob": "5da61291d3aec63e52ac14a9fa1ab6262dae69b1",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/SparseProjectionRelations.lean",
+      "dependencies": [
+        "FugledeAudit.ProjectionBlocks"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.PhaseUnitary",
+      "file": "src/FugledeAudit/PhaseUnitary.lean",
+      "bytes": 4108,
+      "sha256": "1ee08f687bb31778679210a1113182a4adabe5f9fe9d85394d02c5813226a664",
+      "git_blob": "92d2c32d2fa19aa2f5d8b2d9147c717ca82737d3",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/PhaseUnitary.lean",
+      "dependencies": [
+        "FugledeAudit.FourierUnitary",
+        "FugledeAudit.CoordinateLevels"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ResidualRestrictions",
+      "file": "src/FugledeAudit/ResidualRestrictions.lean",
+      "bytes": 4279,
+      "sha256": "cad88441ddb5a95b4ca90a890fcdfb43c4cc9ab83e21cea69c237d3890bea28e",
+      "git_blob": "7beb47cfe3d252e4a632cfb19e4013f2c6a265b4",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ResidualRestrictions.lean",
+      "dependencies": [
+        "FugledeAudit.ReducingSpaces",
+        "FugledeAudit.SparseProjectionRelations",
+        "FugledeAudit.ResidualBlockChain"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualResidualChain",
+      "file": "src/FugledeAudit/ActualResidualChain.lean",
+      "bytes": 5977,
+      "sha256": "1ad01c1e2a87c901953f40d1f027165303502eef5398d858e6a05f586f39d8c1",
+      "git_blob": "25176efd093ce94c84101bf7beb7d75f8ca54820",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualResidualChain.lean",
+      "dependencies": [
+        "FugledeAudit.ResidualRestrictions"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.CyclotomicFourierTransfer",
+      "file": "src/FugledeAudit/CyclotomicFourierTransfer.lean",
+      "bytes": 2022,
+      "sha256": "50b4138f998234d847e14966ad6ac0bb8f1feb9a3b0917ec62a5f6ece1fb790f",
+      "git_blob": "e0a089250dc95bbfa0bf59e8a5a0470374d3d9c2",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/CyclotomicFourierTransfer.lean",
+      "dependencies": [
+        "FugledeAudit.CoprimeCyclotomic",
+        "FugledeAudit.PhaseUnitary"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualFourierZeros",
+      "file": "src/FugledeAudit/ActualFourierZeros.lean",
+      "bytes": 3421,
+      "sha256": "097707277d47fd763c1cd1d2f324be31dd95aa0073a180f95d6125138fe04f01",
+      "git_blob": "9c672a67d939cd3eda1f3d800da78b7096d3b9b5",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualFourierZeros.lean",
+      "dependencies": [
+        "FugledeAudit.CyclotomicFourierTransfer",
+        "FugledeAudit.CRTPairing"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ResidualEigenvalue",
+      "file": "src/FugledeAudit/ResidualEigenvalue.lean",
+      "bytes": 3775,
+      "sha256": "6bdeb01f448ac28fefb74754324b066648e260e60e3a7898a2270eee90704095",
+      "git_blob": "5389612fa9758eb7047e94705f66210602839c83",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ResidualEigenvalue.lean",
+      "dependencies": [
+        "FugledeAudit.ActualResidualChain"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualSparsePowers",
+      "file": "src/FugledeAudit/ActualSparsePowers.lean",
+      "bytes": 4196,
+      "sha256": "39c147442ab7a47feb8b7258f47055fa4c831960279305f2678ac9e7110f4b4c",
+      "git_blob": "75ef059c9a45268929fe529c780098c4bf7f8112",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualSparsePowers.lean",
+      "dependencies": [
+        "FugledeAudit.ActualFourierZeros"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.CyclotomicUnitTransfer",
+      "file": "src/FugledeAudit/CyclotomicUnitTransfer.lean",
+      "bytes": 2200,
+      "sha256": "64749204142c5744f105e040206bf43126b74ac6e35ca8b39c487a381da316ae",
+      "git_blob": "b654e49501ac2ce07b18b00123e8f91d992b91f9",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/CyclotomicUnitTransfer.lean",
+      "dependencies": [
+        "FugledeAudit.ActualFourierZeros"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.SpectralResidualChain",
+      "file": "src/FugledeAudit/SpectralResidualChain.lean",
+      "bytes": 3101,
+      "sha256": "6afc66fcbdec413cd5a854615a1dfad1233e748ed260763e522179ff70e4149e",
+      "git_blob": "9a98aa81831ce75418f6e62bd14d7238f4816fff",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/SpectralResidualChain.lean",
+      "dependencies": [
+        "FugledeAudit.ActualSparsePowers",
+        "FugledeAudit.ResidualEigenvalue"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualSpectralProjectors",
+      "file": "src/FugledeAudit/ActualSpectralProjectors.lean",
+      "bytes": 3764,
+      "sha256": "77e0ad43765e03004dc7c56517f92113532b3694f07a6995b40ee6117bb80a56",
+      "git_blob": "b50c8024be6f999574111de9d273aebc33c58a96",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualSpectralProjectors.lean",
+      "dependencies": [
+        "FugledeAudit.SpectralResidualChain"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualIntegralGram",
+      "file": "src/FugledeAudit/ActualIntegralGram.lean",
+      "bytes": 7794,
+      "sha256": "ca5926805e464cfc5ce610d35bf339e1ed22a99ac166f9f9a8cf562dcbd62875",
+      "git_blob": "470218ea8c75729e251a71be6106e8d9844fd4b3",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualIntegralGram.lean",
+      "dependencies": [
+        "FugledeAudit.ActualSpectralProjectors",
+        "FugledeAudit.Integrality"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualCommutation",
+      "file": "src/FugledeAudit/ActualCommutation.lean",
+      "bytes": 3135,
+      "sha256": "f20a1dcf7e4fb046fe8b87ad64d3df72d74ad99110fed3dd418a3e882cff36e8",
+      "git_blob": "cf9a80a64051972b6c42b2e9635bef2a2c76c621",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualCommutation.lean",
+      "dependencies": [
+        "FugledeAudit.ActualIntegralGram"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualClasswiseZeros",
+      "file": "src/FugledeAudit/ActualClasswiseZeros.lean",
+      "bytes": 5896,
+      "sha256": "e94034f65f1bba5c827819f1d303233e6f4febb51050664f4acbe59d1f4c90b2",
+      "git_blob": "be806c3bd80dd2e6012f534823201d00e4db5a91",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualClasswiseZeros.lean",
+      "dependencies": [
+        "FugledeAudit.ActualCommutation"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualSpectralDescent",
+      "file": "src/FugledeAudit/ActualSpectralDescent.lean",
+      "bytes": 3778,
+      "sha256": "fa5976f0a2ba8ffbf5cf8723b1a6fb7e3a9141b830b755f6dffe3bbfb9a8fa25",
+      "git_blob": "6e3e0fc3c217d9bb079d865bb88a1e6efd6dbb63",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualSpectralDescent.lean",
+      "dependencies": [
+        "FugledeAudit.ActualClasswiseZeros",
+        "FugledeAudit.CyclotomicUnitTransfer"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "FugledeAudit.ActualTilingLift",
+      "file": "src/FugledeAudit/ActualTilingLift.lean",
+      "bytes": 2881,
+      "sha256": "401034e8cf87c238bd7c2203f6aa27ca016154c452f03fd3132b4295580ba5b8",
+      "git_blob": "633c54e36d46e16e33c3622178b1f48b8ea31256",
+      "audits": [],
+      "origin": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/ActualTilingLift.lean",
+      "dependencies": [
+        "FugledeAudit.ActualSpectralDescent"
+      ],
+      "license": "MIT"
+    },
+    {
+      "module": "MixedPrimeFuglede",
+      "file": "src/MixedPrimeFuglede.lean",
+      "bytes": 5773,
+      "sha256": "14694a907c99556ae3f705f78a0dabd49e010c5a96298bbd18d3940227474d7f",
+      "git_blob": "09a33cd45c71b114070a860b7513cf5249cb7150",
+      "audits": []
+    },
+    {
+      "module": "Audit",
+      "file": "src/Audit.lean",
+      "bytes": 746,
+      "sha256": "6656d4df9ffe195d3db75cac0ffabab75c3dc8699d7db65da5df3bf3825421d7",
+      "git_blob": "0224dd938e1c0640c2a9e1448f254644c5edaca4",
+      "audits": [
+        "FugledeAudit.automatic_prime_step_descent",
+        "FugledeAudit.quotient_lifts_exact_tiling",
+        "FugledePrimePower.exists_complement_primePow",
+        "FugledePrimePower.individual_registration",
+        "FugledeMixedPrime.spectralPair_matches",
+        "FugledeMixedPrime.uniformComplement_primePow",
+        "FugledeMixedPrime.uniformComplement_mul_odd_prime",
+        "FugledeMixedPrime.uniformComplement_mixedPrimes",
+        "FugledeMixedPrime.registered_commonAtSize",
+        "FugledeMixedPrime.commonFamily_mixedPrimes",
+        "FugledeMixedPrime.individual_mixedPrimes"
+      ]
+    },
+    {
+      "module": "IndependentChecks",
+      "file": "src/IndependentChecks.lean",
+      "bytes": 2325,
+      "sha256": "70acd53966f6aaf742bc6c65964f2ab6e136a63f6f5b29660d9b5417007440c0",
+      "git_blob": "051c606226de7c1f582bfdb8caa7aba905330722",
+      "audits": [
+        "FugledeMixedPrimeReview.exact_common_type",
+        "FugledeMixedPrimeReview.base_modulus_one",
+        "FugledeMixedPrimeReview.two_removed_primes",
+        "FugledeMixedPrimeReview.empty_family_with_collision"
+      ]
+    },
+    {
+      "module": "MixedPrimeControls",
+      "file": "src/MixedPrimeControls.lean",
+      "bytes": 7461,
+      "sha256": "da42b884dfae5b94d649a65d8aa959199d93bdcf5d0a3c7a1aec6592fa6798b5",
+      "git_blob": "44f0ffccfdd966a7c6c1381eabf5acb2cd2e9cd8",
+      "audits": [
+        "FugledeMixedControls.orthogonal_W0",
+        "FugledeMixedControls.orthogonal_W1",
+        "FugledeMixedControls.family_hypotheses",
+        "FugledeMixedControls.arithmetic_hypotheses",
+        "FugledeMixedControls.signed_wrap",
+        "FugledeMixedControls.projected_sets",
+        "FugledeMixedControls.projected_injections",
+        "FugledeMixedControls.full_preimage",
+        "FugledeMixedControls.base_tiling",
+        "FugledeMixedControls.common_explicit_complement",
+        "FugledeMixedControls.family_with_same_complement",
+        "FugledeMixedControls.divisible_orthogonal",
+        "FugledeMixedControls.divisible_projection_collision",
+        "FugledeMixedControls.divisible_tile_still_tiles"
+      ]
+    },
+    {
+      "module": "MixedPrimeExample",
+      "file": "src/MixedPrimeExample.lean",
+      "bytes": 824,
+      "sha256": "58e6a77557f1517a85c0b9f946f41eba788bfba369f39c690ad9539e18e31a70",
+      "git_blob": "e890bd459d50846a076cb4a561b5c0a441365b30",
+      "audits": [
+        "FugledeMixedPrimeReview.actual_modulus_24_projection",
+        "FugledeMixedPrimeReview.actual_modulus_24_consumer"
+      ]
+    },
+    {
+      "module": "ReviewControls",
+      "file": "src/ReviewControls.lean",
+      "bytes": 5896,
+      "sha256": "29100ea5095832b4e0fde7c288f2c7c41e560e40da1c3add6bd351ebf627b51e",
+      "git_blob": "f5a7cf04d4b0f66602448ed6b80ccd95b1031755",
+      "audits": [
+        "FugledeMixedBoundary.common_remainder",
+        "FugledeMixedBoundary.individual_remainder",
+        "FugledeMixedBoundary.common_parent",
+        "FugledeMixedBoundary.individual_parent",
+        "FugledeMixedBoundary.size_matters_at_six",
+        "FugledeMixedBoundary.spectral_with_dividing_cardinality",
+        "FugledeMixedBoundary.physical_projection_fails",
+        "FugledeMixedBoundary.signed_orientation"
+      ]
+    },
+    {
+      "module": "ReviewDependencies",
+      "file": "src/ReviewDependencies.lean",
+      "bytes": 3050,
+      "sha256": "237d75e4c7eb4939600a5e0a8d0633a320de7cad2b2d03d737721a5ce07740f4",
+      "git_blob": "e7dae0b97d85a55103314028e6124f1e8607b705",
+      "audits": [
+        "FugledeAudit.automatic_prime_step_descent",
+        "FugledeAudit.quotient_lifts_exact_tiling",
+        "FugledeMixedPrime.uniformComplement_mixedPrimes",
+        "FugledeMixedPrime.commonFamily_mixedPrimes",
+        "FugledeMixedPrime.individual_mixedPrimes"
+      ]
+    }
+  ],
+  "dependency_controls": {
+    "FugledeAudit.automatic_prime_step_descent": {
+      "modules": 30,
+      "tracked_constants": 247,
+      "donor_constants": 247
+    },
+    "FugledeMixedPrime.uniformComplement_mul_odd_prime": {
+      "modules": 32,
+      "tracked_constants": 256,
+      "donor_constants": 247
+    },
+    "FugledeMixedPrime.uniformComplement_mixedPrimes": {
+      "modules": 32,
+      "tracked_constants": 281,
+      "donor_constants": 247
+    },
+    "FugledeMixedPrime.commonFamily_mixedPrimes": {
+      "modules": 32,
+      "tracked_constants": 283,
+      "donor_constants": 247
+    },
+    "FugledeMixedPrime.individual_mixedPrimes": {
+      "modules": 32,
+      "tracked_constants": 282,
+      "donor_constants": 247
+    }
+  },
+  "python_control": {
+    "file": "verification/exact_small.py",
+    "sha256": "654c05508982e4645ed56e7a0b08a4edc60acf3bb26c4cb73fc0be3b205740b9",
+    "decompositions": [
+      [
+        6,
+        2,
+        [
+          3
+        ],
+        null
+      ],
+      [
+        10,
+        2,
+        [
+          5
+        ],
+        null
+      ],
+      [
+        12,
+        4,
+        [
+          3
+        ],
+        null
+      ],
+      [
+        15,
+        3,
+        [
+          5
+        ],
+        null
+      ],
+      [
+        15,
+        5,
+        [
+          3
+        ],
+        null
+      ],
+      [
+        30,
+        2,
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    ],
+    "spectra": 52613,
+    "eligible_pairs": 15932,
+    "colliding_spectra": 51193
+  }
+}

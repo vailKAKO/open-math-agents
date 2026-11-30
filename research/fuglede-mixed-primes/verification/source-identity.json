@@ -1,0 +1,45 @@
+{
+  "algorithm": "SHA-256",
+  "checked_donor_git_commit": "3c043465f7be7e2ab534cd5230852c18d06ab984",
+  "complete_archive_blobs_compared_with_pinned_git_tree": 52,
+  "packaged_donor_sources_compared_against_archive_and_build_inputs": 30,
+  "packaged_lean_sources_compared_against_origins": 42,
+  "registered_slices": {
+    "H2": {
+      "offset": 1205,
+      "bytes": 542,
+      "sha256": "7133498732dc5b749de020b14798a8fb8e150dba060762c09206bb77bcdf8ae0",
+      "git_blob": "4d73b0b8005c5639e7c5f6a2a27399b4ba574619"
+    },
+    "H1": {
+      "offset": 608,
+      "bytes": 429,
+      "sha256": "a4c524c1e5f105fabb3147ac908dc7860db9a94b0c35b15b39cf65c2d2e3bd3e",
+      "git_blob": "7f13c45d3a22e3defe0aab861fb96149f80a99a6"
+    }
+  },
+  "reviewer_graph_and_replay_graph_identical": true,
+  "total_distinct_root_module_constant_triples": 1349,
+  "per_root": {
+    "FugledeAudit.automatic_prime_step_descent": {
+      "tracked_constants": 247,
+      "sha256_of_sorted_module_space_constant_newline_utf8": "f6cc3e77a6378715f311c4dbf4f8b1b5130b32efd86fb60b1e2ed4fc7115aa73"
+    },
+    "FugledeMixedPrime.commonFamily_mixedPrimes": {
+      "tracked_constants": 283,
+      "sha256_of_sorted_module_space_constant_newline_utf8": "23b04deb4208c0431f390a141400c97a11d20cd09d309c3791fc2656a9d49534"
+    },
+    "FugledeMixedPrime.individual_mixedPrimes": {
+      "tracked_constants": 282,
+      "sha256_of_sorted_module_space_constant_newline_utf8": "f02bc34ee4b6be2ba04bf082a4b0bc369b7189781dd48fea31f1c8750c31d980"
+    },
+    "FugledeMixedPrime.uniformComplement_mixedPrimes": {
+      "tracked_constants": 281,
+      "sha256_of_sorted_module_space_constant_newline_utf8": "3925b7da552fa0903e3e197e97965ea7056eb1ae9e2946d5d43872cae9d52150"
+    },
+    "FugledeMixedPrime.uniformComplement_mul_odd_prime": {
+      "tracked_constants": 256,
+      "sha256_of_sorted_module_space_constant_newline_utf8": "96ddeb7d64364a441fc4d48c2e540056d9bc7feefd9a25d044426ec6d4511d08"
+    }
+  }
+}

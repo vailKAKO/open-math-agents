@@ -1,0 +1,8 @@
+'FugledeMixedBoundary.common_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeMixedBoundary.individual_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeMixedBoundary.common_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeMixedBoundary.individual_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeMixedBoundary.size_matters_at_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeMixedBoundary.spectral_with_dividing_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeMixedBoundary.physical_projection_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeMixedBoundary.signed_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]

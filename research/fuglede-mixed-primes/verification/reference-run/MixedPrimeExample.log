@@ -1,0 +1,2 @@
+'FugledeMixedPrimeReview.actual_modulus_24_projection' depends on axioms: [propext, Quot.sound]
+'FugledeMixedPrimeReview.actual_modulus_24_consumer' depends on axioms: [propext, Classical.choice, Quot.sound]

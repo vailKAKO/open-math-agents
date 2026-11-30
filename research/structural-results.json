@@ -1741,6 +1741,588 @@
       "sha256": "0fb8f525a7cf7d93771b7733a2650f1229a11092fb730726e6a23e04ed89c90f",
       "package": "erdos101-peeling",
       "scope": "Exact negation of the registered peeling H1; witness violates parent NonCollinearFor 5, so no original refutation."
+    },
+    {
+      "file": "fuglede-mixed-primes/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/LICENSES/FugledeAudit-MIT.txt",
+      "sha256": "834d5601a8a13822874e0134510249026040d8821650534efca3358921f5b06a",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/README.md",
+      "sha256": "8a69fd11c555c894ac16b9ab6169b6354c884300ba55d4761884b7ee482a9ae8",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/SHA256SUMS",
+      "sha256": "46e94a32410a1be0f1a78ab4302c420d6afdf9b575cf9e7f5da36ef99e0adb80",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/provenance.json",
+      "sha256": "67d46e2dc74697fc7410386a15f5823075dc5b956cae165eb419c5a7c88bc91c",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/replay.py",
+      "sha256": "74468ec300fab1b10510a6b0e9f63edb006893e83619be69f86df69c370b2483",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/Audit.lean",
+      "sha256": "6656d4df9ffe195d3db75cac0ffabab75c3dc8699d7db65da5df3bf3825421d7",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FormalConjectures/Wikipedia/Fuglede.lean",
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualClasswiseZeros.lean",
+      "sha256": "e94034f65f1bba5c827819f1d303233e6f4febb51050664f4acbe59d1f4c90b2",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualCommutation.lean",
+      "sha256": "f20a1dcf7e4fb046fe8b87ad64d3df72d74ad99110fed3dd418a3e882cff36e8",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualFourierZeros.lean",
+      "sha256": "097707277d47fd763c1cd1d2f324be31dd95aa0073a180f95d6125138fe04f01",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualIntegralGram.lean",
+      "sha256": "ca5926805e464cfc5ce610d35bf339e1ed22a99ac166f9f9a8cf562dcbd62875",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualResidualChain.lean",
+      "sha256": "1ad01c1e2a87c901953f40d1f027165303502eef5398d858e6a05f586f39d8c1",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualSparsePowers.lean",
+      "sha256": "39c147442ab7a47feb8b7258f47055fa4c831960279305f2678ac9e7110f4b4c",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualSpectralDescent.lean",
+      "sha256": "fa5976f0a2ba8ffbf5cf8723b1a6fb7e3a9141b830b755f6dffe3bbfb9a8fa25",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualSpectralProjectors.lean",
+      "sha256": "77e0ad43765e03004dc7c56517f92113532b3694f07a6995b40ee6117bb80a56",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ActualTilingLift.lean",
+      "sha256": "401034e8cf87c238bd7c2203f6aa27ca016154c452f03fd3132b4295580ba5b8",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/BlockAlgebra.lean",
+      "sha256": "8abcdefcbeec97aebecb9c9b152ef3f57828b19e11ab2bd3921d452bd4f8eb08",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/CRTPairing.lean",
+      "sha256": "dbe63274ebd53210c27f1f90e3d6df98d91517829a600398f99666510d7263c5",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/CoordinateLevels.lean",
+      "sha256": "3d2c65e8d6d03a0334e73e759066f119c94d86157de0490d365ac1a515a67f89",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/CoprimeCyclotomic.lean",
+      "sha256": "a788c23af83aff48e1faf90268c9f98a44fd9c3be6ee822c550164125cd55bd9",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/CyclicDimensions.lean",
+      "sha256": "c505b2e3c2371501b52874d9988882888ee0eb3d45349b506fb8e25e2a61b635",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/CyclotomicFourierTransfer.lean",
+      "sha256": "50b4138f998234d847e14966ad6ac0bb8f1feb9a3b0917ec62a5f6ece1fb790f",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/CyclotomicUnitTransfer.lean",
+      "sha256": "64749204142c5744f105e040206bf43126b74ac6e35ca8b39c487a381da316ae",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/FiniteFourierBasics.lean",
+      "sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/FourierUnitary.lean",
+      "sha256": "601c464ddf715c73b5572ddabff48941211213eaa35d0cd25f301448a6196283",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/Integrality.lean",
+      "sha256": "866dee39e93a28f77c2508ad07ed994ac2b286e00a5fe3a1b54469de57f2f74a",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/PaperStatements.lean",
+      "sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/PhaseUnitary.lean",
+      "sha256": "1ee08f687bb31778679210a1113182a4adabe5f9fe9d85394d02c5813226a664",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ProjectionBlocks.lean",
+      "sha256": "7d74d3ae0118fe9651471dc3e3ef101d0ccbaab1710400afd92b31859d18f063",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ReducingSpaces.lean",
+      "sha256": "c1afc9ccd62fd7431af6cfbe4f6fc942dd19d7d33a373bc4c4110ad7de93151b",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ResidualBlockChain.lean",
+      "sha256": "789b8ea37c5ff4d0704cddf40e98cc142272246d00a698256ecc856beb15d59b",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ResidualCompression.lean",
+      "sha256": "2babb5e0e9ce5b49208fcd984ac74ed098dd6a0c5a19a7abcea7b2f3719ee988",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ResidualEigenvalue.lean",
+      "sha256": "6bdeb01f448ac28fefb74754324b066648e260e60e3a7898a2270eee90704095",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/ResidualRestrictions.lean",
+      "sha256": "cad88441ddb5a95b4ca90a890fcdfb43c4cc9ab83e21cea69c237d3890bea28e",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/SparseBlockPowers.lean",
+      "sha256": "4c37744f49f698e50c6d96b31500c2903d6ef2ac1fa5ef61b155a641e05ad8f7",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/SparseProjectionRelations.lean",
+      "sha256": "a9a8d4c1e10a7cb028e52c1cc21cabf32903daacb971583f69f00bae4fee8b43",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledeAudit/SpectralResidualChain.lean",
+      "sha256": "6afc66fcbdec413cd5a854615a1dfad1233e748ed260763e522179ff70e4149e",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/FugledePrimePower.lean",
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/IndependentChecks.lean",
+      "sha256": "70acd53966f6aaf742bc6c65964f2ab6e136a63f6f5b29660d9b5417007440c0",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/MixedPrimeControls.lean",
+      "sha256": "da42b884dfae5b94d649a65d8aa959199d93bdcf5d0a3c7a1aec6592fa6798b5",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/MixedPrimeExample.lean",
+      "sha256": "58e6a77557f1517a85c0b9f946f41eba788bfba369f39c690ad9539e18e31a70",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/MixedPrimeFuglede.lean",
+      "sha256": "14694a907c99556ae3f705f78a0dabd49e010c5a96298bbd18d3940227474d7f",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/ReviewControls.lean",
+      "sha256": "29100ea5095832b4e0fde7c288f2c7c41e560e40da1c3add6bd351ebf627b51e",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/src/ReviewDependencies.lean",
+      "sha256": "237d75e4c7eb4939600a5e0a8d0633a320de7cad2b2d03d737721a5ce07740f4",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/exact_small.py",
+      "sha256": "654c05508982e4645ed56e7a0b08a4edc60acf3bb26c4cb73fc0be3b205740b9",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/Audit.log",
+      "sha256": "c2c24ac80ebd99cef42b4767df9f186601b5fa213ad0022ad96ee80470532dc1",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FormalConjectures.Wikipedia.Fuglede.log",
+      "sha256": "1717b167dcfd08699e84bd4a248dc21efb1f7494dfd39614a87d1d5d8d1e8e94",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualClasswiseZeros.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualCommutation.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualFourierZeros.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualIntegralGram.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualResidualChain.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualSparsePowers.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualSpectralDescent.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualSpectralProjectors.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ActualTilingLift.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.BlockAlgebra.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.CRTPairing.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.CoordinateLevels.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.CoprimeCyclotomic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.CyclicDimensions.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.CyclotomicFourierTransfer.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.CyclotomicUnitTransfer.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.FiniteFourierBasics.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.FourierUnitary.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.Integrality.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.PaperStatements.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.PhaseUnitary.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ProjectionBlocks.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ReducingSpaces.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ResidualBlockChain.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ResidualCompression.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ResidualEigenvalue.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.ResidualRestrictions.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.SparseBlockPowers.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.SparseProjectionRelations.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledeAudit.SpectralResidualChain.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/FugledePrimePower.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/IndependentChecks.log",
+      "sha256": "05c1b7a9603a825882d7ef67df6a4448408d190a4aedf06897cbe4213e358845",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/MixedPrimeControls.log",
+      "sha256": "dbbca9c6a7159a4bdee29e134656f06fa859e68e43a3c101c2c02efc45ef460c",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/MixedPrimeExample.log",
+      "sha256": "7529393a2620d574cf574f0f2c056cc6a938fe188055c94b2894380401f41086",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/MixedPrimeFuglede.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/ReviewControls.log",
+      "sha256": "2ef949b5db6240384fc9b336d2ed60532fe4da01e0262c3c2f327227c305485e",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/ReviewDependencies.log",
+      "sha256": "ee36d1f8ce009125109ea9f242f38088cc385b5dec87055be4407dc4bca513e2",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/receipt.json",
+      "sha256": "55215d90e5e0b250c6ea27e6ba201e14bd6e37318cae41e54d432a39757b6e6b",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reference-run/small_cyclic_groups.log",
+      "sha256": "17f877dfaa47eec7fb6623f66edcad1a902a23e17a53fad8a63909b5a5a64bda",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/reporting-tests.txt",
+      "sha256": "d3233e77ec9cfedffdf486bf5c5446e352e8a0f969eb8f78384ca23701b761ea",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/source-identity.json",
+      "sha256": "6f2a2b70c038ac7c537a2262f02f0edf5eb3376f5632e73cd91a1874edb433c3",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "fuglede-mixed-primes/verification/test_replay.py",
+      "sha256": "ec4ef59d032f2fb0bbb7779383fa22905554c3301dc8c55766731eae2a27704e",
+      "package": "fuglede-mixed-primes",
+      "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
     }
   ]
 }

@@ -1,0 +1,78 @@
+[
+  {
+    "N": 6,
+    "base": 2,
+    "removed": [
+      3
+    ],
+    "bounded_sizes": null,
+    "spectra": 42,
+    "realized": 15,
+    "colliding_projected_spectra_without_tile": 27,
+    "eligible_pairs": 81
+  },
+  {
+    "N": 10,
+    "base": 2,
+    "removed": [
+      5
+    ],
+    "bounded_sizes": null,
+    "spectra": 770,
+    "realized": 35,
+    "colliding_projected_spectra_without_tile": 735,
+    "eligible_pairs": 325
+  },
+  {
+    "N": 12,
+    "base": 4,
+    "removed": [
+      3
+    ],
+    "bounded_sizes": null,
+    "spectra": 2730,
+    "realized": 147,
+    "colliding_projected_spectra_without_tile": 2583,
+    "eligible_pairs": 1377
+  },
+  {
+    "N": 15,
+    "base": 3,
+    "removed": [
+      5
+    ],
+    "bounded_sizes": null,
+    "spectra": 26760,
+    "realized": 140,
+    "colliding_projected_spectra_without_tile": 26545,
+    "eligible_pairs": 1450
+  },
+  {
+    "N": 15,
+    "base": 5,
+    "removed": [
+      3
+    ],
+    "bounded_sizes": null,
+    "spectra": 21846,
+    "realized": 258,
+    "colliding_projected_spectra_without_tile": 21093,
+    "eligible_pairs": 1674
+  },
+  {
+    "N": 30,
+    "base": 2,
+    "removed": [
+      3,
+      5
+    ],
+    "bounded_sizes": [
+      1,
+      2
+    ],
+    "spectra": 465,
+    "realized": 255,
+    "colliding_projected_spectra_without_tile": 210,
+    "eligible_pairs": 11025
+  }
+]
