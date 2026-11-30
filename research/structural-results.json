@@ -1234,6 +1234,135 @@
       "validation": "Three bounded controls for failed or overlapping invocations. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
       "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
+    },
+    {
+      "file": "casas-quartic/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/README.md",
+      "sha256": "8738181d6fc5c03b29295de344052b94d9541db426c88a77c8661db43f866884",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/SHA256SUMS",
+      "sha256": "aa611056218c85e21d9a31c30350f59311963d32dfb29e4ef4b0f325fad149d5",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/provenance.json",
+      "sha256": "1552c4cd49e36a6e85af5295a5e74acf7368d5b1363ffedf83d26fede2de673b",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/replay.py",
+      "sha256": "abec622f045185ba11ee37885bbae70cf62b04857f9c5c6b39806ff19af815be",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/src/FormalConjectures/Paper/CasasAlvero.lean",
+      "sha256": "3407889ca9e43a7a9c392a1172dd72d70ba718cb72cdda0b8d2cc3ca6f887d92",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/src/IndependentQuarticAudit.lean",
+      "sha256": "bb1a983b6ab152263db9b080929e1630061da7102f0122095bdd9f157b13d841",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/src/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.lean",
+      "sha256": "ce8910f9bd2738051350327c0fc865dcdd9a557b57edcaa8c6e81064d0a84798",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/src/PublishedDoublePrimePower.lean",
+      "sha256": "5ea72e05411b3ca4a1c4db9b306ec2036227930f8e5e11321ed180e590a5008b",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/src/ReviewedQuartic.lean",
+      "sha256": "4e97c8f027df246af2aa4723a195dee05707644c61bd865a0994442c4593f886",
+      "checked_declarations": [
+        "CasasAlveroGoodPrime.four_mul_prime_power",
+        "CasasAlveroGoodPrime.large_degree_from_complement"
+      ],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/src/ReviewedQuartic.lean.notice",
+      "sha256": "7e01157ba92ede35f2fdddd34376f633ab8dcbf772f6d35ae1dce39d0c557747",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/test_reporting.py",
+      "sha256": "e1c688290ad0d76a37d3b355a24c447de617c7cb7c0dd2a0903f196b7c70ec19",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
+    },
+    {
+      "file": "casas-quartic/verification/full-replay.json",
+      "sha256": "9642c9f23fd3d2e559255f177188e972abad05aa762a426f735a66cc001cca04",
+      "checked_declarations": [],
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     }
   ]
 }

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+    "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+    "FormalConjectures/Paper/CasasAlvero.lean": "3407889ca9e43a7a9c392a1172dd72d70ba718cb72cdda0b8d2cc3ca6f887d92"
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.Paper.CasasAlvero",
+      "role": "original",
+      "file": "src/FormalConjectures/Paper/CasasAlvero.lean",
+      "bytes": 6824,
+      "sha256": "3407889ca9e43a7a9c392a1172dd72d70ba718cb72cdda0b8d2cc3ca6f887d92",
+      "git_blob_sha1": "2bff515e896db68f4f1b81058931ec5483780ff5",
+      "credit": "The Formal Conjectures Authors",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/CasasAlvero.lean"
+    },
+    {
+      "module": "OMAReductions.R_CasasAlvero_casas_alvero_conjecture_R2",
+      "role": "registered reduction",
+      "file": "src/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.lean",
+      "bytes": 2878,
+      "sha256": "ce8910f9bd2738051350327c0fc865dcdd9a557b57edcaa8c6e81064d0a84798",
+      "git_blob_sha1": "137e3693e5c96cd5b2c8edafa21615e14c35982b",
+      "credit": "@dogaozden",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/f42c87efe34c0c1056e6c9040757b7042920b5ab/reductions/CasasAlvero.casas_alvero_conjecture.R2.lean"
+    },
+    {
+      "module": "PublishedDoublePrimePower",
+      "role": "published donor",
+      "file": "src/PublishedDoublePrimePower.lean",
+      "bytes": 20380,
+      "sha256": "5ea72e05411b3ca4a1c4db9b306ec2036227930f8e5e11321ed180e590a5008b",
+      "git_blob_sha1": "5aa92dd76a56f97efa3e0b8f9f5170d2ea679ad5",
+      "credit": "Original Lean proof by @nitdaman, as credited in its retained header",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/66c6e80b4bf88b32fdb043b3dd98eeebbd29c1eb/proofs/CasasAlvero.casas_alvero.double_prime_power.lean"
+    },
+    {
+      "module": "ReviewedQuartic",
+      "role": "quartic family",
+      "file": "src/ReviewedQuartic.lean",
+      "bytes": 25669,
+      "sha256": "4e97c8f027df246af2aa4723a195dee05707644c61bd865a0994442c4593f886",
+      "git_blob_sha1": "92219c70af9872c3409181924e428f0356bb5f40",
+      "credit": "Quartic family formalization, 2026-11-30, retaining the credited donor prefix"
+    },
+    {
+      "module": "IndependentQuarticAudit",
+      "role": "independent controls and source comparison",
+      "file": "src/IndependentQuarticAudit.lean",
+      "bytes": 6832,
+      "sha256": "bb1a983b6ab152263db9b080929e1630061da7102f0122095bdd9f157b13d841",
+      "git_blob_sha1": "339685c0a85694fd214e71df6a1fe8960c204bb7",
+      "credit": "Independent formal checks, 2026-11-30"
+    }
+  ],
+  "valuation_prefix": {
+    "donor_byte_offset": 0,
+    "quartic_byte_offset": 62,
+    "bytes": 11412,
+    "sha256": "9a476805ac05d0bf6460c2c096c4925c5b8d33182c87c19de34859a520478fc7"
+  },
+  "literature": [
+    {
+      "author": "Mustapha Chellali",
+      "url": "https://arxiv.org/abs/1211.2059v1",
+      "relevance": "The abstract records degree 4p^e for p outside 3, 5, 7."
+    },
+    {
+      "authors": "Jan Draisma and Johan P. de Jong",
+      "url": "https://math-unibe.ch/jdraisma/publications/erratumcasasalvero.pdf",
+      "relevance": "Theorem 7 also excludes 5. The authors credit Christiaan van de Woestijne for pointing out the error."
+    },
+    {
+      "authors": "Hans-Christian Graf von Bothmer, Oliver Labs, Josef Schicho and Christiaan van de Woestijne",
+      "url": "https://arxiv.org/abs/math/0605090",
+      "relevance": "Characteristic-p reduction and the known prime-power and twice-prime-power families."
+    }
+  ],
+  "license": "Apache-2.0"
+}

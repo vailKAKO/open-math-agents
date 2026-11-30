@@ -1,0 +1,168 @@
+{
+  "run_id": "69b702b7fb2049f0a7a92e79e1cc0dd2",
+  "status": "passed",
+  "mode": "all bundled sources",
+  "started_utc": "2026-11-30T12:52:19+00:00",
+  "current_stage": "complete",
+  "provenance_sha256": "1552c4cd49e36a6e85af5295a5e74acf7368d5b1363ffedf83d26fede2de673b",
+  "driver_sha256": "abec622f045185ba11ee37885bbae70cf62b04857f9c5c6b39806ff19af815be",
+  "threads": 2,
+  "stages": [
+    {
+      "module": "FormalConjectures.Paper.CasasAlvero",
+      "source_sha256": "3407889ca9e43a7a9c392a1172dd72d70ba718cb72cdda0b8d2cc3ca6f887d92",
+      "fresh_bundled_imports": [],
+      "seconds": 5.005,
+      "exit": 0,
+      "audits": {},
+      "warnings": 4,
+      "output": "<package>/src/FormalConjectures/Paper/CasasAlvero.lean:124:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/Paper/CasasAlvero.lean:135:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/Paper/CasasAlvero.lean:146:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/Paper/CasasAlvero.lean:162:8: warning: declaration uses `sorry`\n",
+      "checks": []
+    },
+    {
+      "module": "OMAReductions.R_CasasAlvero_casas_alvero_conjecture_R2",
+      "source_sha256": "ce8910f9bd2738051350327c0fc865dcdd9a557b57edcaa8c6e81064d0a84798",
+      "fresh_bundled_imports": [
+        "FormalConjectures.Paper.CasasAlvero"
+      ],
+      "seconds": 5.51,
+      "exit": 0,
+      "audits": {},
+      "warnings": 1,
+      "output": "<package>/src/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.lean:41:2: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n",
+      "checks": []
+    },
+    {
+      "module": "PublishedDoublePrimePower",
+      "source_sha256": "5ea72e05411b3ca4a1c4db9b306ec2036227930f8e5e11321ed180e590a5008b",
+      "fresh_bundled_imports": [
+        "FormalConjectures.Paper.CasasAlvero"
+      ],
+      "seconds": 7.118,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "ReviewedQuartic",
+      "source_sha256": "4e97c8f027df246af2aa4723a195dee05707644c61bd865a0994442c4593f886",
+      "fresh_bundled_imports": [
+        "OMAReductions.R_CasasAlvero_casas_alvero_conjecture_R2",
+        "FormalConjectures.Paper.CasasAlvero"
+      ],
+      "seconds": 7.936,
+      "exit": 0,
+      "audits": {
+        "CasasAlveroGoodPrime.contract_normalized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "_private.ReviewedQuartic.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroGoodPrime.lift_good_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuartic.no_normalized_quartic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroGoodPrime.four_mul_prime_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroGoodPrime.large_degree_from_complement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": 0,
+      "output": "'CasasAlveroGoodPrime.contract_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.ReviewedQuartic.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CasasAlveroGoodPrime.lift_good_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuartic.no_normalized_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroGoodPrime.four_mul_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroGoodPrime.large_degree_from_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "checks": []
+    },
+    {
+      "module": "IndependentQuarticAudit",
+      "source_sha256": "bb1a983b6ab152263db9b080929e1630061da7102f0122095bdd9f157b13d841",
+      "fresh_bundled_imports": [
+        "ReviewedQuartic",
+        "PublishedDoublePrimePower"
+      ],
+      "seconds": 6.921,
+      "exit": 0,
+      "audits": {
+        "CasasAlveroGoodPrime.contract_normalized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroGoodPrime.lift_good_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroGoodPrime.four_mul_prime_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroGoodPrime.large_degree_from_complement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentQuartic.originalWithRemainingDegrees": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentQuartic.fortyFour": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentQuartic.exponentZero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentQuartic.badThree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentQuartic.badFive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentQuartic.badSeven": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentQuartic.goodTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": 0,
+      "output": "'CasasAlveroGoodPrime.contract_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroGoodPrime.lift_good_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroGoodPrime.four_mul_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroGoodPrime.large_degree_from_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentQuartic.originalWithRemainingDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentQuartic.fortyFour' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentQuartic.exponentZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentQuartic.badThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentQuartic.badFive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentQuartic.badSeven' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IndependentQuartic.goodTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\nMatched 7 reachable donor declarations and their direct dependencies, after renaming the private module prefix\nMatched donor declarations [_private.PublishedDoublePrimePower.0.CasasAlveroDoublePrimePower.coeff_comp_C_mul_X,\n _private.PublishedDoublePrimePower.0.CasasAlveroDoublePrimePower.eval_hasseDeriv_comp_linear,\n _private.PublishedDoublePrimePower.0.CasasAlveroDoublePrimePower.exists_max_in_valuationSubring,\n _private.PublishedDoublePrimePower.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p,\n _private.PublishedDoublePrimePower.0.CasasAlveroDoublePrimePower.exists_valuationSubring_charP_residueField,\n _private.PublishedDoublePrimePower.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p._proof_1_1,\n _private.PublishedDoublePrimePower.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p._simp_1_2]\n",
+      "checks": []
+    }
+  ],
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "finished_utc": "2026-11-30T12:52:53+00:00",
+  "seconds": 33.521
+}
