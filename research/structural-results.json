@@ -64,6 +64,14 @@
         "monotone_odd_pivots_do_not_suffice"
       ],
       "prior_overlap": "@uwe-schwarz archive contains earlier finite-stage nonvanishing and same numerical counterexample; independently formalized here."
+    },
+    {
+      "file": "oeis-a190638-countermodels.lean",
+      "sha256": "4eb14d20fab6ee2e1380128148eab35eac150d26704cc6a79786b54b5e0a7441",
+      "checked_declarations": [
+        "zero_residue_countermodel"
+      ],
+      "scope": "Countermodel to weakened conditions only; explicitly fails the defining first power congruence."
     }
   ]
 }

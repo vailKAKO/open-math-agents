@@ -21,6 +21,12 @@ Prior overlap: @leonidasbuechler desk note501098 already proves the prime-square
 Wieferich condition and9 nondivisibility, states the power characterization
 informally, and records much larger finite searches. These overlap claims are
 not novel; the corresponding local proofs were derived independently.
+The companion oeis-a190638-countermodels.lean proves that n=1463649 is
+squarefree and satisfies n=1 mod4, n=0 mod3, the complementary power equation,
+and gcd(orderOf(2 mod n),n*(2*n-1))=1, but fails the defining mod-n equation.
+Thus replacing that exact equation by order coprimality cannot prove the target.
+The modular powers use explicit binary-step kernel certificates. This is not
+a counterexample to the original sequence conjecture.
 Remaining: general composite terms may still have residues0 or1 modulo3;
 these lemmas do not prove either open residue-exclusion step.
 
