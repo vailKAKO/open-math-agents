@@ -1,0 +1,9 @@
+{
+  "Player": true,
+  "Player.other": true,
+  "Outcome": true,
+  "Outcome.neg": true,
+  "Outcome.best": true,
+  "valueAux": true,
+  "value": true
+}

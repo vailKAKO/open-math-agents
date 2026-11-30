@@ -8,7 +8,7 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "workers": "Five exclusive gpt-6-astra/max workers (three native, two CLI); root independently reviews and compiles snapshots.",
+  "workers": "Five exclusive gpt-6-astra/max proof tracks, useful disjoint auxiliaries without a fixed cap, and a separate workflow auditor; root independently reviews and compiles snapshots.",
   "files": [
     {
       "file": "oeis-a190638-composite.lean",
@@ -176,6 +176,20 @@
         "not_term_prime_square"
       ],
       "scope": "Unbounded square-root and balanced-semiprime exclusions; no prime square is a term. General composite A/B compatibility remains open."
+    },
+    {
+      "file": "catchup-reflection/LossReflection.lean",
+      "sha256": "f4e9b26c9cc4a9263ff87afbf99b9b0304fdb7faefb495bc40ddbf7dedb6ddb4",
+      "checked_declarations": [
+        "win_of_loss_and_midpoint_turn",
+        "win_at_reflection",
+        "midpoint_missing_of_two_losses",
+        "core_three_loss_of_eight_shadow",
+        "core_odd_win_except_three",
+        "core_one_nonloss_of_nonwinning_witness"
+      ],
+      "scope": "Reflection of a losing deficit through an available counter gives a win at the unequal reflected deficit; conditional eight-shadow consequences. Eight pinned dependency modules independently rebuilt and credited. Original interval conjecture remains open.",
+      "dependency_manifest": "catchup-reflection/manifest.json"
     }
   ]
 }

@@ -151,3 +151,13 @@ an overflowing merged gap gives an exact new head, and violation of that
 budget forces the new head above1. This pinpoints a necessary obstruction;
 it does not prove actual lucky pivots always avoid it. Root checked six
 audits and compared the Gilbreath recurrence up to the bound-variable name.
+
+Catch-Up — catchup-reflection/LossReflection.lean
+A loss at deficit d and an available counter x imply a win at deficit e
+when d+e=2x and d!=e. Two distinct losing deficits therefore cannot have
+an available arithmetic midpoint. These exact-rule results constrain the
+eight-shadow/core obstruction, but its nonloss remains open. The file reuses
+the credited pinned Catch-Up strategy library; eight dependency sources were
+independently rebuilt and the original evaluator compared with pinned FC.
+See catchup-reflection/README.txt for reproduction and the two no-op tactic
+removals needed for Lean4.33.1. All six new audits use only allowed axioms.

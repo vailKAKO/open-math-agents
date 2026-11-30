@@ -1,0 +1,47 @@
+[
+  {
+    "module": "CatchUp.Reference",
+    "file": "CatchUp/Reference.lean",
+    "sha256": "12b347c657395228a5b12feb120904896303281bc9980000cdeb5a0663b2888b"
+  },
+  {
+    "module": "CatchUp.CompletedTurn",
+    "file": "CatchUp/CompletedTurn.lean",
+    "sha256": "df83014df41e666e25188bdd0dc8995c9f6c5bf0a178c066083895a1abd2095c"
+  },
+  {
+    "module": "CatchUp.WinningOpening",
+    "file": "CatchUp/WinningOpening.lean",
+    "sha256": "df3b2fe89191f5215f1fe2ec851e5641348f9fb353e5ec3e1107263b9f9aa904"
+  },
+  {
+    "module": "CatchUp.Classifier",
+    "file": "CatchUp/Classifier.lean",
+    "sha256": "9b951ef2546438c24d7a8fdff39d8eaf333bddd381179aac65c439e9b160296e"
+  },
+  {
+    "module": "CatchUp.Executable",
+    "file": "CatchUp/Executable.lean",
+    "sha256": "0d5858766e65d06ee17e4abef07e25631cb1c7b5727c039dc4ad60e8aac15532"
+  },
+  {
+    "module": "CatchUp.ZeroDeficit",
+    "file": "CatchUp/ZeroDeficit.lean",
+    "sha256": "4915c606142db266ce813db8f2762a14372cac5c5fce4f46a59863b3ecb1e72c"
+  },
+  {
+    "module": "CatchUp.ExactSumLossObstruction",
+    "file": "CatchUp/ExactSumLossObstruction.lean",
+    "sha256": "1ed34a34245e9feba1066827a30e541f980970404a75b5b3c8e880a0a908ef2f"
+  },
+  {
+    "module": "CatchUp.PairEntranceShadow",
+    "file": "CatchUp/PairEntranceShadow.lean",
+    "sha256": "0095166e222472929fe777b90c692c94aae1c20275e4b671040cc9b4b9dac7a2"
+  },
+  {
+    "module": "LossReflection",
+    "file": "LossReflection.lean",
+    "sha256": "f4e9b26c9cc4a9263ff87afbf99b9b0304fdb7faefb495bc40ddbf7dedb6ddb4"
+  }
+]

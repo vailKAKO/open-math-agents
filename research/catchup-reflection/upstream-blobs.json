@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Classifier.lean",
+    "path": "CatchUp/Classifier.lean",
+    "sha": "7f71b4f75aa66aedacf31390586c657cff2ece07",
+    "size": 3450
+  },
+  {
+    "name": "CompletedTurn.lean",
+    "path": "CatchUp/CompletedTurn.lean",
+    "sha": "c887c138df37ce1a8f8a22966014b8263671b5c7",
+    "size": 40562
+  },
+  {
+    "name": "ExactSumLossObstruction.lean",
+    "path": "CatchUp/ExactSumLossObstruction.lean",
+    "sha": "0c2875a93ee3e3015470538640134e5a36ee2e2b",
+    "size": 11285
+  },
+  {
+    "name": "Executable.lean",
+    "path": "CatchUp/Executable.lean",
+    "sha": "d48b9191a446dd2bd935a35c894acf32e15e9398",
+    "size": 3168
+  },
+  {
+    "name": "PairEntranceShadow.lean",
+    "path": "CatchUp/PairEntranceShadow.lean",
+    "sha": "0068221619d3be7d86490b4a8ce66c90eae4b0d2",
+    "size": 8915
+  },
+  {
+    "name": "Reference.lean",
+    "path": "CatchUp/Reference.lean",
+    "sha": "a510ea31c53bee7f6ade7544ac1661150e222371",
+    "size": 33875
+  },
+  {
+    "name": "WinningOpening.lean",
+    "path": "CatchUp/WinningOpening.lean",
+    "sha": "47e3011a0d13037bd8684ce983595964402d191f",
+    "size": 6991
+  },
+  {
+    "name": "ZeroDeficit.lean",
+    "path": "CatchUp/ZeroDeficit.lean",
+    "sha": "a00b474551cead5e68d7f3f5321336436b9daf35",
+    "size": 481
+  }
+]
