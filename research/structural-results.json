@@ -1,5 +1,5 @@
 {
-  "status": "Verified partial research and a complete formalization of a previously published rank-32 lower bound; no new open parent conjecture claimed solved.",
+  "status": "Verified partial research and complete formalizations of previously published results; no new open parent conjecture claimed solved.",
   "date": "2026-11-30",
   "lean": "4.33.1",
   "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
@@ -743,7 +743,7 @@
       ],
       "scope": "Every planar set of at least nine points contains an angle at least 5pi/7; the exact registered minimax function equals 5pi/7 for N=9 and N=10. This closes the n=4 instance of the second Sendov lower bound, not its universal n>=4 statement. The first remaining first-branch case is eleven points at 3pi/4; the second branch remains open here for n>=5.",
       "validation": "Root checked the original minimax definition verbatim; reviewed angular sectors, strict phase inequalities, mask cover and clique completeness, certificate-checker soundness, and final upper/lower assembly. The upper construction matches the previously reviewed SendovBase up to removed unused alternatives and an elaborator limit. All 1470 cases are certified in Lean, not trusted external search. Root independent compile exited 0 on pinned Lean 4.33.1; all 15 audits use only permitted axioms.",
-      "credits": "Known bounds of Bl. Sendov, Acta Math. Hungar. 69 (1995), 27\u201346, Theorem 4.1, DOI 10.1007/BF01874605; sector method uses Lemmas 3.3 and 3.7. Upper construction credited to @graydeveloper01, merged R1 blob c92ff58080b449b8e453794d233fda831432cdab. No claim of new mathematical bounds."
+      "credits": "Known bounds of Bl. Sendov, Acta Math. Hungar. 69 (1995), 27–46, Theorem 4.1, DOI 10.1007/BF01874605; sector method uses Lemmas 3.3 and 3.7. Upper construction credited to @graydeveloper01, merged R1 blob c92ff58080b449b8e453794d233fda831432cdab. No claim of new mathematical bounds."
     },
     {
       "file": "erdos-504-circle-capacity.lean",
@@ -755,7 +755,7 @@
       ],
       "scope": "Both Sendov cardinality capacities hold for generalized configurations whose distinct group centers lie on one circle. Cross-group directions are center chords, internal directions are arbitrary nonzero antisymmetric vectors obeying the stated angle bound. The reduction from an arbitrary planar configuration to this special family remains unproved here.",
       "validation": "Root reviewed sector-set injectivity, exact floor/residual counting, cyclic merging, chord angles, clearance on both orientations, wraparound indexing, and the final grouped-cardinality consumer. The common-circle and cross-direction assumptions remain explicit. Root independent compile exited 0 on pinned Lean 4.33.1; all 3 audits use only permitted axioms.",
-      "credits": "Known bounds of Bl. Sendov, Acta Math. Hungar. 69 (1995), 27\u201346, Theorem 4.1, DOI 10.1007/BF01874605; sector method uses Lemmas 3.3 and 3.7. Upper construction credited to @graydeveloper01, merged R1 blob c92ff58080b449b8e453794d233fda831432cdab. No claim of new mathematical bounds."
+      "credits": "Known bounds of Bl. Sendov, Acta Math. Hungar. 69 (1995), 27–46, Theorem 4.1, DOI 10.1007/BF01874605; sector method uses Lemmas 3.3 and 3.7. Upper construction credited to @graydeveloper01, merged R1 blob c92ff58080b449b8e453794d233fda831432cdab. No claim of new mathematical bounds."
     },
     {
       "file": "green-23-restricted-spectral-recurrence.lean",
@@ -832,6 +832,21 @@
       "validation": "Root independently ran the official checker on the exact registered target after source/provenance review; accepted with only propext, Classical.choice and Quot.sound. The 336290-byte reused checker and Mordell-Weil prefix matches accepted rank 31 blob exactly. An independent Astra/max reviewer recomputed all 32 rational-point transformations, gcd 108 and discriminants, 32 labels over 25 primes, 1024 character bits, both binary inverse products and zero 2-torsion mod 7. Full finite certificate is reduced in the Lean kernel.",
       "credits": "Elkies-Klagsbrun-Li, ICARM curve 6782; ICARM and NSF Grant DMS 2425401. Bhavik Mehta GPL-3.0-only certificate checker; Michael Stoll and Mathlib Apache-2.0 Mordell-Weil and height code; @luciusacarr accepted OMA rank 31 integration; Formal Conjectures Authors 2025 definitions. See rank32-known/NOTICE.txt and both supplied licenses.",
       "license": "GPL-3.0-only combined proof; retained Apache-2.0 component notices"
+    },
+    {
+      "file": "fuglede-common-cyclic-spectrum.lean",
+      "sha256": "dbd8fc8e8967a392b29da976a2a7b2b01de0b4f3bce6395f402c95288201b5bd",
+      "checked_declarations": [
+        "KnownAnalysis.Fuglede.hyperbolicRatio_posSemidef",
+        "KnownAnalysis.Fuglede.norm_eq_of_inverse_orthogonal",
+        "KnownAnalysis.Fuglede.normalized_nodes_torsion",
+        "KnownAnalysis.Fuglede.commonCyclicSpectrum_of_torsion",
+        "KnownAnalysis.Fuglede.commonCyclicSpectrum"
+      ],
+      "scope": "Complete common cyclic spectrum theorem for every finite family of integer sets with a common p-point real exponential spectrum, p>0. One modulus works for all sets, with injective integer reduction. This is H1 of merged Fuglede dim_1 R1.H4.R1, a known consequence of Fu–Song rationality. The universal tiling H2 and the parent Fuglede conjecture remain separate. Exact desk acquisition refused reported_solved_elsewhere; no upstream PR or new mathematical-result claim.",
+      "validation": "Official exact registered OMA.solution accepted without warnings and only standard three axioms. Root checked the monic mask polynomial, every field embedding, Kronecker step, phase identities for negative integers, large common modulus, frequency distinctness, empty-family case and actual source consumer. An independent Astra/max reviewer replayed the analytic kernel and rigidity with 16 permitted axiom audits; normalized and negative-exponent controls passed. The standalone Mathlib-only file has identical proof declarations to the checked exact wrapper and was independently recompiled by root with all five audits.",
+      "credits": "Xiao-Ye Fu and Zi-Jian Song, Rational Spectra for Finite Hadamard Pairs and Bounded Spectral Sets on the real line, arXiv:2607.19858v1, Lemma4.1 and Theorems1.1–1.2. Exact H1 and its consumer by Alewawa, merged PR20031, source Git blob4a7dec96c29c8bc55d20c0fe461137924b9567f4. New Mathlib-based formal proof; no external Lean source copied beyond the attributed registered proposition.",
+      "license": "Apache-2.0"
     }
   ]
 }

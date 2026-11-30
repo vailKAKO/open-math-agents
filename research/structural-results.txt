@@ -1,11 +1,12 @@
 Checked structural results from disjoint research tracks
 2026-11-30, owner vailKAKO
 
-These files do not solve their parent conjectures. They import Mathlib and copy
-exact source definitions into separate namespaces. Each named result was checked
-independently by the coordinator, and its printed axioms are among propext,
-Classical.choice, Quot.sound. Original encodings and reused proofs are credited
-in the files. Research workers: five exclusive gpt-6-astra / max workers.
+This collection contains partial research and complete formalizations of known
+published results. Each entry states its exact scope and remaining parent goals.
+The coordinator independently checked each named result; its printed axioms are
+among propext, Classical.choice and Quot.sound. Original encodings and reused
+proofs are credited in the files. The five current exclusive main tracks use
+Sol and Astra at max effort, with disjoint proof and review auxiliaries.
 
 A190638 — oeis-a190638-composite.lean
 Source: https://oeis.org/A190638
@@ -398,3 +399,7 @@ Original registered positive-leg statement Green23.green_23 from pinned FormalCo
 Rank32 — complete formalization of a known published lower bound
 The exact registered existence of a rational elliptic curve of rank at least32 is formally proved. The mathematical result and points were already published by Elkies, Klagsbrun and Li in ICARM curve6782, November12. No new open-problem solution or exact rank upper bound is claimed. Root official checker accepted the exact-target adapter with only permitted axioms, after independent source and arithmetic review. The catalogue source-status correction was reported; no upstream proof PR has been submitted.
 The combined proof has its own GPL-3.0-only package with original Apache-2.0 notices, full license copies and reproducibility details: rank32-known/NOTICE.txt.
+
+Fuglede — complete common cyclic spectrum theorem
+For a finite family of integer sets with a common p-point real exponential spectrum (p>0), one positive modulus admits a common p-point cyclic spectrum and embeds each set without collisions. This formalizes the known rationality argument of Fu and Song, arXiv:2607.19858v1, Theorems1.1–1.2, and proves exactly H1 of Alewawa's merged reduction PR20031. Universal cyclic tiling H2 and the parent conjecture remain separate.
+The official exact-target check accepted with no warnings and only permitted axioms. Root independently reviewed the algebraic-integer and residue arguments; an Astra/max reviewer independently replayed the hyperbolic kernel and rigidity, including normalized and negative-exponent controls (16 axiom audits). The published Mathlib-only proof is declaration-for-declaration identical to the checked adapter and passed root replay with five audits. The desk refused acquisition as reported_solved_elsewhere, so no upstream PR was opened. File: fuglede-common-cyclic-spectrum.lean. Primary source: https://arxiv.org/abs/2607.19858v1 .
