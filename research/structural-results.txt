@@ -281,3 +281,16 @@ the dependency graph, so the existing cubic lower bound applies. Root
 reviewed the pruning, bound and consumers, matched the source predicate
 verbatim and compiled all eight allowed-axiom audits. Original H1/H2 remain
 open. The single Sol helper and Astra assembly are not a model comparison.
+
+Erdos504 — erdos-504-sendov-three.lean
+The registered Sendov equality is proved for n=3 and every N from 5 to 8:
+3*pi/5 at 5 and 2*pi/3 at 6,7,8. For every finite planar configuration
+of at least k points, 3<=k<=6, some angle is at least pi-2*pi/k. The lower
+bound follows from short polar sectors, strict supporting projections and
+a rotated grid injecting the points into k-1 directions under the negated
+angle bound. The upper constructions and supremum bookkeeping credit
+@graydeveloper01's merged R1. Root checked the exact source definition,
+reviewed the lower argument and equality assembly, and independently
+compiled all four permitted-axiom audits. These values are known from
+Erdos-Szekeres and Sendov, not newly discovered mathematical bounds.
+The two sharp general lower bounds for n>=4 remain unresolved here.

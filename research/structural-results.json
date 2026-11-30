@@ -374,6 +374,19 @@
       "scope": "No term is 3*p^3 for any prime p. Also excludes 3*p*q for primes with 3*p < 2*q and 3*q+2 < 4*p^2. Both exclude the weaker BCompatible predicate; general H1/H2 remain unresolved.",
       "validation": "Root compiled all eight permitted-axiom audits, checked the verbatim source predicate and reviewed the exponent-three pruning, dependency graph, cubic bound and both consumers.",
       "credits": "A190638 by Alzhekeyev Ascar M; translation @bear20252026, R1 @ellisjr, R2 @YevhenDiachenko0. Prior Wieferich/no9 and searches @leonidasbuechler note501098. One exponent-pruning helper gpt-6.2-sol/max, assembly gpt-6-astra/max."
+    },
+    {
+      "file": "erdos-504-sendov-three.lean",
+      "sha256": "6648dfb03e48994956e23e047562cc65579b1f5c163558ac3eaa8a24e3a2457a",
+      "checked_declarations": [
+        "SendovCone.exists_polar_sector",
+        "SendovGrid.card_lt_of_polar_sectors",
+        "SendovResearch.large_angle_upto_six",
+        "SendovResearch.sendov_three"
+      ],
+      "scope": "Exact registered Sendov equality for n=3, covering N=5 through 8: 3*pi/5 at 5 and 2*pi/3 at 6,7,8. General n>=4 remains open in this work. Also proves the arbitrary finite-set lower bound pi-2*pi/k for 3<=k<=6.",
+      "validation": "Root matched minimaxAngle verbatim to pinned FC, reviewed polar-sector argument, strict supporting projections, grid injection, original equality assembly and credited upper constructions; independent compilation exit 0, four standard-three audits.",
+      "credits": "Erdos-Szekeres 1960-61 p54 and Sendov Acta Math Hungar 69 (1995),27-46. Upper constructions and supremum bookkeeping adapt @graydeveloper01 merged R1, blob c92ff58080b449b8e453794d233fda831432cdab. Formal Conjectures definition Apache-2.0."
     }
   ]
 }
