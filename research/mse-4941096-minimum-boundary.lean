@@ -152,10 +152,94 @@ theorem minimumBoundary_positive_of_strong (out : ℤ → Finset ℤ)
   have := Finset.le_max' T _ (hreach hp)
   omega
 
+/-- A nonnegative balance of first and strict second incidences makes the
+support together with its out-neighborhood closed under arcs. -/
+theorem balanced_support_closed (out : ℤ → Finset ℤ) (S : Finset ℤ) (weight : ℤ → ℕ)
+    (hpositive : ∀ v ∈ S, 0 < weight v)
+    (hbalance : ∀ y : ℤ,
+      (∑ v ∈ S, if y ∈ second out v then weight v else 0) =
+      ∑ v ∈ S, if y ∈ out v then weight v else 0) :
+    ∀ x ∈ S ∪ S.biUnion out, ∀ y ∈ out x, y ∈ S ∪ S.biUnion out := by
+  classical
+  intro x hx y hxy
+  apply Finset.mem_union_right
+  rcases Finset.mem_union.mp hx with hx | hx
+  · exact Finset.mem_biUnion.mpr ⟨x, hx, hxy⟩
+  · obtain ⟨v, hvS, hvx⟩ := Finset.mem_biUnion.mp hx
+    by_cases hvy : y ∈ out v
+    · exact Finset.mem_biUnion.mpr ⟨v, hvS, hvy⟩
+    have hy2 : y ∈ second out v := Finset.mem_sdiff.mpr
+      ⟨Finset.mem_biUnion.mpr ⟨x, hvx, hxy⟩, hvy⟩
+    have hle : weight v ≤ ∑ u ∈ S, if y ∈ second out u then weight u else 0 := by
+      have h := Finset.single_le_sum (fun u (_ : u ∈ S) =>
+        Nat.zero_le (if y ∈ second out u then weight u else 0)) hvS
+      simpa only [if_pos hy2] using h
+    have hp := lt_of_lt_of_le (hpositive v hvS) hle
+    rw [hbalance y] at hp
+    by_contra hn
+    have hz : (∑ u ∈ S, if y ∈ out u then weight u else 0) = 0 := by
+      apply Finset.sum_eq_zero
+      intro u hu
+      have hno : y ∉ out u := fun hy => hn (Finset.mem_biUnion.mpr ⟨u, hu, hy⟩)
+      simp [hno]
+    omega
+
+/-- A balanced positive support of internally tight vertices cannot be sealed
+inside a minimum-boundary set in a strongly connected infinite graph. -/
+theorem balanced_minimumBoundary_has_exit (out : ℤ → Finset ℤ)
+    (hconn : ∀ v w, Relation.ReflTransGen (fun i j => j ∈ out i) v w)
+    (htight : ∀ v, (out v).card = (second out v).card)
+    (T S : Finset ℤ) (hT : MinimumBoundary out T) (hS : S.Nonempty) (hST : S ⊆ T)
+    (weight : ℤ → ℕ) (hpositive : ∀ v ∈ S, 0 < weight v)
+    (hbalance : ∀ y : ℤ,
+      (∑ v ∈ S, if y ∈ second (inducedOut out T) v then weight v else 0) =
+      ∑ v ∈ S, if y ∈ inducedOut out T v then weight v else 0)
+    (hsTight : ∀ v ∈ S,
+      (second (inducedOut out T) v).card = (inducedOut out T v).card) :
+    ∃ v ∈ S, ∃ w ∈ out v, w ∉ T := by
+  classical
+  by_contra hn
+  push Not at hn
+  have hsec : ∀ v ∈ S, second out v ⊆ T := by
+    intro v hv
+    have he := (minimumBoundary_tight_expansion out T hT htight v (hST hv) (hsTight v hv)).2.2
+    have hfirstEmpty : out v \ T = ∅ := Finset.sdiff_eq_empty_iff_subset.mpr (hn v hv)
+    have hsecondEmpty : second out v \ T = ∅ := by
+      apply Finset.card_eq_zero.mp
+      rw [← he, hfirstEmpty, Finset.card_empty]
+    exact Finset.sdiff_eq_empty_iff_subset.mp hsecondEmpty
+  let C := S ∪ S.biUnion (inducedOut out T)
+  have hC : C.Nonempty := hS.mono Finset.subset_union_left
+  have hfull : ∀ x ∈ C, out x ⊆ T := by
+    intro x hx y hxy
+    rcases Finset.mem_union.mp hx with hx | hx
+    · exact hn x hx y hxy
+    · obtain ⟨v, hv, hvx⟩ := Finset.mem_biUnion.mp hx
+      have hvx' := (Finset.mem_inter.mp hvx).1
+      by_cases hvy : y ∈ out v
+      · exact hn v hv y hvy
+      · exact hsec v hv (Finset.mem_sdiff.mpr
+          ⟨Finset.mem_biUnion.mpr ⟨x, hvx', hxy⟩, hvy⟩)
+  have hclosed : ∀ x ∈ C, ∀ y ∈ out x, y ∈ C := by
+    intro x hx y hxy
+    exact balanced_support_closed (inducedOut out T) S weight hpositive hbalance x hx y
+      (Finset.mem_inter.mpr ⟨hxy, hfull x hx hxy⟩)
+  have hempty : boundary out C = ∅ := by
+    apply Finset.eq_empty_iff_forall_notMem.mpr
+    intro y hy
+    obtain ⟨hy, hnC⟩ := Finset.mem_sdiff.mp hy
+    obtain ⟨x, hx, hxy⟩ := Finset.mem_biUnion.mp hy
+    exact hnC (hclosed x hx y hxy)
+  have hp := minimumBoundary_positive_of_strong out hconn C hC
+  rw [hempty, Finset.card_empty] at hp
+  omega
+
 #print axioms boundary_expansion
 #print axioms exists_minimumBoundary
 #print axioms minimumBoundary_internal_nonpositive
 #print axioms minimumBoundary_tight_expansion
 #print axioms minimumBoundary_positive_of_strong
+#print axioms balanced_support_closed
+#print axioms balanced_minimumBoundary_has_exit
 
 end DigraphH2Boundary

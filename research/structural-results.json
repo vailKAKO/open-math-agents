@@ -116,15 +116,17 @@
     },
     {
       "file": "mse-4941096-minimum-boundary.lean",
-      "sha256": "c6e07d3f73f892f64d760f51103f6d26e6e7f789bbd1f343a0baaa85c562e434",
+      "sha256": "1e632602a424272998013b784a43c76e4523614aaab662ec653a473e4703d3ee",
       "checked_declarations": [
         "boundary_expansion",
         "exists_minimumBoundary",
         "minimumBoundary_internal_nonpositive",
         "minimumBoundary_tight_expansion",
-        "minimumBoundary_positive_of_strong"
+        "minimumBoundary_positive_of_strong",
+        "balanced_support_closed",
+        "balanced_minimumBoundary_has_exit"
       ],
-      "scope": "Minimum-boundary consequences for an equality graph, independently formalizing Daniel Felix's April 2, 2026 MathOverflow argument; no exhaustion or full H2 proof."
+      "scope": "Minimum-boundary consequences and conditional exit from a balanced positive tight support. Existence of such a balance/exhaustion is not proved; Daniel Felix boundary argument credited."
     },
     {
       "file": "oeis-a117339-return-map.lean",
@@ -136,6 +138,18 @@
         "return_step_rank"
       ],
       "scope": "Primitive power-of-three reset states returning after exactly three updates have decreasing exponent-plus-neighbor rank except known cycle state (2,1). Not a global rank for arbitrary reset gaps."
+    },
+    {
+      "file": "mse-4941096-finite-types.lean",
+      "sha256": "1643b82a10d998367b2e5cc1a1ca4c5d0a894c0dcd492dd24b136255b7275a49",
+      "checked_declarations": [
+        "projection_injective_of_tight",
+        "direct_two_label_eq",
+        "two_two_label_eq",
+        "exists_fiber_potential",
+        "not_strong_lift_of_potential"
+      ],
+      "scope": "Conditional finite-type projection and fiber-potential identities, extending the credited @thehalvo counting idea. No general H2 proof."
     }
   ]
 }

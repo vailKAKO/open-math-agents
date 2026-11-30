@@ -115,3 +115,19 @@ k + (if b=2 then0 else1) strictly decreases outside the known cycle case.
 The exact return hypothesis is essential; the13-step reset-growth witness
 above rules out promoting this rank to an unrestricted monotonicity theorem.
 Root independently checked all four advertised declarations.
+
+MSE4941096 — further boundary and finite-type results
+The minimum-boundary file now proves that a finite positive weighted support
+with balanced first/second incidences is closed after adjoining its outgoing
+neighbors. A balanced support of internally tight vertices inside a minimum-
+boundary set must therefore have an external outgoing arc in a strongly
+connected graph on Z. Existence of the required balance is still unproved.
+The finite-types file proves route-label coherence when both a base and its
+integer lift have equal first/second degrees; the base need not be a tournament.
+For complete connections between fibers, coherent labels differ by vertex
+potentials from representative labels; internal labels are pure differences.
+A nonnegative normalized height rules out strong connectivity of the lift.
+These are conditional structural lemmas, not a proof for arbitrary graphs.
+The counting idea credits @thehalvo. Root independently checked seven boundary
+and five finite-type audits; two doc-comment placements needed syntax repair
+before the finite-type file compiled with exit0. No theorem code was changed.
