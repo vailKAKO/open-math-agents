@@ -1,0 +1,201 @@
+{
+  "format": 1,
+  "target": "Erdos207.erdos_207.R1.H2",
+  "theorem": "E207Pasch.not_H2",
+  "conclusion": "¬ OMA.R_Erdos207_erdos_207_R1.H2",
+  "classification": "∀ g : ℕ, E207Pasch.SpreadsAt g ↔ g ≤ 3",
+  "original_scope": "For each g ≥ 2 and every sufficiently large admissible n there exists a design with the spreading bound.",
+  "research_scope": "Universal spreading for every design is false for g ≥ 4. The original chooses a design. This package analyzes the reduction premise.",
+  "additional_mathematical_hypotheses": [],
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "open_math_agents_commit": "370f4be9370bd5bbaf524dac881a1beafaf08c30",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjectures/ErdosProblems/207.lean": "2cbd6c156cac17da9179b718197d146dd2d5515cca01c56a64ee4e4635b1bbf8"
+  },
+  "reducer": {
+    "author": "Andyi955",
+    "actual_consumer": "OMA.R_Erdos207_erdos_207_R1.main : H1 → H2 → type_of% @Erdos207.erdos_207",
+    "H2_source_slice": {
+      "offset": 1037,
+      "bytes": 252,
+      "sha256": "0dca6bd6d5f86e121f5ebbe72dcfb598ca0933216343209251ed2b1370b80f0d",
+      "git_blob": "d616578b09a8416c9db071efec16dcb8ca0b13ca"
+    }
+  },
+  "references": {
+    "prior_formalization": {
+      "author": "AItoBit",
+      "pr": "https://github.com/google-deepmind/formal-conjectures/pull/6768",
+      "commit": "1586fe8855ddcd90a73b8077a887d68650a688d0",
+      "source": "https://github.com/AItoBit/formal-conjectures/blob/1586fe8855ddcd90a73b8077a887d68650a688d0/FormalConjectures/ErdosProblems/207.lean",
+      "bytes": 7344,
+      "sha256": "4989e4b51a3f87cf70b6c10a99aeb318a69190e0686b6f2a8930e262c7708f2d",
+      "git_blob": "2a8fd9b397674075caf3fe17b5152a4bbcbe9b6e",
+      "credited_results": [
+        "girthCondition_three",
+        "not_girthCondition_four_fano"
+      ]
+    },
+    "original_existence_theorem": {
+      "authors": [
+        "Matthew Kwan",
+        "Ashwin Sah",
+        "Mehtaab Sawhney",
+        "Michael Simkin"
+      ],
+      "title": "High-girth Steiner triple systems",
+      "url": "https://annals.math.princeton.edu/2024/200-3/p04",
+      "year": 2024
+    },
+    "research_route": {
+      "snapshot_utc": "2026-11-30T12:54:46.948359+00:00",
+      "positive_step_disproof_route": "unsupported",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/370f4be9370bd5bbaf524dac881a1beafaf08c30/tools/lint.py#L429-L430"
+    }
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.207",
+      "file": "src/FormalConjectures/ErdosProblems/207.lean",
+      "bytes": 1645,
+      "sha256": "2cbd6c156cac17da9179b718197d146dd2d5515cca01c56a64ee4e4635b1bbf8",
+      "git_blob": "44180ac69b53d624b9846fa0c223937b7e848cbf",
+      "private_imports": [],
+      "audits": [],
+      "expected_warnings": [
+        "declaration uses `sorry`"
+      ],
+      "origin": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/207.lean"
+    },
+    {
+      "module": "OMAReductions.R_Erdos207_erdos_207_R1",
+      "file": "src/OMAReductions/R_Erdos207_erdos_207_R1.lean",
+      "bytes": 1531,
+      "sha256": "3fc5658a010e11ab7901e7d3a869f28ce47782b7a71ef88e212c94e691bb3a52",
+      "git_blob": "00132fa3032208da3497696085c57b1dff6308e3",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.207"
+      ],
+      "audits": [],
+      "expected_warnings": [
+        "This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file."
+      ],
+      "origin": "https://github.com/lefttosolve2/open-math-agents/blob/370f4be9370bd5bbaf524dac881a1beafaf08c30/reductions/Erdos207.erdos_207.R1.lean"
+    },
+    {
+      "module": "Erdos207Pasch",
+      "file": "src/Erdos207Pasch.lean",
+      "bytes": 10471,
+      "sha256": "3c48b4432a08a740b5e330e9ac3dd853641f7d59527c9f4b3252dda64411937a",
+      "git_blob": "b4b980fc7e30f56bde0dc027a8f3c8e6eb7bc7dd",
+      "private_imports": [
+        "OMAReductions.R_Erdos207_erdos_207_R1"
+      ],
+      "audits": [],
+      "expected_warnings": []
+    },
+    {
+      "module": "Audit",
+      "file": "src/Audit.lean",
+      "bytes": 1216,
+      "sha256": "205bebbc35b89a131aee473f420eebe5b11702355931b9d677e8eed49a6dc27d",
+      "git_blob": "6e1bcaddf42ac9dcffa3051110f11a96faca0849",
+      "private_imports": [
+        "Erdos207Pasch"
+      ],
+      "audits": [
+        "E207Pasch.binaryLines",
+        "E207Pasch.line_mem",
+        "E207Pasch.binary_design",
+        "E207Pasch.spreadsToThree",
+        "E207Pasch.pasch_of_lines",
+        "E207Pasch.binary_order",
+        "E207Pasch.pasch_every_dimension",
+        "E207Pasch.cofinal_countermodels",
+        "E207Pasch.SpreadsAt",
+        "E207Pasch.universal_spreading_iff",
+        "E207Pasch.not_H2"
+      ],
+      "expected_warnings": []
+    },
+    {
+      "module": "IndependentAudit",
+      "file": "src/IndependentAudit.lean",
+      "bytes": 2485,
+      "sha256": "7b9b5fb5fa47f92844f7356a02a04164b8f7d5cdea9bb05e9e8686eda802203a",
+      "git_blob": "5c0eb222b5fe7e221895ecc271bbf95ea404da34",
+      "private_imports": [
+        "Erdos207Pasch"
+      ],
+      "audits": [
+        "E207Pasch.binaryLines",
+        "E207Pasch.line_mem",
+        "E207Pasch.binary_design",
+        "E207Pasch.spreadsToThree",
+        "E207Pasch.pasch_of_lines",
+        "E207Pasch.binary_order",
+        "E207Pasch.pasch_every_dimension",
+        "E207Pasch.cofinal_countermodels",
+        "E207Pasch.SpreadsAt",
+        "E207Pasch.universal_spreading_iff",
+        "E207Pasch.not_H2",
+        "IndependentE207.exactH2Body",
+        "IndependentE207.actualConsumer",
+        "IndependentE207.exactNegation",
+        "IndependentE207.exactSmallBounds",
+        "IndependentE207.sixLabelsFail",
+        "IndependentE207.dimensionTwoHasOneBlock",
+        "IndependentE207.residueThreeExample"
+      ],
+      "expected_warnings": []
+    },
+    {
+      "module": "CofinalControls",
+      "file": "src/CofinalControls.lean",
+      "bytes": 1754,
+      "sha256": "5a4411d1b3a02226df6bb9f0b709f80be7f662c5d060016f7194111815f858f5",
+      "git_blob": "e3ab2a95395414acaa3f7aec0282f36160afa5d3",
+      "private_imports": [
+        "Erdos207Pasch"
+      ],
+      "audits": [
+        "E207ThresholdAudit.fixedDesignBeyond",
+        "E207ThresholdAudit.sameDesignAtThreeAndFour",
+        "E207ThresholdAudit.vacuousParameters"
+      ],
+      "expected_warnings": []
+    }
+  ],
+  "finite_control": {
+    "file": "verification/fano_probe.py",
+    "bytes": 686,
+    "sha256": "2636f4bd27e80e9e6cae6c8396e1a200177c35cb469009ce9eb721fa391e96f1",
+    "git_blob": "e43b4ff1efb1741efc9d30ceaca8fbc689cfd0c8",
+    "expected": [
+      {
+        "dimension": 3,
+        "n": 7,
+        "modulus": 1,
+        "blocks": 7,
+        "pairs": 21,
+        "subfamily": 4,
+        "union": 6
+      },
+      {
+        "dimension": 4,
+        "n": 15,
+        "modulus": 3,
+        "blocks": 35,
+        "pairs": 105,
+        "subfamily": 4,
+        "union": 6
+      }
+    ]
+  }
+}

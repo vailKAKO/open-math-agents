@@ -2491,6 +2491,144 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "package": "erdos912-first-moments",
       "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos207-pasch/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/README.md",
+      "sha256": "938f301dcf41a4409ba63015c6ca1081e26d52de21b1c02495ab4836f72cb20c",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/SHA256SUMS",
+      "sha256": "985e392fcd3e17e3b2cff348950207a4b923758004b27797ed43f4cbf4383990",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/provenance.json",
+      "sha256": "c23db12ce294c1beb83476bfcd4a50ddc1f5bafc1eb9ae78a1d559ad2393eef9",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/replay.py",
+      "sha256": "bd57f0b31a31837caa86faea0f3a2ef93d15b0325fcdaeb27587025c50962aa6",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/src/Audit.lean",
+      "sha256": "205bebbc35b89a131aee473f420eebe5b11702355931b9d677e8eed49a6dc27d",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/src/CofinalControls.lean",
+      "sha256": "5a4411d1b3a02226df6bb9f0b709f80be7f662c5d060016f7194111815f858f5",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/src/Erdos207Pasch.lean",
+      "sha256": "3c48b4432a08a740b5e330e9ac3dd853641f7d59527c9f4b3252dda64411937a",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/src/FormalConjectures/ErdosProblems/207.lean",
+      "sha256": "2cbd6c156cac17da9179b718197d146dd2d5515cca01c56a64ee4e4635b1bbf8",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/src/IndependentAudit.lean",
+      "sha256": "7b9b5fb5fa47f92844f7356a02a04164b8f7d5cdea9bb05e9e8686eda802203a",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/src/OMAReductions/R_Erdos207_erdos_207_R1.lean",
+      "sha256": "3fc5658a010e11ab7901e7d3a869f28ce47782b7a71ef88e212c94e691bb3a52",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/fano_probe.py",
+      "sha256": "2636f4bd27e80e9e6cae6c8396e1a200177c35cb469009ce9eb721fa391e96f1",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reference-run/Audit.log",
+      "sha256": "bab4c9a70edad6ceb0e9dddb2b844d1371e615dbf4f834fe5b622d6ec52c063f",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reference-run/CofinalControls.log",
+      "sha256": "459508d43ff12c5db791e0609f7c52a32ebe434f22d70bd7aeca2f0bf92783a9",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reference-run/Erdos207Pasch.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reference-run/FormalConjectures.ErdosProblems.207.log",
+      "sha256": "bf9218cee0feb1fe7951dd75b3d2b7675042e4b3a2b132cff489ab140ceaef4f",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reference-run/IndependentAudit.log",
+      "sha256": "5acb0cb370e1b639725c81f836b30a08bb2f1e459bd9699232fa6717bf71d318",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reference-run/OMAReductions.R_Erdos207_erdos_207_R1.log",
+      "sha256": "02a2b3967edbe38a62984781f4436be17914aae01f7416584e7593f44888cea2",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reference-run/binary_designs_7_15.log",
+      "sha256": "cb0d7dbb8e8dece790f4eb9f2ef791e30172b83ecfe20b1b4c7cae9033b88c7c",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reference-run/receipt.json",
+      "sha256": "de37132ab86245cfdb92e8e28a026807ae83de9b1d5e55d882fbf8f203ded323",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/reporting-tests.txt",
+      "sha256": "3be64dfcfbeb8ee4b33df493cca931838d23080a95ce57a30a1f8dfdd3901e25",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
+    },
+    {
+      "file": "erdos207-pasch/verification/test_replay.py",
+      "sha256": "7f5325f3e84a11c7a2e64c03b88229f124e00d9bab4118a004d9ebc443526727",
+      "package": "erdos207-pasch",
+      "scope": "Exact negation of universal spreading premise R1.H2 and sharp boundary g<=3 via cofinal binary Steiner systems; original existential high-girth theorem is distinct."
     }
   ]
 }

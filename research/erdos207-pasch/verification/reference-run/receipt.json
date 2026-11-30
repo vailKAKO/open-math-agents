@@ -1,0 +1,290 @@
+{
+  "run_id": "0be0883e1de24cf2877b98d7e01d982d",
+  "status": "passed",
+  "started_utc": "2026-11-30T13:24:06+00:00",
+  "current_stage": "complete",
+  "stages": [
+    {
+      "stage": "FormalConjectures.ErdosProblems.207",
+      "exit": 0,
+      "seconds": 4.379,
+      "log": "FormalConjectures.ErdosProblems.207.log",
+      "output_sha256": "bf9218cee0feb1fe7951dd75b3d2b7675042e4b3a2b132cff489ab140ceaef4f",
+      "source_sha256": "2cbd6c156cac17da9179b718197d146dd2d5515cca01c56a64ee4e4635b1bbf8",
+      "private_imports": [],
+      "warnings": [
+        "declaration uses `sorry`"
+      ],
+      "axioms": {}
+    },
+    {
+      "stage": "OMAReductions.R_Erdos207_erdos_207_R1",
+      "exit": 0,
+      "seconds": 5.146,
+      "log": "OMAReductions.R_Erdos207_erdos_207_R1.log",
+      "output_sha256": "02a2b3967edbe38a62984781f4436be17914aae01f7416584e7593f44888cea2",
+      "source_sha256": "3fc5658a010e11ab7901e7d3a869f28ce47782b7a71ef88e212c94e691bb3a52",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.207"
+      ],
+      "warnings": [
+        "This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file."
+      ],
+      "axioms": {}
+    },
+    {
+      "stage": "Erdos207Pasch",
+      "exit": 0,
+      "seconds": 5.671,
+      "log": "Erdos207Pasch.log",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "3c48b4432a08a740b5e330e9ac3dd853641f7d59527c9f4b3252dda64411937a",
+      "private_imports": [
+        "OMAReductions.R_Erdos207_erdos_207_R1"
+      ],
+      "warnings": [],
+      "axioms": {}
+    },
+    {
+      "stage": "Audit",
+      "exit": 0,
+      "seconds": 5.033,
+      "log": "Audit.log",
+      "output_sha256": "bab4c9a70edad6ceb0e9dddb2b844d1371e615dbf4f834fe5b622d6ec52c063f",
+      "source_sha256": "205bebbc35b89a131aee473f420eebe5b11702355931b9d677e8eed49a6dc27d",
+      "private_imports": [
+        "Erdos207Pasch"
+      ],
+      "warnings": [],
+      "axioms": {
+        "E207Pasch.binaryLines": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.line_mem": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.binary_design": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.spreadsToThree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.pasch_of_lines": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.binary_order": [
+          "propext",
+          "Quot.sound"
+        ],
+        "E207Pasch.pasch_every_dimension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.cofinal_countermodels": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.SpreadsAt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.universal_spreading_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.not_H2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "stage": "IndependentAudit",
+      "exit": 0,
+      "seconds": 5.982,
+      "log": "IndependentAudit.log",
+      "output_sha256": "5acb0cb370e1b639725c81f836b30a08bb2f1e459bd9699232fa6717bf71d318",
+      "source_sha256": "7b9b5fb5fa47f92844f7356a02a04164b8f7d5cdea9bb05e9e8686eda802203a",
+      "private_imports": [
+        "Erdos207Pasch"
+      ],
+      "warnings": [],
+      "axioms": {
+        "E207Pasch.binaryLines": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.line_mem": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.binary_design": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.spreadsToThree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.pasch_of_lines": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.binary_order": [
+          "propext",
+          "Quot.sound"
+        ],
+        "E207Pasch.pasch_every_dimension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.cofinal_countermodels": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.SpreadsAt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.universal_spreading_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207Pasch.not_H2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentE207.exactH2Body": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentE207.actualConsumer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentE207.exactNegation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentE207.exactSmallBounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentE207.sixLabelsFail": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentE207.dimensionTwoHasOneBlock": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "IndependentE207.residueThreeExample": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "stage": "CofinalControls",
+      "exit": 0,
+      "seconds": 6.256,
+      "log": "CofinalControls.log",
+      "output_sha256": "459508d43ff12c5db791e0609f7c52a32ebe434f22d70bd7aeca2f0bf92783a9",
+      "source_sha256": "5a4411d1b3a02226df6bb9f0b709f80be7f662c5d060016f7194111815f858f5",
+      "private_imports": [
+        "Erdos207Pasch"
+      ],
+      "warnings": [],
+      "axioms": {
+        "E207ThresholdAudit.fixedDesignBeyond": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207ThresholdAudit.sameDesignAtThreeAndFour": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E207ThresholdAudit.vacuousParameters": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "stage": "binary_designs_7_15",
+      "exit": 0,
+      "seconds": 0.036,
+      "log": "binary_designs_7_15.log",
+      "output_sha256": "cb0d7dbb8e8dece790f4eb9f2ef791e30172b83ecfe20b1b4c7cae9033b88c7c",
+      "source_sha256": "2636f4bd27e80e9e6cae6c8396e1a200177c35cb469009ce9eb721fa391e96f1",
+      "enumeration": [
+        {
+          "dimension": 3,
+          "n": 7,
+          "modulus": 1,
+          "blocks": 7,
+          "pairs": 21,
+          "subfamily": 4,
+          "union": 6
+        },
+        {
+          "dimension": 4,
+          "n": 15,
+          "modulus": 3,
+          "blocks": 35,
+          "pairs": 105,
+          "subfamily": 4,
+          "union": 6
+        }
+      ]
+    }
+  ],
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "threads": 2,
+  "driver_sha256": "bd57f0b31a31837caa86faea0f3a2ef93d15b0325fcdaeb27587025c50962aa6",
+  "provenance_sha256": "c23db12ce294c1beb83476bfcd4a50ddc1f5bafc1eb9ae78a1d559ad2393eef9",
+  "proof_sha256": "3c48b4432a08a740b5e330e9ac3dd853641f7d59527c9f4b3252dda64411937a",
+  "reducer_sha256": "3fc5658a010e11ab7901e7d3a869f28ce47782b7a71ef88e212c94e691bb3a52",
+  "H2_source_sha256": "0dca6bd6d5f86e121f5ebbe72dcfb598ca0933216343209251ed2b1370b80f0d",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures_source_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_manifest_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_source_pin": "370f4be9370bd5bbaf524dac881a1beafaf08c30",
+  "finished_utc": "2026-11-30T13:24:40+00:00",
+  "seconds": 33.838
+}

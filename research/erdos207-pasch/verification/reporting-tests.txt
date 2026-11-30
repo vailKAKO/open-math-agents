@@ -1,0 +1,11 @@
+test_bad_checkout_leaves_previous_receipt_intact (__main__.ReplayTests.test_bad_checkout_leaves_previous_receipt_intact) ... ok
+test_cached_copy_is_rejected_even_if_it_has_the_right_module_name (__main__.ReplayTests.test_cached_copy_is_rejected_even_if_it_has_the_right_module_name) ... ok
+test_changed_proof_stops_before_environment (__main__.ReplayTests.test_changed_proof_stops_before_environment) ... ok
+test_named_axiom_subsets_and_extra_names (__main__.ReplayTests.test_named_axiom_subsets_and_extra_names) ... ok
+test_partial_compiler_failure_preserves_both_stages (__main__.ReplayTests.test_partial_compiler_failure_preserves_both_stages) ... ok
+test_unexpected_source_warnings_are_rejected (__main__.ReplayTests.test_unexpected_source_warnings_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.150s
+
+OK

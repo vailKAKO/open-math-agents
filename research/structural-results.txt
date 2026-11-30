@@ -441,3 +441,15 @@ The portable fuglede-mixed-primes package includes42 Lean sources, including30 u
 Erdos912 — unconditional first prime moments
 For each fixed natural M>=1, the two native reciprocal windows have normalized prime-witness limits 2(M-1) and 2(1-1/M). The lower-window unordered-pair moment is eventually at least (2M-1)(M-1)-epsilon, for each positive epsilon. These results distinguish witness multiplicity from occupied bins and rule out vanishing collisions on the fixed lower window. Registered occupancy convergence still needs higher moments and compatible coefficient decay.
 The portable erdos912-first-moments package rebuilds eight Lean modules, including a byte-preserved PNT extraction credited to Genbox, and audits fifteen declarations. The full 83.633-second replay checks seven fresh imports and compares all83 reachable donor declarations and10275 dependency edges to the independently recompiled complete donor. Root read the entire new proof and independent review, inspected README and driver differences, and reran all27 hashes and five reporting tests. Native M=1, actual n=14 collision and strict n=49 square controls passed. No original factorial asymptotic or unconditional occupancy limit is claimed.
+
+Erdős207 — erdos207-pasch/README.md
+The binary vector construction gives countermodels beyond every threshold
+to the registered universal R1.H2, with exact g<=3 classification.
+This does not negate the original existential high-girth theorem.
+AItoBit FC PR6768 already proves the g<=3 bound and the order-seven obstruction;
+this package supplies the dimension-parametric/cofinal construction and exact consumer.
+Six bundled Lean modules plus independent finite checks replayed in33.838s;
+32 named audits over21 distinct declarations use permitted axiom subsets.
+Root checked unchanged reviewed sources and6 driver regressions, including a
+macOS temporary-path canonicalization fix confined to the test fixture.
+The disabled step-disproof route and research-only disposition are explicit.
