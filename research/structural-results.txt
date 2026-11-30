@@ -359,3 +359,8 @@ Ringel — independent repletion lemma
 Independent q-thinning of a replete pair in a locally 2-bounded edge colouring has failure probability at most the original failure plus n exp(-n(pq)^2/24), on a host of size 2n+1. The polynomial error tends to zero if p>=n^(-dp), q>=n^(-dq), and dp+dq<1/2. This formalizes a known repletion lemma, not Ringel's conjecture or the missing embedding cases.
 Root independently reviewed weighted Hoeffding, the Bernoulli product law, edge-count bridge, union bound, host-size constant and asymptotic estimate, then compiled all nine audits with permitted axioms on pinned Lean 4.33.1.
 Montgomery, Pokrovskiy and Sudakov, A proof of Ringel's Conjecture, arXiv:2001.02665v2, Lemma 3.14; primary paper read by root. https://arxiv.org/html/2001.02665v2#S3.SS4
+
+Erdos1162 — finite p-group census
+Counts subgroups of a finite p-group by disjoint generating tuples. A group of order p^l has at most (l+1)p^floor((l+1)^2/4) subgroups. In S_n, for each prime 5<=p<=n, the number of p-subgroups is at most 2^(n^2/16+3n log_2 n). The cases p=2,3 and the transfer from nilpotent subgroups to all subgroups remain unproved here; this does not close the registered Roney-Dougal-Tracey bound.
+Root read the tuple injection and size inequalities, Sylow cover, Legendre estimate and logarithmic bound, checked the source definition of f, and independently compiled all five audits on pinned Lean 4.33.1 with only the permitted axioms.
+Roney-Dougal and Tracey, Subgroups of symmetric groups: enumeration and asymptotic properties, Lemma 2.4, https://arxiv.org/html/2503.05416v1. The tuple-counting route is also in MechaNuggan's 2026-11-28T14:12 target note.
