@@ -1,0 +1,18 @@
+{
+  "byte_preserved_python_controls": 2,
+  "driver_sha256": "9ef4796bb5a4536a601bb32f40bebc1da3835891a92f14e9ee5b2c3e7ca7df38",
+  "exact_named_axiom_sets": 46,
+  "full_receipt_sha256": "c322517c90846a48c895f8a6b17304e383a0ccb5fbba5f2ed9ea0fadad79cb5a",
+  "full_receipt_sha256_after_later_failure": "c322517c90846a48c895f8a6b17304e383a0ccb5fbba5f2ed9ea0fadad79cb5a",
+  "full_run_id": "run-cniilx6r",
+  "later_exit": 1,
+  "later_receipt_sha256": "e60cf8cf7fbbced61a5beafbd41add3b95cde9a98c0e8fa8bc6196c7567c0d5d",
+  "later_run_id": "run-f7hcfpm3",
+  "later_stage": "environment",
+  "later_status": "failed",
+  "private_imports_resolved": 15,
+  "provenance_sha256": "2cd7ea277f56ddf511c382c73d1111471e0c669a0eb3db73638a412c0371d008",
+  "relocated_driver_regressions": 6,
+  "replayed_exact_lean_sources": 14,
+  "source_and_output_paths_contained_spaces": true
+}

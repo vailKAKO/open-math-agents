@@ -477,3 +477,14 @@ checks23 named reports over17 declarations and the82-constant endpoint graph.
 Fresh replay81.104s; independent score controls cover6526 maximizing choices.
 Root read all three proofs, independent review and complete README/driver,
 verified all24 inventory files and passed12 driver regression checks.
+
+Two-prime-power Fuglede — fuglede-two-prime-powers/README.md
+For N=p^a*q^b, distinct primes and q not dividing the common cardinality,
+one complement is chosen from the spectrum K before any compatible W.
+Characteristic-q Fourier counting preserves all original physical indices,
+then a cardinal upper bound forces bijectivity. The actual native clauses
+hold on this arithmetic domain; unrestricted clauses and original remain.
+Fourteen Lean modules and two independent finite scripts replayed in92.826s,
+with46 named axiom-subset checks and15 fresh bundled import resolutions.
+Root read the complete new proof modules and consumers, independent review,
+README and driver differences; all48 files and6 driver regressions passed.

@@ -1,0 +1,188 @@
+[
+  {
+    "N": 72,
+    "p": 3,
+    "q": 2,
+    "a": 2,
+    "b": 3,
+    "mass": 3,
+    "cyclotomic_power_mod_q": 4,
+    "families": [
+      {
+        "K": [
+          0,
+          1,
+          2
+        ],
+        "W": [
+          0,
+          24,
+          48
+        ],
+        "difference_orders": [
+          9
+        ],
+        "quotient_digits": [
+          0,
+          1,
+          2
+        ],
+        "quotient_fibers": 9,
+        "full_fibers": 72
+      },
+      {
+        "K": [
+          0,
+          1,
+          2
+        ],
+        "W": [
+          1,
+          25,
+          49
+        ],
+        "difference_orders": [
+          9
+        ],
+        "quotient_digits": [
+          0,
+          1,
+          2
+        ],
+        "quotient_fibers": 9,
+        "full_fibers": 72
+      },
+      {
+        "K": [
+          0,
+          24,
+          48
+        ],
+        "W": [
+          0,
+          1,
+          2
+        ],
+        "difference_orders": [
+          3
+        ],
+        "quotient_digits": [
+          0,
+          3,
+          6
+        ],
+        "quotient_fibers": 9,
+        "full_fibers": 72
+      },
+      {
+        "K": [
+          0,
+          24,
+          48
+        ],
+        "W": [
+          1,
+          2,
+          3
+        ],
+        "difference_orders": [
+          3
+        ],
+        "quotient_digits": [
+          0,
+          3,
+          6
+        ],
+        "quotient_fibers": 9,
+        "full_fibers": 72
+      }
+    ]
+  },
+  {
+    "N": 108,
+    "p": 2,
+    "q": 3,
+    "a": 2,
+    "b": 3,
+    "mass": 2,
+    "cyclotomic_power_mod_q": 18,
+    "families": [
+      {
+        "K": [
+          0,
+          1
+        ],
+        "W": [
+          0,
+          54
+        ],
+        "difference_orders": [
+          4
+        ],
+        "quotient_digits": [
+          0,
+          1
+        ],
+        "quotient_fibers": 4,
+        "full_fibers": 108
+      },
+      {
+        "K": [
+          0,
+          1
+        ],
+        "W": [
+          1,
+          55
+        ],
+        "difference_orders": [
+          4
+        ],
+        "quotient_digits": [
+          0,
+          1
+        ],
+        "quotient_fibers": 4,
+        "full_fibers": 108
+      },
+      {
+        "K": [
+          0,
+          54
+        ],
+        "W": [
+          0,
+          1
+        ],
+        "difference_orders": [
+          2
+        ],
+        "quotient_digits": [
+          0,
+          2
+        ],
+        "quotient_fibers": 4,
+        "full_fibers": 108
+      },
+      {
+        "K": [
+          0,
+          54
+        ],
+        "W": [
+          1,
+          2
+        ],
+        "difference_orders": [
+          2
+        ],
+        "quotient_digits": [
+          0,
+          2
+        ],
+        "quotient_fibers": 4,
+        "full_fibers": 108
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+'FugledeTwoPrimePowerConsumer.exact_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimePowerConsumer.exact_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimePowerConsumer.native_H2_twoPrimePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimePowerConsumer.native_H1_twoPrimePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimePowerConsumer.repeated_two_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimePowerConsumer.repeated_two_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimePowerConsumer.left_exponent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimePowerConsumer.right_exponent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimePowerConsumer.empty_family_with_size_not_dividing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FugledeTwoPrimePowerConsumer.right_prime_divides_collision' depends on axioms: [propext, Classical.choice, Quot.sound]

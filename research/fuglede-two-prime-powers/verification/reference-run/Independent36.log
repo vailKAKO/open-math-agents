@@ -1,0 +1,3 @@
+'FugledeTwoPrimeBoundary.common_size_cannot_precede_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimeBoundary.pure_unused_order_only_singletons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeTwoPrimeBoundary.colliding_spectrum_without_member' depends on axioms: [propext, Classical.choice, Quot.sound]

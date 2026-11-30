@@ -1,0 +1,511 @@
+{
+  "axiom_subsets": {
+    "propext, Classical.choice, Quot.sound": 39,
+    "propext, Quot.sound": 7
+  },
+  "catalogue": "b3c3c74d12fa254a520338c608aa647fc8037c4a",
+  "checked_dependency_graph": {
+    "lines": 225,
+    "roots": {
+      "FugledeModularFourier.bijective_add_of_fourier": {
+        "ModularFourier": 3
+      },
+      "FugledeTwoPrimePower.common_complement": {
+        "FugledePrimePower": 23,
+        "ModularFourier": 5,
+        "TwoPrimePowerAlgebra": 9,
+        "TwoPrimePowerFuglede": 9
+      },
+      "FugledeTwoPrimePower.common_quotient_bijection": {
+        "FugledePrimePower": 22,
+        "ModularFourier": 5,
+        "TwoPrimePowerAlgebra": 9,
+        "TwoPrimePowerFuglede": 5
+      },
+      "FugledeTwoPrimePower.cyclotomic_projection_divisor": {
+        "TwoPrimePowerAlgebra": 2
+      },
+      "FugledeTwoPrimePower.injective_spectrum_projection": {
+        "FugledePrimePower": 11,
+        "TwoPrimePowerAlgebra": 6
+      },
+      "FugledeTwoPrimePowerConsumer.native_H1_twoPrimePowers": {
+        "FugledePrimePower": 23,
+        "ModularFourier": 5,
+        "RegisteredConsumer": 1,
+        "TwoPrimePowerAlgebra": 9,
+        "TwoPrimePowerFuglede": 9
+      },
+      "FugledeTwoPrimePowerConsumer.native_H2_twoPrimePowers": {
+        "FugledePrimePower": 23,
+        "ModularFourier": 5,
+        "RegisteredConsumer": 1,
+        "TwoPrimePowerAlgebra": 9,
+        "TwoPrimePowerFuglede": 9
+      }
+    },
+    "sha256": "ef008e1f34092eac9f40b555093eb401a6dcead7e50e07da08513dc53dbeee94"
+  },
+  "checked_utc": "2026-11-30T13:55:31+00:00",
+  "direct_private_imports": 15,
+  "finite_controls": {
+    "full_fibers": 720,
+    "modular_controls_sha256": "cb66e808b56f700fd25c44dceaaba46ffc13c11202ec39a2ac23cd0b2dbec469",
+    "moduli": [
+      72,
+      108
+    ],
+    "nonzero_excluded_prime_exponents": [
+      3
+    ],
+    "quotient_fibers": 52,
+    "repeated_cyclotomic_sha256": "af22b178df4abd2a5a41a52681903b7b5c9609f738ec449dfa78832ccd5f1eed"
+  },
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": {
+    "Audit": {
+      "axioms": {
+        "FugledePrimePower.card_le_of_character_orthogonality": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledePrimePower.cyclotomic_dvd_mask_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledePrimePower.exists_digit_mask": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledePrimePower.literalPhase_eq_stdAddChar": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePower.common_complement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePower.common_quotient_bijection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePower.cyclotomic_projection_divisor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePower.eval_mask_eq_projected_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePower.injective_spectrum_projection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePower.order_eq_components": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePower.order_eq_left_mul_primePow": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePower.reduceLeft": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "bytes": 810,
+      "exit": 0,
+      "module": "Audit",
+      "private_imports": [
+        "TwoPrimePowerFuglede"
+      ],
+      "seconds": 4.728,
+      "sha256": "c16736cc2f2f2649ae139aaf5d190da13a474424d2a4f59828eb302d619fd6fd"
+    },
+    "DependencyAudit": {
+      "axioms": {},
+      "bytes": 3304,
+      "exit": 0,
+      "module": "DependencyAudit",
+      "private_imports": [
+        "RegisteredConsumer"
+      ],
+      "seconds": 5.795,
+      "sha256": "e31888c8b6c748618a4123e04814213a779ebca340df047bbd50d0bb639510d5"
+    },
+    "FormalConjectures.Wikipedia.Fuglede": {
+      "axioms": {},
+      "bytes": 2728,
+      "exit": 0,
+      "module": "FormalConjectures.Wikipedia.Fuglede",
+      "private_imports": [],
+      "seconds": 4.01,
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52"
+    },
+    "FugledePrimePower": {
+      "axioms": {},
+      "bytes": 19317,
+      "exit": 0,
+      "module": "FugledePrimePower",
+      "private_imports": [
+        "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1"
+      ],
+      "seconds": 6.143,
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf"
+    },
+    "Independent36": {
+      "axioms": {
+        "FugledeTwoPrimeBoundary.colliding_spectrum_without_member": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimeBoundary.common_size_cannot_precede_spectrum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimeBoundary.pure_unused_order_only_singletons": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "bytes": 5283,
+      "exit": 0,
+      "module": "Independent36",
+      "private_imports": [
+        "RepeatedPrimeControls",
+        "TwoPrimePowerAlgebra"
+      ],
+      "seconds": 5.328,
+      "sha256": "6af34696346443a7186ee55fc25b48f34ad4b37ae6801ea14da46d6277e82ffc"
+    },
+    "IndependentConsumer": {
+      "axioms": {
+        "FugledeTwoPrimeConsumerReview.common_remainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimeConsumerReview.individual_remainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimeConsumerReview.original_points_saturate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "bytes": 3210,
+      "exit": 0,
+      "module": "IndependentConsumer",
+      "private_imports": [
+        "RegisteredConsumer"
+      ],
+      "seconds": 4.911,
+      "sha256": "b1839873f66ca9dd22208463c3c9471af57c33b00b12e52a476935191365f475"
+    },
+    "ModularFourier": {
+      "axioms": {
+        "FugledeModularFourier.bijective_add_of_fourier": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeModularFourier.exists_injective_character": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeModularFourier.isPrimitiveRoot_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "bytes": 4256,
+      "exit": 0,
+      "module": "ModularFourier",
+      "private_imports": [],
+      "seconds": 2.687,
+      "sha256": "62b9676abc7282d35cdf918d491341eaf3b4778766c57d1fd71aa9fe27d54566"
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1": {
+      "axioms": {},
+      "bytes": 103196,
+      "exit": 0,
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1",
+      "private_imports": [
+        "FormalConjectures.Wikipedia.Fuglede"
+      ],
+      "seconds": 19.691,
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a"
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1": {
+      "axioms": {},
+      "bytes": 3932,
+      "exit": 0,
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+      "private_imports": [
+        "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1"
+      ],
+      "seconds": 5.119,
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c"
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1": {
+      "axioms": {},
+      "bytes": 16099,
+      "exit": 0,
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+      "private_imports": [
+        "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1"
+      ],
+      "seconds": 5.508,
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1"
+    },
+    "RegisteredConsumer": {
+      "axioms": {
+        "FugledeTwoPrimePowerConsumer.empty_family_with_size_not_dividing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.exact_H1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.exact_H2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.left_exponent_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.native_H1_twoPrimePowers": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.native_H2_twoPrimePowers": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.repeated_two_factors": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.repeated_two_family": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.right_exponent_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "FugledeTwoPrimePowerConsumer.right_prime_divides_collision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "bytes": 5941,
+      "exit": 0,
+      "module": "RegisteredConsumer",
+      "private_imports": [
+        "RepeatedPrimeControls",
+        "TwoPrimePowerFuglede"
+      ],
+      "seconds": 4.923,
+      "sha256": "c929f727df24f7588798ceb9283fcdebf9059eb850febc0501ade5c7fb9a0425"
+    },
+    "RepeatedPrimeControls": {
+      "axioms": {
+        "RepeatedPrimeControls.complement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.excludedSpectrum": [
+          "propext",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.excludedTile": [
+          "propext",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.excluded_projection_collision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.excluded_spectral_pair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.family": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.family_hypotheses": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.family_parameters": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.order_two_character": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.projection": [
+          "propext",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.shared_explicit_complement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.spectrum": [
+          "propext",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.spectrum_mixed_orders": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.tile0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "RepeatedPrimeControls.tile1": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "bytes": 5879,
+      "exit": 0,
+      "module": "RepeatedPrimeControls",
+      "private_imports": [
+        "FugledePrimePower"
+      ],
+      "seconds": 6.043,
+      "sha256": "f9611c6c2f8eb04134aeecd9da84a4deb66063139fb8c265c73af7e8ecf2daa8"
+    },
+    "TwoPrimePowerAlgebra": {
+      "axioms": {},
+      "bytes": 5897,
+      "exit": 0,
+      "module": "TwoPrimePowerAlgebra",
+      "private_imports": [
+        "FugledePrimePower"
+      ],
+      "seconds": 5.208,
+      "sha256": "069d314e18c02ac305da886bc0023b474155656f321da633b08695fe633cbdb7"
+    },
+    "TwoPrimePowerFuglede": {
+      "axioms": {},
+      "bytes": 9091,
+      "exit": 0,
+      "module": "TwoPrimePowerFuglede",
+      "private_imports": [
+        "ModularFourier",
+        "TwoPrimePowerAlgebra"
+      ],
+      "seconds": 5.133,
+      "sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd"
+    }
+  },
+  "registered_full_closure": false,
+  "review_modules": 3,
+  "source_inputs": {
+    "catalogue": "b3c3c74d12fa254a520338c608aa647fc8037c4a",
+    "cyclotomic_api": {
+      "bytes": 9840,
+      "git_blob": "d821b02c6576c141a604536738865113ad236b99",
+      "path": "Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean",
+      "sha256": "c04545156055f347f642a54ebb40f3809e235a69a1a488f2401f2152f869c507"
+    },
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "registered": {
+      "H1": {
+        "bytes": 429,
+        "git_blob": "7f13c45d3a22e3defe0aab861fb96149f80a99a6",
+        "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+        "offset": 608,
+        "sha256": "a4c524c1e5f105fabb3147ac908dc7860db9a94b0c35b15b39cf65c2d2e3bd3e"
+      },
+      "H2": {
+        "bytes": 542,
+        "git_blob": "4d73b0b8005c5639e7c5f6a2a27399b4ba574619",
+        "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+        "offset": 1205,
+        "sha256": "7133498732dc5b749de020b14798a8fb8e150dba060762c09206bb77bcdf8ae0"
+      }
+    },
+    "sources": {
+      "FormalConjectures.Wikipedia.Fuglede": {
+        "bytes": 2728,
+        "git_blob": "d51ae3086bbe4255c63169ce38d79cbcc722c70a",
+        "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52"
+      },
+      "FugledePrimePower": {
+        "bytes": 19317,
+        "git_blob": "bbbb10d79928c90c4274eb5ed82ec42c2d1365d3",
+        "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf"
+      },
+      "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1": {
+        "bytes": 103196,
+        "git_blob": "8a285582371a7103bb51ca50db65101e8fe41233",
+        "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a"
+      },
+      "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1": {
+        "bytes": 3932,
+        "git_blob": "4a7dec96c29c8bc55d20c0fe461137924b9567f4",
+        "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c"
+      },
+      "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1": {
+        "bytes": 16099,
+        "git_blob": "26ad1b254d1e3bc13a2e031ffebdfa3e6a64b4ed",
+        "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1"
+      }
+    }
+  },
+  "total_named_audits": 46,
+  "worker_audits": 40,
+  "worker_manifest_sha256": "438a888c8a6a7b00650329bf3657a2e0e46d94499eb24666225efe3750d056e7",
+  "worker_modules": 11
+}

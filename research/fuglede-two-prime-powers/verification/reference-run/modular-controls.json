@@ -1,0 +1,60 @@
+{
+  "order": 3,
+  "characteristic": 2,
+  "indexed_collision_zero_mass": {
+    "mass": 2,
+    "mass_mod_two": 0,
+    "fourier": [
+      0,
+      0,
+      0
+    ],
+    "counts": [
+      2,
+      0,
+      0
+    ]
+  },
+  "premature_deduplication": {
+    "mass": 1,
+    "mass_mod_two": 1,
+    "fourier": [
+      1,
+      1,
+      1
+    ],
+    "counts": [
+      1,
+      0,
+      0
+    ]
+  },
+  "nonzero_mass_exceeds_order": {
+    "mass": 9,
+    "mass_mod_two": 1,
+    "fourier": [
+      1,
+      0,
+      0
+    ],
+    "counts": [
+      3,
+      3,
+      3
+    ]
+  },
+  "saturation": {
+    "mass": 3,
+    "mass_mod_two": 1,
+    "fourier": [
+      1,
+      0,
+      0
+    ],
+    "counts": [
+      1,
+      1,
+      1
+    ]
+  }
+}

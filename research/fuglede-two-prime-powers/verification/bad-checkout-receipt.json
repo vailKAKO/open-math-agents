@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "run_id": "run-f7hcfpm3",
+  "started_utc": "2026-11-30T14:04:47+00:00",
+  "current_stage": "environment",
+  "mode": "all packaged sources fresh",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "stages": [],
+  "driver_sha256": "9ef4796bb5a4536a601bb32f40bebc1da3835891a92f14e9ee5b2c3e7ca7df38",
+  "provenance_sha256": "2cd7ea277f56ddf511c382c73d1111471e0c669a0eb3db73638a412c0371d008",
+  "proof_sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd",
+  "frozen_worker_manifest_sha256": "438a888c8a6a7b00650329bf3657a2e0e46d94499eb24666225efe3750d056e7",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "error": {
+    "type": "FileNotFoundError",
+    "message": "[Errno 2] No such file or directory: '<fc>/lean-toolchain'"
+  },
+  "finished_utc": "2026-11-30T14:04:47+00:00",
+  "seconds": 0.017
+}
