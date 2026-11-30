@@ -1,0 +1,104 @@
+name: fork-lean-resource-replay
+run-name: Fork Linux resource replay
+
+on:
+  push:
+    branches: [ci/lean-resource-check]
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    if: ${{ github.repository == 'vailKAKO/open-math-agents' && github.ref == 'refs/heads/ci/lean-resource-check' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ELAN_HOME: /mnt/oma/elan
+      OMA_FC: /mnt/oma/fc
+      PROOF: proofs/RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H4.lean
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            tools
+            data
+            reductions
+            statements
+      - name: Verify the committed Ramsey proof
+        run: |
+          set -euo pipefail
+          report="$RUNNER_TEMP/lean-resource-report"
+          mkdir -p "$report" "$(dirname "$PROOF")"
+          git show "HEAD:$PROOF" > "$PROOF"
+          python3 -I tools/lean_resource_check.py verify | tee "$report/proof-identity.txt"
+      - name: Check out the catalogue's Formal Conjectures pin
+        id: fc
+        run: |
+          set -euo pipefail
+          sudo mkdir -p /mnt/oma
+          sudo chown "$(id -u):$(id -g)" /mnt/oma
+          commit=$(python3 -I -c 'import json,re; c=json.load(open("data/catalog.json"))["meta"]["upstreamCommit"]; assert re.fullmatch(r"[0-9a-f]{40}", c); print(c)')
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          git init -q "$OMA_FC"
+          git -C "$OMA_FC" remote add origin https://github.com/google-deepmind/formal-conjectures
+          git -C "$OMA_FC" fetch -q --depth 1 origin "$commit"
+          git -C "$OMA_FC" checkout -q --detach FETCH_HEAD
+          test "$(git -C "$OMA_FC" rev-parse HEAD)" = "$commit"
+      - uses: actions/cache/restore@v4
+        id: cache
+        with:
+          path: |
+            /mnt/oma/elan
+            /mnt/oma/fc/.lake
+          key: lean-mnt-v1-${{ steps.fc.outputs.commit }}
+      - name: Install the pinned Lean toolchain and obtain Mathlib objects
+        env:
+          CACHE_HIT: ${{ steps.cache.outputs.cache-hit }}
+        run: |
+          set -euo pipefail
+          echo "$ELAN_HOME/bin" >> "$GITHUB_PATH"
+          if [[ "$CACHE_HIT" == true ]]; then
+            echo "Restored the fork's Lean and library cache."
+            exit 0
+          fi
+          retry() {
+            local attempt
+            for attempt in 1 2 3; do
+              "$@" && return 0
+              if [[ "$attempt" -lt 3 ]]; then sleep "$((attempt * 20))"; fi
+            done
+            return 1
+          }
+          if [[ ! -x "$ELAN_HOME/bin/lake" ]]; then
+            installer="$RUNNER_TEMP/elan-init.sh"
+            retry curl --fail --silent --show-error --location --retry 2 \
+              https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$installer"
+            retry sh "$installer" -y --default-toolchain none
+          fi
+          cd "$OMA_FC"
+          retry "$ELAN_HOME/bin/lake" exe cache get
+      - name: Measure the unchanged repository checker
+        env:
+          CACHE_HIT: ${{ steps.cache.outputs.cache-hit }}
+        run: python3 -I tools/lean_resource_check.py replay "$RUNNER_TEMP/lean-resource-report"
+      - name: Record a missing checker verdict as a fault
+        if: ${{ !cancelled() }}
+        run: |
+          report="$RUNNER_TEMP/lean-resource-report"
+          mkdir -p "$report"
+          if [[ ! -s "$report/verdict.json" ]]; then
+            printf '%s\n' '{"verdict":"fault","reason":"checker produced no verdict; see the failed workflow step"}' > "$report/verdict.json"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: lean-resource-report
+          retention-days: 1
+          if-no-files-found: error
+          path: |
+            ${{ runner.temp }}/lean-resource-report/proof-identity.txt
+            ${{ runner.temp }}/lean-resource-report/runner.txt
+            ${{ runner.temp }}/lean-resource-report/time.txt
+            ${{ runner.temp }}/lean-resource-report/verdict.json
