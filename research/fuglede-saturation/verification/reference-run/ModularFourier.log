@@ -1,0 +1,3 @@
+'FugledeModularFourier.exists_injective_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeModularFourier.isPrimitiveRoot_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeModularFourier.bijective_add_of_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]

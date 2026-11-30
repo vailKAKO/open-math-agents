@@ -1,0 +1,124 @@
+{
+  "54": {
+    "order": 108,
+    "size": 54,
+    "full_q_power": 27,
+    "full_q_power_divides": true,
+    "positions": [
+      0
+    ],
+    "digit_spectrum": [
+      0,
+      1
+    ],
+    "mask_at_one": 54,
+    "even": {
+      "difference_count": 106,
+      "swapped_difference_count": 53,
+      "count_by_fiber_size": {
+        "2": 27
+      }
+    },
+    "translate": {
+      "difference_count": 106,
+      "swapped_difference_count": 53,
+      "count_by_fiber_size": {
+        "2": 27
+      }
+    },
+    "common_lifted_complement": [
+      0,
+      81
+    ]
+  },
+  "18": {
+    "order": 108,
+    "size": 18,
+    "full_q_power": 27,
+    "full_q_power_divides": false,
+    "positions": [
+      0
+    ],
+    "digit_spectrum": [
+      0,
+      1
+    ],
+    "mask_at_one": 18,
+    "even": {
+      "difference_count": 34,
+      "swapped_difference_count": 17,
+      "count_by_fiber_size": {
+        "0": 18,
+        "2": 9
+      }
+    },
+    "translate": {
+      "difference_count": 34,
+      "swapped_difference_count": 17,
+      "count_by_fiber_size": {
+        "0": 18,
+        "2": 9
+      }
+    }
+  },
+  "witness_order": {
+    "order": 36,
+    "size": 12,
+    "orthogonal_difference_counts": [
+      11,
+      22
+    ],
+    "forced_complement_size": 3,
+    "candidates": 7140,
+    "interval_complements": 12,
+    "subgroup_complements": 1728,
+    "common": 0
+  },
+  "CRT_phase": {
+    "native_difference": 28,
+    "CRT": [
+      1,
+      0
+    ],
+    "native_exponent": "7/9",
+    "unscaled_product_exponent": "1/9",
+    "both_orders": 9
+  },
+  "empty_family": {
+    "order": 36,
+    "K_size": 20,
+    "positions": [],
+    "upper_bound_if_site_set_existed": 4
+  },
+  "zero_exponents": [
+    {
+      "p": 2,
+      "a": 0,
+      "q": 3,
+      "b": 3,
+      "n": 27,
+      "m": 27,
+      "positions": []
+    },
+    {
+      "p": 2,
+      "a": 2,
+      "q": 3,
+      "b": 0,
+      "n": 4,
+      "m": 2,
+      "positions": [
+        0
+      ]
+    },
+    {
+      "p": 2,
+      "a": 0,
+      "q": 3,
+      "b": 0,
+      "n": 1,
+      "m": 1,
+      "positions": []
+    }
+  ]
+}

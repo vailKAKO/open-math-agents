@@ -1,0 +1,44 @@
+{
+  "module": "SaturatedFuglede",
+  "sha256": "cbb00ad15cda7aa151d9890f438026f9870a71d79b1ac535e771d1731741e54c",
+  "bytes": 8070,
+  "private_imports": [
+    "FiberTiling",
+    "FugledeAudit.FiniteFourierBasics",
+    "FugledePrimePower"
+  ],
+  "seconds": 5.578,
+  "exit": 0,
+  "axioms": {
+    "FugledeSaturation.swap_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturation.order_of_same_fiber_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturation.coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturation.primaryPositions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturation.common_fiber_spectra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturation.common_saturated_complement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

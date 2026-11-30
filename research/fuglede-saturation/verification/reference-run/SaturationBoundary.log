@@ -1,0 +1,6 @@
+'FugledeSaturationBoundary.saturated_size_does_not_determine_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FugledeSaturationBoundary.crt_preserves_order_not_raw_character' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

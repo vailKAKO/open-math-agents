@@ -1,0 +1,54 @@
+{
+  "catalogue": "b34f7ca5b9757aa7a00dbd4ee4c11f2c28bcefc6",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources": {
+    "FormalConjectures.Wikipedia.Fuglede": {
+      "bytes": 2728,
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "git_blob": "d51ae3086bbe4255c63169ce38d79cbcc722c70a"
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1": {
+      "bytes": 103196,
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "git_blob": "8a285582371a7103bb51ca50db65101e8fe41233"
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1": {
+      "bytes": 3932,
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "git_blob": "4a7dec96c29c8bc55d20c0fe461137924b9567f4"
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1": {
+      "bytes": 16099,
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "git_blob": "26ad1b254d1e3bc13a2e031ffebdfa3e6a64b4ed"
+    },
+    "FugledePrimePower": {
+      "bytes": 19317,
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "git_blob": "bbbb10d79928c90c4274eb5ed82ec42c2d1365d3"
+    }
+  },
+  "registered": {
+    "H2": {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+      "offset": 1205,
+      "bytes": 542,
+      "sha256": "7133498732dc5b749de020b14798a8fb8e150dba060762c09206bb77bcdf8ae0",
+      "git_blob": "4d73b0b8005c5639e7c5f6a2a27399b4ba574619"
+    },
+    "H1": {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+      "offset": 608,
+      "bytes": 429,
+      "sha256": "a4c524c1e5f105fabb3147ac908dc7860db9a94b0c35b15b39cf65c2d2e3bd3e",
+      "git_blob": "7f13c45d3a22e3defe0aab861fb96149f80a99a6"
+    }
+  },
+  "cyclotomic_api": {
+    "path": "Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean",
+    "bytes": 9840,
+    "sha256": "c04545156055f347f642a54ebb40f3809e235a69a1a488f2401f2152f869c507",
+    "git_blob": "d821b02c6576c141a604536738865113ad236b99"
+  }
+}

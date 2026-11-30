@@ -4615,6 +4615,402 @@
       "sha256": "47b0fd494b54a3199f14a15328ee8fa2f350e2f53511fd5fc18e5f59b149d7a2",
       "package": "wilf-large-embedding",
       "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "fuglede-saturation/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/LICENSES/FugledeAudit-MIT.txt",
+      "sha256": "834d5601a8a13822874e0134510249026040d8821650534efca3358921f5b06a",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/NOTICE",
+      "sha256": "be979cf6e7363d079df347f9690f88808bf9fe96c0ef050fc0daed14610df6f8",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/README.md",
+      "sha256": "7c75fc56c75385db6f35e15049a2b5f6b6889713fef372326db65eef158620d7",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/REVIEW.md",
+      "sha256": "857698e87e7a05a32b1eef0afc5c33d87eb48ff7162a4d735cd43aa6105842c8",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/base-sources.json",
+      "sha256": "829bf59a840213076ca155ad0ad17e2a483827caef02f8fe1242de30df63b88f",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/extra-sources.json",
+      "sha256": "bf18506ca948b622cfd2b4c4e75335aca63622a222e3d682ffbf0a55fe408006",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/final-replay.log",
+      "sha256": "82a271bb24cd7a2caf602bea4c1504c29f9eee99af39a59e9699eb46acb9defb",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/final/logs/SaturatedConsumer.json",
+      "sha256": "a9240b1120d75ddd54b40ab30b498ce5c79c1d155b3a9b43bb06a30064ae2826",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/final/logs/SaturatedFuglede.json",
+      "sha256": "07e7925fa2cdc27ecba095f1a90cacc12d8a40e17844ee4c9d6a09be78bb6e91",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/final/logs/SaturationDependency.log",
+      "sha256": "ec03b5d16e1f60de5fbb3ee372402589ef686f78903129739acd5227c4bd03c1",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/final/verified-plan.json",
+      "sha256": "ca351acb67b10309a07ea2bd7366d03fa5a94080725747d20e0d65d4f9e2678c",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/finite-controls.json",
+      "sha256": "8edc951105a195c4e47c56439ce1983a7e8e769e83c617069f111954e2324cc2",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/finite_controls.py",
+      "sha256": "171d75be966eec1ade381bbb4ba3e0cb1d3a9cfc375c452bc56e54840722725c",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/provenance.json",
+      "sha256": "482aa61d2f26564b0f1f1a08256c3f9302c288fd97df83b098427371d7b36229",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/replay.py",
+      "sha256": "cf157ae3b7330487c6cad5d8a1f86b589539d48965bb69f808f6b54c38aef294",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/review-receipt.json",
+      "sha256": "a982f9f161265a912e3eb3909107337b3a9ae706f74d336f79e27ecb58f97a56",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/Audit.lean",
+      "sha256": "52e32a0c0c0db708a6ac03b2ec644ac73d55fa0089b3f073d392fe3079aa4cd6",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/FiberTiling.lean",
+      "sha256": "16627282c7d2ec75ccbc06a74058086ef7b9748d94f387886183465a1c719546",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/FormalConjectures/Wikipedia/Fuglede.lean",
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/FugledeAudit/FiniteFourierBasics.lean",
+      "sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/FugledeAudit/PaperStatements.lean",
+      "sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/FugledePrimePower.lean",
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/ModularFourier.lean",
+      "sha256": "62b9676abc7282d35cdf918d491341eaf3b4778766c57d1fd71aa9fe27d54566",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/NativeControls.lean",
+      "sha256": "46be581d5340285a58d3f4b28330fb91ca6e38fd74edca3c56baf3d2d6d1aa8f",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/SaturatedConsumer.lean",
+      "sha256": "eea3ca6dd6f0207c35c435f00a4ce48e68023fe5f17e7c993c8ad67fd7bf2ad2",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/SaturatedControls.lean",
+      "sha256": "d353b08c2b1f21809b1be7a1a8a01dcdcf12d490f9cfd2c3630e6e98d58dac48",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/SaturatedFuglede.lean",
+      "sha256": "cbb00ad15cda7aa151d9890f438026f9870a71d79b1ac535e771d1731741e54c",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/SaturationBoundary.lean",
+      "sha256": "6b857eaf2d7d68d80dad4f2c30e626b7af36dbb2b3caec89247f2c7af8a3f3a0",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/SaturationDependency.lean",
+      "sha256": "6c754dc678bd6ec8ab004084936969e1b60327287732ecf37904ae07ba219c3a",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/SaturationEndpoint.lean",
+      "sha256": "300c3cf94d00c520557591bf57dbcd8892674b249bc42299c9ba45badd56d4c6",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/TwoPrimePowerAlgebra.lean",
+      "sha256": "069d314e18c02ac305da886bc0023b474155656f321da633b08695fe633cbdb7",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/src/TwoPrimePowerFuglede.lean",
+      "sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/bad-checkout-receipt.json",
+      "sha256": "fbea4ddf3cd8f42e139cae42ad302346f17b658931aca50e571a32789bb40358",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/Audit.log",
+      "sha256": "7d75dc46df239bb4ebf9fc239337eac867a7214d0c58ccd796a4e2c50e6078d2",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/FiberTiling.log",
+      "sha256": "836266e10f1a64c40f2697efc3e42e0230c9a4bf060e03e020bf4d5bbb6fcca5",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/FormalConjectures.Wikipedia.Fuglede.log",
+      "sha256": "1717b167dcfd08699e84bd4a248dc21efb1f7494dfd39614a87d1d5d8d1e8e94",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/FugledeAudit.FiniteFourierBasics.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/FugledeAudit.PaperStatements.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/FugledePrimePower.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/ModularFourier.log",
+      "sha256": "022c4895c21d6fbd17762e8b3ae325567ad68bc8b4a97a4737681fb0d0bb76d9",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/NativeControls.log",
+      "sha256": "60d131e5d970622bffbb34850976be4111298d7e5e0fcd729fc172c05b4382cd",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/SaturatedConsumer.log",
+      "sha256": "1df4c29afdc2d37462773d2d410df29e9f1583149ea7a465d1bfad221a5bf3b2",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/SaturatedControls.log",
+      "sha256": "a41bc7c2280872efb87624930395edc4866ef40c8347b992e8c71baa72183bad",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/SaturatedFuglede.log",
+      "sha256": "574238c6fce139023c538172ca28e3cc53bedd68eb17a26c1a49de6bd2cb15fc",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/SaturationBoundary.log",
+      "sha256": "081c1fbc8ce4efefef40a8767ca3ee4b2d194922ade7e629c5060c7bb78ca16f",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/SaturationDependency.log",
+      "sha256": "ec03b5d16e1f60de5fbb3ee372402589ef686f78903129739acd5227c4bd03c1",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/SaturationEndpoint.log",
+      "sha256": "7be565293b454258ecbc011a06e36b6f3dc0ce919a016824b6dce655f4fc8173",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/TwoPrimePowerAlgebra.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/TwoPrimePowerFuglede.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/finite-controls.json",
+      "sha256": "8edc951105a195c4e47c56439ce1983a7e8e769e83c617069f111954e2324cc2",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/finite_controls.log",
+      "sha256": "0452b327b87b59ebc0f2c58f364bc0f7aca9f37dcebfb3d5edcb8a2ef5e8651a",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reference-run/receipt.json",
+      "sha256": "bdcd5bdc043bebc0370239801f1fe3e6417c47cccf9e207b2b2cd9eb177f6d55",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/relocation.json",
+      "sha256": "7d53bef16b3d3cd000cb03f07160f87a61842eef14630b0f1a7ef997a6ca0a39",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/reporting-tests.txt",
+      "sha256": "2b1861337c2aac4a8da06c752077eddfed741728aa3f2522ec20a95994af6512",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/test_replay.py",
+      "sha256": "82d20cb103efa27eafa34518d09764008f5f249adfb435956d0d52436c020f97",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/verification/worker-build.json",
+      "sha256": "15690f08abff974c09758560eeffb1b3dee26b1994c462594e5e79b4815a359f",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/worker-frozen.sha256",
+      "sha256": "934a1a3e281988bdea8cb8284804e6bffec5f8d52809731aab6a1e102003cb2b",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/worker-source-manifest.json",
+      "sha256": "e18901e0e4e1339bc21e47fc5b9fd5df1c2bbc106963b991ff879c5d0b453510",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
+    },
+    {
+      "file": "fuglede-saturation/SHA256SUMS",
+      "sha256": "b1a8025396f1c07e3ad96de9cbb57431dd9e2160ae18a5c63f12a27d66cf80ff",
+      "package": "fuglede-saturation",
+      "scope": "For N=p^a*q^b, fixed spectrum K chooses one common tiling complement before partners whose positive size is divisible by q^b. With prior nondividing case covers all positive sizes at p^a*q. Intermediate valuations and original unrestricted conjecture remain."
     }
   ]
 }

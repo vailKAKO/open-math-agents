@@ -1,0 +1,5 @@
+'FugledeSaturationEndpoint.fixed_before_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationEndpoint.compatible_size_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationEndpoint.size_twenty_empty_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationEndpoint.retained_exponent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationEndpoint.saturated_exponent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,30 @@
+{
+  "donor_commit": "3c043465f7be7e2ab534cd5230852c18d06ab984",
+  "sources": {
+    "ModularFourier": {
+      "bytes": 4256,
+      "sha256": "62b9676abc7282d35cdf918d491341eaf3b4778766c57d1fd71aa9fe27d54566",
+      "git_blob": "3307542e49a9582b375a6aefc3f2c1c36daf7281"
+    },
+    "TwoPrimePowerAlgebra": {
+      "bytes": 5897,
+      "sha256": "069d314e18c02ac305da886bc0023b474155656f321da633b08695fe633cbdb7",
+      "git_blob": "aed12d6a027c6f841cfaa2bf6f6e7cc253dd13aa"
+    },
+    "TwoPrimePowerFuglede": {
+      "bytes": 9091,
+      "sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd",
+      "git_blob": "e0af280176668a79330fba90bed9f76a64e0f88a"
+    },
+    "FugledeAudit.PaperStatements": {
+      "bytes": 2567,
+      "sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "git_blob": "b4a6f07a6226b9ca531fb5a1bf82ab2792356201"
+    },
+    "FugledeAudit.FiniteFourierBasics": {
+      "bytes": 5319,
+      "sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "git_blob": "ed1f90ba23543f87ea283cf97c4a6e23b59142bf"
+    }
+  }
+}

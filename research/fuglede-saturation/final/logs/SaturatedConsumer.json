@@ -1,0 +1,48 @@
+{
+  "module": "SaturatedConsumer",
+  "sha256": "eea3ca6dd6f0207c35c435f00a4ce48e68023fe5f17e7c993c8ad67fd7bf2ad2",
+  "bytes": 4926,
+  "private_imports": [
+    "SaturatedFuglede",
+    "TwoPrimePowerFuglede"
+  ],
+  "seconds": 5.456,
+  "exit": 0,
+  "axioms": {
+    "FugledeSaturationConsumer.exact_H2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturationConsumer.exact_H1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturationConsumer.native_H2_saturated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturationConsumer.native_H1_saturated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturationConsumer.commonAt_primePow_mul_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturationConsumer.native_H2_primePow_mul_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FugledeSaturationConsumer.native_H1_primePow_mul_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

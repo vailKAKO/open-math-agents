@@ -1,0 +1,6 @@
+'FugledeSaturation.swap_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturation.order_of_same_fiber_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturation.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturation.primaryPositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturation.common_fiber_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturation.common_saturated_complement' depends on axioms: [propext, Classical.choice, Quot.sound]

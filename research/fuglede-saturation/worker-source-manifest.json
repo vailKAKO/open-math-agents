@@ -1,0 +1,164 @@
+{
+  "upstream_main_at_intake": "b34f7ca5b9757aa7a00dbd4ee4c11f2c28bcefc6",
+  "pinned_environment": {
+    "lean": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "donor_commit": "3c043465f7be7e2ab534cd5230852c18d06ab984",
+  "donor_license": {
+    "root": "../unit_20261130_1310/source/donor",
+    "path": "LICENSE",
+    "sha256": "834d5601a8a13822874e0134510249026040d8821650534efca3358921f5b06a",
+    "bytes": 1069,
+    "git_blob": "7306959fa0293333c3de2c9ff87abaf85ae5d798"
+  },
+  "sources": [
+    {
+      "root": "../unit_20261130_1211/recheck/src",
+      "path": "FormalConjectures/Wikipedia/Fuglede.lean",
+      "module": "FormalConjectures.Wikipedia.Fuglede",
+      "strict": false,
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "bytes": 2728
+    },
+    {
+      "root": "../unit_20261130_1211/recheck/src",
+      "path": "OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1",
+      "strict": true,
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "bytes": 103196,
+      "git_blob": "8a285582371a7103bb51ca50db65101e8fe41233"
+    },
+    {
+      "root": "../unit_20261130_1211/recheck/src",
+      "path": "OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+      "strict": true,
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "bytes": 3932,
+      "git_blob": "4a7dec96c29c8bc55d20c0fe461137924b9567f4",
+      "exact_declaration": {
+        "offset": 1205,
+        "bytes": 542,
+        "sha256": "7133498732dc5b749de020b14798a8fb8e150dba060762c09206bb77bcdf8ae0"
+      }
+    },
+    {
+      "root": "../unit_20261130_1211/recheck/src",
+      "path": "OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+      "strict": true,
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "bytes": 16099,
+      "git_blob": "26ad1b254d1e3bc13a2e031ffebdfa3e6a64b4ed",
+      "exact_declaration": {
+        "offset": 608,
+        "bytes": 429,
+        "sha256": "a4c524c1e5f105fabb3147ac908dc7860db9a94b0c35b15b39cf65c2d2e3bd3e"
+      }
+    },
+    {
+      "root": "../unit_20261130_1211/recheck/src",
+      "path": "FugledePrimePower.lean",
+      "module": "FugledePrimePower",
+      "strict": true,
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "bytes": 19317
+    },
+    {
+      "root": "../unit_20261130_1310/source/donor",
+      "path": "FugledeAudit/PaperStatements.lean",
+      "module": "FugledeAudit.PaperStatements",
+      "strict": true,
+      "sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "bytes": 2567,
+      "git_blob": "b4a6f07a6226b9ca531fb5a1bf82ab2792356201"
+    },
+    {
+      "root": "../unit_20261130_1310/source/donor",
+      "path": "FugledeAudit/FiniteFourierBasics.lean",
+      "module": "FugledeAudit.FiniteFourierBasics",
+      "strict": true,
+      "sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "bytes": 5319,
+      "git_blob": "ed1f90ba23543f87ea283cf97c4a6e23b59142bf"
+    },
+    {
+      "root": "../unit_20261130_1332",
+      "path": "aux_fourier/ModularFourier.lean",
+      "module": "ModularFourier",
+      "strict": true,
+      "sha256": "62b9676abc7282d35cdf918d491341eaf3b4778766c57d1fd71aa9fe27d54566",
+      "bytes": 4256,
+      "flat_module": true
+    },
+    {
+      "root": "../unit_20261130_1332",
+      "path": "TwoPrimePowerAlgebra.lean",
+      "module": "TwoPrimePowerAlgebra",
+      "strict": true,
+      "sha256": "069d314e18c02ac305da886bc0023b474155656f321da633b08695fe633cbdb7",
+      "bytes": 5897
+    },
+    {
+      "root": "../unit_20261130_1332",
+      "path": "TwoPrimePowerFuglede.lean",
+      "module": "TwoPrimePowerFuglede",
+      "strict": true,
+      "sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd",
+      "bytes": 9091
+    },
+    {
+      "root": ".",
+      "path": "aux_slices/FiberTiling.lean",
+      "module": "FiberTiling",
+      "strict": true,
+      "sha256": "16627282c7d2ec75ccbc06a74058086ef7b9748d94f387886183465a1c719546",
+      "bytes": 4492,
+      "flat_module": true
+    },
+    {
+      "root": ".",
+      "path": "SaturatedFuglede.lean",
+      "module": "SaturatedFuglede",
+      "strict": true,
+      "sha256": "cbb00ad15cda7aa151d9890f438026f9870a71d79b1ac535e771d1731741e54c",
+      "bytes": 8070
+    },
+    {
+      "root": ".",
+      "path": "SaturatedConsumer.lean",
+      "module": "SaturatedConsumer",
+      "strict": true,
+      "sha256": "eea3ca6dd6f0207c35c435f00a4ce48e68023fe5f17e7c993c8ad67fd7bf2ad2",
+      "bytes": 4926
+    },
+    {
+      "root": ".",
+      "path": "aux_controls/SaturatedControls.lean",
+      "module": "SaturatedControls",
+      "strict": true,
+      "sha256": "d353b08c2b1f21809b1be7a1a8a01dcdcf12d490f9cfd2c3630e6e98d58dac48",
+      "bytes": 7091,
+      "flat_module": true
+    },
+    {
+      "root": ".",
+      "path": "NativeControls.lean",
+      "module": null,
+      "strict": true,
+      "sha256": "46be581d5340285a58d3f4b28330fb91ca6e38fd74edca3c56baf3d2d6d1aa8f",
+      "bytes": 4608
+    },
+    {
+      "root": ".",
+      "path": "Audit.lean",
+      "module": null,
+      "strict": true,
+      "sha256": "52e32a0c0c0db708a6ac03b2ec644ac73d55fa0089b3f073d392fe3079aa4cd6",
+      "bytes": 600
+    }
+  ]
+}

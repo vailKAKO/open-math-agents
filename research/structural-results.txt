@@ -534,3 +534,15 @@ Seven donor types and bodies, including five generated terms, match;
 two finite enumerations agree on35141 eligible semigroups. Root read the
 full proof and independent review, README and full driver, verified all28
 files and sealed final receipt, and passed thirteen driver regressions.
+
+Fuglede saturation — fuglede-saturation/README.md
+For N=p^a*q^b and q^b dividing a positive partner size, a fixed spectrum K
+selects one complement before all partners W. The actual native clauses
+retain ordered-pair uniqueness and empty-family/zero-exponent boundaries.
+Together with the nondividing branch this covers every positive size for
+N=p^a*q; intermediate valuations and the unrestricted conjecture remain.
+Nineteen fresh modules replayed in122.569s, with20 private import edges,
+67 named axiom checks and508 exact elaborated dependency-graph records.
+Finite CRT-phase, conservation and size-only-complement countercontrols pass.
+Root read all new proof modules and consumer, independent review, README
+and complete portable driver, verified66 files and passed ten regressions.

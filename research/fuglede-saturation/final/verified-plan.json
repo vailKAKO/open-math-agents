@@ -1,0 +1,106 @@
+{
+  "frozen": {
+    "FormalConjectures.Wikipedia.Fuglede": {
+      "path": "FormalConjectures/Wikipedia/Fuglede.lean",
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "bytes": 2728
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1": {
+      "path": "OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "bytes": 103196
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1": {
+      "path": "OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "bytes": 3932
+    },
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1": {
+      "path": "OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "bytes": 16099
+    },
+    "FugledePrimePower": {
+      "path": "FugledePrimePower.lean",
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "bytes": 19317
+    },
+    "FugledeAudit.PaperStatements": {
+      "path": "FugledeAudit/PaperStatements.lean",
+      "sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "bytes": 2567
+    },
+    "FugledeAudit.FiniteFourierBasics": {
+      "path": "FugledeAudit/FiniteFourierBasics.lean",
+      "sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "bytes": 5319
+    },
+    "ModularFourier": {
+      "path": "aux_fourier/ModularFourier.lean",
+      "sha256": "62b9676abc7282d35cdf918d491341eaf3b4778766c57d1fd71aa9fe27d54566",
+      "bytes": 4256
+    },
+    "TwoPrimePowerAlgebra": {
+      "path": "TwoPrimePowerAlgebra.lean",
+      "sha256": "069d314e18c02ac305da886bc0023b474155656f321da633b08695fe633cbdb7",
+      "bytes": 5897
+    },
+    "TwoPrimePowerFuglede": {
+      "path": "TwoPrimePowerFuglede.lean",
+      "sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd",
+      "bytes": 9091
+    },
+    "FiberTiling": {
+      "path": "aux_slices/FiberTiling.lean",
+      "sha256": "16627282c7d2ec75ccbc06a74058086ef7b9748d94f387886183465a1c719546",
+      "bytes": 4492
+    },
+    "SaturatedFuglede": {
+      "path": "SaturatedFuglede.lean",
+      "sha256": "cbb00ad15cda7aa151d9890f438026f9870a71d79b1ac535e771d1731741e54c",
+      "bytes": 8070
+    },
+    "SaturatedConsumer": {
+      "path": "SaturatedConsumer.lean",
+      "sha256": "eea3ca6dd6f0207c35c435f00a4ce48e68023fe5f17e7c993c8ad67fd7bf2ad2",
+      "bytes": 4926
+    },
+    "SaturatedControls": {
+      "path": "aux_controls/SaturatedControls.lean",
+      "sha256": "d353b08c2b1f21809b1be7a1a8a01dcdcf12d490f9cfd2c3630e6e98d58dac48",
+      "bytes": 7091
+    },
+    "NativeControls": {
+      "path": "NativeControls.lean",
+      "sha256": "46be581d5340285a58d3f4b28330fb91ca6e38fd74edca3c56baf3d2d6d1aa8f",
+      "bytes": 4608
+    },
+    "Audit": {
+      "path": "Audit.lean",
+      "sha256": "52e32a0c0c0db708a6ac03b2ec644ac73d55fa0089b3f073d392fe3079aa4cd6",
+      "bytes": 600
+    }
+  },
+  "order": [
+    "FormalConjectures.Wikipedia.Fuglede",
+    "FugledeAudit.PaperStatements",
+    "ModularFourier",
+    "FiberTiling",
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1",
+    "FugledeAudit.FiniteFourierBasics",
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+    "FugledePrimePower",
+    "TwoPrimePowerAlgebra",
+    "SaturatedFuglede",
+    "SaturatedControls",
+    "SaturationBoundary",
+    "TwoPrimePowerFuglede",
+    "SaturatedConsumer",
+    "NativeControls",
+    "Audit",
+    "SaturationEndpoint",
+    "SaturationDependency"
+  ],
+  "worker_manifest_sha256": "e18901e0e4e1339bc21e47fc5b9fd5df1c2bbc106963b991ff879c5d0b453510"
+}

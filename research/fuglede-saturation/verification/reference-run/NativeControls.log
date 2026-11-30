@@ -1,0 +1,11 @@
+'FugledeSaturationTests.repeated_family_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationTests.repeated_family_common_fiber_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FugledeSaturationTests.intermediate_no_horizontal_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FugledeSaturationTests.left_exponent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationTests.right_exponent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationTests.empty_family_with_size_not_dividing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationTests.primePow_mul_prime_both_size_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

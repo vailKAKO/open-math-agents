@@ -1,0 +1,6 @@
+'FugledeFibers.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeFibers.mem_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeFibers.card_eq_sum_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeFibers.liftComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeFibers.mem_liftComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeFibers.lift_fiber_tilings' depends on axioms: [propext, Classical.choice, Quot.sound]

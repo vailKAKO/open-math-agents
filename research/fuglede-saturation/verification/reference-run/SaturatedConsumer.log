@@ -1,0 +1,7 @@
+'FugledeSaturationConsumer.exact_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationConsumer.exact_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationConsumer.native_H2_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationConsumer.native_H1_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationConsumer.commonAt_primePow_mul_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationConsumer.native_H2_primePow_mul_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSaturationConsumer.native_H1_primePow_mul_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
