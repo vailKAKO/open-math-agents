@@ -125,6 +125,17 @@
         "minimumBoundary_positive_of_strong"
       ],
       "scope": "Minimum-boundary consequences for an equality graph, independently formalizing Daniel Felix's April 2, 2026 MathOverflow argument; no exhaustion or full H2 proof."
+    },
+    {
+      "file": "oeis-a117339-return-map.lean",
+      "sha256": "f2569e8bd2c4aaed210b2cf00a8a9812799c13b5835e413ca16426b65c0d501b",
+      "checked_declarations": [
+        "plateau_neighbors",
+        "neighbor_divides_scale",
+        "no_triple_drop",
+        "return_step_rank"
+      ],
+      "scope": "Primitive power-of-three reset states returning after exactly three updates have decreasing exponent-plus-neighbor rank except known cycle state (2,1). Not a global rank for arbitrary reset gaps."
     }
   ]
 }

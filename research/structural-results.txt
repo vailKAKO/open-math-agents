@@ -104,3 +104,14 @@ boundary; strong connectivity on the integers forces that boundary positive.
 All five advertised results were independently compiled and axiom-audited.
 Missing: a tight vertex with an external neighbor or a justified exhaustion
 argument; finite Seymour itself is not assumed or proved by this file.
+
+A117339 — oeis-a117339-return-map.lean
+For a primitive reset pair (b,3^k), with b>0,k>0,b<3*3^k, a subsequent
+divisor-three reset exactly three updates later preserves the state class.
+If its power is unchanged, either it is the known (b,k)=(2,1) cycle case,
+or b+2=2*3^k and the new neighbor is2. If the power decreases, its exponent
+drops by at least2: a factor-three drop is impossible. Consequently
+k + (if b=2 then0 else1) strictly decreases outside the known cycle case.
+The exact return hypothesis is essential; the13-step reset-growth witness
+above rules out promoting this rank to an unrestricted monotonicity theorem.
+Root independently checked all four advertised declarations.
