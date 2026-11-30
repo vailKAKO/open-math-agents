@@ -1,0 +1,23 @@
+{
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean": "4.33.1",
+  "original_file": "FormalConjectures/ErdosProblems/633.lean",
+  "original_sha256": "abb1d760ce278e7dfe5b6dcdb58ec791a8321bac6a2c926dd4d15c2f15df2b83",
+  "proofs": {
+    "Erdos633SquareCriterion.lean": "02beb683ad83945b6715da0a59fbe4466c76fbc0af5d84e4e25576b8b42537b9",
+    "Exact633Consumer.lean": "3328092c99bdf1152bedc49e2c983b587eed6a21599ca7777b813de1d4b07e70"
+  },
+  "accepted_sources": [
+    {
+      "author": "TheWaler",
+      "git_blob": "fda427acdf97f3051d28a5aa30473c7e0543276a",
+      "path": "proofs/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.lean"
+    },
+    {
+      "author": "ArcaneSgtPepper",
+      "git_blob": "183aa69f8cb84ec98039ea8c61b711ac957b8248",
+      "path": "proofs/Erdos633.IsCuttable.sq.lean"
+    }
+  ]
+}

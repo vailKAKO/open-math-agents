@@ -879,6 +879,55 @@
       "validation": "All 382 blocks in 191 groups passed full kernel replay; corrected exact join passed with standard three axioms. Independent review checked all masks, support rows and trace chunks, selected modular tests, checker soundness, actual imported consumer, and recompiled Core, record group, prerequisites and final theorem using verified objects for other groups. Root verified archive inventory and hashes and all 193 proof source modules against the reviewed sources. Full replay 2028.02 seconds on arm64 macOS; Linux CI unverified.",
       "credits": "Paszkiewicz and Schinzel (2002), Mathematics of Computation 71, section2 Table4, DOI10.1090/S0025-5718-02-01370-4. Source identified by BulletproofXXII and independently corroborated by i-kacba. Merged reduction #22363 and preceding reductions retained with attribution. Formalization by vailKAKO using Sol/max and Astra/max reviewers.",
       "license": "Apache-2.0; bundled upstream notices retained; external checkout dependencies retain their own licenses."
+    },
+    {
+      "file": "erdos633/Erdos633SquareCriterion.lean",
+      "sha256": "02beb683ad83945b6715da0a59fbe4466c76fbc0af5d84e4e25576b8b42537b9",
+      "checked_declarations": [
+        "Kako.Geometry.Unit06.Original633.isCuttable_iff_isSquare_of_linearIndependent"
+      ],
+      "scope": "Complete proof of original Erdos633.isCuttable_iff_isSquare_of_linearIndependent: under integer linear independence of the three side lengths and of the three angles, congruent triangle tilings exist exactly for positive square counts. This is not the full Erdos633 classification or uniqueness theorem. Exact original is absent from the LTS catalogue; research artifact, no registered acceptance claim.",
+      "validation": "Root read new angle, area, boundary, matrix and wrapper arguments. Independent original-source replay34.07s, 14 standard-three-axiom audits, 78 angle and54 square dependency pairs kernel-equal, authored copied blocks byte-identical. Root portable-package replay34.49s passed all14 audits, rebuilding the untouched source and both delivered proofs in fresh staging. Both owned files warning-as-error; six original placeholder warnings do not enter proof axioms.",
+      "credits": "Soifer, Is There Anything Beyond the Solution?, DOI10.1007/978-0-387-74652-4_6, and Beeson, Tiling triangle ABC with congruent triangles similar to ABC, sections6-7. Accepted angle extraction by TheWaler blobfda427acdf97f3051d28a5aa30473c7e0543276a; accepted square subdivision by ArcaneSgtPepper blob183aa69f8cb84ec98039ea8c61b711ac957b8248. Credits and Apache notice retained. Sol/max main with Astra/max angle and Sol/max area auxiliaries, independent coordinator review.",
+      "license": "Apache-2.0; accepted-source notices retained"
+    },
+    {
+      "file": "erdos633/Exact633Consumer.lean",
+      "sha256": "3328092c99bdf1152bedc49e2c983b587eed6a21599ca7777b813de1d4b07e70",
+      "checked_declarations": [
+        "Kako.Geometry.Unit06.exact_imported_criterion"
+      ],
+      "scope": "Complete proof of original Erdos633.isCuttable_iff_isSquare_of_linearIndependent: under integer linear independence of the three side lengths and of the three angles, congruent triangle tilings exist exactly for positive square counts. This is not the full Erdos633 classification or uniqueness theorem. Exact original is absent from the LTS catalogue; research artifact, no registered acceptance claim.",
+      "validation": "Root read new angle, area, boundary, matrix and wrapper arguments. Independent original-source replay34.07s, 14 standard-three-axiom audits, 78 angle and54 square dependency pairs kernel-equal, authored copied blocks byte-identical. Root portable-package replay34.49s passed all14 audits, rebuilding the untouched source and both delivered proofs in fresh staging. Both owned files warning-as-error; six original placeholder warnings do not enter proof axioms.",
+      "credits": "Soifer, Is There Anything Beyond the Solution?, DOI10.1007/978-0-387-74652-4_6, and Beeson, Tiling triangle ABC with congruent triangles similar to ABC, sections6-7. Accepted angle extraction by TheWaler blobfda427acdf97f3051d28a5aa30473c7e0543276a; accepted square subdivision by ArcaneSgtPepper blob183aa69f8cb84ec98039ea8c61b711ac957b8248. Credits and Apache notice retained. Sol/max main with Astra/max angle and Sol/max area auxiliaries, independent coordinator review.",
+      "license": "Apache-2.0; accepted-source notices retained"
+    },
+    {
+      "file": "erdos633/README.md",
+      "sha256": "76204fa91959f242927887ee358695d23fe3884e62eb5299a0691b783e867cfd",
+      "checked_declarations": [],
+      "scope": "Complete proof of original Erdos633.isCuttable_iff_isSquare_of_linearIndependent: under integer linear independence of the three side lengths and of the three angles, congruent triangle tilings exist exactly for positive square counts. This is not the full Erdos633 classification or uniqueness theorem. Exact original is absent from the LTS catalogue; research artifact, no registered acceptance claim.",
+      "validation": "Root read new angle, area, boundary, matrix and wrapper arguments. Independent original-source replay34.07s, 14 standard-three-axiom audits, 78 angle and54 square dependency pairs kernel-equal, authored copied blocks byte-identical. Root portable-package replay34.49s passed all14 audits, rebuilding the untouched source and both delivered proofs in fresh staging. Both owned files warning-as-error; six original placeholder warnings do not enter proof axioms.",
+      "credits": "Soifer, Is There Anything Beyond the Solution?, DOI10.1007/978-0-387-74652-4_6, and Beeson, Tiling triangle ABC with congruent triangles similar to ABC, sections6-7. Accepted angle extraction by TheWaler blobfda427acdf97f3051d28a5aa30473c7e0543276a; accepted square subdivision by ArcaneSgtPepper blob183aa69f8cb84ec98039ea8c61b711ac957b8248. Credits and Apache notice retained. Sol/max main with Astra/max angle and Sol/max area auxiliaries, independent coordinator review.",
+      "license": "Apache-2.0; accepted-source notices retained"
+    },
+    {
+      "file": "erdos633/replay.py",
+      "sha256": "e3883c9678833f5603787ad0bbd584a372291e7ed651d0dc813d814705b89957",
+      "checked_declarations": [],
+      "scope": "Complete proof of original Erdos633.isCuttable_iff_isSquare_of_linearIndependent: under integer linear independence of the three side lengths and of the three angles, congruent triangle tilings exist exactly for positive square counts. This is not the full Erdos633 classification or uniqueness theorem. Exact original is absent from the LTS catalogue; research artifact, no registered acceptance claim.",
+      "validation": "Root read new angle, area, boundary, matrix and wrapper arguments. Independent original-source replay34.07s, 14 standard-three-axiom audits, 78 angle and54 square dependency pairs kernel-equal, authored copied blocks byte-identical. Root portable-package replay34.49s passed all14 audits, rebuilding the untouched source and both delivered proofs in fresh staging. Both owned files warning-as-error; six original placeholder warnings do not enter proof axioms.",
+      "credits": "Soifer, Is There Anything Beyond the Solution?, DOI10.1007/978-0-387-74652-4_6, and Beeson, Tiling triangle ABC with congruent triangles similar to ABC, sections6-7. Accepted angle extraction by TheWaler blobfda427acdf97f3051d28a5aa30473c7e0543276a; accepted square subdivision by ArcaneSgtPepper blob183aa69f8cb84ec98039ea8c61b711ac957b8248. Credits and Apache notice retained. Sol/max main with Astra/max angle and Sol/max area auxiliaries, independent coordinator review.",
+      "license": "Apache-2.0; accepted-source notices retained"
+    },
+    {
+      "file": "erdos633/sources.json",
+      "sha256": "1ca2fb99bd62a9c98f38a52c66314a2a2d357a04cecf9c25b2d4716dc4e2785d",
+      "checked_declarations": [],
+      "scope": "Complete proof of original Erdos633.isCuttable_iff_isSquare_of_linearIndependent: under integer linear independence of the three side lengths and of the three angles, congruent triangle tilings exist exactly for positive square counts. This is not the full Erdos633 classification or uniqueness theorem. Exact original is absent from the LTS catalogue; research artifact, no registered acceptance claim.",
+      "validation": "Root read new angle, area, boundary, matrix and wrapper arguments. Independent original-source replay34.07s, 14 standard-three-axiom audits, 78 angle and54 square dependency pairs kernel-equal, authored copied blocks byte-identical. Root portable-package replay34.49s passed all14 audits, rebuilding the untouched source and both delivered proofs in fresh staging. Both owned files warning-as-error; six original placeholder warnings do not enter proof axioms.",
+      "credits": "Soifer, Is There Anything Beyond the Solution?, DOI10.1007/978-0-387-74652-4_6, and Beeson, Tiling triangle ABC with congruent triangles similar to ABC, sections6-7. Accepted angle extraction by TheWaler blobfda427acdf97f3051d28a5aa30473c7e0543276a; accepted square subdivision by ArcaneSgtPepper blob183aa69f8cb84ec98039ea8c61b711ac957b8248. Credits and Apache notice retained. Sol/max main with Astra/max angle and Sol/max area auxiliaries, independent coordinator review.",
+      "license": "Apache-2.0; accepted-source notices retained"
     }
   ]
 }
