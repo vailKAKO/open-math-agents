@@ -1,0 +1,844 @@
+{
+  "modulus": 210,
+  "size": 3,
+  "chains": [
+    [
+      210,
+      42,
+      6,
+      3
+    ],
+    [
+      210,
+      30,
+      6,
+      3
+    ]
+  ],
+  "kernel_size": 70,
+  "inputs": [
+    {
+      "stages": {
+        "3": {
+          "sites": [
+            0,
+            1,
+            2
+          ],
+          "frequencies": [
+            0,
+            1,
+            2
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                0,
+                1
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "frequencies": [
+                0,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                1,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                1,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                1
+              ],
+              "exponents_mod_N": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "6": {
+          "sites": [
+            0,
+            2,
+            4
+          ],
+          "frequencies": [
+            0,
+            2,
+            4
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                0,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                4
+              ]
+            },
+            {
+              "frequencies": [
+                0,
+                4
+              ],
+              "exponents_mod_N": [
+                0,
+                4,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                4,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                4
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                4
+              ]
+            },
+            {
+              "frequencies": [
+                4,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                4
+              ]
+            },
+            {
+              "frequencies": [
+                4,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                4,
+                2
+              ]
+            }
+          ]
+        },
+        "30": {
+          "sites": [
+            0,
+            8,
+            22
+          ],
+          "frequencies": [
+            0,
+            10,
+            20
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                0,
+                10
+              ],
+              "exponents_mod_N": [
+                0,
+                10,
+                20
+              ]
+            },
+            {
+              "frequencies": [
+                0,
+                20
+              ],
+              "exponents_mod_N": [
+                0,
+                20,
+                10
+              ]
+            },
+            {
+              "frequencies": [
+                10,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                20,
+                10
+              ]
+            },
+            {
+              "frequencies": [
+                10,
+                20
+              ],
+              "exponents_mod_N": [
+                0,
+                10,
+                20
+              ]
+            },
+            {
+              "frequencies": [
+                20,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                10,
+                20
+              ]
+            },
+            {
+              "frequencies": [
+                20,
+                10
+              ],
+              "exponents_mod_N": [
+                0,
+                20,
+                10
+              ]
+            }
+          ]
+        },
+        "42": {
+          "sites": [
+            0,
+            22,
+            32
+          ],
+          "frequencies": [
+            0,
+            14,
+            28
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                0,
+                14
+              ],
+              "exponents_mod_N": [
+                0,
+                28,
+                14
+              ]
+            },
+            {
+              "frequencies": [
+                0,
+                28
+              ],
+              "exponents_mod_N": [
+                0,
+                14,
+                28
+              ]
+            },
+            {
+              "frequencies": [
+                14,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                14,
+                28
+              ]
+            },
+            {
+              "frequencies": [
+                14,
+                28
+              ],
+              "exponents_mod_N": [
+                0,
+                28,
+                14
+              ]
+            },
+            {
+              "frequencies": [
+                28,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                28,
+                14
+              ]
+            },
+            {
+              "frequencies": [
+                28,
+                14
+              ],
+              "exponents_mod_N": [
+                0,
+                14,
+                28
+              ]
+            }
+          ]
+        },
+        "210": {
+          "sites": [
+            0,
+            22,
+            158
+          ],
+          "frequencies": [
+            0,
+            70,
+            140
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                0,
+                70
+              ],
+              "exponents_mod_N": [
+                0,
+                140,
+                70
+              ]
+            },
+            {
+              "frequencies": [
+                0,
+                140
+              ],
+              "exponents_mod_N": [
+                0,
+                70,
+                140
+              ]
+            },
+            {
+              "frequencies": [
+                70,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                70,
+                140
+              ]
+            },
+            {
+              "frequencies": [
+                70,
+                140
+              ],
+              "exponents_mod_N": [
+                0,
+                140,
+                70
+              ]
+            },
+            {
+              "frequencies": [
+                140,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                140,
+                70
+              ]
+            },
+            {
+              "frequencies": [
+                140,
+                70
+              ],
+              "exponents_mod_N": [
+                0,
+                70,
+                140
+              ]
+            }
+          ]
+        }
+      },
+      "kernel_representations": {
+        "1": 210
+      },
+      "cofactor_representations": {
+        "0": 201,
+        "1": 9
+      }
+    },
+    {
+      "stages": {
+        "3": {
+          "sites": [
+            0,
+            1,
+            2
+          ],
+          "frequencies": [
+            0,
+            1,
+            2
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                0,
+                1
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "frequencies": [
+                0,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                1,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                1,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                0
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                1
+              ],
+              "exponents_mod_N": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "6": {
+          "sites": [
+            0,
+            2,
+            4
+          ],
+          "frequencies": [
+            1,
+            2,
+            3
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                1,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                4,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                1,
+                3
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                4
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                1
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                4
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                3
+              ],
+              "exponents_mod_N": [
+                0,
+                4,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                3,
+                1
+              ],
+              "exponents_mod_N": [
+                0,
+                4,
+                2
+              ]
+            },
+            {
+              "frequencies": [
+                3,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "30": {
+          "sites": [
+            0,
+            10,
+            20
+          ],
+          "frequencies": [
+            2,
+            3,
+            13
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                2,
+                3
+              ],
+              "exponents_mod_N": [
+                0,
+                20,
+                10
+              ]
+            },
+            {
+              "frequencies": [
+                2,
+                13
+              ],
+              "exponents_mod_N": [
+                0,
+                10,
+                20
+              ]
+            },
+            {
+              "frequencies": [
+                3,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                10,
+                20
+              ]
+            },
+            {
+              "frequencies": [
+                3,
+                13
+              ],
+              "exponents_mod_N": [
+                0,
+                20,
+                10
+              ]
+            },
+            {
+              "frequencies": [
+                13,
+                2
+              ],
+              "exponents_mod_N": [
+                0,
+                20,
+                10
+              ]
+            },
+            {
+              "frequencies": [
+                13,
+                3
+              ],
+              "exponents_mod_N": [
+                0,
+                10,
+                20
+              ]
+            }
+          ]
+        },
+        "42": {
+          "sites": [
+            0,
+            14,
+            28
+          ],
+          "frequencies": [
+            3,
+            13,
+            32
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                3,
+                13
+              ],
+              "exponents_mod_N": [
+                0,
+                28,
+                14
+              ]
+            },
+            {
+              "frequencies": [
+                3,
+                32
+              ],
+              "exponents_mod_N": [
+                0,
+                14,
+                28
+              ]
+            },
+            {
+              "frequencies": [
+                13,
+                3
+              ],
+              "exponents_mod_N": [
+                0,
+                14,
+                28
+              ]
+            },
+            {
+              "frequencies": [
+                13,
+                32
+              ],
+              "exponents_mod_N": [
+                0,
+                28,
+                14
+              ]
+            },
+            {
+              "frequencies": [
+                32,
+                3
+              ],
+              "exponents_mod_N": [
+                0,
+                28,
+                14
+              ]
+            },
+            {
+              "frequencies": [
+                32,
+                13
+              ],
+              "exponents_mod_N": [
+                0,
+                14,
+                28
+              ]
+            }
+          ]
+        },
+        "210": {
+          "sites": [
+            0,
+            70,
+            140
+          ],
+          "frequencies": [
+            3,
+            13,
+            32
+          ],
+          "orthogonal_rows": [
+            {
+              "frequencies": [
+                3,
+                13
+              ],
+              "exponents_mod_N": [
+                0,
+                140,
+                70
+              ]
+            },
+            {
+              "frequencies": [
+                3,
+                32
+              ],
+              "exponents_mod_N": [
+                0,
+                70,
+                140
+              ]
+            },
+            {
+              "frequencies": [
+                13,
+                3
+              ],
+              "exponents_mod_N": [
+                0,
+                70,
+                140
+              ]
+            },
+            {
+              "frequencies": [
+                13,
+                32
+              ],
+              "exponents_mod_N": [
+                0,
+                140,
+                70
+              ]
+            },
+            {
+              "frequencies": [
+                32,
+                3
+              ],
+              "exponents_mod_N": [
+                0,
+                140,
+                70
+              ]
+            },
+            {
+              "frequencies": [
+                32,
+                13
+              ],
+              "exponents_mod_N": [
+                0,
+                70,
+                140
+              ]
+            }
+          ]
+        }
+      },
+      "kernel_representations": {
+        "1": 210
+      },
+      "cofactor_representations": {
+        "0": 207,
+        "3": 3
+      }
+    }
+  ],
+  "orthogonality_note": "Six ordered frequency pairs at each of five moduli, for each of two spectral pairs."
+}

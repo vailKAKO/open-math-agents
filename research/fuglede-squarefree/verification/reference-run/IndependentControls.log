@@ -1,0 +1,6 @@
+'FugledeSquarefreeIndependent.witness_precedes_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeIndependent.nondividing_forces_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeIndependent.residual_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeIndependent.residual_individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeIndependent.literal_quotient_diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeIndependent.quotient_size_is_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -453,3 +453,15 @@ Six bundled Lean modules plus independent finite checks replayed in33.838s;
 Root checked unchanged reviewed sources and6 driver regressions, including a
 macOS temporary-path canonicalization fix confined to the test fixture.
 The disabled step-disproof route and research-only disposition are explicit.
+
+Square-free Fuglede — fuglede-squarefree/README.md
+For every positive square-free N, spectral W of positive size m is a complete
+residue system modulo m. The kernel complement is chosen from (N,m) before
+any spectrum or family; the nondividing-size family is empty. This formalizes
+Tan–Zhang Proposition3.1/Theorem1.1 using32 pinned Liang modules.
+Both actual registered clauses hold under this domain restriction and are
+equivalent to the nonsquarefree remainder. No unrestricted closure is claimed.
+All45 packaged Lean modules plus exact210 controls replayed in178.628s,
+with44 named permitted-axiom reports and49 fresh direct imports.
+Root reviewed the frozen full proof, independent report, README/driver diff,
+verified103manifest entries and passed6 driver regression tests.

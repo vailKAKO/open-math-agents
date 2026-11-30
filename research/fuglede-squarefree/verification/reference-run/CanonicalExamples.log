@@ -1,0 +1,4 @@
+'FugledeSquarefreeExamples.orderThirty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeExamples.orderSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeExamples.orderFour_canonical_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeExamples.orderFour_no_size_only_complement' depends on axioms: [propext, Classical.choice, Quot.sound]

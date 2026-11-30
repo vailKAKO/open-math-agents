@@ -1,0 +1,17 @@
+{
+  "exact_named_axiom_sets": 44,
+  "full_receipt_sha256": "c9b43b75baf70fe811bd805b7c7079a164fa62435dc2ebd172ba0afd90cb608a",
+  "full_receipt_sha256_after_later_failure": "c9b43b75baf70fe811bd805b7c7079a164fa62435dc2ebd172ba0afd90cb608a",
+  "full_run_id": "run-a5qx8kos",
+  "later_exit": 1,
+  "later_receipt_sha256": "549e9f523ccb1385e0504dc526bdfe2ab152881d262e8159fb75704569a79e7f",
+  "later_run_id": "run-bs71crdi",
+  "later_stage": "environment",
+  "later_status": "failed",
+  "package_driver_sha256": "3f7f96aeff47c89d40b5def4c4f2a0364bff21beef456c896d10d367ec049051",
+  "package_provenance_sha256": "776297d9b0bd4245d8298784b3e03a1a9bc29fbbef8d68ce78efebe78ada2997",
+  "private_imports_resolved": 49,
+  "relocated_driver_tests": 6,
+  "replayed_lean_module_identities": 45,
+  "source_and_output_paths_contained_spaces": true
+}

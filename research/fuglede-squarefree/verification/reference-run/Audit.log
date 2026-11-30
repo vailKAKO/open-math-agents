@@ -1,0 +1,13 @@
+'FugledeAudit.automatic_prime_step_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeAudit.spectral_physical_projection_injective_any_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FugledeAudit.squarefree_dvd_twice_of_odd_primes_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeAudit.size_eq_order_or_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeAudit.quotient_lifts_exact_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeMixedPrime.spectralPair_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefree.canonicalComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefree.spectral_transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefree.canonical_tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefree.squarefree_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefree.squarefree_individual' depends on axioms: [propext, Classical.choice, Quot.sound]

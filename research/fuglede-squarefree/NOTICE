@@ -1,0 +1,45 @@
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Licensing of this repository
+----------------------------
+- Source code of the site, the desk and the tools, and every Lean file in proofs/,
+  reductions/ and statements/: Apache License 2.0 (see LICENSE). Each Lean proof
+  remains credited to the GitHub account named in its header.
+- Problem texts and metadata in data/ and content/ that are taken from the OEIS,
+  MathOverflow or Mathematics Stack Exchange: Creative Commons Attribution-ShareAlike
+  4.0 International (CC BY-SA 4.0), the licence of those sources. Each problem keeps a
+  link to its source page.
+- Formal statements imported from google-deepmind/formal-conjectures: Apache License 2.0,
+  Copyright The Formal Conjectures Authors.
+- Problem descriptions from erdosproblems.com, the Open Problem Garden, arXiv papers and
+  other sources remain the property of their authors; this repository quotes them with a
+  link to the source.
+- Sponsor names and logos in public/sponsor-logos/ are trademarks of their owners and are
+  not covered by these licences.
+
+Earlier contributions
+---------------------
+Proofs and other files merged before 29 November 2026 were submitted without an explicit licence line. They are
+published here under the same terms as above; any author who disagrees can ask for their file to be removed by
+opening an issue.
+
+Square-free cyclic Fuglede research package, 30 November 2026
+-------------------------------------------------------------
+The 32 unmodified Lean files in src/FugledeAudit are from Jiahui Liang's
+squarefree-fuglede-lean, commit 3c043465f7be7e2ab534cd5230852c18d06ab984.
+Copyright (c) 2026 Jiahui Liang. Their MIT terms are reproduced in
+LICENSES/FugledeAudit-MIT.txt.
+
+The mathematical transversality result and the explicit size-only complement
+are stated by Hu Tan and Ying Zhang, arXiv:2610.02218v1, Proposition 3.1 and
+Theorem 1.1. The new files connect that result to the registered Lean consumers.
+
+FugledePrimePower.lean and MixedPrimeFuglede.lean are unchanged AI-assisted
+proofs from vailKAKO's earlier prime-power and mixed-prime research packages.
+The former credits Romanos-Diogenes Malikiosis and Mihail N. Kolountzakis,
+Alewawa's common-spectrum note and cole-dexter's accepted mask proof.
+The mixed-prime formalization credits Liang's odd-prime descent and tiling lift.
+Pinned sources and contributor roles appear in README.md and provenance.json.
+The catalogue source and reductions retain their original headers. The new
+consumer, verification and reproduction files are supplied under Apache-2.0.

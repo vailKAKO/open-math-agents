@@ -1,0 +1,11 @@
+test_cached_object_cannot_replace_required_private_import (__main__.ReplayTests.test_cached_object_cannot_replace_required_private_import) ... ok
+test_edited_exact_proof_fails_before_environment (__main__.ReplayTests.test_edited_exact_proof_fails_before_environment) ... ok
+test_failed_compiler_keeps_previous_stage_log_and_current_exit (__main__.ReplayTests.test_failed_compiler_keeps_previous_stage_log_and_current_exit) ... ok
+test_missing_checkout_keeps_preexisting_success_and_identifies_new_failure (__main__.ReplayTests.test_missing_checkout_keeps_preexisting_success_and_identifies_new_failure) ... ok
+test_multiline_and_named_axiom_subsets_are_exact (__main__.ReplayTests.test_multiline_and_named_axiom_subsets_are_exact) ... ok
+test_same_size_different_checked_graph_is_rejected (__main__.ReplayTests.test_same_size_different_checked_graph_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.178s
+
+OK

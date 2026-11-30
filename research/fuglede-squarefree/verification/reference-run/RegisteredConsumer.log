@@ -1,0 +1,6 @@
+'FugledeSquarefreeConsumer.exact_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeConsumer.exact_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeConsumer.native_H2_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeConsumer.native_H1_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeConsumer.empty_family_without_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledeSquarefreeConsumer.modulus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
