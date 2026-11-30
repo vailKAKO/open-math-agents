@@ -596,6 +596,24 @@
       "scope": "EXPLICIT RationalSUnitFiniteness hypothesis plus eventually bounded actual divisors implies eventual periodicity for positive coprime seeds. The S-unit finiteness theorem and eventual divisor bound are not proved here; axiom auditing does not discharge these parameters. No odd-reset or return-gap premise.",
       "validation": "Root independently compiled pinned Lean4.33.1; all7 audits use only permitted axioms; exact recurrence definitions match frozen source. Reviewed positive rational S-unit definition, late-even smoothness, two-block elimination, bounded gcd, finite ratio fibers, finite states, pair repetition and tail translation. Classical background: Evertse, Gyory, Stewart, Tijdeman, Invent.math.92(1988)461-477, introduction; Evertse-Gyory arXiv1107.5756. Root read primary references.",
       "credits": "OEIS A117339 largest-prime-factor recurrence; source reduction machinery @ehsanmok, existing parent formalization @vailKAKO. The known cycles and classical S-unit finiteness are not claimed new."
+    },
+    {
+      "file": "ringel-independent-repletion.lean",
+      "sha256": "d3eeddeb56f8c45448d886636a7cf98901019f3623f459e2f983701cfb0d6c18",
+      "checked_declarations": [
+        "KnownAnalysis.RingelRepletion.weighted_retention_lower_tail",
+        "KnownAnalysis.RingelRepletion.simultaneous_weighted_retention_lower_tail",
+        "KnownAnalysis.RingelRepletion.colour_repletion_after_thinning",
+        "KnownAnalysis.RingelRepletion.colourCount_eq_crossing_card",
+        "KnownAnalysis.RingelRepletion.random_pair_repletion_after_thinning",
+        "KnownAnalysis.RingelRepletion.mps_repletion_error",
+        "KnownAnalysis.RingelRepletion.repletion_error_tendsto_zero",
+        "KnownAnalysis.RingelRepletion.retainedVertices_probability",
+        "KnownAnalysis.RingelRepletion.mps_polynomial_rate"
+      ],
+      "scope": "Independent q-thinning of a replete pair in a locally 2-bounded edge colouring has failure probability at most the original failure plus n exp(-n(pq)^2/24), on a host of size 2n+1. The polynomial error tends to zero if p>=n^(-dp), q>=n^(-dq), and dp+dq<1/2. This formalizes a known repletion lemma, not Ringel's conjecture or the missing embedding cases.",
+      "validation": "Root independently reviewed weighted Hoeffding, the Bernoulli product law, edge-count bridge, union bound, host-size constant and asymptotic estimate, then compiled all nine audits with permitted axioms on pinned Lean 4.33.1.",
+      "credits": "Montgomery, Pokrovskiy and Sudakov, A proof of Ringel's Conjecture, arXiv:2001.02665v2, Lemma 3.14; primary paper read by root. https://arxiv.org/html/2001.02665v2#S3.SS4"
     }
   ]
 }

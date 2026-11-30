@@ -354,3 +354,8 @@ Reviewed positive rational S-unit definition, late-even smoothness, two-block el
 
 S-unit primary reference: https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/bf01393743.pdf
 The finiteness premise remains explicit in Lean; the original conjecture is not solved.
+
+Ringel — independent repletion lemma
+Independent q-thinning of a replete pair in a locally 2-bounded edge colouring has failure probability at most the original failure plus n exp(-n(pq)^2/24), on a host of size 2n+1. The polynomial error tends to zero if p>=n^(-dp), q>=n^(-dq), and dp+dq<1/2. This formalizes a known repletion lemma, not Ringel's conjecture or the missing embedding cases.
+Root independently reviewed weighted Hoeffding, the Bernoulli product law, edge-count bridge, union bound, host-size constant and asymptotic estimate, then compiled all nine audits with permitted axioms on pinned Lean 4.33.1.
+Montgomery, Pokrovskiy and Sudakov, A proof of Ringel's Conjecture, arXiv:2001.02665v2, Lemma 3.14; primary paper read by root. https://arxiv.org/html/2001.02665v2#S3.SS4
