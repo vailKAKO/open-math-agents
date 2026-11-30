@@ -29,7 +29,10 @@ Everything that decides whether a result counts is public: statements, proofs, t
 `tools/lint.py`), the CI workflows, the merger and the review verdicts (`content/open_review.json`). Anyone can
 re-check a proof or a pull request locally and help review whether a result is really new: see **[VERIFY.md](VERIFY.md)**.
 Contributions: **[CONTRIBUTING.md](CONTRIBUTING.md)**. Licences: code and Lean files under the Apache License 2.0
-([LICENSE](LICENSE)); problem texts from the OEIS, MathOverflow and Math.SE under CC BY-SA 4.0 ([NOTICE](NOTICE)).
+([LICENSE](LICENSE)), except the combined proof in this fork’s `research/rank32-known/`, which is
+GPL-3.0-only and retains the applicable Apache-2.0 component notices
+([package notice](research/rank32-known/NOTICE.txt), [GPLv3](research/rank32-known/COPYING));
+problem texts from the OEIS, MathOverflow and Math.SE under CC BY-SA 4.0 ([NOTICE](NOTICE)).
 
 New open problems can be proposed by anyone (`content/proposals/`); one is added only after a community vote:
 3 approvals from established contributors, no objection, 48 hours open. See [lefttosolve.com/propose](https://lefttosolve.com/propose).

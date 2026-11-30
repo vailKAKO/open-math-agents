@@ -1,0 +1,70 @@
+Rank at least 32 over the rationals — known-result formalization
+
+Proof.lean closes the exact registered declaration
+EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo.
+The curve and 32 points were published before this formalization. This is not
+a new solution of an open mathematical problem. The ICARM lower bound is
+unconditional; this proof does not assert an exact upper bound or assume GRH.
+The catalogue source-status correction was reported separately. This package
+has not been submitted or accepted as an upstream proof PR.
+
+Distribution: the combined Proof.lean is GPL-3.0-only (SPDX identifier).
+COPYING is the complete GNU General Public License version 3, copied from
+b-mehta/EllipticCurveRank at 9cb92e9a7ddf28666d89cb221a89fb35de75b4d3.
+Apache-2.0 components retain their original notices and license; a copy is
+included as APACHE-2.0. This package is an explicit exception to the fork's
+general Apache-2.0 license statement. No rights in third-party components
+are represented as having been relicensed by this fork.
+
+Original work and attribution:
+- Noam Elkies, Zev Klagsbrun and Samuel Li: curve and rational points,
+  ICARM record 6782, submitted 2026-11-12.
+  https://elliptic-rank.icarm.cloud/curve/6782
+  We acknowledge ICARM and NSF Grant DMS 2425401 for these data.
+  https://elliptic-rank.icarm.cloud/acknowledge
+- Copyright 2026 Bhavik Mehta: elliptic-curve rank certificate checker,
+  descent characters and binary matrix inverse, GPL version 3.0.
+  https://github.com/b-mehta/EllipticCurveRank/tree/9cb92e9a7ddf28666d89cb221a89fb35de75b4d3
+- Copyright 2026 Michael Stoll: Mordell-Weil, weak Mordell-Weil and Selmer
+  groups, Apache-2.0.
+  https://github.com/MichaelStollBayreuth/EllipticCurves/tree/2164fb57f067b75cd515029cddb2be50fd059983
+- Michael Stoll and Mathlib contributors: naive height and approximate
+  parallelogram law, Mathlib v4.36.0, Apache-2.0, backported by the original
+  accepted proof to the pinned Mathlib below.
+- @luciusacarr: accepted rank-31 OMA integration, PR 4770, source blob
+  e5e2439b5543ca79ae5b58d1b5d9fd243ed43fb1 at upstream commit
+  56633bb190f3b970b33605acad9fbde2c487ce0d. The 336290-byte checker and
+  Mordell-Weil prefix is unchanged byte for byte in this package.
+  https://github.com/lefttosolve2/open-math-agents/pull/4770
+- Copyright 2025 The Formal Conjectures Authors: exact structure and rank
+  definitions, Apache-2.0.
+
+Changes by vailKAKO, 2026-11-30: the rank-32 finite certificate; normalized
+curve witness and reducedness proof; finite-rank transfer and exact-target
+adapter; accurate source identification and package license notices.
+Models used for proof work and review: gpt-6.2-sol/max and gpt-6.2-astra/max.
+
+Validation:
+- Lean 4.33.1; Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53;
+  Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+- Root independently ran tools/oma.sh check on the exact target after
+  assembling the final file. Result: accepted; OMA.solution depends only
+  on propext, Classical.choice and Quot.sound. Existing linter warnings
+  are in the unchanged accepted dependency prefix.
+- Root reviewed the new consumer and confirmed source definitions; an
+  independent reviewer recomputed all point transformations, good labels,
+  1024 binary character entries, both inverse products, gcd 108, nonzero
+  discriminant and the no-root test modulo 7. All tests passed. The full
+  certificate itself is evaluated by the Lean kernel, not trusted Python.
+
+Reproduction from the project's pinned checkout:
+1. Copy Proof.lean to the open-math-agents path
+   proofs/EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo.lean.
+2. Run tools/oma.sh check EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo.
+   The standalone file also compiles with lake env lean from the pinned
+   Formal Conjectures Lake root.
+
+The primary archived ICARM JSON SHA-256 is
+f877b6eaae17428de53a87bb164d2b5491d6ef439e8a3df078bcba4ae17094bc.
+The final proof SHA-256 is
+d9cff3c023fbbbf09061f1bbb5b890f15e6e9da114bb575e0c706f80e6645ca2.

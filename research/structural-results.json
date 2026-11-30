@@ -1,5 +1,5 @@
 {
-  "status": "partial research; no parent conjecture solved",
+  "status": "Verified partial research and a complete formalization of a previously published rank-32 lower bound; no new open parent conjecture claimed solved.",
   "date": "2026-11-30",
   "lean": "4.33.1",
   "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
@@ -820,6 +820,18 @@
       "scope": "An explicit four-colouring of the natural numbers has no equal-coloured positive Pythagorean leg pair with both legs at most10349. The square witness has no size or colour restriction. Thus any universal four-colour finite cutoff must be at least10350. No upper bound at10350, no refutation of qualitative partition regularity and no claim of a new historical record.",
       "validation": "Root read the full Euclidean-classification bridge, absolute-value and positive-parameter conversion, proof that m<144 exhausts all bounded-leg pairs, scale coverage and bit-colouring semantics. Independently compiled the frozen file on pinned Lean4.33.1: exit0; one audit uses only propext, Classical.choice and Quot.sound. All finite cases evaluated with decide +kernel. The external upper-bound solver returned UNKNOWN, which is not an UNSAT certificate.",
       "credits": "Original registered positive-leg statement Green23.green_23 from pinned FormalConjectures. Qualitative theorem: Frantzikinakis-Klurman-Moreira, arXiv2309.10636v5 Theorem1.1(i). Uses Mathlib PythagoreanTriple.classified; finite witness searched by gpt-6.2-sol/max, independently replayed by parent and root."
+    },
+    {
+      "file": "rank32-known/Proof.lean",
+      "sha256": "d9cff3c023fbbbf09061f1bbb5b890f15e6e9da114bb575e0c706f80e6645ca2",
+      "checked_declarations": [
+        "OMA.solution",
+        "RankThirtyTwo.exists_rank_ge_thirtytwo"
+      ],
+      "scope": "Complete exact formalization that some rational elliptic curve has integer-module finrank at least 32. The curve and lower bound were published by Elkies, Klagsbrun and Li before this work; no new open-problem solution, GRH assumption or exact upper bound is claimed. Catalogue source-status was reported; no upstream proof PR submitted.",
+      "validation": "Root independently ran the official checker on the exact registered target after source/provenance review; accepted with only propext, Classical.choice and Quot.sound. The 336290-byte reused checker and Mordell-Weil prefix matches accepted rank 31 blob exactly. An independent Astra/max reviewer recomputed all 32 rational-point transformations, gcd 108 and discriminants, 32 labels over 25 primes, 1024 character bits, both binary inverse products and zero 2-torsion mod 7. Full finite certificate is reduced in the Lean kernel.",
+      "credits": "Elkies-Klagsbrun-Li, ICARM curve 6782; ICARM and NSF Grant DMS 2425401. Bhavik Mehta GPL-3.0-only certificate checker; Michael Stoll and Mathlib Apache-2.0 Mordell-Weil and height code; @luciusacarr accepted OMA rank 31 integration; Formal Conjectures Authors 2025 definitions. See rank32-known/NOTICE.txt and both supplied licenses.",
+      "license": "GPL-3.0-only combined proof; retained Apache-2.0 component notices"
     }
   ]
 }
