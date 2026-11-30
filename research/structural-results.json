@@ -12,7 +12,7 @@
   "files": [
     {
       "file": "oeis-a190638-composite.lean",
-      "sha256": "4626afc0bc368c54de23d8c31fe80c6b715219f542b50c490aa6dda002952250",
+      "sha256": "6cf06b05455e71fd3b96285d46ad370b4273a0c357f569df7a121dceb3628229",
       "checked_declarations": [
         "term_pow_one",
         "term_order_coprime",
@@ -23,8 +23,10 @@
         "not_term_three_times_prime",
         "not_term_five_times_prime",
         "not_term_seven_times_prime",
-        "complementary_factor_not_prime"
-      ]
+        "complementary_factor_not_prime",
+        "isTerm_iff_power_system"
+      ],
+      "prior_overlap": "Prime-square Wieferich obstruction and 9 nondivisibility were already proved in @leonidasbuechler desk note501098; independently rederived here."
     },
     {
       "file": "oeis-a117339-structure.lean",

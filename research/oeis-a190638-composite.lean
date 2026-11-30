@@ -6,7 +6,12 @@ Source: https://oeis.org/A190638 (Alzhekeyev Ascar M, 2011).
 The exact source definition, translated by @bear20252026, is copied below. `cast_mod_dvd` and `term_facts`
 are reproduced from local R2 by @YevhenDiachenko0
 (upstream commit 23ad832c97ae0637c8780023bfb7687327e9af96); the modulo-4 argument is credited there to
-ellisjr's R1. No target statement module containing `sorry` is imported.
+ellisjr's R1. Prior related work: @leonidasbuechler, desk note #501098 (2026-11-29),
+already proved the prime-square Wieferich obstruction and exclusion of9.
+The corresponding lemmas below were independently derived and are not new results.
+The note also states the two-power characterization informally; this file
+supplies its checked reverse CRT implication.
+No target statement module containing `sorry` is imported.
 -/
 namespace A190638Research
 
@@ -347,6 +352,123 @@ lemma not_term_seven_times_prime (p : ℕ) (hp : p.Prime) : ¬ isTerm (7 * p) :=
   · have h4 := (term_facts 131859007 h).1
     norm_num at h4
 
+/-- Two coprime residue equations identify representatives in a common interval. -/
+lemma residue_unique {n m x y : ℕ} (hc : n.Coprime m)
+    (hn : (x : ZMod n) = (y : ZMod n))
+    (hm : (x : ZMod m) = (y : ZMod m))
+    (hx : x < n * m) (hy : y < n * m) : x = y := by
+  have he : x ≡ y [MOD n * m] := (Nat.modEq_and_modEq_iff_modEq_mul hc).mp
+    ⟨(ZMod.natCast_eq_natCast_iff _ _ _).mp hn,
+      (ZMod.natCast_eq_natCast_iff _ _ _).mp hm⟩
+  simpa only [Nat.ModEq, Nat.mod_eq_of_lt hx, Nat.mod_eq_of_lt hy] using he
+
+/-- The full source predicate is equivalent to two power congruences.
+The first congruence carries the remaining composite-number obstruction. -/
+lemma isTerm_iff_power_system (n : ℕ) : isTerm n ↔
+    2 ≤ n ∧ Odd n ∧
+      (2 : ZMod n) ^ (n * (2 * n - 1) - 1) = 1 ∧
+      (2 : ZMod (2 * n - 1)) ^ (n * (2 * n - 1)) = -1 := by
+  constructor
+  · intro h
+    obtain ⟨h4, hn, hb⟩ := term_facts n h
+    exact ⟨hn, ⟨n / 2, by omega⟩, term_pow_one n h, hb⟩
+  · rintro ⟨hn, hnodd, hpn, hpm⟩
+    set m := 2 * n - 1 with hm
+    set b := n * m with hb
+    have hn3 : 3 ≤ n := by obtain ⟨c, hc⟩ := hnodd; omega
+    have hm5 : 5 ≤ m := by omega
+    have hbpos : 0 < b := by rw [hb]; positivity
+    have hble : 3 * n < b := by rw [hb]; nlinarith
+    have hm1 : 1 ≤ m := by omega
+    have hepos : b - 1 ≠ 0 := by omega
+    have hmodd : Odd m := ⟨n - 1, by omega⟩
+    have hbodd : Odd b := by rw [hb, Nat.odd_mul]; exact ⟨hnodd, hmodd⟩
+    have heven : Even (b - 1) := by obtain ⟨c, hc⟩ := hbodd; exact ⟨c, by omega⟩
+    have hcop : n.Coprime m := by
+      rw [Nat.coprime_iff_gcd_eq_one]
+      apply Nat.eq_one_of_dvd_one
+      have he : 2 * n - m = 1 := by omega
+      rw [← he]
+      exact Nat.dvd_sub ((Nat.gcd_dvd_left n m).mul_left 2) (Nat.gcd_dvd_right n m)
+    have hn_dvd : n ∣ b := by rw [hb]; exact dvd_mul_right _ _
+    have hm_dvd : m ∣ b := by rw [hb]; exact dvd_mul_left _ _
+    have hn_cast : (2 * n : ZMod m) = 1 := by
+      have hnat : 2 * n = m + 1 := by omega
+      have hh := congrArg (Nat.cast : ℕ → ZMod m) hnat
+      push_cast at hh
+      simpa using hh
+    have hm_cast : (m : ZMod n) = -1 := by
+      have hnat : m + 1 = 2 * n := by omega
+      have hh := congrArg (Nat.cast : ℕ → ZMod n) hnat
+      push_cast at hh
+      rw [ZMod.natCast_self] at hh
+      linear_combination hh
+    have hxpow : (2 : ZMod m) ^ (b - 1) = -(n : ZMod m) := by
+      have hsucc : b = (b - 1) + 1 := by omega
+      rw [hsucc, pow_succ] at hpm
+      linear_combination (n : ZMod m) * hpm - (2 : ZMod m) ^ (b - 1) * hn_cast
+    have hy_n : (((m ^ (b - 1) - 1) % b : ℕ) : ZMod n) = 0 := by
+      rw [cast_mod_dvd hn_dvd, Nat.cast_sub (Nat.one_le_pow _ _ hm1)]
+      push_cast
+      rw [hm_cast, heven.neg_one_pow]
+      ring
+    have hy_m : (((m ^ (b - 1) - 1) % b : ℕ) : ZMod m) = -1 := by
+      rw [cast_mod_dvd hm_dvd, Nat.cast_sub (Nat.one_le_pow _ _ hm1)]
+      push_cast
+      rw [ZMod.natCast_self, zero_pow hepos]
+      ring
+    have hx_n : (((2 ^ (b - 1) - 1) % b : ℕ) : ZMod n) = 0 := by
+      rw [cast_mod_dvd hn_dvd, Nat.cast_sub Nat.one_le_two_pow]
+      push_cast
+      rw [hpn]
+      ring
+    have hx_m : (((2 ^ (b - 1) - 1) % b : ℕ) : ZMod m) = -(3 * n : ZMod m) := by
+      rw [cast_mod_dvd hm_dvd, Nat.cast_sub Nat.one_le_two_pow]
+      push_cast
+      rw [hxpow]
+      linear_combination hn_cast
+    have hy : (m ^ (b - 1) - 1) % b = b - 2 * n := by
+      apply residue_unique hcop
+      · rw [hy_n, Nat.cast_sub (by omega : 2 * n ≤ b)]
+        have hcast : (b : ZMod n) = 0 := (ZMod.natCast_eq_zero_iff _ _).mpr hn_dvd
+        push_cast
+        rw [hcast, ZMod.natCast_self]
+        ring
+      · rw [hy_m, Nat.cast_sub (by omega : 2 * n ≤ b)]
+        have hcast : (b : ZMod m) = 0 := (ZMod.natCast_eq_zero_iff _ _).mpr hm_dvd
+        push_cast
+        rw [hcast, hn_cast]
+        ring
+      · exact Nat.mod_lt _ hbpos
+      · change b - 2 * n < b
+        omega
+    have hx : (2 ^ (b - 1) - 1) % b = b - 3 * n := by
+      apply residue_unique hcop
+      · rw [hx_n, Nat.cast_sub (by omega : 3 * n ≤ b)]
+        have hcast : (b : ZMod n) = 0 := (ZMod.natCast_eq_zero_iff _ _).mpr hn_dvd
+        push_cast
+        rw [hcast, ZMod.natCast_self]
+        ring
+      · rw [hx_m, Nat.cast_sub (by omega : 3 * n ≤ b)]
+        have hcast : (b : ZMod m) = 0 := (ZMod.natCast_eq_zero_iff _ _).mpr hm_dvd
+        push_cast
+        rw [hcast]
+        ring
+      · exact Nat.mod_lt _ hbpos
+      · change b - 3 * n < b
+        omega
+    refine ⟨by omega, ?_⟩
+    change ((2 ^ (b - 1) - 1) % b) % n = 0 ∧
+      ((m ^ (b - 1) - 1) % b) % n = 0 ∧
+      (m ^ (b - 1) - 1) % b - (2 ^ (b - 1) - 1) % b = n
+    refine ⟨?_, ?_, ?_⟩
+    · rw [hx]
+      exact Nat.dvd_iff_mod_eq_zero.mp (Nat.dvd_sub hn_dvd (dvd_mul_left n 3))
+    · rw [hy]
+      exact Nat.dvd_iff_mod_eq_zero.mp (Nat.dvd_sub hn_dvd (dvd_mul_left n 2))
+    · rw [hy, hx]
+      omega
+
 #print axioms term_pow_one
 #print axioms term_order_coprime
 #print axioms prime_square_wieferich
@@ -357,5 +479,6 @@ lemma not_term_seven_times_prime (p : ℕ) (hp : p.Prime) : ¬ isTerm (7 * p) :=
 #print axioms not_term_five_times_prime
 #print axioms not_term_seven_times_prime
 #print axioms complementary_factor_not_prime
+#print axioms isTerm_iff_power_system
 
 end A190638Research
