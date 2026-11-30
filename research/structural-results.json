@@ -113,6 +113,18 @@
         "no_translation_invariant_example"
       ],
       "scope": "Constant finite step sets only; independent formalization of @MMexicann prior informal obstruction, not full H2."
+    },
+    {
+      "file": "mse-4941096-minimum-boundary.lean",
+      "sha256": "c6e07d3f73f892f64d760f51103f6d26e6e7f789bbd1f343a0baaa85c562e434",
+      "checked_declarations": [
+        "boundary_expansion",
+        "exists_minimumBoundary",
+        "minimumBoundary_internal_nonpositive",
+        "minimumBoundary_tight_expansion",
+        "minimumBoundary_positive_of_strong"
+      ],
+      "scope": "Minimum-boundary consequences for an equality graph, independently formalizing Daniel Felix's April 2, 2026 MathOverflow argument; no exhaustion or full H2 proof."
     }
   ]
 }

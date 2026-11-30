@@ -93,3 +93,14 @@ no example. The finite-sumset inequality and graph bridge are kernel checked.
 @MMexicann already gave the corresponding informal proof in the parent notes;
 this is independent formalization. @thehalvo's later period2 and tournament-lift
 results are stronger related prior work. General nonperiodic H2 remains open.
+
+MSE4941096 — mse-4941096-minimum-boundary.lean
+Daniel Felix's April2,2026 minimum-boundary argument is independently formalized:
+https://mathoverflow.net/questions/436620/seymours-second-neighborhood-conjecture-for-infinite-graphs
+A nonempty finite set minimizing its outgoing boundary exists. In an exact
+equality graph its induced graph has second degree at most first degree at
+every vertex. Expansion at an internally tight vertex preserves the minimum
+boundary; strong connectivity on the integers forces that boundary positive.
+All five advertised results were independently compiled and axiom-audited.
+Missing: a tight vertex with an external neighbor or a justified exhaustion
+argument; finite Seymour itself is not assumed or proved by this file.
