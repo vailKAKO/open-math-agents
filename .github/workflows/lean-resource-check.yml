@@ -1,5 +1,5 @@
 name: fork-lean-resource-replay
-run-name: Fork Linux resource replay
+run-name: Green 14 endpoint Linux resource replay
 
 on:
   push:
@@ -16,7 +16,7 @@ jobs:
     env:
       ELAN_HOME: /mnt/oma/elan
       OMA_FC: /mnt/oma/fc
-      PROOF: proofs/RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H4.lean
+      PROOF: proofs/Green14.W_3_15.R1.H1.R1.H3.R1.H2.R1.H2.lean
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,7 +26,7 @@ jobs:
             data
             reductions
             statements
-      - name: Verify the committed Ramsey proof
+      - name: Verify the repaired Green 14 input and unchanged checker
         run: |
           set -euo pipefail
           report="$RUNNER_TEMP/lean-resource-report"
