@@ -1,0 +1,7 @@
+'FugledePeriodic.quotient' depends on axioms: [propext, Quot.sound]
+'FugledePeriodic.periodicSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodic.mem_periodicSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodic.card_periodicSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodic.slice_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodic.common_fiber_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodic.common_periodic_complement' depends on axioms: [propext, Classical.choice, Quot.sound]

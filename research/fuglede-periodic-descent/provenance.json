@@ -1,0 +1,471 @@
+{
+  "format": 1,
+  "project": "Periodic spectra in finite cyclic groups",
+  "mathematical_scope": {
+    "generic": "M,d positive; full inverse image K; CommonAt M suffices for simultaneous and individual tilings",
+    "specialized": "M = p^a q, p and q distinct primes, a any natural, d any positive multiplier",
+    "remaining": "Arbitrary spectra and unrestricted registered H2 and H1",
+    "registered_steps_closed": 0
+  },
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "host_files": {
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "FormalConjectures/Wikipedia/Fuglede.lean": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      ".lake/packages/mathlib/Mathlib/Data/ZMod/Basic.lean": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99",
+      ".lake/packages/mathlib/lake-manifest.json": "1009a101f52a9d5d8ca57666f0256bae91abdb693e0f27b5a4622cffcc38cf03",
+      ".lake/packages/mathlib/Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean": "c04545156055f347f642a54ebb40f3809e235a69a1a488f2401f2152f869c507",
+      ".lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean": "19b06c1956274e1e66ecafbcf1c0436fb44af084eac2e903cbcd1271140d808d",
+      ".lake/packages/mathlib/Mathlib/RingTheory/RootsOfUnity/AlgebraicallyClosed.lean": "ec349d137541bca84382b1ad6d374e466b8b0cf4b2818c888ea6e0273aa8e385",
+      ".lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean": "1ee785b6ebd213ad2ed971bf3c804afee8cc6ce52be69e63572b4cf1bdb5e880",
+      ".lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.lean": "ee1e323e0d276bb12f0614141a7f650365c25b787683baa71cb19a7ec898d18e"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "native_clauses": {
+    "H1": {
+      "offset": 608,
+      "bytes": 429,
+      "sha256": "a4c524c1e5f105fabb3147ac908dc7860db9a94b0c35b15b39cf65c2d2e3bd3e",
+      "id": "Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.H2.R1.H1",
+      "constant": "OMA.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.H1",
+      "blob": "7f13c45d3a22e3defe0aab861fb96149f80a99a6",
+      "created_at": "2026-11-28T15:31:14.385057+00:00",
+      "reduction_credit": "Alewawa",
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/29388",
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4a975fc68a3f7023e0d388874f41bdcae76d168c/reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.H2.R1.lean",
+      "registered_proposition": "∀ (M : ℕ) (_ : NeZero M) (W K : Finset (ZMod M)),\n    0 < W.card → K.card = W.card →\n    (∀ ξ₁ ∈ K, ∀ ξ₂ ∈ K, ξ₁ ≠ ξ₂ →\n      ∑ w ∈ W, Complex.exp (2 * Real.pi * Complex.I *\n        (((ξ₁.val : ℝ) - (ξ₂.val : ℝ)) * (w.val : ℝ) / (M : ℝ))) = 0) →\n    ∃ C : Finset (ZMod M), ∀ m : ZMod M,\n      ∃! q : {w // w ∈ W} × {c // c ∈ C}, q.1.1 + q.2.1 = m"
+    },
+    "H2": {
+      "offset": 1205,
+      "bytes": 542,
+      "sha256": "7133498732dc5b749de020b14798a8fb8e150dba060762c09206bb77bcdf8ae0",
+      "id": "Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.H2",
+      "constant": "OMA.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.H2",
+      "blob": "4d73b0b8005c5639e7c5f6a2a27399b4ba574619",
+      "created_at": "2026-11-28T12:14:38.80911+00:00",
+      "reduction_credit": "Alewawa",
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/20031",
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4a975fc68a3f7023e0d388874f41bdcae76d168c/reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.lean",
+      "registered_proposition": "∀ (N : ℕ) (_ : NeZero N) (p : ℕ), 0 < p →\n    ∀ (Λ : Finset (ZMod N)) (ℬ : Finset (Finset (ZMod N))),\n      Λ.card = p →\n      (∀ S ∈ ℬ, S.card = p ∧\n        ∀ ξ₁ ∈ Λ, ∀ ξ₂ ∈ Λ, ξ₁ ≠ ξ₂ →\n          ∑ k ∈ S, Complex.exp (2 * Real.pi * Complex.I *\n            (((ξ₁.val : ℝ) - (ξ₂.val : ℝ)) * (k.val : ℝ) / (N : ℝ))) = 0) →\n      ∃ B : Finset (ZMod N), ∀ S ∈ ℬ, ∀ m : ZMod N,\n        ∃! q : {k // k ∈ S} × {b // b ∈ B}, q.1.1 + q.2.1 = m"
+    }
+  },
+  "immutable_catalogue_snapshots": {
+    "intake": "7ea55cb312a408a8fd83ef0dcd455d390d3197cb",
+    "closing": "4a975fc68a3f7023e0d388874f41bdcae76d168c"
+  },
+  "previous_saturation": {
+    "commit": "ff0a5832a99adff3d21e9d386aafad0023a271ea",
+    "package_sha256sums": "b1a8025396f1c07e3ad96de9cbb57431dd9e2160ae18a5c63f12a27d66cf80ff",
+    "url": "https://github.com/vailKAKO/open-math-agents/tree/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation",
+    "byte_identical_modules": [
+      "FormalConjectures.Wikipedia.Fuglede",
+      "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1",
+      "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+      "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+      "FugledePrimePower",
+      "FugledeAudit.PaperStatements",
+      "FugledeAudit.FiniteFourierBasics",
+      "ModularFourier",
+      "TwoPrimePowerAlgebra",
+      "TwoPrimePowerFuglede",
+      "FiberTiling",
+      "SaturatedFuglede",
+      "SaturatedConsumer",
+      "SaturatedControls"
+    ],
+    "total_source_bytes": 196981
+  },
+  "fourier_donor": {
+    "author": "Jiahui Liang",
+    "license": "MIT",
+    "commit": "3c043465f7be7e2ab534cd5230852c18d06ab984",
+    "url": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/tree/3c043465f7be7e2ab534cd5230852c18d06ab984",
+    "license_file": "LICENSES/FugledeAudit-MIT.txt",
+    "license_sha256": "834d5601a8a13822874e0134510249026040d8821650534efca3358921f5b06a"
+  },
+  "mathematical_references": [
+    {
+      "name": "Romanos-Diogenes Malikiosis, On the structure of spectral and tiling subsets of cyclic groups, Proposition 8.4",
+      "url": "https://doi.org/10.1017/fms.2022.14"
+    },
+    {
+      "name": "Kiss, Malikiosis, Somlai and Vizer, Lemma 2.8, role of prime-order cosets and a common subgroup complement",
+      "url": "https://doi.org/10.1007/s00041-022-09972-0"
+    }
+  ],
+  "identities": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSES/FugledeAudit-MIT.txt": "834d5601a8a13822874e0134510249026040d8821650534efca3358921f5b06a",
+    "LICENSES/Saturation-NOTICE.txt": "be979cf6e7363d079df347f9690f88808bf9fe96c0ef050fc0daed14610df6f8",
+    "finite_controls.py": "f83c62ed59c7ada97e5df46805ff5862db629d8f4cc2fab4fefe184ee39e7025",
+    "verification/independent/sealed-review.txt": "fa7cb9bd20c018b9cc565c69f5277ade45bffa1bc252ba56b7207f5d9c94ceb9",
+    "verification/independent/receipt.json": "99c5b453805bbe7f34e0483cc8e84b0c58e95cc1f212eefc5ee17b89775c6b1f",
+    "verification/independent/expectations.json": "bb51f872720155ca80f094ca0319e9fd94127ab202f56f06f40ec34609f9a26f",
+    "verification/independent/finite-controls.json": "d0639825d776a13c550477aa28224ef12ab46a2a6dda48d6527b6cdc60a22b7d",
+    "verification/independent/declaration-audit.log": "7a33bb02930dd777a72f7cadd426ec54e0119c832b082772ebd373a78fe27910"
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.Wikipedia.Fuglede",
+      "file": "src/FormalConjectures/Wikipedia/Fuglede.lean",
+      "bytes": 2728,
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "git_blob": "d51ae3086bbe4255c63169ce38d79cbcc722c70a",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ],
+      "license": "Apache-2.0",
+      "credit": "The Formal Conjectures Authors",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/FormalConjectures/Wikipedia/Fuglede.lean",
+      "earlier_source": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Fuglede.lean"
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1",
+      "file": "src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "bytes": 103196,
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "git_blob": "8a285582371a7103bb51ca50db65101e8fe41233",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.Wikipedia.Fuglede",
+        "Mathlib.Tactic",
+        "Mathlib.Analysis.Fourier.AddCircleMulti"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Left to Solve contributors; see the unchanged source header",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "earlier_source": "https://github.com/lefttosolve2/open-math-agents/blob/a050c7a3f4a929b74f4e5784329f1a7ffdffc12b/reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.lean"
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+      "file": "src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "bytes": 3932,
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "git_blob": "4a7dec96c29c8bc55d20c0fe461137924b9567f4",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Left to Solve contributors; see the unchanged source header",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "earlier_source": "https://github.com/lefttosolve2/open-math-agents/blob/a050c7a3f4a929b74f4e5784329f1a7ffdffc12b/reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.lean"
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+      "file": "src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "bytes": 16099,
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "git_blob": "26ad1b254d1e3bc13a2e031ffebdfa3e6a64b4ed",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.GroupTheory.Coset.Basic"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Left to Solve contributors; see the unchanged source header",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "earlier_source": "https://github.com/lefttosolve2/open-math-agents/blob/a050c7a3f4a929b74f4e5784329f1a7ffdffc12b/reductions/Fuglede.FugledeConjecture.variants.dim_1.R1.H4.R1.H2.R1.lean"
+    },
+    {
+      "module": "FugledePrimePower",
+      "file": "src/FugledePrimePower.lean",
+      "bytes": 19317,
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "git_blob": "bbbb10d79928c90c4274eb5ed82ec42c2d1365d3",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+        "Mathlib.Analysis.Fourier.ZMod",
+        "Mathlib.RingTheory.Polynomial.Cyclotomic.Roots",
+        "Mathlib.RingTheory.Polynomial.Cyclotomic.Eval"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Earlier prime-power research unit with independent digit-mask and Fourier/tiling contributions",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/FugledePrimePower.lean",
+      "earlier_source": "https://github.com/vailKAKO/open-math-agents/blob/60c6c472002be725f66b51e502aa2f7a5c6c5e15/research/fuglede-primepower/src/FugledePrimePower.lean"
+    },
+    {
+      "module": "FugledeAudit.PaperStatements",
+      "file": "src/FugledeAudit/PaperStatements.lean",
+      "bytes": 2567,
+      "sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "git_blob": "b4a6f07a6226b9ca531fb5a1bf82ab2792356201",
+      "direct_imports": [
+        "Init",
+        "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+        "Mathlib.Data.Nat.Squarefree",
+        "Mathlib.Data.Finset.Card"
+      ],
+      "license": "MIT",
+      "credit": "Copyright (c) 2026 Jiahui Liang. Source unchanged.",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/FugledeAudit/PaperStatements.lean",
+      "earlier_source": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/PaperStatements.lean"
+    },
+    {
+      "module": "FugledeAudit.FiniteFourierBasics",
+      "file": "src/FugledeAudit/FiniteFourierBasics.lean",
+      "bytes": 5319,
+      "sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "git_blob": "ed1f90ba23543f87ea283cf97c4a6e23b59142bf",
+      "direct_imports": [
+        "Init",
+        "FugledeAudit.PaperStatements",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+      ],
+      "license": "MIT",
+      "credit": "Copyright (c) 2026 Jiahui Liang. Source unchanged.",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/FugledeAudit/FiniteFourierBasics.lean",
+      "earlier_source": "https://github.com/LingYi-Liang/squarefree-fuglede-lean/blob/3c043465f7be7e2ab534cd5230852c18d06ab984/FugledeAudit/FiniteFourierBasics.lean"
+    },
+    {
+      "module": "ModularFourier",
+      "file": "src/ModularFourier.lean",
+      "bytes": 4256,
+      "sha256": "62b9676abc7282d35cdf918d491341eaf3b4778766c57d1fd71aa9fe27d54566",
+      "git_blob": "3307542e49a9582b375a6aefc3f2c1c36daf7281",
+      "direct_imports": [
+        "Init",
+        "Mathlib.NumberTheory.LegendreSymbol.AddCharacter",
+        "Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Separate modular-Fourier contributor, integrated and reviewed by the main research unit",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/ModularFourier.lean",
+      "earlier_source": "https://github.com/vailKAKO/open-math-agents/blob/f844e52cb04f59d8e7cea7ba28177aa17c2bc980/research/fuglede-two-prime-powers/src/ModularFourier.lean"
+    },
+    {
+      "module": "TwoPrimePowerAlgebra",
+      "file": "src/TwoPrimePowerAlgebra.lean",
+      "bytes": 5897,
+      "sha256": "069d314e18c02ac305da886bc0023b474155656f321da633b08695fe633cbdb7",
+      "git_blob": "aed12d6a027c6f841cfaa2bf6f6e7cc253dd13aa",
+      "direct_imports": [
+        "Init",
+        "FugledePrimePower",
+        "Mathlib.RingTheory.Polynomial.Cyclotomic.Expand"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Main two-prime-power analysis research unit, 30 November 2026",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/TwoPrimePowerAlgebra.lean",
+      "earlier_source": "https://github.com/vailKAKO/open-math-agents/blob/f844e52cb04f59d8e7cea7ba28177aa17c2bc980/research/fuglede-two-prime-powers/src/TwoPrimePowerAlgebra.lean"
+    },
+    {
+      "module": "TwoPrimePowerFuglede",
+      "file": "src/TwoPrimePowerFuglede.lean",
+      "bytes": 9091,
+      "sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd",
+      "git_blob": "e0af280176668a79330fba90bed9f76a64e0f88a",
+      "direct_imports": [
+        "Init",
+        "TwoPrimePowerAlgebra",
+        "ModularFourier"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Main two-prime-power analysis research unit, 30 November 2026",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/TwoPrimePowerFuglede.lean",
+      "earlier_source": "https://github.com/vailKAKO/open-math-agents/blob/f844e52cb04f59d8e7cea7ba28177aa17c2bc980/research/fuglede-two-prime-powers/src/TwoPrimePowerFuglede.lean"
+    },
+    {
+      "module": "FiberTiling",
+      "file": "src/FiberTiling.lean",
+      "bytes": 4492,
+      "sha256": "16627282c7d2ec75ccbc06a74058086ef7b9748d94f387886183465a1c719546",
+      "git_blob": "6f896ffa0680a37fef85ee9d2bee7410eed3e07a",
+      "direct_imports": [
+        "Init",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Group.Prod"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Finite product-fiber and unique-lift proof, separate contributor to the vailKAKO AI-assisted analysis unit.",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/FiberTiling.lean"
+    },
+    {
+      "module": "SaturatedFuglede",
+      "file": "src/SaturatedFuglede.lean",
+      "bytes": 8070,
+      "sha256": "cbb00ad15cda7aa151d9890f438026f9870a71d79b1ac535e771d1731741e54c",
+      "git_blob": "8fa35493baf17c13a3c9fd7945069b9182ece4ce",
+      "direct_imports": [
+        "Init",
+        "FugledePrimePower",
+        "FugledeAudit.FiniteFourierBasics",
+        "FiberTiling"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Main vailKAKO AI-assisted analysis unit. Fiber and digit-mask adaptation of Malikiosis Proposition 6.2.",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/SaturatedFuglede.lean"
+    },
+    {
+      "module": "SaturatedConsumer",
+      "file": "src/SaturatedConsumer.lean",
+      "bytes": 4926,
+      "sha256": "eea3ca6dd6f0207c35c435f00a4ce48e68023fe5f17e7c993c8ad67fd7bf2ad2",
+      "git_blob": "b1b816b9b916f37052da2054273228aa6cdb97de",
+      "direct_imports": [
+        "Init",
+        "SaturatedFuglede",
+        "TwoPrimePowerFuglede"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Main vailKAKO AI-assisted analysis unit. Native registered consumer and corollary composition.",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/SaturatedConsumer.lean"
+    },
+    {
+      "module": "SaturatedControls",
+      "file": "src/SaturatedControls.lean",
+      "bytes": 7091,
+      "sha256": "d353b08c2b1f21809b1be7a1a8a01dcdcf12d490f9cfd2c3630e6e98d58dac48",
+      "git_blob": "6165be71e302c7adc65f70e10ba4f7a21b7f0f6c",
+      "direct_imports": [
+        "Init",
+        "FugledePrimePower"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Separate finite-example contributor to the vailKAKO AI-assisted analysis unit.",
+      "published_source": "https://github.com/vailKAKO/open-math-agents/blob/ff0a5832a99adff3d21e9d386aafad0023a271ea/research/fuglede-saturation/src/SaturatedControls.lean"
+    },
+    {
+      "module": "CyclicFibers",
+      "file": "src/CyclicFibers.lean",
+      "bytes": 6023,
+      "sha256": "7d04d3bb7691ed23e35fe97c37eb4ceb91a2bdd17fd2c229e5b3a39cc950b836",
+      "git_blob": "09962503db94ba4a85e1d68b48a6c756f112ca26",
+      "direct_imports": [
+        "Init",
+        "FugledePrimePower"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Cyclic-coordinate contributor to the periodic descent formalization",
+      "source_stage": "frozen periodic work unit"
+    },
+    {
+      "module": "PeriodicFuglede",
+      "file": "src/PeriodicFuglede.lean",
+      "bytes": 8347,
+      "sha256": "d5993e454bb25c23936527008fae27245bf29f4e52f16da79b87f002cb6849c8",
+      "git_blob": "2c6da7094f77b5c2f4ccaaa73846d3ae74c6d4e9",
+      "direct_imports": [
+        "Init",
+        "SaturatedFuglede",
+        "CyclicFibers"
+      ],
+      "license": "Apache-2.0",
+      "credit": "vailKAKO AI-assisted periodic-spectrum formalization",
+      "source_stage": "frozen periodic work unit"
+    },
+    {
+      "module": "PeriodicConsumer",
+      "file": "src/PeriodicConsumer.lean",
+      "bytes": 4047,
+      "sha256": "e2fb2e53fe64a0e224178b708dc87bb76f142c2bd1efac8323d55a95d3528b1a",
+      "git_blob": "d37f2d106ab6b450991ee5be0bd8654b8449bdcc",
+      "direct_imports": [
+        "Init",
+        "PeriodicFuglede",
+        "SaturatedConsumer"
+      ],
+      "license": "Apache-2.0",
+      "credit": "vailKAKO AI-assisted periodic-spectrum formalization",
+      "source_stage": "frozen periodic work unit"
+    },
+    {
+      "module": "PeriodicControls",
+      "file": "src/PeriodicControls.lean",
+      "bytes": 4553,
+      "sha256": "b58ec0d75ca4e976052997f9ba2fb8bd5e32575d5f6b90a3722e205e425c321e",
+      "git_blob": "86e2584a177cdceb22aa7291c655a1cb9bae9661",
+      "direct_imports": [
+        "Init",
+        "FugledePrimePower"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Finite spectral controls contributor to the periodic descent formalization",
+      "source_stage": "frozen periodic work unit"
+    },
+    {
+      "module": "NativeControls",
+      "file": "src/NativeControls.lean",
+      "bytes": 3993,
+      "sha256": "60920635744778fb465da4c8ccf21cb24140e7eba88f4d16f7bc10f4b3aa21ab",
+      "git_blob": "f420f0809da5f14156f6cd8567dc3eb79d19fb99",
+      "direct_imports": [
+        "Init",
+        "PeriodicConsumer",
+        "PeriodicControls",
+        "SaturatedControls"
+      ],
+      "license": "Apache-2.0",
+      "credit": "vailKAKO AI-assisted periodic-spectrum formalization",
+      "source_stage": "frozen periodic work unit"
+    },
+    {
+      "module": "Audit",
+      "file": "src/Audit.lean",
+      "bytes": 331,
+      "sha256": "2d8bc6216262f73fb8ce90d369aee631f5f12d67a45ebf4ee9e0abe1fb58c04e",
+      "git_blob": "f67a5ee9c20f39f6f07c2705516263ce0c4d043c",
+      "direct_imports": [
+        "Init",
+        "PeriodicConsumer"
+      ],
+      "license": "Apache-2.0",
+      "credit": "vailKAKO AI-assisted periodic-spectrum formalization",
+      "source_stage": "frozen periodic work unit"
+    },
+    {
+      "module": "IndependentChecks",
+      "file": "src/IndependentChecks.lean",
+      "bytes": 1805,
+      "sha256": "b0b4c026af4d5f57a54351296ff6a94a21433fd661ebd941bf4ffd250af6d1fb",
+      "git_blob": "b460b0e64a4bd9dd056998c24557ae4d6a7f0d54",
+      "direct_imports": [
+        "Init",
+        "CyclicFibers"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Cyclic-coordinate contributor and parent verifier",
+      "source_stage": "frozen periodic work unit"
+    },
+    {
+      "module": "ReviewAudit",
+      "file": "src/ReviewAudit.lean",
+      "bytes": 6389,
+      "sha256": "f44040fbd1fbca60b6ac5b0c09c88825fb35b79a1313bce2dae44223b1a18007",
+      "git_blob": "8abcfd4a2dff715af27dd397633342720ba80496",
+      "direct_imports": [
+        "Init",
+        "Audit",
+        "IndependentChecks",
+        "NativeControls",
+        "Lean.Util.CollectAxioms"
+      ],
+      "license": "Apache-2.0",
+      "credit": "Independent periodic-spectrum proof reviewer",
+      "source_stage": "independent proof review"
+    }
+  ]
+}

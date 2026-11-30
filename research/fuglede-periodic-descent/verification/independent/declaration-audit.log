@@ -1,0 +1,150 @@
+'PeriodicReview.signed_slice_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicReview.fixed_before_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+CATALOGUE_CONTROL Fuglede.FugledeConjecture.variants.dim_1 [propext, sorryAx, Classical.choice, Quot.sound]
+MODULE_DECLARATIONS CyclicFibers 18
+AX CyclicFibers FugledeCyclicFibers.mem_fiber._simp_1 [propext, Classical.choice, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.fiber.eq_1 [propext, Classical.choice, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.pointEquiv.congr_simp [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.fiber [propext, Classical.choice, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.lift_fiber_tilings [propext, Classical.choice, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.point_val [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.pointEquiv._proof_1 [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.pointEquiv_apply [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.point_eq_iff [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.point_add_zero._simp_1_2 [propext]
+AX CyclicFibers FugledeCyclicFibers.point.eq_1 [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.point [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.liftComplement [propext, Classical.choice, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.pointEquiv._proof_2 [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.pointEquiv [propext, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.mem_fiber [propext, Classical.choice, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.point_add_zero [propext, Classical.choice, Quot.sound]
+AX CyclicFibers FugledeCyclicFibers.card_eq_sum_fibers [propext, Classical.choice, Quot.sound]
+MODULE_DECLARATIONS PeriodicFuglede 19
+AX PeriodicFuglede FugledePeriodic.card_periodicSpectrum [propext, Classical.choice, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.dualEquiv.congr_simp [propext, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.reverse_fiber_orthogonality [propext,
+ Classical.choice,
+ Quot.sound]
+AX PeriodicFuglede FugledePeriodic.periodicSpectrum.eq_1 [propext, Classical.choice, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.scaled_char [propext, Classical.choice, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.quotient_dualEquiv [propext, Quot.sound]
+AX PeriodicFuglede FugledePeriodic.slice_phase [propext, Classical.choice, Quot.sound]
+AX PeriodicFuglede FugledePeriodic.periodicSpectrum [propext, Classical.choice, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.dualEquiv_apply [propext, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.dualPoint.eq_1 [propext, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.dualPoint [propext, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.complement_for_spectrum [propext,
+ Classical.choice,
+ Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.dualEquiv [propext, Quot.sound]
+AX PeriodicFuglede FugledePeriodic.common_fiber_spectra [propext, Classical.choice, Quot.sound]
+AX PeriodicFuglede FugledePeriodic.quotient [propext, Quot.sound]
+AX PeriodicFuglede FugledePeriodic.common_periodic_complement [propext, Classical.choice, Quot.sound]
+AX PeriodicFuglede FugledePeriodic.mem_periodicSpectrum [propext, Classical.choice, Quot.sound]
+AX PeriodicFuglede _private.PeriodicFuglede.0.FugledePeriodic.reverse_fiber_orthogonality._simp_1_3 [propext,
+ Quot.sound]
+AX PeriodicFuglede FugledePeriodic.periodicSpectrum.congr_simp [propext, Classical.choice, Quot.sound]
+MODULE_DECLARATIONS PeriodicConsumer 9
+AX PeriodicConsumer FugledePeriodicConsumer.PeriodicCommonAt [propext, Classical.choice, Quot.sound]
+AX PeriodicConsumer FugledePeriodicConsumer.PeriodicIndividualAt [propext, Classical.choice, Quot.sound]
+AX PeriodicConsumer FugledePeriodicConsumer.native_H1_periodic_primePow_mul_prime [propext,
+ Classical.choice,
+ Quot.sound]
+AX PeriodicConsumer FugledePeriodicConsumer.exact_H2 [propext, Classical.choice, Quot.sound]
+AX PeriodicConsumer FugledePeriodicConsumer.native_H2_periodic_primePow_mul_prime [propext,
+ Classical.choice,
+ Quot.sound]
+AX PeriodicConsumer FugledePeriodicConsumer.periodic_H1_of_small [propext, Classical.choice, Quot.sound]
+AX PeriodicConsumer FugledePeriodicConsumer.PeriodicCommonAt._proof_1 [propext]
+AX PeriodicConsumer FugledePeriodicConsumer.periodic_H2_of_small [propext, Classical.choice, Quot.sound]
+AX PeriodicConsumer FugledePeriodicConsumer.exact_H1 [propext, Classical.choice, Quot.sound]
+MODULE_DECLARATIONS PeriodicControls 35
+AX PeriodicControls FugledePeriodicControls.orthogonal_W0 [propext, Classical.choice, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.orthogonal_W1 [propext, Classical.choice, Quot.sound]
+AX PeriodicControls _private.PeriodicControls.0.FugledePeriodicControls.tiles_of_count_one [propext,
+ Classical.choice,
+ Quot.sound]
+AX PeriodicControls FugledePeriodicControls.C._proof_1 [propext]
+AX PeriodicControls FugledePeriodicControls.C._proof_4 [propext]
+AX PeriodicControls FugledePeriodicControls.C [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.W1._proof_2 [propext]
+AX PeriodicControls FugledePeriodicControls.W1._proof_3 [propext]
+AX PeriodicControls FugledePeriodicControls.K_card [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.W1 [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.baseSpectrum._proof_1 [propext]
+AX PeriodicControls FugledePeriodicControls.not_translates [propext, Classical.choice, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.baseSpectrum_card [propext, Quot.sound]
+AX PeriodicControls _private.PeriodicControls.0.FugledePeriodicControls.geom_vanish [propext,
+ Classical.choice,
+ Quot.sound]
+AX PeriodicControls FugledePeriodicControls.W0._proof_2 [propext]
+AX PeriodicControls FugledePeriodicControls.W0._proof_3 [propext]
+AX PeriodicControls FugledePeriodicControls.intermediate_valuations [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.K [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.W1._proof_1 [propext]
+AX PeriodicControls FugledePeriodicControls.W0 [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.family_card [propext, Classical.choice, Quot.sound]
+AX PeriodicControls _private.PeriodicControls.0.FugledePeriodicControls.orthogonal_grid [propext,
+ Classical.choice,
+ Quot.sound]
+AX PeriodicControls _private.PeriodicControls.0.FugledePeriodicControls.gridPoint.eq_1 [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.W0._proof_1 [propext]
+AX PeriodicControls FugledePeriodicControls.W0._proof_4 [propext]
+AX PeriodicControls FugledePeriodicControls.common_explicit_complement [propext, Classical.choice, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.family [propext, Classical.choice, Quot.sound]
+AX PeriodicControls _private.PeriodicControls.0.FugledePeriodicControls.gridPoint [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.K._proof_1 [propext]
+AX PeriodicControls FugledePeriodicControls.family_hypotheses [propext, Classical.choice, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.baseSpectrum [propext, Quot.sound]
+AX PeriodicControls FugledePeriodicControls.C._proof_2 [propext]
+AX PeriodicControls FugledePeriodicControls.C._proof_3 [propext]
+AX PeriodicControls FugledePeriodicControls.K._proof_2 [propext]
+AX PeriodicControls FugledePeriodicControls.K._proof_3 [propext]
+MODULE_DECLARATIONS NativeControls 9
+AX NativeControls FugledePeriodicTests.unit_fiber_count [propext, Classical.choice, Quot.sound]
+AX NativeControls FugledePeriodicTests.K_full_preimage [propext, Classical.choice, Quot.sound]
+AX NativeControls _private.NativeControls.0.FugledePeriodicTests.whole_orthogonal [propext,
+ Classical.choice,
+ Quot.sound]
+AX NativeControls FugledePeriodicTests.unit_quotient [propext, Classical.choice, Quot.sound]
+AX NativeControls FugledePeriodicTests.periodic_two_family [propext, Classical.choice, Quot.sound]
+AX NativeControls FugledeCyclicFibers.fiber.congr_simp [propext, Classical.choice, Quot.sound]
+AX NativeControls FugledePeriodicTests.repeated_fiber_spectra [propext, Classical.choice, Quot.sound]
+AX NativeControls FugledePeriodicTests.empty_family [propext, Classical.choice, Quot.sound]
+AX NativeControls FugledePeriodicTests.failure_without_full_preimage [propext, Classical.choice, Quot.sound]
+MODULE_DECLARATIONS Audit 0
+MODULE_DECLARATIONS IndependentChecks 0
+CHECKED_DECLARATIONS 90
+ROUTE FugledePeriodic.slice_phase FugledePeriodic.scaled_char
+ROUTE FugledePeriodic.slice_phase ZMod.stdAddChar_coe
+ROUTE FugledePeriodic.slice_phase FugledePeriodic.quotient
+REACH FugledePeriodic.slice_phase 184 false
+ROUTE FugledePeriodic.common_fiber_spectra FugledePeriodic.slice_phase
+ROUTE FugledePeriodic.common_fiber_spectra FugledePeriodic.reverse_fiber_orthogonality
+ROUTE FugledePeriodic.common_fiber_spectra FugledeSaturation.swap_orthogonal
+ROUTE FugledePeriodic.common_fiber_spectra FugledeAudit.spectral_pair_swap
+ROUTE FugledePeriodic.common_fiber_spectra FugledePrimePower.literalPhase_eq_stdAddChar
+ROUTE FugledePeriodic.common_fiber_spectra FugledePrimePower.card_le_of_character_orthogonality
+ROUTE FugledePeriodic.common_fiber_spectra FugledePeriodic.card_periodicSpectrum
+ROUTE FugledePeriodic.common_fiber_spectra FugledeCyclicFibers.card_eq_sum_fibers
+ROUTE FugledePeriodic.common_fiber_spectra Finset.sum_eq_sum_iff_of_le
+REACH FugledePeriodic.common_fiber_spectra 495 false
+ROUTE FugledePeriodic.common_periodic_complement FugledePeriodic.common_fiber_spectra
+ROUTE FugledePeriodic.common_periodic_complement FugledePeriodic.complement_for_spectrum
+ROUTE FugledePeriodic.common_periodic_complement FugledeCyclicFibers.lift_fiber_tilings
+ROUTE FugledePeriodic.common_periodic_complement FugledeCyclicFibers.point_add_zero
+ROUTE FugledePeriodic.common_periodic_complement FugledeCyclicFibers.point_eq_iff
+REACH FugledePeriodic.common_periodic_complement 527 false
+ROUTE FugledePeriodicConsumer.periodic_H2_of_small FugledePeriodic.common_periodic_complement
+ROUTE FugledePeriodicConsumer.periodic_H2_of_small FugledePeriodic.mem_periodicSpectrum
+REACH FugledePeriodicConsumer.periodic_H2_of_small 539 false
+ROUTE FugledePeriodicConsumer.periodic_H1_of_small FugledePeriodic.common_periodic_complement
+ROUTE FugledePeriodicConsumer.periodic_H1_of_small FugledePeriodic.mem_periodicSpectrum
+REACH FugledePeriodicConsumer.periodic_H1_of_small 539 false
+ROUTE FugledePeriodicConsumer.native_H2_periodic_primePow_mul_prime FugledePeriodicConsumer.periodic_H2_of_small
+ROUTE FugledePeriodicConsumer.native_H2_periodic_primePow_mul_prime FugledeSaturationConsumer.commonAt_primePow_mul_prime
+REACH FugledePeriodicConsumer.native_H2_periodic_primePow_mul_prime 895 true
+ROUTE FugledePeriodicConsumer.native_H1_periodic_primePow_mul_prime FugledePeriodicConsumer.periodic_H1_of_small
+ROUTE FugledePeriodicConsumer.native_H1_periodic_primePow_mul_prime FugledeSaturationConsumer.commonAt_primePow_mul_prime
+REACH FugledePeriodicConsumer.native_H1_periodic_primePow_mul_prime 895 true

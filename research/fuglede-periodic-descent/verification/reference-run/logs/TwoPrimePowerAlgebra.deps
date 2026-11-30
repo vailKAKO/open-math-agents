@@ -1,0 +1,4 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<run>/lib/FugledePrimePower.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.olean

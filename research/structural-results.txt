@@ -570,3 +570,15 @@ separate four catalogue placeholder controls, two finite enumerations and five
 driver regressions pass. Root read frozen proof, independent review, package
 README and complete replay driver, verified all68files and reran regressions.
 The p5 control excludes unrestricted C4 only. Source credits and licenses remain.
+
+Fuglede periodic-spectrum descent — fuglede-periodic-descent/README.md
+Positive M,d and a full inverse-image spectrum give equal-cardinality spectral
+slices at the quotient. One complement chosen before the upstairs family lifts
+to every partner. The generic theorem assumes CommonAt M; M=p^a*q discharges
+this for distinct primes p,q and every positive d, including shared factors.
+Unrestricted H1/H2 remain open; zero registered steps closed. Twenty-two fresh
+modules replayed in139.942s after relocation, with28 private import edges,
+90 kernel declarations, seven proof routes and six separate leanchecker modules.
+Exact Fourier, carry, missing-frequency and common-witness controls pass. Root
+read proof, consumer, independent review and full driver, verified all90 files
+and reran five regression tests. Original provenance and licenses are retained.

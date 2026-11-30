@@ -1,0 +1,5 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<run>/lib/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Fin.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Coset/Basic.olean

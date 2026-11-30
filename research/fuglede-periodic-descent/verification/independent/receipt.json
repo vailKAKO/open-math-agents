@@ -1,0 +1,180 @@
+{
+  "sealed_utc": "2026-11-30T15:32:26+00:00",
+  "review_sha256": "fa7cb9bd20c018b9cc565c69f5277ade45bffa1bc252ba56b7207f5d9c94ceb9",
+  "review_bytes": 14715,
+  "source_manifest_sha256": "b35ddcef9d42938c4d39716708d786504e75296719ca84ec12529994b8492256",
+  "source_checksum_index_sha256": "86c73c834c99a25b3c7f20c5789e3b3a74adceb47740c6729430b89e62abe677",
+  "source_checksum_rows": 250,
+  "sha256_verified_for_every_original_index_row": true,
+  "cli_exit": 0,
+  "driver_status": "passed",
+  "started_utc": "2026-11-30T15:27:03.066+00:00",
+  "finished_utc": "2026-11-30T15:29:10.161+00:00",
+  "elapsed_seconds": 127.096,
+  "original_replay_receipt_sha256": "62a6d236504efad5ab5e016be2ec9b2d42275cac58c7eea0994189b17ccaf57c",
+  "original_source_identities_sha256": "695db042b05640aa187e006d22304c8c80d3cd0359411947346cfd9cee955f5c",
+  "original_declaration_receipt_sha256": "657f086d5b69a1ae35faeb87b5949d8c95c4a73b05d2b78fbbce9a95512bdf34",
+  "worker_freeze_sha256": "fe2ba825006acb991759ee3a9642f5de3eb7d02a41fb9dceab107f7f18300923",
+  "worker_source_manifest_sha256": "fc0a68282febde5bf48493156b49b2bca397cc2aef83f5f956a0bee6e038c99f",
+  "worker_frozen_rows": 19,
+  "stages": [
+    {
+      "module": "FormalConjectures.Wikipedia.Fuglede",
+      "source_sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "exit": 0,
+      "seconds": 4.994,
+      "named_axioms": 0
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1",
+      "source_sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "exit": 0,
+      "seconds": 20.166,
+      "named_axioms": 0
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1",
+      "source_sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "exit": 0,
+      "seconds": 5.42,
+      "named_axioms": 0
+    },
+    {
+      "module": "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1",
+      "source_sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "exit": 0,
+      "seconds": 6.794,
+      "named_axioms": 0
+    },
+    {
+      "module": "FugledePrimePower",
+      "source_sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "exit": 0,
+      "seconds": 8.628,
+      "named_axioms": 0
+    },
+    {
+      "module": "FugledeAudit.PaperStatements",
+      "source_sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "exit": 0,
+      "seconds": 2.723,
+      "named_axioms": 0
+    },
+    {
+      "module": "FugledeAudit.FiniteFourierBasics",
+      "source_sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "exit": 0,
+      "seconds": 2.691,
+      "named_axioms": 0
+    },
+    {
+      "module": "ModularFourier",
+      "source_sha256": "62b9676abc7282d35cdf918d491341eaf3b4778766c57d1fd71aa9fe27d54566",
+      "exit": 0,
+      "seconds": 2.592,
+      "named_axioms": 3
+    },
+    {
+      "module": "TwoPrimePowerAlgebra",
+      "source_sha256": "069d314e18c02ac305da886bc0023b474155656f321da633b08695fe633cbdb7",
+      "exit": 0,
+      "seconds": 5.469,
+      "named_axioms": 0
+    },
+    {
+      "module": "TwoPrimePowerFuglede",
+      "source_sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd",
+      "exit": 0,
+      "seconds": 5.308,
+      "named_axioms": 0
+    },
+    {
+      "module": "FiberTiling",
+      "source_sha256": "16627282c7d2ec75ccbc06a74058086ef7b9748d94f387886183465a1c719546",
+      "exit": 0,
+      "seconds": 1.389,
+      "named_axioms": 6
+    },
+    {
+      "module": "SaturatedFuglede",
+      "source_sha256": "cbb00ad15cda7aa151d9890f438026f9870a71d79b1ac535e771d1731741e54c",
+      "exit": 0,
+      "seconds": 5.079,
+      "named_axioms": 6
+    },
+    {
+      "module": "SaturatedConsumer",
+      "source_sha256": "eea3ca6dd6f0207c35c435f00a4ce48e68023fe5f17e7c993c8ad67fd7bf2ad2",
+      "exit": 0,
+      "seconds": 5.719,
+      "named_axioms": 7
+    },
+    {
+      "module": "SaturatedControls",
+      "source_sha256": "d353b08c2b1f21809b1be7a1a8a01dcdcf12d490f9cfd2c3630e6e98d58dac48",
+      "exit": 0,
+      "seconds": 7.12,
+      "named_axioms": 22
+    },
+    {
+      "module": "CyclicFibers",
+      "source_sha256": "7d04d3bb7691ed23e35fe97c37eb4ceb91a2bdd17fd2c229e5b3a39cc950b836",
+      "exit": 0,
+      "seconds": 5.379,
+      "named_axioms": 11
+    },
+    {
+      "module": "PeriodicFuglede",
+      "source_sha256": "d5993e454bb25c23936527008fae27245bf29f4e52f16da79b87f002cb6849c8",
+      "exit": 0,
+      "seconds": 5.246,
+      "named_axioms": 7
+    },
+    {
+      "module": "PeriodicConsumer",
+      "source_sha256": "e2fb2e53fe64a0e224178b708dc87bb76f142c2bd1efac8323d55a95d3528b1a",
+      "exit": 0,
+      "seconds": 5.369,
+      "named_axioms": 8
+    },
+    {
+      "module": "PeriodicControls",
+      "source_sha256": "b58ec0d75ca4e976052997f9ba2fb8bd5e32575d5f6b90a3722e205e425c321e",
+      "exit": 0,
+      "seconds": 5.731,
+      "named_axioms": 15
+    },
+    {
+      "module": "NativeControls",
+      "source_sha256": "60920635744778fb465da4c8ccf21cb24140e7eba88f4d16f7bc10f4b3aa21ab",
+      "exit": 0,
+      "seconds": 5.268,
+      "named_axioms": 7
+    },
+    {
+      "module": "Audit",
+      "source_sha256": "2d8bc6216262f73fb8ce90d369aee631f5f12d67a45ebf4ee9e0abe1fb58c04e",
+      "exit": 0,
+      "seconds": 4.963,
+      "named_axioms": 4
+    },
+    {
+      "module": "IndependentChecks",
+      "source_sha256": "b0b4c026af4d5f57a54351296ff6a94a21433fd661ebd941bf4ffd250af6d1fb",
+      "exit": 0,
+      "seconds": 4.413,
+      "named_axioms": 11
+    },
+    {
+      "module": "ReviewAudit",
+      "source_sha256": "f44040fbd1fbca60b6ac5b0c09c88825fb35b79a1313bce2dae44223b1a18007",
+      "exit": 0,
+      "seconds": 5.13,
+      "named_axioms": 2
+    }
+  ],
+  "named_worker_claims": 96,
+  "distinct_named_claims": 98,
+  "module_wide_declarations": 90,
+  "required_routes": 7
+}

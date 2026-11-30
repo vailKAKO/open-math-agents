@@ -5701,6 +5701,546 @@
       "sha256": "caf8429832af61fbff741c0f697241ad61c36a43f72e490f666b43e72004316d",
       "package": "green26-common-blocks",
       "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/.gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/LICENSES/FugledeAudit-MIT.txt",
+      "sha256": "834d5601a8a13822874e0134510249026040d8821650534efca3358921f5b06a",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/LICENSES/Saturation-NOTICE.txt",
+      "sha256": "be979cf6e7363d079df347f9690f88808bf9fe96c0ef050fc0daed14610df6f8",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/NOTICE",
+      "sha256": "c4461d336fd0672f3aaf187d8ee07fc70cc3f6cdf9339d061348e2ffb9350508",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/README.md",
+      "sha256": "75dc0a1b20f42ce8b656b1f97f6cdca34b5b62a52a4294043540b2a804b1a285",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/REVIEW.md",
+      "sha256": "b6946c9e90ff1ca51dd5343f26fa110f41712e4476f47715f77892fc80f62679",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/SHA256SUMS",
+      "sha256": "d851867a0bcf872935310768ba3462a985b58cf65ab2b8b088c172c59fa0e74c",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/finite_controls.py",
+      "sha256": "f83c62ed59c7ada97e5df46805ff5862db629d8f4cc2fab4fefe184ee39e7025",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/provenance.json",
+      "sha256": "e80919c9a2b8f0def6290dc22854c8ec31d98afd336398de56343e3dd7c57120",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/replay.py",
+      "sha256": "63e83f30830fa25095bc643defbe3395de9a3ab24ce5bb3f2f69c81985e58fbc",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/Audit.lean",
+      "sha256": "2d8bc6216262f73fb8ce90d369aee631f5f12d67a45ebf4ee9e0abe1fb58c04e",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/CyclicFibers.lean",
+      "sha256": "7d04d3bb7691ed23e35fe97c37eb4ceb91a2bdd17fd2c229e5b3a39cc950b836",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/FiberTiling.lean",
+      "sha256": "16627282c7d2ec75ccbc06a74058086ef7b9748d94f387886183465a1c719546",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/FormalConjectures/Wikipedia/Fuglede.lean",
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/FugledeAudit/FiniteFourierBasics.lean",
+      "sha256": "316b2e3346d0ce556650e418c8b7e7583955b46a3d4585d2e864c9333644988b",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/FugledeAudit/PaperStatements.lean",
+      "sha256": "4604a7c374a8e4d8a75fa00b30a156f5e0988319117070fae43c0af254e0e827",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/FugledePrimePower.lean",
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/IndependentChecks.lean",
+      "sha256": "b0b4c026af4d5f57a54351296ff6a94a21433fd661ebd941bf4ffd250af6d1fb",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/ModularFourier.lean",
+      "sha256": "62b9676abc7282d35cdf918d491341eaf3b4778766c57d1fd71aa9fe27d54566",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/NativeControls.lean",
+      "sha256": "60920635744778fb465da4c8ccf21cb24140e7eba88f4d16f7bc10f4b3aa21ab",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/PeriodicConsumer.lean",
+      "sha256": "e2fb2e53fe64a0e224178b708dc87bb76f142c2bd1efac8323d55a95d3528b1a",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/PeriodicControls.lean",
+      "sha256": "b58ec0d75ca4e976052997f9ba2fb8bd5e32575d5f6b90a3722e205e425c321e",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/PeriodicFuglede.lean",
+      "sha256": "d5993e454bb25c23936527008fae27245bf29f4e52f16da79b87f002cb6849c8",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/ReviewAudit.lean",
+      "sha256": "f44040fbd1fbca60b6ac5b0c09c88825fb35b79a1313bce2dae44223b1a18007",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/SaturatedConsumer.lean",
+      "sha256": "eea3ca6dd6f0207c35c435f00a4ce48e68023fe5f17e7c993c8ad67fd7bf2ad2",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/SaturatedControls.lean",
+      "sha256": "d353b08c2b1f21809b1be7a1a8a01dcdcf12d490f9cfd2c3630e6e98d58dac48",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/SaturatedFuglede.lean",
+      "sha256": "cbb00ad15cda7aa151d9890f438026f9870a71d79b1ac535e771d1731741e54c",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/TwoPrimePowerAlgebra.lean",
+      "sha256": "069d314e18c02ac305da886bc0023b474155656f321da633b08695fe633cbdb7",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/src/TwoPrimePowerFuglede.lean",
+      "sha256": "feb32523a47bc1b52c15537f53a6088818595164bbe0a44604e2a90ca4c36ebd",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/independent/declaration-audit.log",
+      "sha256": "7a33bb02930dd777a72f7cadd426ec54e0119c832b082772ebd373a78fe27910",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/independent/expectations.json",
+      "sha256": "bb51f872720155ca80f094ca0319e9fd94127ab202f56f06f40ec34609f9a26f",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/independent/finite-controls.json",
+      "sha256": "d0639825d776a13c550477aa28224ef12ab46a2a6dda48d6527b6cdc60a22b7d",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/independent/receipt.json",
+      "sha256": "99c5b453805bbe7f34e0483cc8e84b0c58e95cc1f212eefc5ee17b89775c6b1f",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/independent/sealed-review.txt",
+      "sha256": "fa7cb9bd20c018b9cc565c69f5277ade45bffa1bc252ba56b7207f5d9c94ceb9",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/finite-controls.json",
+      "sha256": "d0639825d776a13c550477aa28224ef12ab46a2a6dda48d6527b6cdc60a22b7d",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/Audit.deps",
+      "sha256": "9d15b39cb1e523f82e456efdf3d9ed294832939bc0205c041b927e7bd30e57d1",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/Audit.log",
+      "sha256": "aabb32725a4250d0f537986eba29907bf3de7e2db8d8a4bdfacdc27bb5149194",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/CyclicFibers.deps",
+      "sha256": "55e30d1fbcbfcfc7dfbca7c18fb937d05ac4c45e25f49bb6b52be62b93617682",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/CyclicFibers.log",
+      "sha256": "742d90187c5a204250c414f335d632d1ae1a45bd044932fc2828cb75c08cccf0",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FiberTiling.deps",
+      "sha256": "8f2aaadb4bd17bcd915a12e7b83689226d4b689be979931a56056d22127b88c1",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FiberTiling.log",
+      "sha256": "836266e10f1a64c40f2697efc3e42e0230c9a4bf060e03e020bf4d5bbb6fcca5",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FormalConjectures.Wikipedia.Fuglede.deps",
+      "sha256": "a19f580f24467f89806a79395ec4a7cc5426eb71bace5680f29b80dc818d353c",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FormalConjectures.Wikipedia.Fuglede.log",
+      "sha256": "70f31394146d08d6d57b6a69fb1a067952bc635a8b01c782259a7c475cc0b310",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FugledeAudit.FiniteFourierBasics.deps",
+      "sha256": "025c500c8f345f2d3c95e991a22efc5db1919f5c01a5aebc2cb917f712f474e9",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FugledeAudit.FiniteFourierBasics.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FugledeAudit.PaperStatements.deps",
+      "sha256": "0535f3178b6192e4f9872addf2027c5ca974dc5d3e2f3150b8733425b2e99359",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FugledeAudit.PaperStatements.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FugledePrimePower.deps",
+      "sha256": "c9639339c2223cea4b4c8d1e25a14f2521b1c9c9b2933ad93f7b9c89a66bad09",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/FugledePrimePower.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/IndependentChecks.deps",
+      "sha256": "2b011f4d990b0564b7ea5d2d0e32a04dcb3ed14d739ceb7ba14b293b3a1ada60",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/IndependentChecks.log",
+      "sha256": "742d90187c5a204250c414f335d632d1ae1a45bd044932fc2828cb75c08cccf0",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/ModularFourier.deps",
+      "sha256": "bd5342f90fdfb5548a6ec5c34d47ab0f6c84bbd1ca904c42218fba14961d5684",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/ModularFourier.log",
+      "sha256": "022c4895c21d6fbd17762e8b3ae325567ad68bc8b4a97a4737681fb0d0bb76d9",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/NativeControls.deps",
+      "sha256": "485a783936063741a3a071363a214a61f825843d85e9876efcb27c384e221e99",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/NativeControls.log",
+      "sha256": "31573c001c01b1640864671ceb1555e7d875bd9d2d4a71b20db7e1f576ce40f6",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1.deps",
+      "sha256": "093d07bcbf03727ed1b1c6d3936e3c1f19bc903774467bfa256668b2e250196d",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.deps",
+      "sha256": "ce96c713eb0030623fb044a3b5952b63d38f256818d74d0b2ccffcf71e85d9b5",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.deps",
+      "sha256": "08410648f0479dcc859a98349b177a41b3b245824d460786a347e40985c63646",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/PeriodicConsumer.deps",
+      "sha256": "d682808cada98a73586d597baf2dcf80c79fed3205a183e64e55b45a2ee902ea",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/PeriodicConsumer.log",
+      "sha256": "be6ba7a7f029b4d8de619eb2fcb6c62bbc202f3bed2ec6c0d6635017315b742b",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/PeriodicControls.deps",
+      "sha256": "55e30d1fbcbfcfc7dfbca7c18fb937d05ac4c45e25f49bb6b52be62b93617682",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/PeriodicControls.log",
+      "sha256": "fdf11d0fabe35e93b5deeb74db519990d01202ae6ed74fa1459235aa3a6cbb5e",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/PeriodicFuglede.deps",
+      "sha256": "9a8f4f88eab25647e1eba866dab0c9b6bef700cddea2fb20ccaef5d63de2c2c4",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/PeriodicFuglede.log",
+      "sha256": "75bf5bd9db62554f342dcc66d1fcab37001ae36c69a46df3fa95e7a6cd8b8354",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/ReviewAudit.deps",
+      "sha256": "182d1fa1af8ef470ec654b4b1e869871dcfb4cec5e3666133c2b78d99ac651a9",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/ReviewAudit.log",
+      "sha256": "7a33bb02930dd777a72f7cadd426ec54e0119c832b082772ebd373a78fe27910",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/SaturatedConsumer.deps",
+      "sha256": "68664361360f761a9f5dd6c67d4b92504c9f1124587ed636135dd2080e679888",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/SaturatedConsumer.log",
+      "sha256": "1df4c29afdc2d37462773d2d410df29e9f1583149ea7a465d1bfad221a5bf3b2",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/SaturatedControls.deps",
+      "sha256": "55e30d1fbcbfcfc7dfbca7c18fb937d05ac4c45e25f49bb6b52be62b93617682",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/SaturatedControls.log",
+      "sha256": "a41bc7c2280872efb87624930395edc4866ef40c8347b992e8c71baa72183bad",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/SaturatedFuglede.deps",
+      "sha256": "422c25c38192913007a679d1b62a9a7455a48df6a28406cbaf8f8ced00c886f1",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/SaturatedFuglede.log",
+      "sha256": "574238c6fce139023c538172ca28e3cc53bedd68eb17a26c1a49de6bd2cb15fc",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/TwoPrimePowerAlgebra.deps",
+      "sha256": "24488d1374065bd8bca47d2e3939ff7618f58293981972b7ebb7b238cc784441",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/TwoPrimePowerAlgebra.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/TwoPrimePowerFuglede.deps",
+      "sha256": "01eca367f707a972c63842e74e807da1147640f38390f66155ffd6f8c0806b6b",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/TwoPrimePowerFuglede.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/finite-controls.log",
+      "sha256": "d0639825d776a13c550477aa28224ef12ab46a2a6dda48d6527b6cdc60a22b7d",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/logs/kernel.log",
+      "sha256": "395f7dee006d845ad119923c1a7879a7400dfa20b570b10b4968f385f26980c3",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/reference-run/receipt.json",
+      "sha256": "0146e746b69636dd3793096ae0cc6371ac5a577cae4ca9bd48f02e9466ddb5ca",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/regression-tests.txt",
+      "sha256": "6fcbd5a7cd635a0d0e8d647f386ff17f8d2d50bc8c2e712379591f90991b0aba",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/relocation.json",
+      "sha256": "192a7b4b3569a861acc09eab573091e416d45cb8af4dc274ad1b6d850d15aa15",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/test_replay.py",
+      "sha256": "9acd07780245b44b6e0dceba53b1260106be476a6567951550e39a8aff2a1826",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "fuglede-periodic-descent/verification/wrong-checkout-receipt.json",
+      "sha256": "fb028803ee416e6710a07e77b3ceff30304da8b96951a2aec2bd8dbf177f3be7",
+      "package": "fuglede-periodic-descent",
+      "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
     }
   ]
 }

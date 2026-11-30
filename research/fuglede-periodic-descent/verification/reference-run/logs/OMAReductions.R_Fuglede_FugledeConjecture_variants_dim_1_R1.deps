@@ -1,0 +1,5 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<run>/lib/FormalConjectures/Wikipedia/Fuglede.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Fourier/AddCircleMulti.olean

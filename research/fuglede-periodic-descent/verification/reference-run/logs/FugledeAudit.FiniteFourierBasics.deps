@@ -1,0 +1,5 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<run>/lib/FugledeAudit/PaperStatements.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ConjTranspose.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean

@@ -1,0 +1,9 @@
+Periodic-spectrum descent in finite cyclic groups
+
+The present proof and independent verification source are distributed under Apache License 2.0. The Formal Conjectures Authors supplied the original catalogue statement. The Left to Solve contributors supplied the three reduction files. Alewawa supplied the defining reductions for the family and individual clauses in upstream PRs 20031 and 29388. Their original source bytes are retained. The complete inherited notices appear in LICENSES/Saturation-NOTICE.txt.
+
+Jiahui Liang's FugledeAudit/PaperStatements.lean and FugledeAudit/FiniteFourierBasics.lean, from commit 3c043465f7be7e2ab534cd5230852c18d06ab984 of LingYi-Liang/squarefree-fuglede-lean, retain their MIT license. See LICENSES/FugledeAudit-MIT.txt.
+
+Fourteen source modules are byte-identical to their copies in the research/fuglede-saturation package at vailKAKO/open-math-agents commit ff0a5832a99adff3d21e9d386aafad0023a271ea. This includes the earlier prime-power, two-prime-power and saturated-spectrum results. Module-level credits, original links and exact identities appear in provenance.json.
+
+The vailKAKO AI-assisted analysis effort supplied PeriodicFuglede.lean, PeriodicConsumer.lean, NativeControls.lean and Audit.lean. Separate contributors supplied CyclicFibers.lean and IndependentChecks.lean (quotient coordinates), PeriodicControls.lean (finite spectral examples), and ReviewAudit.lean and finite_controls.py (independent review). The portable driver adapts the Apache-licensed research/burnside-small-exponent replay infrastructure. Mathematical source precedents are given in README.md.

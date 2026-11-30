@@ -1,0 +1,5 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Squarefree.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean

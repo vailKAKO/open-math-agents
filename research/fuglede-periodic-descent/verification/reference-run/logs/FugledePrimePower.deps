@@ -1,0 +1,6 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<run>/lib/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Fourier/ZMod.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.olean

@@ -1,0 +1,10 @@
+test_exact_object_path_required_when_bytes_match (__main__.ReplayTests.test_exact_object_path_required_when_bytes_match) ... ok
+test_generated_declarations_and_conditional_routes (__main__.ReplayTests.test_generated_declarations_and_conditional_routes) ... ok
+test_missing_frequency_is_a_real_countercontrol (__main__.ReplayTests.test_missing_frequency_is_a_real_countercontrol) ... ok
+test_multiline_and_smaller_axiom_set (__main__.ReplayTests.test_multiline_and_smaller_axiom_set) ... ok
+test_relocated_failures_leave_prior_success_intact (__main__.ReplayTests.test_relocated_failures_leave_prior_success_intact) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.255s
+
+OK

@@ -1,0 +1,1296 @@
+{
+  "printed": {
+    "FormalConjectures.Wikipedia.Fuglede": {},
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1": {},
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1": {},
+    "OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1": {},
+    "FugledePrimePower": {},
+    "FugledeAudit.PaperStatements": {},
+    "FugledeAudit.FiniteFourierBasics": {},
+    "ModularFourier": {
+      "FugledeModularFourier.exists_injective_character": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeModularFourier.isPrimitiveRoot_apply": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeModularFourier.bijective_add_of_fourier": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "TwoPrimePowerAlgebra": {},
+    "TwoPrimePowerFuglede": {},
+    "FiberTiling": {
+      "FugledeFibers.fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeFibers.mem_fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeFibers.card_eq_sum_fibers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeFibers.liftComplement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeFibers.mem_liftComplement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeFibers.lift_fiber_tilings": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "SaturatedFuglede": {
+      "FugledeSaturation.swap_orthogonal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturation.order_of_same_fiber_difference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturation.coordinates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturation.primaryPositions": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturation.common_fiber_spectra": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturation.common_saturated_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "SaturatedConsumer": {
+      "FugledeSaturationConsumer.exact_H2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturationConsumer.exact_H1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturationConsumer.native_H2_saturated": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturationConsumer.native_H1_saturated": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturationConsumer.commonAt_primePow_mul_prime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturationConsumer.native_H2_primePow_mul_prime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturationConsumer.native_H1_primePow_mul_prime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "SaturatedControls": {
+      "FugledeSaturatedControls.K": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.W0": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.W1": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.C": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.family": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.projection": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.K_digit_description": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.K_card": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.family_parameters": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.orthogonal_W0": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.orthogonal_W1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.family_hypotheses": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.fiber_cardinalities": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.projected_fibers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.not_translates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.complement_projection": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.common_explicit_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.family_with_same_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.intermediateSpectrum": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.intermediateTile": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.intermediate_spectral_pair": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeSaturatedControls.intermediate_fibers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CyclicFibers": {
+      "FugledeCyclicFibers.point": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.point_val": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.pointEquiv": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.pointEquiv_apply": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.point_eq_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.point_add_zero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.mem_fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.card_eq_sum_fibers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.liftComplement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.lift_fiber_tilings": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "PeriodicFuglede": {
+      "FugledePeriodic.quotient": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodic.periodicSpectrum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodic.mem_periodicSpectrum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodic.card_periodicSpectrum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodic.slice_phase": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodic.common_fiber_spectra": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodic.common_periodic_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "PeriodicConsumer": {
+      "FugledePeriodicConsumer.exact_H2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicConsumer.exact_H1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicConsumer.PeriodicCommonAt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicConsumer.PeriodicIndividualAt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicConsumer.periodic_H2_of_small": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicConsumer.periodic_H1_of_small": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicConsumer.native_H2_periodic_primePow_mul_prime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicConsumer.native_H1_periodic_primePow_mul_prime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "PeriodicControls": {
+      "FugledePeriodicControls.baseSpectrum": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.K": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.W0": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.W1": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.family": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.C": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.baseSpectrum_card": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.K_card": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.family_card": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.intermediate_valuations": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.orthogonal_W0": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.orthogonal_W1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.family_hypotheses": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.not_translates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicControls.common_explicit_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "NativeControls": {
+      "FugledePeriodicTests.K_full_preimage": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicTests.periodic_two_family": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicTests.repeated_fiber_spectra": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicTests.failure_without_full_preimage": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicTests.unit_quotient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicTests.unit_fiber_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePeriodicTests.empty_family": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Audit": {
+      "FugledeAudit.spectral_pair_swap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePrimePower.card_le_of_character_orthogonality": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePrimePower.commonAt_primePow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledePrimePower.literalPhase_eq_stdAddChar": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "IndependentChecks": {
+      "FugledeCyclicFibers.point": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.point_val": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.pointEquiv": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.pointEquiv_apply": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.point_eq_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.point_add_zero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.mem_fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.card_eq_sum_fibers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.liftComplement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "FugledeCyclicFibers.lift_fiber_tilings": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReviewAudit": {
+      "PeriodicReview.signed_slice_phase": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "PeriodicReview.fixed_before_families": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "module_counts": {
+    "CyclicFibers": 18,
+    "PeriodicFuglede": 19,
+    "PeriodicConsumer": 9,
+    "PeriodicControls": 35,
+    "NativeControls": 9,
+    "Audit": 0,
+    "IndependentChecks": 0
+  },
+  "declarations": {
+    "FugledeCyclicFibers.card_eq_sum_fibers": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.fiber": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.fiber.congr_simp": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.fiber.eq_1": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.liftComplement": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.lift_fiber_tilings": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.mem_fiber": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.mem_fiber._simp_1": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.point": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.point.eq_1": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.pointEquiv": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.pointEquiv._proof_1": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.pointEquiv._proof_2": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.pointEquiv.congr_simp": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.pointEquiv_apply": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.point_add_zero": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.point_add_zero._simp_1_2": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.point_eq_iff": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledeCyclicFibers.point_val": {
+      "module": "CyclicFibers",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.card_periodicSpectrum": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.common_fiber_spectra": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.common_periodic_complement": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.mem_periodicSpectrum": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.periodicSpectrum": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.periodicSpectrum.congr_simp": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.periodicSpectrum.eq_1": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.quotient": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodic.slice_phase": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.PeriodicCommonAt": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.PeriodicCommonAt._proof_1": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.PeriodicIndividualAt": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.exact_H1": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.exact_H2": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.native_H1_periodic_primePow_mul_prime": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.native_H2_periodic_primePow_mul_prime": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.periodic_H1_of_small": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicConsumer.periodic_H2_of_small": {
+      "module": "PeriodicConsumer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.C": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.C._proof_1": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.C._proof_2": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.C._proof_3": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.C._proof_4": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.K": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.K._proof_1": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.K._proof_2": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.K._proof_3": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.K_card": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W0": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W0._proof_1": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W0._proof_2": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W0._proof_3": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W0._proof_4": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W1": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W1._proof_1": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W1._proof_2": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.W1._proof_3": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.baseSpectrum": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.baseSpectrum._proof_1": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.baseSpectrum_card": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.common_explicit_complement": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.family": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.family_card": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.family_hypotheses": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.intermediate_valuations": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.not_translates": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.orthogonal_W0": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicControls.orthogonal_W1": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicTests.K_full_preimage": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicTests.empty_family": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicTests.failure_without_full_preimage": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicTests.periodic_two_family": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicTests.repeated_fiber_spectra": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicTests.unit_fiber_count": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "FugledePeriodicTests.unit_quotient": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.NativeControls.0.FugledePeriodicTests.whole_orthogonal": {
+      "module": "NativeControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicControls.0.FugledePeriodicControls.geom_vanish": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicControls.0.FugledePeriodicControls.gridPoint": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicControls.0.FugledePeriodicControls.gridPoint.eq_1": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicControls.0.FugledePeriodicControls.orthogonal_grid": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicControls.0.FugledePeriodicControls.tiles_of_count_one": {
+      "module": "PeriodicControls",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.complement_for_spectrum": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.dualEquiv": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.dualEquiv.congr_simp": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.dualEquiv_apply": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.dualPoint": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.dualPoint.eq_1": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.quotient_dualEquiv": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.reverse_fiber_orthogonality": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.reverse_fiber_orthogonality._simp_1_3": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "_private.PeriodicFuglede.0.FugledePeriodic.scaled_char": {
+      "module": "PeriodicFuglede",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "routes": {
+    "FugledePeriodic.slice_phase": {
+      "marked_constants": 184,
+      "uses_prior_commonAt": false,
+      "checked_dependencies": [
+        "FugledePeriodic.quotient",
+        "FugledePeriodic.scaled_char",
+        "ZMod.stdAddChar_coe"
+      ]
+    },
+    "FugledePeriodic.common_fiber_spectra": {
+      "marked_constants": 495,
+      "uses_prior_commonAt": false,
+      "checked_dependencies": [
+        "Finset.sum_eq_sum_iff_of_le",
+        "FugledeAudit.spectral_pair_swap",
+        "FugledeCyclicFibers.card_eq_sum_fibers",
+        "FugledePeriodic.card_periodicSpectrum",
+        "FugledePeriodic.reverse_fiber_orthogonality",
+        "FugledePeriodic.slice_phase",
+        "FugledePrimePower.card_le_of_character_orthogonality",
+        "FugledePrimePower.literalPhase_eq_stdAddChar",
+        "FugledeSaturation.swap_orthogonal"
+      ]
+    },
+    "FugledePeriodic.common_periodic_complement": {
+      "marked_constants": 527,
+      "uses_prior_commonAt": false,
+      "checked_dependencies": [
+        "FugledeCyclicFibers.lift_fiber_tilings",
+        "FugledeCyclicFibers.point_add_zero",
+        "FugledeCyclicFibers.point_eq_iff",
+        "FugledePeriodic.common_fiber_spectra",
+        "FugledePeriodic.complement_for_spectrum"
+      ]
+    },
+    "FugledePeriodicConsumer.periodic_H2_of_small": {
+      "marked_constants": 539,
+      "uses_prior_commonAt": false,
+      "checked_dependencies": [
+        "FugledePeriodic.common_periodic_complement",
+        "FugledePeriodic.mem_periodicSpectrum"
+      ]
+    },
+    "FugledePeriodicConsumer.periodic_H1_of_small": {
+      "marked_constants": 539,
+      "uses_prior_commonAt": false,
+      "checked_dependencies": [
+        "FugledePeriodic.common_periodic_complement",
+        "FugledePeriodic.mem_periodicSpectrum"
+      ]
+    },
+    "FugledePeriodicConsumer.native_H2_periodic_primePow_mul_prime": {
+      "marked_constants": 895,
+      "uses_prior_commonAt": true,
+      "checked_dependencies": [
+        "FugledePeriodicConsumer.periodic_H2_of_small",
+        "FugledeSaturationConsumer.commonAt_primePow_mul_prime"
+      ]
+    },
+    "FugledePeriodicConsumer.native_H1_periodic_primePow_mul_prime": {
+      "marked_constants": 895,
+      "uses_prior_commonAt": true,
+      "checked_dependencies": [
+        "FugledePeriodicConsumer.periodic_H1_of_small",
+        "FugledeSaturationConsumer.commonAt_primePow_mul_prime"
+      ]
+    }
+  }
+}

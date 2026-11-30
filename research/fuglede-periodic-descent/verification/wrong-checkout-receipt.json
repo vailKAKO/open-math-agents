@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "stage": "environment",
+  "run_id": "run-nhvq1s_m",
+  "started_utc": "2026-11-30T15:40:02+00:00",
+  "mode": "fresh packaged sources",
+  "expected_provenance_sha256": "e80919c9a2b8f0def6290dc22854c8ec31d98afd336398de56343e3dd7c57120",
+  "modules": [],
+  "driver_sha256": "63e83f30830fa25095bc643defbe3395de9a3ab24ce5bb3f2f69c81985e58fbc",
+  "provenance_sha256": "e80919c9a2b8f0def6290dc22854c8ec31d98afd336398de56343e3dd7c57120",
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "host_files": {
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "FormalConjectures/Wikipedia/Fuglede.lean": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      ".lake/packages/mathlib/Mathlib/Data/ZMod/Basic.lean": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99",
+      ".lake/packages/mathlib/lake-manifest.json": "1009a101f52a9d5d8ca57666f0256bae91abdb693e0f27b5a4622cffcc38cf03",
+      ".lake/packages/mathlib/Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean": "c04545156055f347f642a54ebb40f3809e235a69a1a488f2401f2152f869c507",
+      ".lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean": "19b06c1956274e1e66ecafbcf1c0436fb44af084eac2e903cbcd1271140d808d",
+      ".lake/packages/mathlib/Mathlib/RingTheory/RootsOfUnity/AlgebraicallyClosed.lean": "ec349d137541bca84382b1ad6d374e466b8b0cf4b2818c888ea6e0273aa8e385",
+      ".lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean": "1ee785b6ebd213ad2ed971bf3c804afee8cc6ce52be69e63572b4cf1bdb5e880",
+      ".lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.lean": "ee1e323e0d276bb12f0614141a7f650365c25b787683baa71cb19a7ec898d18e"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "research_proof_sha256": "d5993e454bb25c23936527008fae27245bf29f4e52f16da79b87f002cb6849c8",
+  "native_consumer_sha256": "e2fb2e53fe64a0e224178b708dc87bb76f142c2bd1efac8323d55a95d3528b1a",
+  "registered_steps_closed": 0,
+  "error": {
+    "type": "ValueError",
+    "message": "Wrong Formal Conjectures revision"
+  },
+  "finished_utc": "2026-11-30T15:40:02+00:00",
+  "seconds": 0.008
+}

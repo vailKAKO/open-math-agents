@@ -1,0 +1,7 @@
+'FugledePeriodicTests.K_full_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicTests.periodic_two_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicTests.repeated_fiber_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicTests.failure_without_full_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicTests.unit_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicTests.unit_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicTests.empty_family' depends on axioms: [propext, Classical.choice, Quot.sound]

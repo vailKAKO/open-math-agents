@@ -1,0 +1,6 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<run>/lib/Audit.olean
+<run>/lib/IndependentChecks.olean
+<run>/lib/NativeControls.olean
+<toolchain>/lib/lean/Lean/Util/CollectAxioms.olean

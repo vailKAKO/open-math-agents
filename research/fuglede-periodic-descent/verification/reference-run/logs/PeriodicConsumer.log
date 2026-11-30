@@ -1,0 +1,12 @@
+'FugledePeriodicConsumer.exact_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicConsumer.exact_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicConsumer.PeriodicCommonAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicConsumer.PeriodicIndividualAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicConsumer.periodic_H2_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicConsumer.periodic_H1_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FugledePeriodicConsumer.native_H2_periodic_primePow_mul_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FugledePeriodicConsumer.native_H1_periodic_primePow_mul_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
