@@ -1,0 +1,370 @@
+{
+  "builds": [
+    {
+      "exit": 0,
+      "module": "FormalConjecturesForMathlib.Geometry.2d",
+      "object_sha256": {
+        "2d.olean": "8a9818e62d037d1b89ce31090d4641d6497be3f34e1c95b5e75b9072916a16dd",
+        "2d.olean.private": "6a9931e5f8fee17f510a231c267033adb43aa9aa4d3afea8f7d8f9f18bca98a0",
+        "2d.olean.server": "f6dcc34a8723fa1109d5ef99e6a393684d7e588daaac7decd900c97665106bfa"
+      },
+      "seconds": 2.701,
+      "source_sha256": "16ed84f52b7486c493d268730d593fef7fc4a328a7b613b3eef3c34601804677",
+      "staged_direct_imports": {},
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "FormalConjectures.ErdosProblems.101",
+      "object_sha256": {
+        "101.olean": "a948f42aaffa29a7eb42548a567e102689cc8a37cfccfeb04f64ffa9669964a5",
+        "101.olean.private": "8a22341f3f0759af25f05506ff4220fae24fd6d2e214d89ed310019e7847c247",
+        "101.olean.server": "9ec5a5465bc61fa2d3dfd5016c5e28d8170c8d0be78d07195191516131ff62e8"
+      },
+      "seconds": 4.193,
+      "source_sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+      "staged_direct_imports": {},
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3.olean": "97d495f71dab148f7b582ee6d851feda7e97897aeb78801c2572fbac7e8aa30e"
+      },
+      "seconds": 5.461,
+      "source_sha256": "780f9ea704e0349d2baaaea841dcead113eda95c57e4f8ad9b23b3469db002b7",
+      "staged_direct_imports": {
+        "FormalConjectures.ErdosProblems.101": "overlay/FormalConjectures/ErdosProblems/101.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3_H2_R2.olean": "c34b4613f2d7416f63b7d67d1461cf2bc2ccd379aa53e7e54b162f067d015523"
+      },
+      "seconds": 8.61,
+      "source_sha256": "a93b6a2596dd0af8ddf7f136961cd49fb2ebab59912ac3b9f2a2fb276899f308",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3": "overlay/OMAReductions/R_Erdos101_erdos_101_R3.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3_H2_R2_H2_R3.olean": "8a7a4e8c615cdc6983542de8b2417efa642bbea7711501dba2f1f9a181e3a4a2"
+      },
+      "seconds": 8.25,
+      "source_sha256": "8d7f6fe85334aec6707fdfc597e592dc17438b7e95c3e71eb079304c5020a388",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2.olean": "99d790f2bfa093aa2e7bdde0f7646cf2ff8ff3d15addf9559f80938f13e1014c"
+      },
+      "seconds": 6.07,
+      "source_sha256": "4fcae07f94bde6ad1dcd770b38190bd3e564dcf170542a9da03626694ceccdf3",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1.olean": "0033be4aaa4b137323e54f44f23c9f2cee355e054813c8e3b26ad55a8f2ab50b"
+      },
+      "seconds": 5.544,
+      "source_sha256": "b3b0b7fa8e3d2fa5908b4e7435b55e60767644da067f235632a9bc3e11f4a2bb",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2.olean": "63202da83fee2ef9345d54560c9449dc44062669518e0dc315e3a6e44128826d"
+      },
+      "seconds": 6.154,
+      "source_sha256": "8de64cdda4d7ceafca566e92b8915d9f100ede82199e4cc702bb5cba2c435d64",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1.olean": "de02f409b64c7b6709bed5c44b83216d521824cb69333bc9553c229fa1bc8782"
+      },
+      "seconds": 7.975,
+      "source_sha256": "d220101aee357466d61a13b7f27d6b3af9f7cabb8560aa381f5c30920a0b4f32",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1.olean": "844faf9d0aff6f0eecd969df0132663f9abb3159812e9012e257d2f4b892c0ad"
+      },
+      "seconds": 8.829,
+      "source_sha256": "34d5e2184fadf877ddce73d9aec02f33152ed668a3b04358b3fcb7154dfb7941",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R10",
+      "object_sha256": {
+        "R_Erdos101_erdos_101_R3_H2_R10.olean": "d96e0315e75afb1c27ceb6b2c82928f366d43b8228b24b5edf84669ec6a94a2b"
+      },
+      "seconds": 6.41,
+      "source_sha256": "ea6b8180c51f89566616c6da18591d7ce9b16d064f1309c8a70071e419920a20",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3": "overlay/OMAReductions/R_Erdos101_erdos_101_R3.olean"
+      },
+      "warnings_as_errors": false
+    },
+    {
+      "exit": 0,
+      "module": "TwoRoundMoments",
+      "object_sha256": {
+        "TwoRoundMoments.olean": "c06c72f46e6ada73e6191e3cd29912fd796a25b40d80cd2aa62ccfddad0dac43"
+      },
+      "seconds": 5.907,
+      "source_sha256": "9d871fd1a5992ad5714cec9db6bf240375ad8d19f3ebee3f7a0df1312a43c331",
+      "staged_direct_imports": {},
+      "warnings_as_errors": true
+    },
+    {
+      "exit": 0,
+      "module": "AnchorOverlap",
+      "object_sha256": {
+        "AnchorOverlap.olean": "c50e0bf9c87481cd0c49ddfe075c49393175aaf6b9eba033f07aa797397fc3f2"
+      },
+      "seconds": 5.636,
+      "source_sha256": "479f28fcc82dd508a9c7fb93b84bf470f33c935e574153e90ffee1056f6d6dd1",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1.olean"
+      },
+      "warnings_as_errors": true
+    },
+    {
+      "exit": 0,
+      "module": "NativeMomentConsumer",
+      "object_sha256": {
+        "NativeMomentConsumer.olean": "dd346d6e5a09fb5f44b9827f8f0e401461237ea1c921b2a9aebe769eacfd70e4"
+      },
+      "seconds": 5.333,
+      "source_sha256": "ebf197f78222869a450008ff457a68853bf39200e7ea968c89412a70f7bf0600",
+      "staged_direct_imports": {
+        "AnchorOverlap": "overlay/AnchorOverlap.olean",
+        "TwoRoundMoments": "overlay/TwoRoundMoments.olean"
+      },
+      "warnings_as_errors": true
+    },
+    {
+      "exit": 0,
+      "module": "NativeInterface",
+      "object_sha256": {
+        "NativeInterface.olean": "3943a5c5eb774e307d42a777c914977ee62e3dee1184e31f97e5bcd5b07fa4f5"
+      },
+      "seconds": 5.025,
+      "source_sha256": "19731711680192489a08d0411095f1b0e2cec52fcd717e1205fb8c626210841a",
+      "staged_direct_imports": {
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1.olean"
+      },
+      "warnings_as_errors": true
+    },
+    {
+      "exit": 0,
+      "module": "ReviewInterface",
+      "object_sha256": {
+        "ReviewInterface.olean": "0e0273bcb32ecf914e5cf7417a2a73c201a85649b33e426b2ae778c8a98b1867"
+      },
+      "seconds": 5.149,
+      "source_sha256": "d1188810fdb9580cc13995602b5d156f77ec2f5908eb5256ac800418127e2e26",
+      "staged_direct_imports": {
+        "NativeInterface": "overlay/NativeInterface.olean",
+        "NativeMomentConsumer": "overlay/NativeMomentConsumer.olean"
+      },
+      "warnings_as_errors": true
+    },
+    {
+      "exit": 0,
+      "module": "KernelAudit",
+      "object_sha256": {
+        "KernelAudit.olean": "8471325e0aa10f28a15b41748e1c5308133aca827e652eb06f3724336c4be47d"
+      },
+      "seconds": 6.881,
+      "source_sha256": "539fcb862edc48d7451376ba682d94e0d484775adf628137fc052c0a395bfd16",
+      "staged_direct_imports": {
+        "FormalConjectures.ErdosProblems.101": "overlay/FormalConjectures/ErdosProblems/101.olean",
+        "FormalConjecturesForMathlib.Geometry.2d": "overlay/FormalConjecturesForMathlib/Geometry/2d.olean",
+        "OMAReductions.R_Erdos101_erdos_101_R3_H2_R10": "overlay/OMAReductions/R_Erdos101_erdos_101_R3_H2_R10.olean",
+        "ReviewInterface": "overlay/ReviewInterface.olean"
+      },
+      "warnings_as_errors": true
+    }
+  ],
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "driver_tests": "test_compiler_failure_preserves_log_without_passing_receipt (__main__.DriverTests.test_compiler_failure_preserves_log_without_passing_receipt) ... ok\ntest_conditional_parent_resolves_only_to_its_fresh_object (__main__.DriverTests.test_conditional_parent_resolves_only_to_its_fresh_object) ... ok\ntest_environment_mismatch_precedes_any_compiler_call (__main__.DriverTests.test_environment_mismatch_precedes_any_compiler_call) ... ok\ntest_first_receipt_accepts_exact_source_only_tree (__main__.DriverTests.test_first_receipt_accepts_exact_source_only_tree) ... ok\ntest_manifest_catches_tampering_omissions_duplicates_and_traversal (__main__.DriverTests.test_manifest_catches_tampering_omissions_duplicates_and_traversal) ... ok\ntest_modified_donor_is_detected_even_without_inventory (__main__.DriverTests.test_modified_donor_is_detected_even_without_inventory) ... ok\ntest_output_is_new_and_outside_both_inputs (__main__.DriverTests.test_output_is_new_and_outside_both_inputs) ... ok\ntest_strict_inventory_includes_hidden_files_and_empty_dirs (__main__.DriverTests.test_strict_inventory_includes_hidden_files_and_empty_dirs) ... ok\ntest_symlinks_cannot_supply_a_sealed_file_or_directory (__main__.DriverTests.test_symlinks_cannot_supply_a_sealed_file_or_directory) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.028s\n\nOK",
+  "finished_utc": "2026-11-30T17:18:22.886466+00:00",
+  "finite_controls": {
+    "anchor_cover": {
+      "five_with_pair": 5880,
+      "four_with_pair": 5670,
+      "four_without_pair": 1680,
+      "two_witness_five_subsets": 1872
+    },
+    "degree_boundary": {
+      "degree": 512,
+      "labellings": 1099511627776,
+      "m": 256,
+      "one_hit_weight": 256,
+      "probability": "4228250625/4294967296",
+      "profiles": 32,
+      "q": 2,
+      "variance": "16646910"
+    },
+    "integer_plane": {
+      "anchors": 40,
+      "carriers": 3,
+      "degree_at_x": 2,
+      "max_collinear": 4,
+      "q1": {
+        "failure": "0",
+        "labellings": 1,
+        "q": 1,
+        "sizes": [
+          8,
+          8
+        ],
+        "variance": "0"
+      },
+      "total_points": 50,
+      "with_fifth_point": 5
+    },
+    "moments": [
+      {
+        "failure": "379/512",
+        "labellings": 1024,
+        "q": 2,
+        "sizes": [
+          8,
+          8,
+          6,
+          6,
+          2,
+          0
+        ],
+        "variance": "1403"
+      },
+      {
+        "failure": "22/27",
+        "labellings": 27,
+        "q": 3,
+        "sizes": [
+          2,
+          2,
+          0
+        ],
+        "variance": "20"
+      },
+      {
+        "failure": "0",
+        "labellings": 1,
+        "q": 1,
+        "sizes": [
+          8,
+          6,
+          6
+        ],
+        "variance": "0"
+      },
+      {
+        "failure": "1",
+        "labellings": 1,
+        "q": 2,
+        "sizes": [],
+        "variance": "0"
+      }
+    ]
+  },
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "fresh_overlay": true,
+  "input_manifest_sha256": "a53068d64fdc7c521c8becf9c47cc2ec9893ca7996ada545e236a46e419f2c56",
+  "kernel": {
+    "catalogue_placeholder": "Erdos101.erdos_101",
+    "closure_sizes": {
+      "Erdos101TwoRound.native_star_failure": 73,
+      "Erdos101TwoRoundProbe.native_consumer": 23,
+      "TwoRoundReview.from_native_inputs": 80,
+      "TwoRoundReview.read_recovery_field": 4
+    },
+    "constants": 246,
+    "donor_pairs": 7,
+    "mathematical_modules": 16,
+    "metadata_only": 50,
+    "parent_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "private_names": 65,
+    "support_constants": 93,
+    "vertex_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "output_sha256": {
+    "compiler.log": "854c8f2c26678882c19941809efa4b9f13c935ce6906ab37fab3055b199fa150",
+    "kernel.json": "2b930b91ced6645af61d616f42a6739524454311a47b6a35287a59a11fedcd92"
+  },
+  "reducers_snapshot": "833f20e19fd75e5f71e7efa3c8e3370d07ba8218",
+  "registered_completions": 0,
+  "retained_sources": [
+    {
+      "added_modifier": "",
+      "declaration": "line_eq_of_mem_mem",
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1",
+      "signature_and_proof_bytes": 1021,
+      "signature_and_proof_sha256": "47ce7d6c9f6a460d26a2ae776299606a52a4b96d1b7d5628091cbdc03270e3b0",
+      "whole_declaration_bytes": 1053,
+      "whole_declaration_sha256": "d4f5df26e5342d4523019392e0a8fb5319382bc67c3ab8e9775124f371ad14c5"
+    },
+    {
+      "added_modifier": "private",
+      "declaration": "secant_nonanchor_le_two",
+      "module": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R10",
+      "signature_and_proof_bytes": 1942,
+      "signature_and_proof_sha256": "9e9aa261949c9559af92145fffc6e920887506e0373b54517db5440178200f0d",
+      "whole_declaration_bytes": 1973,
+      "whole_declaration_sha256": "410b2c47c6c7d3fc5be64cec2395556630caeb9f2659057ac345f08261002ef2"
+    }
+  ],
+  "seconds": 105.334,
+  "started_utc": "2026-11-30T17:16:37.552226+00:00",
+  "status": "passed"
+}

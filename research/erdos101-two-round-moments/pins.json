@@ -1,0 +1,135 @@
+{
+  "checkpoint_manifest_sha256": "ab6c142716a6df505adcd143ed3f7e0dcc1544b803f3813c98d747ad2eb5e518",
+  "environment_files": {
+    ".lake/packages/mathlib/Mathlib.lean": "3bba06a6dcfac62c11b0b06ffe6bbc953a093a92df1a58473b0daa84bd7e07f8",
+    ".lake/packages/mathlib/Mathlib/Algebra/Order/BigOperators/Expect.lean": "1ef9252e1cf0310522dec3bd12f6205a05bd9bd20c742560d71e4ecbb56e45b9",
+    "FormalConjectures/ErdosProblems/101.lean": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+    "FormalConjecturesForMathlib.lean": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+    "FormalConjecturesForMathlib/Geometry/2d.lean": "16ed84f52b7486c493d268730d593fef7fc4a328a7b613b3eef3c34601804677",
+    "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "lean_version": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "reducers_snapshot": "833f20e19fd75e5f71e7efa3c8e3370d07ba8218",
+  "sources": {
+    "LICENSE": {
+      "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/LICENSE"
+    },
+    "NOTICE": {
+      "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+      "bytes": 1415,
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/NOTICE"
+    },
+    "src/AnchorOverlap.lean": {
+      "bytes": 16327,
+      "checkpoint_file": "AnchorOverlap.lean",
+      "sha256": "479f28fcc82dd508a9c7fb93b84bf470f33c935e574153e90ffee1056f6d6dd1"
+    },
+    "src/FormalConjectures/ErdosProblems/101.lean": {
+      "blob": "1af1a3a211a0652f55b7fbecd48b0fa8d248b203",
+      "bytes": 1544,
+      "sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/101.lean"
+    },
+    "src/FormalConjecturesForMathlib/Geometry/2d.lean": {
+      "blob": "c419229856cef006020300d936296a86942bb9c9",
+      "bytes": 12073,
+      "sha256": "16ed84f52b7486c493d268730d593fef7fc4a328a7b613b3eef3c34601804677",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/Geometry/2d.lean"
+    },
+    "src/NativeInterface.lean": {
+      "bytes": 648,
+      "checkpoint_file": "probes/NativeInterface.lean",
+      "sha256": "19731711680192489a08d0411095f1b0e2cec52fcd717e1205fb8c626210841a"
+    },
+    "src/NativeMomentConsumer.lean": {
+      "bytes": 3433,
+      "checkpoint_file": "probes/NativeMomentConsumer.lean",
+      "sha256": "ebf197f78222869a450008ff457a68853bf39200e7ea968c89412a70f7bf0600"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3.lean": {
+      "blob": "69f5ab04af76e2e09c1213e5a7513b21ed2cdbc0",
+      "bytes": 4163,
+      "credit": "ubuwaits",
+      "pull_request": 34206,
+      "sha256": "780f9ea704e0349d2baaaea841dcead113eda95c57e4f8ad9b23b3469db002b7",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.lean"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R10.lean": {
+      "blob": "c87906f6bda06a043a367b752d19ebeebed0f002",
+      "bytes": 11906,
+      "credit": "mattdorman",
+      "sha256": "ea6b8180c51f89566616c6da18591d7ce9b16d064f1309c8a70071e419920a20",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.H2.R10.lean"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2.lean": {
+      "blob": "d0dc6cfe2d7da8bda8177b44250c23646b5d7e99",
+      "bytes": 7111,
+      "credit": "Mapika",
+      "pull_request": 40278,
+      "sha256": "a93b6a2596dd0af8ddf7f136961cd49fb2ebab59912ac3b9f2a2fb276899f308",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.H2.R2.lean"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3.lean": {
+      "blob": "0434418af586b8481f9d5f8ef979ce574a3d6e9f",
+      "bytes": 4773,
+      "credit": "DPS0340",
+      "pull_request": 46447,
+      "sha256": "8d7f6fe85334aec6707fdfc597e592dc17438b7e95c3e71eb079304c5020a388",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.H2.R2.H2.R3.lean"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2.lean": {
+      "blob": "1a0ecd4e67886bc780552b23ca88605cd434a94d",
+      "bytes": 2846,
+      "credit": "Salofe",
+      "pull_request": 50731,
+      "sha256": "4fcae07f94bde6ad1dcd770b38190bd3e564dcf170542a9da03626694ceccdf3",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.lean"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1.lean": {
+      "blob": "0c17c00396f84d006c6921f4daef6b0096081291",
+      "bytes": 3282,
+      "credit": "weed1231",
+      "pull_request": 53205,
+      "sha256": "b3b0b7fa8e3d2fa5908b4e7435b55e60767644da067f235632a9bc3e11f4a2bb",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.lean"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2.lean": {
+      "blob": "3d64dbe8e12064e70d506ff0dc4004d74130378e",
+      "bytes": 2710,
+      "credit": "weed1231",
+      "pull_request": 63711,
+      "sha256": "8de64cdda4d7ceafca566e92b8915d9f100ede82199e4cc702bb5cba2c435d64",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H2.R2.lean"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1.lean": {
+      "blob": "0fecfd5d405cd34d26a992ed77d7adef3758b666",
+      "bytes": 16789,
+      "credit": "scott-cmd11",
+      "pull_request": 72328,
+      "sha256": "d220101aee357466d61a13b7f27d6b3af9f7cabb8560aa381f5c30920a0b4f32",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H2.R2.H2.R1.lean"
+    },
+    "src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1.lean": {
+      "blob": "43f4e5ccaad60a287c27195c992bc8e38f4a6884",
+      "bytes": 9930,
+      "credit": "pmaster",
+      "pull_request": 94466,
+      "sha256": "34d5e2184fadf877ddce73d9aec02f33152ed668a3b04358b3fcb7154dfb7941",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/833f20e19fd75e5f71e7efa3c8e3370d07ba8218/reductions/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H2.R2.H2.R1.H2.R1.lean"
+    },
+    "src/TwoRoundMoments.lean": {
+      "bytes": 10141,
+      "checkpoint_file": "TwoRoundMoments.lean",
+      "sha256": "9d871fd1a5992ad5714cec9db6bf240375ad8d19f3ebee3f7a0df1312a43c331"
+    }
+  }
+}

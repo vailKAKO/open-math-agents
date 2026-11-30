@@ -743,7 +743,7 @@
       ],
       "scope": "Every planar set of at least nine points contains an angle at least 5pi/7; the exact registered minimax function equals 5pi/7 for N=9 and N=10. This closes the n=4 instance of the second Sendov lower bound, not its universal n>=4 statement. The first remaining first-branch case is eleven points at 3pi/4; the second branch remains open here for n>=5.",
       "validation": "Root checked the original minimax definition verbatim; reviewed angular sectors, strict phase inequalities, mask cover and clique completeness, certificate-checker soundness, and final upper/lower assembly. The upper construction matches the previously reviewed SendovBase up to removed unused alternatives and an elaborator limit. All 1470 cases are certified in Lean, not trusted external search. Root independent compile exited 0 on pinned Lean 4.33.1; all 15 audits use only permitted axioms.",
-      "credits": "Known bounds of Bl. Sendov, Acta Math. Hungar. 69 (1995), 27\u201346, Theorem 4.1, DOI 10.1007/BF01874605; sector method uses Lemmas 3.3 and 3.7. Upper construction credited to @graydeveloper01, merged R1 blob c92ff58080b449b8e453794d233fda831432cdab. No claim of new mathematical bounds."
+      "credits": "Known bounds of Bl. Sendov, Acta Math. Hungar. 69 (1995), 27–46, Theorem 4.1, DOI 10.1007/BF01874605; sector method uses Lemmas 3.3 and 3.7. Upper construction credited to @graydeveloper01, merged R1 blob c92ff58080b449b8e453794d233fda831432cdab. No claim of new mathematical bounds."
     },
     {
       "file": "erdos-504-circle-capacity.lean",
@@ -755,7 +755,7 @@
       ],
       "scope": "Both Sendov cardinality capacities hold for generalized configurations whose distinct group centers lie on one circle. Cross-group directions are center chords, internal directions are arbitrary nonzero antisymmetric vectors obeying the stated angle bound. The reduction from an arbitrary planar configuration to this special family remains unproved here.",
       "validation": "Root reviewed sector-set injectivity, exact floor/residual counting, cyclic merging, chord angles, clearance on both orientations, wraparound indexing, and the final grouped-cardinality consumer. The common-circle and cross-direction assumptions remain explicit. Root independent compile exited 0 on pinned Lean 4.33.1; all 3 audits use only permitted axioms.",
-      "credits": "Known bounds of Bl. Sendov, Acta Math. Hungar. 69 (1995), 27\u201346, Theorem 4.1, DOI 10.1007/BF01874605; sector method uses Lemmas 3.3 and 3.7. Upper construction credited to @graydeveloper01, merged R1 blob c92ff58080b449b8e453794d233fda831432cdab. No claim of new mathematical bounds."
+      "credits": "Known bounds of Bl. Sendov, Acta Math. Hungar. 69 (1995), 27–46, Theorem 4.1, DOI 10.1007/BF01874605; sector method uses Lemmas 3.3 and 3.7. Upper construction credited to @graydeveloper01, merged R1 blob c92ff58080b449b8e453794d233fda831432cdab. No claim of new mathematical bounds."
     },
     {
       "file": "green-23-restricted-spectral-recurrence.lean",
@@ -843,9 +843,9 @@
         "KnownAnalysis.Fuglede.commonCyclicSpectrum_of_torsion",
         "KnownAnalysis.Fuglede.commonCyclicSpectrum"
       ],
-      "scope": "Complete common cyclic spectrum theorem for every finite family of integer sets with a common p-point real exponential spectrum, p>0. One modulus works for all sets, with injective integer reduction. This is H1 of merged Fuglede dim_1 R1.H4.R1, a known consequence of Fu\u2013Song rationality. The universal tiling H2 and the parent Fuglede conjecture remain separate. Exact desk acquisition refused reported_solved_elsewhere; no upstream PR or new mathematical-result claim.",
+      "scope": "Complete common cyclic spectrum theorem for every finite family of integer sets with a common p-point real exponential spectrum, p>0. One modulus works for all sets, with injective integer reduction. This is H1 of merged Fuglede dim_1 R1.H4.R1, a known consequence of Fu–Song rationality. The universal tiling H2 and the parent Fuglede conjecture remain separate. Exact desk acquisition refused reported_solved_elsewhere; no upstream PR or new mathematical-result claim.",
       "validation": "Official exact registered OMA.solution accepted without warnings and only standard three axioms. Root checked the monic mask polynomial, every field embedding, Kronecker step, phase identities for negative integers, large common modulus, frequency distinctness, empty-family case and actual source consumer. An independent Astra/max reviewer replayed the analytic kernel and rigidity with 16 permitted axiom audits; normalized and negative-exponent controls passed. The standalone Mathlib-only file has identical proof declarations to the checked exact wrapper and was independently recompiled by root with all five audits.",
-      "credits": "Xiao-Ye Fu and Zi-Jian Song, Rational Spectra for Finite Hadamard Pairs and Bounded Spectral Sets on the real line, arXiv:2607.19858v1, Lemma4.1 and Theorems1.1\u20131.2. Exact H1 and its consumer by Alewawa, merged PR20031, source Git blob4a7dec96c29c8bc55d20c0fe461137924b9567f4. New Mathlib-based formal proof; no external Lean source copied beyond the attributed registered proposition.",
+      "credits": "Xiao-Ye Fu and Zi-Jian Song, Rational Spectra for Finite Hadamard Pairs and Bounded Spectral Sets on the real line, arXiv:2607.19858v1, Lemma4.1 and Theorems1.1–1.2. Exact H1 and its consumer by Alewawa, merged PR20031, source Git blob4a7dec96c29c8bc55d20c0fe461137924b9567f4. New Mathlib-based formal proof; no external Lean source copied beyond the attributed registered proposition.",
       "license": "Apache-2.0"
     },
     {
@@ -1016,63 +1016,63 @@
       "file": "erdos1070/LICENSE",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Complete Apache License 2.0 text. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/NOTICE",
       "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Upstream Left to Solve attribution notice. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/README.md",
       "sha256": "d461f907abfe1fa0b0ed862d63689c3ea3bda344d17b85c013daee11d8fd4852",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Result, scope, credits, driver history and reproduction instructions. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/SHA256SUMS",
       "sha256": "4f07efd607da13e2f74763f8b97d6f6784738dc59d775f019242a3ed7bdcc2e1",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Checksums of the other 21 distributed files. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/provenance.json",
       "sha256": "7ea9ad6b015fb583a012f9aa74ffba4b9e494254fb282e6fb411b3797254c453",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Pinned sources and the exact comparison of 16,859 signed rows. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/replay.py",
       "sha256": "6468a901cc28eb6ba1058dd53dbbd16fa996e639d56825a698d37a9ce313056d",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Fresh proof compilation and run-specific, atomic status reports. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/src/AcceptedSubadditivity1070.lean",
       "sha256": "1c68c276621f1ba2cad44cfe662baedb3346b87b563df22a17da02832e0db178",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Unmodified accepted attainment and subadditivity proof by @iskan-ai. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
@@ -1081,9 +1081,9 @@
       "checked_declarations": [
         "Unit08.Erdos1070.exists_complex_moments"
       ],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Finite-motion averaging at a guaranteed density. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
@@ -1097,18 +1097,18 @@
         "GeometryRootReview.positive_ratio_gap",
         "GeometryRootReview.density_one_is_not_universal"
       ],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Independent graph, minimum and coefficient controls. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/src/CertificateStatement.lean",
       "sha256": "220730cfae023da9e1138ed38cfcaadd9fca111b9ff9fbd1e02319fd5bb4d9f8",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Parameterized finite certificate. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
@@ -1117,9 +1117,9 @@
       "checked_declarations": [
         "Unit08.Erdos1070.snailCertificate"
       ],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Elaborated finite-certificate dependency and axiom audit. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
@@ -1131,9 +1131,9 @@
         "Unit08.Erdos1070.limit_eq_infimum_finsets",
         "Unit08.Erdos1070.normalized_limit_of_certificate"
       ],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Convergence, finite infimum and certificate consumer. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
@@ -1145,36 +1145,36 @@
         "Unit08.Erdos1070.eventually_lt_of_ratio_lt",
         "Unit08.Erdos1070.eventually_exists_configuration_lt"
       ],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Unconditional quantitative endpoint and its consequences. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/src/FormalConjectures/ErdosProblems/1070.lean",
       "sha256": "a1bf830e1e3cc75e6cd6ddcc9e7df691d8f1ccdfcd08d19d0ecf8a82417c8448",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Original Formal Conjectures definition of f and the registered open question. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/src/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/UnitDistancePlaneGraph.lean",
       "sha256": "107e70f3fab3247703a1c046e20a90c9fb3636ef0354d9cc2705e1678117ea50",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Formal Conjectures unit-distance graph definition. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/src/OMAReductions/R_Erdos1070_erdos_1070_variants_matolcsi_ruzsa_varga_zsamboki_R1.lean",
       "sha256": "805b0c06a9c7415ddf6cb0ec9c973e642f7875ec8b447fd5e10904a75fbbfa27",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Accepted source reduction defining the subadditivity obligation. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
@@ -1183,18 +1183,18 @@
       "checked_declarations": [
         "Unit08.Erdos1070.snailCertificate"
       ],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Kernel-checked integer data with explicit coefficients. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/src/SnailCertificate.lean.notice",
       "sha256": "8b24c87f2b8e246181216b8e5bcaa5cef121bff84dda48bde28090f393a877ee",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Dated modification notice and corrected author name. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
@@ -1203,126 +1203,126 @@
       "checked_declarations": [
         "Unit08.Erdos1070.density_le_of_certificate"
       ],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Numerical certificate to guaranteed-density bound. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/verification/core-replay.json",
       "sha256": "244652f50ceecea409cf0ad296b669d05fbf3c5490d7eea5f0880b9a0172fb0f",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Current reporting driver, nine modules and boundary controls. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/verification/full-replay.json",
       "sha256": "5f908e61aa990530b233661eb05d7b73ad4b15ae94e8d494fa99465d1f72613a",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Historical fresh 12-module verification of the identical Lean sources. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "erdos1070/verification/test_replay_reporting.py",
       "sha256": "744788935dd54d012cc82858cc65320b91d746b92947833791896bf0159f47df",
       "checked_declarations": [],
-      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 \u2264 L \u2264 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
+      "scope": "For the original Erdos1070.f, the sequence f(n)/n converges to L with 0 ≤ L ≤ 1000000018/4000716307 < 1/4. The exact limit requested by parts.i remains open.",
       "validation": "Three bounded controls for failed or overlapping invocations. The full source replay took 983.433 seconds. All four unconditional endpoints use only propext, Classical.choice and Quot.sound. The reporting update passed a nine-module core replay in 48.281 seconds and three failure or overlap controls.",
-      "credits": "29-point certificate by \u00c1kos D\u00facz and D\u00e1niel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zs\u00e1mboki.",
+      "credits": "29-point certificate by Ákos Dúcz and Dániel Varga. Finite Lean checker by @Genbox, averaging and transfer by @ysanatomic, and subadditivity by @iskan-ai. The finite-motion method is due to Matolcsi, Ruzsa, Varga and Zsámboki.",
       "license": "Apache-2.0. See erdos1070/LICENSE and erdos1070/NOTICE."
     },
     {
       "file": "casas-quartic/LICENSE",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/NOTICE",
       "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/README.md",
       "sha256": "8738181d6fc5c03b29295de344052b94d9541db426c88a77c8661db43f866884",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/SHA256SUMS",
       "sha256": "aa611056218c85e21d9a31c30350f59311963d32dfb29e4ef4b0f325fad149d5",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/provenance.json",
       "sha256": "1552c4cd49e36a6e85af5295a5e74acf7368d5b1363ffedf83d26fede2de673b",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/replay.py",
       "sha256": "abec622f045185ba11ee37885bbae70cf62b04857f9c5c6b39806ff19af815be",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/src/FormalConjectures/Paper/CasasAlvero.lean",
       "sha256": "3407889ca9e43a7a9c392a1172dd72d70ba718cb72cdda0b8d2cc3ca6f887d92",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/src/IndependentQuarticAudit.lean",
       "sha256": "bb1a983b6ab152263db9b080929e1630061da7102f0122095bdd9f157b13d841",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/src/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.lean",
       "sha256": "ce8910f9bd2738051350327c0fc865dcdd9a557b57edcaa8c6e81064d0a84798",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/src/PublishedDoublePrimePower.lean",
       "sha256": "5ea72e05411b3ca4a1c4db9b306ec2036227930f8e5e11321ed180e590a5008b",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
@@ -1332,36 +1332,36 @@
         "CasasAlveroGoodPrime.four_mul_prime_power",
         "CasasAlveroGoodPrime.large_degree_from_complement"
       ],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/src/ReviewedQuartic.lean.notice",
       "sha256": "7e01157ba92ede35f2fdddd34376f633ab8dcbf772f6d35ae1dce39d0c557747",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/test_reporting.py",
       "sha256": "e1c688290ad0d76a37d3b355a24c447de617c7cb7c0dd2a0903f196b7c70ec19",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
       "file": "casas-quartic/verification/full-replay.json",
       "sha256": "9642c9f23fd3d2e559255f177188e972abad05aa762a426f735a66cc001cca04",
       "checked_declarations": [],
-      "scope": "Known Casas\u2013Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
+      "scope": "Known Casas–Alvero family over every characteristic-zero field in degree 4*p^k with prime p outside {3,5,7}. Complementary large degrees and the original small-degree premise remain explicit.",
       "validation": "Fresh reconstruction of all five bundled Lean sources in 33.521 s with six fresh import edges, seventeen standard-three axiom audits and seven matched donor declarations. Three failure-report tests passed; no official catalogue verdict or original-problem closure.",
-      "credits": "Known quartic range: Chellali; corrected Draisma\u2013de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
+      "credits": "Known quartic range: Chellali; corrected Draisma–de Jong theorem. Valuation normalization retained from @nitdaman. Registered reduction by @dogaozden. See package provenance and notices.",
       "license": "Apache-2.0. See casas-quartic/LICENSE and NOTICE."
     },
     {
@@ -8395,6 +8395,122 @@
       "sha256": "e2262f91fe74bb5946135d154313ae277bcdd8da117f7a37235b68b464265ef5",
       "package": "erdos961-smooth-block-upper-bound",
       "scope": "Exact native predicate bound and attained minimum below3k/logk, uniform in left endpoint; registered f has inherited sorryAx, original polylogarithmic conjecture remains."
+    },
+    {
+      "file": "erdos101-two-round-moments/INPUTS.sha256",
+      "sha256": "a53068d64fdc7c521c8becf9c47cc2ec9893ca7996ada545e236a46e419f2c56"
+    },
+    {
+      "file": "erdos101-two-round-moments/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "erdos101-two-round-moments/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc"
+    },
+    {
+      "file": "erdos101-two-round-moments/README.md",
+      "sha256": "c8f5594b4be03d6d2d297c1bb9407c47bea63f2cb5659c8c985d34a83d1e5f05"
+    },
+    {
+      "file": "erdos101-two-round-moments/SHA256SUMS",
+      "sha256": "7e67c8409ee7dec4c2a45415d6a66d76a41eb5f764e526115a30a264b15f64f4"
+    },
+    {
+      "file": "erdos101-two-round-moments/controls.py",
+      "sha256": "d7f1be62cc502d7776b9688576c114a8cd6d92e742ea2e15ae744c5b69180307"
+    },
+    {
+      "file": "erdos101-two-round-moments/evidence/compiler.log",
+      "sha256": "854c8f2c26678882c19941809efa4b9f13c935ce6906ab37fab3055b199fa150"
+    },
+    {
+      "file": "erdos101-two-round-moments/evidence/kernel.json",
+      "sha256": "2b930b91ced6645af61d616f42a6739524454311a47b6a35287a59a11fedcd92"
+    },
+    {
+      "file": "erdos101-two-round-moments/evidence/replay.json",
+      "sha256": "baef9503c6a6c90901f04968ce0ca3c515ee088c427800ec7ad3682e9febe64e"
+    },
+    {
+      "file": "erdos101-two-round-moments/pins.json",
+      "sha256": "7c5e9b4742b110b00bf590ed307089674ddd53bcc488a4ce6d395b1aee7cd1a9"
+    },
+    {
+      "file": "erdos101-two-round-moments/replay.py",
+      "sha256": "f6aeccfdbb8da679d559110c47294bd937cd0a5100162901bf7592522dfb4cce"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/AnchorOverlap.lean",
+      "sha256": "479f28fcc82dd508a9c7fb93b84bf470f33c935e574153e90ffee1056f6d6dd1"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/FormalConjectures/ErdosProblems/101.lean",
+      "sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/FormalConjecturesForMathlib/Geometry/2d.lean",
+      "sha256": "16ed84f52b7486c493d268730d593fef7fc4a328a7b613b3eef3c34601804677"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/KernelAudit.lean",
+      "sha256": "539fcb862edc48d7451376ba682d94e0d484775adf628137fc052c0a395bfd16"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/NativeInterface.lean",
+      "sha256": "19731711680192489a08d0411095f1b0e2cec52fcd717e1205fb8c626210841a"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/NativeMomentConsumer.lean",
+      "sha256": "ebf197f78222869a450008ff457a68853bf39200e7ea968c89412a70f7bf0600"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3.lean",
+      "sha256": "780f9ea704e0349d2baaaea841dcead113eda95c57e4f8ad9b23b3469db002b7"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R10.lean",
+      "sha256": "ea6b8180c51f89566616c6da18591d7ce9b16d064f1309c8a70071e419920a20"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2.lean",
+      "sha256": "a93b6a2596dd0af8ddf7f136961cd49fb2ebab59912ac3b9f2a2fb276899f308"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3.lean",
+      "sha256": "8d7f6fe85334aec6707fdfc597e592dc17438b7e95c3e71eb079304c5020a388"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2.lean",
+      "sha256": "4fcae07f94bde6ad1dcd770b38190bd3e564dcf170542a9da03626694ceccdf3"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1.lean",
+      "sha256": "b3b0b7fa8e3d2fa5908b4e7435b55e60767644da067f235632a9bc3e11f4a2bb"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2.lean",
+      "sha256": "8de64cdda4d7ceafca566e92b8915d9f100ede82199e4cc702bb5cba2c435d64"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1.lean",
+      "sha256": "d220101aee357466d61a13b7f27d6b3af9f7cabb8560aa381f5c30920a0b4f32"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1.lean",
+      "sha256": "34d5e2184fadf877ddce73d9aec02f33152ed668a3b04358b3fcb7154dfb7941"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/ReviewInterface.lean",
+      "sha256": "d1188810fdb9580cc13995602b5d156f77ec2f5908eb5256ac800418127e2e26"
+    },
+    {
+      "file": "erdos101-two-round-moments/src/TwoRoundMoments.lean",
+      "sha256": "9d871fd1a5992ad5714cec9db6bf240375ad8d19f3ebee3f7a0df1312a43c331"
+    },
+    {
+      "file": "erdos101-two-round-moments/test_replay.py",
+      "sha256": "9f6da8fd14baeb8fd1cb3877e78bfba4280c300c2508100cbe0f5fa578802646"
     }
   ]
 }

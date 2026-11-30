@@ -660,3 +660,16 @@ verified99files and43logs and independently reran9129block/936signed controls.
 Source pins, prior1171indexed hashes and explicit cached-library boundary
 are preserved. Local kernel evidence only; no official or parent resolution.
 
+Erdos101 two-round moments — erdos101-two-round-moments/README.md
+For q^8<=m and native vertex degree>=2m, the original carrier family's
+failure probability is <=2(16|B|q^4+128q^8)/m. Witnesses and contact pairs
+precede sampling. Common-sample selection and global deletion accounting
+remain H1 obligations; parent also needs H2 sparsity. Zero registered steps
+closed. Independent relocated replay compiled17sources in105.334s and
+audited246kernel constants (one original catalogue placeholder excluded
+from all result closures),65private names and seven donor proof bodies.
+Root reviewed frozen sources, full driver and kernel audit; verified sealed
+inventory, replay and archive, reran nine driver tests and all finite controls.
+All1270prior indexed files preserved. Package contains29files with explicit
+native inputs, exact consumer and provenance for handoff to the task lead.
+

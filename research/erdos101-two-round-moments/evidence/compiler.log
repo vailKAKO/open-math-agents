@@ -1,0 +1,77 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+test_compiler_failure_preserves_log_without_passing_receipt (__main__.DriverTests.test_compiler_failure_preserves_log_without_passing_receipt) ... ok
+test_conditional_parent_resolves_only_to_its_fresh_object (__main__.DriverTests.test_conditional_parent_resolves_only_to_its_fresh_object) ... ok
+test_environment_mismatch_precedes_any_compiler_call (__main__.DriverTests.test_environment_mismatch_precedes_any_compiler_call) ... ok
+test_first_receipt_accepts_exact_source_only_tree (__main__.DriverTests.test_first_receipt_accepts_exact_source_only_tree) ... ok
+test_manifest_catches_tampering_omissions_duplicates_and_traversal (__main__.DriverTests.test_manifest_catches_tampering_omissions_duplicates_and_traversal) ... ok
+test_modified_donor_is_detected_even_without_inventory (__main__.DriverTests.test_modified_donor_is_detected_even_without_inventory) ... ok
+test_output_is_new_and_outside_both_inputs (__main__.DriverTests.test_output_is_new_and_outside_both_inputs) ... ok
+test_strict_inventory_includes_hidden_files_and_empty_dirs (__main__.DriverTests.test_strict_inventory_includes_hidden_files_and_empty_dirs) ... ok
+test_symlinks_cannot_supply_a_sealed_file_or_directory (__main__.DriverTests.test_symlinks_cannot_supply_a_sealed_file_or_directory) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.028s
+
+OK
+
+FormalConjecturesForMathlib.Geometry.2d exit=0 seconds=2.701
+
+FormalConjectures.ErdosProblems.101 exit=0 seconds=4.193
+src/FormalConjectures/ErdosProblems/101.lean:47:8: warning: declaration uses `sorry`
+
+OMAReductions.R_Erdos101_erdos_101_R3 exit=0 seconds=5.461
+
+OMAReductions.R_Erdos101_erdos_101_R3_H2_R2 exit=0 seconds=8.61
+
+OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3 exit=0 seconds=8.25
+
+OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2 exit=0 seconds=6.07
+
+OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1 exit=0 seconds=5.544
+
+OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2 exit=0 seconds=6.154
+src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2.lean:51:2: warning: Try this: intro h1 h s C
+
+OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1 exit=0 seconds=7.975
+src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1.lean:193:6: warning: Variable name `C` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _C
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+OMAReductions.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1 exit=0 seconds=8.829
+src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+src/OMAReductions/R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R2_H2_R1_H2_R2_H2_R1_H2_R1.lean:190:4: warning: Try `simp at lower` instead of `simpa using lower`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+
+OMAReductions.R_Erdos101_erdos_101_R3_H2_R10 exit=0 seconds=6.41
+
+TwoRoundMoments exit=0 seconds=5.907
+
+AnchorOverlap exit=0 seconds=5.636
+
+NativeMomentConsumer exit=0 seconds=5.333
+'Erdos101TwoRound.mean_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.mean_weight_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.mean_square_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.mean_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.AnchorWitness.support_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.prescribedAnchors_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.overlapping_carriers_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.heavily_overlapping_carriers_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.choose_star_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.choose_native_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101TwoRound.native_star_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NativeInterface exit=0 seconds=5.025
+'Erdos101TwoRoundProbe.native_consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReviewInterface exit=0 seconds=5.149
+
+KernelAudit exit=0 seconds=6.881
+
+Kernel census: {"catalogue_placeholder": "Erdos101.erdos_101", "closure_sizes": {"Erdos101TwoRound.native_star_failure": 73, "Erdos101TwoRoundProbe.native_consumer": 23, "TwoRoundReview.from_native_inputs": 80, "TwoRoundReview.read_recovery_field": 4}, "constants": 246, "donor_pairs": 7, "mathematical_modules": 16, "metadata_only": 50, "parent_axioms": ["propext", "Classical.choice", "Quot.sound"], "private_names": 65, "support_constants": 93, "vertex_axioms": ["propext", "Classical.choice", "Quot.sound"]}
