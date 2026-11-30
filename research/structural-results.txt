@@ -232,3 +232,28 @@ compared isTerm verbatim with the accepted statement, and compiled all five
 audited results using only permitted axioms. R1/R2 and prior searches retain
 their attribution. Prime powers of exponent>=5 and general composite cases
 remain unresolved; no literature-wide novelty claim is made.
+
+A190638 — arbitrary-base fourth powers and local obstruction
+The fourth-residue file provesisTerm(a^4) impliesa=1mod4, for all naturala.
+Every divisor of2a^4-1 has an exact residue/Jacobi signature:1mod16 with
+symbol+1 or9mod16 withsymbol-1. Repeated factors are covered. The proof
+uses order8 locally, multiplicativity and reciprocity; no size bound orA.
+The separate fourth-local-obstruction file proves that every fourth root of
+1/2mod281 is nonsquare and certifies a deterministic lift to281^4. Its exact
+modulus identitym=2a^4-1 is false and explicitly excluded in the conjunction.
+It blocks a proposed local square-root shortcut, not the original conjecture.
+Root independently reviewed and compiled all10 audits with allowed axioms.
+
+A117339 — oeis-a117339-bounded-return-complexity.lean
+For an infinite increasing schedule of ACTUAL primitive power3 reset-window
+states, adjacent reset heights satisfy3^min(k_j,k_(j+1))<=B_j, whereB_j is
+the continuant of the actual internal divisor word. If some bound onB_j
+recurs arbitrarily late, bounded state pairs recur and determinism forces
+eventual periodicity. It suffices that arbitrarily late returns have the
+same finite length/divisor bounds, or one fixed internal word recurs. All
+other excursions and the first/last divisors may vary. Conversely every
+nonperiodic scheduled orbit must eventually escape each such complexity
+bound. Schedule existence and recurrence of bounded complexity remain
+unproved in general. The13-step height increase is compatible with this
+argument. Root reviewed the actual-state bridges and pigeonhole argument,
+verified both component embeddings, and compiled40 permitted-axiom audits.

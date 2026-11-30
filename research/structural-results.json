@@ -258,6 +258,43 @@
         "not_term_prime_fourth"
       ],
       "scope": "Every prime fourth power is excluded from the exact sequence. Stronger exclusion uses B and the proven modulo4 condition alone; no claim about general exponents or all composites."
+    },
+    {
+      "file": "oeis-a190638-fourth-residue.lean",
+      "sha256": "09bdbe981c81bcc1c03ee9f902b71702e30dddbd4095bbdc62ed07a30cd6945e",
+      "checked_declarations": [
+        "prime_fourth_root_signature",
+        "fourth_root_signature",
+        "jacobi_one_of_odd_fourth_power",
+        "no_odd_negative_power_of_three_mod_four",
+        "not_term_fourth_power_three_mod_four",
+        "fourth_power_base_one_mod_four",
+        "fourth_power_divisor_signature"
+      ],
+      "scope": "For every basea, a fourth-power term requiresa=1mod4, with exact divisor Jacobi signatures. No claim excluding all composite bases1mod4."
+    },
+    {
+      "file": "oeis-a190638-fourth-local-obstruction.lean",
+      "sha256": "d8ee2bb06e209e027c2fc1a60d2b6293656d208445c31c31a5d9ec767e41f467",
+      "checked_declarations": [
+        "half_fourth_281_nonsquare",
+        "local_countermodel",
+        "lifted_local_countermodel"
+      ],
+      "scope": "Every fourth root of1/2mod281 is nonsquare, with a certified lift to281^4. The required exact modulus identity is explicitly false; not an A190638 counterexample."
+    },
+    {
+      "file": "oeis-a117339-bounded-return-complexity.lean",
+      "sha256": "1eb3aa2781d211f51bbb5ea12e08fc03f593d95eea1d3205f21819e2f4db18d3",
+      "checked_declarations": [
+        "adjacent_height_bound",
+        "recurrent_bounded_coefficients_periodic",
+        "recurrent_bounded_words_periodic",
+        "recurrent_internal_word_periodic",
+        "nonperiodic_coefficients_tend_to_infinity",
+        "nonperiodic_return_complexity_escapes"
+      ],
+      "scope": "An infinite schedule of actual primitive power3 reset-window states with recurrent bounded internal continuants forces eventual periodicity. Schedule existence and complexity recurrence remain unproved generally."
     }
   ]
 }
