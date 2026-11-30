@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "host_files": {
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "FormalConjecturesForMathlib.lean": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+      "FormalConjectures/GreensOpenProblems/26.lean": "b0c9846946ae17b6243012f35a2bc0d04cda5bde55c30f04127d0a4bcad48ef7"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.GreensOpenProblems.26",
+      "file": "src/FormalConjectures/GreensOpenProblems/26.lean",
+      "role": "original Formal Conjectures definitions and catalogue statements",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ],
+      "bytes": 3156,
+      "sha256": "b0c9846946ae17b6243012f35a2bc0d04cda5bde55c30f04127d0a4bcad48ef7",
+      "git_blob": "f3411d005d3b885af9d7a7933dab1b62f81fa1af"
+    },
+    {
+      "module": "OMAReductions.R_Green26_green_26_variants_open_R1",
+      "file": "src/OMAReductions/R_Green26_green_26_variants_open_R1.lean",
+      "role": "LordMike’s merged reduction",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.GreensOpenProblems.26"
+      ],
+      "bytes": 6907,
+      "sha256": "5ecef16dfaf1eeb5c3a4467f01a564b074b43249312fa6c53c3da3edc3e8c51f",
+      "git_blob": "c5de4d010056bab365e2e7099919a184bada068e"
+    },
+    {
+      "module": "Green26AcceptedH3",
+      "file": "src/Green26AcceptedH3.lean",
+      "role": "ivillar’s complete merged H3 proof",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Green26_green_26_variants_open_R1",
+        "Mathlib"
+      ],
+      "bytes": 5968,
+      "sha256": "21817f93afbb9b26a0cb4b15693014b05f4a2dd6372e4acd1a930c0611fa58e6",
+      "git_blob": "6d9ca2f1bce9695bb8c69535b6a3d5244f8c740e"
+    },
+    {
+      "module": "Green26BlockPermanent",
+      "file": "src/Green26BlockPermanent.lean",
+      "role": "standalone semiring permanent factorization contribution",
+      "direct_imports": [
+        "Init",
+        "Mathlib.GroupTheory.Perm.Finite",
+        "Mathlib.LinearAlgebra.Matrix.Block",
+        "Mathlib.LinearAlgebra.Matrix.Permanent"
+      ],
+      "bytes": 2020,
+      "sha256": "76ebdce6e9ec6b5ac51f8da5a45d6579ac7a0c388d9b853517d0c1b5d740f991",
+      "git_blob": "5223a34eacb2ce8b7217728feac4b83c9af127fa"
+    },
+    {
+      "module": "StructuredProbe",
+      "file": "src/StructuredProbe.lean",
+      "role": "standalone Mathlib-only matrix proof",
+      "direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "bytes": 10054,
+      "sha256": "69bbd532640bbf1c3454dd8f33a4bf92a9693a0c772d2ca87e2439ba9f2d7818",
+      "git_blob": "3bbe0723cd1b4b118356baa39c188531a82bfa08"
+    },
+    {
+      "module": "Green26Structured",
+      "file": "src/Green26Structured.lean",
+      "role": "frozen structured matrix and cube proof",
+      "direct_imports": [
+        "Init",
+        "Green26AcceptedH3"
+      ],
+      "bytes": 14163,
+      "sha256": "8a997c92caf50342677446dca1770c1cfcf84f96b82563dfb93655f722e995a9",
+      "git_blob": "77b6b5dfb32560dc8c59369cd6c5349f16b59130"
+    },
+    {
+      "module": "BoundaryControls",
+      "file": "src/BoundaryControls.lean",
+      "role": "worker native and algebraic controls",
+      "direct_imports": [
+        "Init",
+        "Green26Structured"
+      ],
+      "bytes": 2121,
+      "sha256": "be8d2e3568f9a28d594aa29d450f9443dfa83d8d1a41103f6325906a5af48069",
+      "git_blob": "8983d8f84a8d268be6ceb355bf8710316e3de85c"
+    },
+    {
+      "module": "IndependentControls",
+      "file": "src/IndependentControls.lean",
+      "role": "independent native consumers and boundary controls",
+      "direct_imports": [
+        "Init",
+        "Green26Structured"
+      ],
+      "bytes": 3228,
+      "sha256": "2dffcec08e2d8286157996b178bbe72d7d3fbe1d5fd680b028c4b7e57cc1d642",
+      "git_blob": "34515cf2ad23699695613bdef1d36590cd3318b7"
+    },
+    {
+      "module": "GraphAudit",
+      "file": "src/GraphAudit.lean",
+      "role": "independent project-reference traversal and transitive axiom checks",
+      "direct_imports": [
+        "Init",
+        "Green26Structured"
+      ],
+      "bytes": 3095,
+      "sha256": "22eb6996aa3957d8b7b9694d0a8c916462589986ef1acdf776e033fbdbd37ce4",
+      "git_blob": "a9674f8f6f319f67f77d3f246c1e73afa97eca74"
+    },
+    {
+      "module": "CatalogueControls",
+      "file": "src/CatalogueControls.lean",
+      "role": "literal H2 type and accepted H3 proof, plus separate catalogue placeholder checks",
+      "direct_imports": [
+        "Init",
+        "IndependentControls"
+      ],
+      "bytes": 723,
+      "sha256": "3cce7f684f12a69e05e0ea151fe203ee076408f452e80f86b97994b505f488b6",
+      "git_blob": "839079240db90532db3e08827311f16d76bb60a3"
+    }
+  ],
+  "frozen_body_slices": [
+    {
+      "source": "OMAReductions.R_Green26_green_26_variants_open_R1",
+      "source_offset": 4158,
+      "target_offset": 11945,
+      "bytes": 2100,
+      "sha256": "cd4fb03612b40e253b1bee78fb7591e5f67e60b58d168232bb5c058d2ee003cf"
+    },
+    {
+      "source": "Green26BlockPermanent",
+      "source_offset": 128,
+      "target_offset": 515,
+      "bytes": 1892,
+      "sha256": "08a314c236410363105fa35efbf26dc40e25afa2304f6149e02e69582780f996"
+    },
+    {
+      "source": "StructuredProbe",
+      "source_offset": 16,
+      "target_offset": 515,
+      "bytes": 10038,
+      "sha256": "0f51ce4c575cdcffc43114ae65f662c31854c90ad291243699b27c0a4ca372cc"
+    }
+  ],
+  "consumer_suffix": {
+    "target_offset": 10554,
+    "bytes": 3609,
+    "sha256": "77e9f15a6860359bdcc7aaffc9e0996dcb91ff17314e6dd3eb87e43a10b07607"
+  },
+  "source_attribution": {
+    "catalogue": [
+      {
+        "name": "FC",
+        "path": "FormalConjectures/GreensOpenProblems/26.lean",
+        "capture": "2026-11-30T15:13:07.666938+00:00",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/26.lean",
+        "blob": "f3411d005d3b885af9d7a7933dab1b62f81fa1af",
+        "sha256": "b0c9846946ae17b6243012f35a2bc0d04cda5bde55c30f04127d0a4bcad48ef7",
+        "bytes": 3156
+      },
+      {
+        "name": "R1",
+        "path": "reductions/Green26.green_26.variants.open.R1.lean",
+        "capture": "2026-11-30T15:13:07.667177+00:00",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/9d1a640fbb99a27993b6c518d4fbf47e13ce9513/reductions/Green26.green_26.variants.open.R1.lean",
+        "blob": "c5de4d010056bab365e2e7099919a184bada068e",
+        "sha256": "5ecef16dfaf1eeb5c3a4467f01a564b074b43249312fa6c53c3da3edc3e8c51f",
+        "bytes": 6907
+      },
+      {
+        "name": "H3",
+        "path": "proofs/Green26.green_26.variants.open.R1.H3.lean",
+        "capture": "2026-11-30T15:13:07.667244+00:00",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/9d1a640fbb99a27993b6c518d4fbf47e13ce9513/proofs/Green26.green_26.variants.open.R1.H3.lean",
+        "blob": "6d9ca2f1bce9695bb8c69535b6a3d5244f8c740e",
+        "sha256": "21817f93afbb9b26a0cb4b15693014b05f4a2dd6372e4acd1a930c0611fa58e6",
+        "bytes": 5968
+      }
+    ],
+    "merged_reduction": "LordMike, first reduction and literal 2,100-byte cube-coverage tail",
+    "accepted_donor": "ivillar, full H3 source with original header and two inherited linter diagnostics",
+    "structured_proof": "vailKAKO research, algebra unit 15, including the standalone permanent factorization contribution and the Mathlib-only matrix proof",
+    "prior_observation": "JeroHoyos, common block-diagonal observation in the H2 notes, November 28, 2026",
+    "paper": {
+      "reference": "https://web.math.princeton.edu/~nalon/PDFS/Publications2/Additive%20bases%20of%20vector%20spaces%20over%20prime%20fields.pdf",
+      "bytes": 387736,
+      "sha256": "182ba3427ab92e04da53fa63555d16162df10d746613b8b13de81cc0f1f17855",
+      "worker_copy_sha256": "14aad143d9c63a7bdd161b525e60048f38d0ebe66d232646dcb9f9276877c1c4",
+      "matches_worker": false
+    },
+    "dense_control_source": "Alon–Linial–Meshulam, §1, p. 204; the numerical four-basis family is its p=5 instance"
+  },
+  "status_at_snapshot": {
+    "oma_commit": "9d1a640fbb99a27993b6c518d4fbf47e13ce9513",
+    "remaining_leaf": "Green26.green_26.variants.open.R1.H2",
+    "registered_steps_closed_here": 0,
+    "added_assumptions": "fixed common classifier with fibers of size at most d; each matrix, or an invertible representative of each cube, is upper block triangular for it",
+    "budget": "C(p,d)=(p−1)d is fixed before n",
+    "accepted_import_only": true
+  },
+  "review": {
+    "sealed_sha256": "28f08a10c938936c60704d16111125843dfb2f6069808bef0a17627ca9cc3df2",
+    "historical_source_manifest_sha256": "dee5189188a7bc3a31446233440465395606a4144c1fe6efe9b8b08d646dc05a",
+    "historical_source_manifest_entries": 30,
+    "worker_manifest_sha256": "daef8295db8dbd62931dcabc7cc3066b91764cccf386fd13e2dc234fe2a1fd82",
+    "worker_manifest_entries": 66,
+    "edition": "updated link targets and replay instructions; sealed review retains the historical original"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "retained_repository_notices": {
+      "commit": "efa8dfd6fe3362de5d04b1bccefe5669912dcfa4",
+      "files": {
+        "LICENSE": {
+          "path": "LICENSE",
+          "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        "NOTICE": {
+          "path": "NOTICE",
+          "git_blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+          "bytes": 1415
+        }
+      }
+    },
+    "reference": "Authoritative Left to Solve LICENSE and NOTICE from the identified public revision, equal to the local repository notices; original FC copyright and donor bylines retained."
+  },
+  "identities": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "REVIEW.md": "c6afe643d320017f484f356680b2b9ffc28699681f7d375c26daf7723ecdf929",
+    "verification/sealed-review.txt": "28f08a10c938936c60704d16111125843dfb2f6069808bef0a17627ca9cc3df2",
+    "verification/finite_examples.py": "c2d6c58555f8acd774cca23eefcc23f278306b80bd814edbfbf05df547c15394",
+    "verification/finite-results.json": "b42ba1babed714b9916044a10d479feb0c21fdb0de67c4cfc8cc7ebaa54ffddd",
+    "verification/expectations.json": "77137cdc66e62acbcac902c07167d3b0964fb2e8fbba2842fe907568ebe5b32f",
+    "verification/independent/author-copy.json": "13c5d666f9b5982e7da073562597eb1e5c771d02c46093ff5fcdb27184d5a5fe",
+    "verification/independent/closure-summary.json": "21d0cd757d6f0ffedb2a9c3b6e2ce37b19838843e816e537bed64597c9382453",
+    "verification/independent/core-receipt.json": "6624487ffa0ad94f1b8871e242a59329db4a5d1a96996c298edb7e2c77dab14f",
+    "verification/independent/core-run.log": "6f2eae9b865ecd0ade0c3182923ede8211702d8f3732618a98fd242e55872d59",
+    "verification/independent/historical-SHA256SUMS.txt": "dee5189188a7bc3a31446233440465395606a4144c1fe6efe9b8b08d646dc05a",
+    "verification/independent/independent-receipt.json": "f46fc2facaab126700c3b574bde42257b33c1f6fc42bf0a4191dc1c3728e111b",
+    "verification/independent/independent-run.log": "20c271f819d0a80f751f96dcb6a01fc9cfcca7ea439b3b163dca3dd2ed5aea80",
+    "verification/independent/logs/BoundaryControls.log": "7b9a571d33a32c08dd3cff904b3ef5977622e0dc5a1d6c5155fb58359d5e63c7",
+    "verification/independent/logs/FormalConjectures.GreensOpenProblems.26.log": "6c04d3229e629f9f8bfbc9b433599a8d928df833c299fa100988ec44e4faa36c",
+    "verification/independent/logs/GraphAudit.log": "c66fe455937de11d7cd215fb15ce9674af3a343fcc85e1dcab30a92cb0638596",
+    "verification/independent/logs/Green26AcceptedH3.log": "a7ef07e2911da30aeba94d2fa67cf1d164c03c4cfea9b3bb895d93b9abb54c5b",
+    "verification/independent/logs/Green26Structured.log": "e3555678703da0411e30c6629dbcd824928e85a37303541eb24b2de9c9febbc2",
+    "verification/independent/logs/IndependentControls.log": "9b8e8bf70e6c6e045821a29d8862d23954d142c6b0835e62b7e6e09aba90357c",
+    "verification/independent/logs/OMAReductions.R_Green26_green_26_variants_open_R1.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/independent/source-check.log": "be769352483425d20e46e57587e0f107a32b0c7811b1b44da86c1b8a1d38cb5c",
+    "verification/independent/source-identities.json": "286b6898de58df85cff3603e363e0c5341168a7fab935d2a985d974de423f844"
+  }
+}

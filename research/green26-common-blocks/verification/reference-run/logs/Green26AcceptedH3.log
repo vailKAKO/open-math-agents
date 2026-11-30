@@ -1,0 +1,12 @@
+<run>/src/Green26AcceptedH3.lean:21:8: warning: automatically included section variable(s) unused in theorem `_private.Green26AcceptedH3.0.P8Alon.sum_apply`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<run>/src/Green26AcceptedH3.lean:32:0: warning: automatically included section variable(s) unused in theorem `P8Alon.totalDegree_L`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

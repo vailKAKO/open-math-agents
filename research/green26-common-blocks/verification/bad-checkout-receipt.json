@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "stage": "environment",
+  "run_id": "run-2awx9iqu",
+  "started_utc": "2026-11-30T15:32:38+00:00",
+  "mode": "fresh packaged sources",
+  "expected_provenance_sha256": "db4b20ca76961e1bf9b6a09e908b185a7dcef44b4cf59273cf4e54f0f85c17dd",
+  "modules": [],
+  "driver_sha256": "b1974df7028e03382aaac9b3fc39bf11228198ea12bc4e4a1d6584ea140ba42f",
+  "provenance_sha256": "db4b20ca76961e1bf9b6a09e908b185a7dcef44b4cf59273cf4e54f0f85c17dd",
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "host_files": {
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "FormalConjecturesForMathlib.lean": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+      "FormalConjectures/GreensOpenProblems/26.lean": "b0c9846946ae17b6243012f35a2bc0d04cda5bde55c30f04127d0a4bcad48ef7"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "remaining_registered_leaf": "Green26.green_26.variants.open.R1.H2",
+  "registered_steps_closed_here": 0,
+  "error": {
+    "type": "FileNotFoundError",
+    "message": "[Errno 2] No such file or directory: '<fc>/.git/HEAD'"
+  },
+  "finished_utc": "2026-11-30T15:32:38+00:00",
+  "seconds": 0.012
+}

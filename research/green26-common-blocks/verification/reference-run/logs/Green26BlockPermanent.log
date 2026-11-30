@@ -1,0 +1,1 @@
+'Green26BlockPermanent.permanent_blockTriangular' depends on axioms: [propext, Classical.choice, Quot.sound]

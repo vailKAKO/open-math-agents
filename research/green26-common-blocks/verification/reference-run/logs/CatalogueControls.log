@@ -1,0 +1,4 @@
+'Green26.green_26' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Green26.green_26.variants.yu25' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Green26.green_26.variants.alm91' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Green26.green_26.variants.open' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

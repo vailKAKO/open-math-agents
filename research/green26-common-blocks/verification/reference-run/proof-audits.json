@@ -1,0 +1,170 @@
+{
+  "module_declaration_axioms": {
+    "Green26Structured": {
+      "_private.Green26Structured.0.Green26BlockPermanent.choose_from_reserved_bases": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Green26BlockPermanent.exists_one_column_per_basis": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.Green26Structured.0.Green26BlockPermanent.permanent_submatrix_equiv": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Green26BlockPermanent.sum_cubes_of_common_blocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.Green26Structured.0.Green26BlockPermanent.splitByBlock": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.blockSlots": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.stackedIdentity_permanent_ne_zero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.Green26Structured.0.Green26BlockPermanent.blockSlots._proof_5": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.blockSlots._proof_1": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.blockSlots._proof_4": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.stackedIdentity": [
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.Green26Structured.0.Green26BlockPermanent.blockSlots._proof_2": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.blockSlots._proof_3": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.splitByBlock._proof_1": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.splitByBlock._proof_4": [],
+      "Green26BlockPermanent.exists_stacked_columns_of_common_blocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Green26BlockPermanent.permanent_blockTriangular": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.Green26Structured.0.Green26BlockPermanent.splitByBlock._proof_2": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.blockSlots._proof_6": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.splitByBlock._proof_3": [],
+      "_private.Green26Structured.0.Green26BlockPermanent.permanent_column_combinations": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Green26BlockPermanent.sum_cubes_of_common_blocks._proof_1_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Green26AcceptedH3": {
+      "P8Alon.tt_degree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.tt.eq_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OMA.solution": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.tt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.alon": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.Green26AcceptedH3.0.P8Alon.sum_apply": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.tt_apply": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.totalDegree_prod_L": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.coeff_prod_L": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.totalDegree_L": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.coeff_prod_L._simp_1_2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.sum_single_eq_tt_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.L.eq_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.L": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "P8Alon.alon._proof_1_1": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "project_graphs": {
+    "Green26BlockPermanent.permanent_blockTriangular": {
+      "nodes": 1,
+      "edges": 0,
+      "canonical_lines_sha256": "7c1c93ab3bd6eeb29df9f47d03e2657ef4db3dbca26aae5613f9dc77c680058c"
+    },
+    "Green26BlockPermanent.exists_one_column_per_basis": {
+      "nodes": 6,
+      "edges": 6,
+      "canonical_lines_sha256": "c3fc23d82a4e17c2613f8bdf81f74939d63d1bab598c015ea16f732a43f80bf1"
+    },
+    "Green26BlockPermanent.exists_stacked_columns_of_common_blocks": {
+      "nodes": 20,
+      "edges": 26,
+      "canonical_lines_sha256": "857381e690cc8dd8471678201e1a2fddd0e12c399888f0f7d3185fb150a37836"
+    },
+    "Green26BlockPermanent.sum_cubes_of_common_blocks": {
+      "nodes": 38,
+      "edges": 57,
+      "canonical_lines_sha256": "943fbf4b60a10535c11b197a6a6ff18063ff3350b80a5de357e45367c9e87f81"
+    },
+    "OMA.solution": {
+      "nodes": 15,
+      "edges": 26,
+      "canonical_lines_sha256": "fe6f456f90de6df534ce4c9a4e8ef12881cb57ab9d080b106bb364bbe417349b"
+    }
+  }
+}

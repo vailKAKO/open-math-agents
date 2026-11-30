@@ -1,0 +1,4 @@
+<run>/src/FormalConjectures/GreensOpenProblems/26.lean:53:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/GreensOpenProblems/26.lean:61:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/GreensOpenProblems/26.lean:74:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/GreensOpenProblems/26.lean:85:8: warning: declaration uses `sorry`

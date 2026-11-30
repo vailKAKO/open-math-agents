@@ -1,0 +1,71 @@
+{
+  "started_utc": "2026-11-30T15:14:22.494809+00:00",
+  "version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "rows": [
+    {
+      "module": "IndependentControls",
+      "sha256": "2dffcec08e2d8286157996b178bbe72d7d3fbe1d5fd680b028c4b7e57cc1d642",
+      "bytes": 3228,
+      "private_dependencies": [
+        "Green26Structured"
+      ],
+      "all_direct_object_names": [
+        "Init.olean",
+        "Init.olean",
+        "Green26Structured.olean"
+      ],
+      "exit": 0,
+      "seconds": 5.559,
+      "warnings": [],
+      "axioms": {
+        "Green26Independent.uniform_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26Independent.zero_bound_forces_zero_dimension": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26Independent.summand_orientation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26Independent.dense_input_has_no_common_singleton_classifier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26Independent.repeated_column_values_with_distinct_occurrences": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "logs/IndependentControls.log"
+    },
+    {
+      "module": "GraphAudit",
+      "sha256": "22eb6996aa3957d8b7b9694d0a8c916462589986ef1acdf776e033fbdbd37ce4",
+      "bytes": 3095,
+      "private_dependencies": [
+        "Green26Structured"
+      ],
+      "all_direct_object_names": [
+        "Init.olean",
+        "Init.olean",
+        "Green26Structured.olean"
+      ],
+      "exit": 0,
+      "seconds": 6.476,
+      "warnings": [],
+      "axioms": {},
+      "log": "logs/GraphAudit.log"
+    }
+  ],
+  "status": "passed",
+  "seconds": 12.036,
+  "finished_utc": "2026-11-30T15:14:34.531285+00:00"
+}

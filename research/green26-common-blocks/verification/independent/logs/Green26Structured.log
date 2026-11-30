@@ -1,0 +1,7 @@
+'Green26BlockPermanent.permanent_blockTriangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green26BlockPermanent.exists_one_column_per_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green26BlockPermanent.exists_stacked_columns_of_common_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green26BlockPermanent.sum_cubes_of_common_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

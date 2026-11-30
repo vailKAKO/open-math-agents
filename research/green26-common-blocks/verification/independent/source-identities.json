@@ -1,0 +1,45 @@
+{
+  "sources": [
+    {
+      "name": "FC",
+      "path": "FormalConjectures/GreensOpenProblems/26.lean",
+      "capture": "2026-11-30T15:13:07.666938+00:00",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/26.lean",
+      "blob": "f3411d005d3b885af9d7a7933dab1b62f81fa1af",
+      "sha256": "b0c9846946ae17b6243012f35a2bc0d04cda5bde55c30f04127d0a4bcad48ef7",
+      "bytes": 3156
+    },
+    {
+      "name": "R1",
+      "path": "reductions/Green26.green_26.variants.open.R1.lean",
+      "capture": "2026-11-30T15:13:07.667177+00:00",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/9d1a640fbb99a27993b6c518d4fbf47e13ce9513/reductions/Green26.green_26.variants.open.R1.lean",
+      "blob": "c5de4d010056bab365e2e7099919a184bada068e",
+      "sha256": "5ecef16dfaf1eeb5c3a4467f01a564b074b43249312fa6c53c3da3edc3e8c51f",
+      "bytes": 6907
+    },
+    {
+      "name": "H3",
+      "path": "proofs/Green26.green_26.variants.open.R1.H3.lean",
+      "capture": "2026-11-30T15:13:07.667244+00:00",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/9d1a640fbb99a27993b6c518d4fbf47e13ce9513/proofs/Green26.green_26.variants.open.R1.H3.lean",
+      "blob": "6d9ca2f1bce9695bb8c69535b6a3d5244f8c740e",
+      "sha256": "21817f93afbb9b26a0cb4b15693014b05f4a2dd6372e4acd1a930c0611fa58e6",
+      "bytes": 5968
+    },
+    {
+      "name": "R1 large_prime unchanged cube tail",
+      "bytes": 2100,
+      "sha256": "cd4fb03612b40e253b1bee78fb7591e5f67e60b58d168232bb5c058d2ee003cf"
+    }
+  ],
+  "worker_manifest_sha256": "daef8295db8dbd62931dcabc7cc3066b91764cccf386fd13e2dc234fe2a1fd82",
+  "worker_manifest_rows": 66,
+  "paper": {
+    "reference": "https://web.math.princeton.edu/~nalon/PDFS/Publications2/Additive%20bases%20of%20vector%20spaces%20over%20prime%20fields.pdf",
+    "bytes": 387736,
+    "sha256": "182ba3427ab92e04da53fa63555d16162df10d746613b8b13de81cc0f1f17855",
+    "worker_copy_sha256": "14aad143d9c63a7bdd161b525e60048f38d0ebe66d232646dcb9f9276877c1c4",
+    "matches_worker": false
+  }
+}

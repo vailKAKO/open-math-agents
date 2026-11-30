@@ -5293,6 +5293,414 @@
       "sha256": "1ae048bc8e8e51431946efe7ab345501e05b269d679cc1804b6b40c2c1ce6765",
       "package": "burnside-small-exponent",
       "scope": "Finitely generated groups with common exponent 1 through 3 are finite in every universe; literal B(2,3) has order27 and generator-evaluation Heisenberg isomorphism. General native negation leaves exponent>=4 and the chosen667word-separation leaf; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/README.md",
+      "sha256": "d19cc8b485f5826abfa044f980ff2826dc7c84c827d3647fa418d4f9b2aad3a7",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/REVIEW.md",
+      "sha256": "c6afe643d320017f484f356680b2b9ffc28699681f7d375c26daf7723ecdf929",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/SHA256SUMS",
+      "sha256": "684b4f532b543a104f33522d8b5623a8abc204648d8c2ec87372d530b1837691",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/provenance.json",
+      "sha256": "db4b20ca76961e1bf9b6a09e908b185a7dcef44b4cf59273cf4e54f0f85c17dd",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/replay.py",
+      "sha256": "b1974df7028e03382aaac9b3fc39bf11228198ea12bc4e4a1d6584ea140ba42f",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/BoundaryControls.lean",
+      "sha256": "be8d2e3568f9a28d594aa29d450f9443dfa83d8d1a41103f6325906a5af48069",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/CatalogueControls.lean",
+      "sha256": "3cce7f684f12a69e05e0ea151fe203ee076408f452e80f86b97994b505f488b6",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/FormalConjectures/GreensOpenProblems/26.lean",
+      "sha256": "b0c9846946ae17b6243012f35a2bc0d04cda5bde55c30f04127d0a4bcad48ef7",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/GraphAudit.lean",
+      "sha256": "22eb6996aa3957d8b7b9694d0a8c916462589986ef1acdf776e033fbdbd37ce4",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/Green26AcceptedH3.lean",
+      "sha256": "21817f93afbb9b26a0cb4b15693014b05f4a2dd6372e4acd1a930c0611fa58e6",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/Green26BlockPermanent.lean",
+      "sha256": "76ebdce6e9ec6b5ac51f8da5a45d6579ac7a0c388d9b853517d0c1b5d740f991",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/Green26Structured.lean",
+      "sha256": "8a997c92caf50342677446dca1770c1cfcf84f96b82563dfb93655f722e995a9",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/IndependentControls.lean",
+      "sha256": "2dffcec08e2d8286157996b178bbe72d7d3fbe1d5fd680b028c4b7e57cc1d642",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/OMAReductions/R_Green26_green_26_variants_open_R1.lean",
+      "sha256": "5ecef16dfaf1eeb5c3a4467f01a564b074b43249312fa6c53c3da3edc3e8c51f",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/src/StructuredProbe.lean",
+      "sha256": "69bbd532640bbf1c3454dd8f33a4bf92a9693a0c772d2ca87e2439ba9f2d7818",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/bad-checkout-receipt.json",
+      "sha256": "97a94ec25a1edc054e62b1a1c10f4d2c9c3536b8cf051fe6bdb6a2daa6d413f1",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/expectations.json",
+      "sha256": "77137cdc66e62acbcac902c07167d3b0964fb2e8fbba2842fe907568ebe5b32f",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/finite-results.json",
+      "sha256": "b42ba1babed714b9916044a10d479feb0c21fdb0de67c4cfc8cc7ebaa54ffddd",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/finite_examples.py",
+      "sha256": "c2d6c58555f8acd774cca23eefcc23f278306b80bd814edbfbf05df547c15394",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/author-copy.json",
+      "sha256": "13c5d666f9b5982e7da073562597eb1e5c771d02c46093ff5fcdb27184d5a5fe",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/closure-summary.json",
+      "sha256": "21d0cd757d6f0ffedb2a9c3b6e2ce37b19838843e816e537bed64597c9382453",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/core-receipt.json",
+      "sha256": "6624487ffa0ad94f1b8871e242a59329db4a5d1a96996c298edb7e2c77dab14f",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/core-run.log",
+      "sha256": "6f2eae9b865ecd0ade0c3182923ede8211702d8f3732618a98fd242e55872d59",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/historical-SHA256SUMS.txt",
+      "sha256": "dee5189188a7bc3a31446233440465395606a4144c1fe6efe9b8b08d646dc05a",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/independent-receipt.json",
+      "sha256": "f46fc2facaab126700c3b574bde42257b33c1f6fc42bf0a4191dc1c3728e111b",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/independent-run.log",
+      "sha256": "20c271f819d0a80f751f96dcb6a01fc9cfcca7ea439b3b163dca3dd2ed5aea80",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/logs/BoundaryControls.log",
+      "sha256": "7b9a571d33a32c08dd3cff904b3ef5977622e0dc5a1d6c5155fb58359d5e63c7",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/logs/FormalConjectures.GreensOpenProblems.26.log",
+      "sha256": "6c04d3229e629f9f8bfbc9b433599a8d928df833c299fa100988ec44e4faa36c",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/logs/GraphAudit.log",
+      "sha256": "c66fe455937de11d7cd215fb15ce9674af3a343fcc85e1dcab30a92cb0638596",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/logs/Green26AcceptedH3.log",
+      "sha256": "a7ef07e2911da30aeba94d2fa67cf1d164c03c4cfea9b3bb895d93b9abb54c5b",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/logs/Green26Structured.log",
+      "sha256": "e3555678703da0411e30c6629dbcd824928e85a37303541eb24b2de9c9febbc2",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/logs/IndependentControls.log",
+      "sha256": "9b8e8bf70e6c6e045821a29d8862d23954d142c6b0835e62b7e6e09aba90357c",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/logs/OMAReductions.R_Green26_green_26_variants_open_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/source-check.log",
+      "sha256": "be769352483425d20e46e57587e0f107a32b0c7811b1b44da86c1b8a1d38cb5c",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/independent/source-identities.json",
+      "sha256": "286b6898de58df85cff3603e363e0c5341168a7fab935d2a985d974de423f844",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/kernel-selector-recovery.json",
+      "sha256": "cb528c1c5c73e890e587edd49803dfde535ede2a84e788aa2cac7ec67ae609b1",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/finite-results.json",
+      "sha256": "b42ba1babed714b9916044a10d479feb0c21fdb0de67c4cfc8cc7ebaa54ffddd",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/BoundaryControls.deps",
+      "sha256": "944ca6c06b58f37d07b3a2f50f62e4240ce9f8bcccf305a44c447c786b84af39",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/BoundaryControls.log",
+      "sha256": "7b9a571d33a32c08dd3cff904b3ef5977622e0dc5a1d6c5155fb58359d5e63c7",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/CatalogueControls.deps",
+      "sha256": "81664b33ebf26d18bcdf65531f1f932827f66d1be5530eb3bf376fc51f64997d",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/CatalogueControls.log",
+      "sha256": "0d11a01c630ce728e678329d04536b067492c856c777dcb2aa10b60eff39197d",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/FormalConjectures.GreensOpenProblems.26.deps",
+      "sha256": "a19f580f24467f89806a79395ec4a7cc5426eb71bace5680f29b80dc818d353c",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/FormalConjectures.GreensOpenProblems.26.log",
+      "sha256": "a282e33c2633142c332f439e432973768b21011326868d031d5efd9d89335e96",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/GraphAudit.deps",
+      "sha256": "944ca6c06b58f37d07b3a2f50f62e4240ce9f8bcccf305a44c447c786b84af39",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/GraphAudit.log",
+      "sha256": "c66fe455937de11d7cd215fb15ce9674af3a343fcc85e1dcab30a92cb0638596",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/Green26AcceptedH3.deps",
+      "sha256": "52adda0675e9a10f9dabb1f38ff0df5030b40c5950246d1f809a31b8c9bafd84",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/Green26AcceptedH3.log",
+      "sha256": "66a2f42a84b1229b14239879821eaa6f064b463594dd0df7d3222f3802d36592",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/Green26BlockPermanent.deps",
+      "sha256": "0d8a5afdc5d175937c410810b102afeebb02765a7e2b6c950f4b02e76abe605c",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/Green26BlockPermanent.log",
+      "sha256": "c6a17ffa571e06fa8bbee79eb74c869eed1f2bb0ff051c4b0cf4c4244351ff99",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/Green26Structured.deps",
+      "sha256": "d0b56b23ca799e71931ade6be852768c16e0b71719149ef38dfe62518ade1213",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/Green26Structured.log",
+      "sha256": "e3555678703da0411e30c6629dbcd824928e85a37303541eb24b2de9c9febbc2",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/IndependentControls.deps",
+      "sha256": "944ca6c06b58f37d07b3a2f50f62e4240ce9f8bcccf305a44c447c786b84af39",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/IndependentControls.log",
+      "sha256": "9b8e8bf70e6c6e045821a29d8862d23954d142c6b0835e62b7e6e09aba90357c",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/OMAReductions.R_Green26_green_26_variants_open_R1.deps",
+      "sha256": "e6779ca64852b040fb25a441f0ead2e6d745ce0419e4fb5a69fd51e3abe4ac89",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/OMAReductions.R_Green26_green_26_variants_open_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/StructuredProbe.deps",
+      "sha256": "f708ed7e00e090fa490b768311d1fe487887bb3224fbe41182fa10dd301f4153",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/StructuredProbe.log",
+      "sha256": "ef5f36171af8020aec3b7c6772b00d69dfe71a76bb3420a5cd61dca43aa2795a",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/finite_examples.log",
+      "sha256": "98da0681e22daa89ff60a9b55146e40106134f74b5f19dba5a45389464b9e2ad",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/logs/kernel.log",
+      "sha256": "0b2799f658ac5064c7655e3454b8511bcdea57e14192e0f180b2173c49d7fdd8",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/proof-audits.json",
+      "sha256": "6465836d695829d8f9756fbdc227b90827fa9f069c9f9b0f37ba6cb78dce015a",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/reference-run/receipt.json",
+      "sha256": "8f371787e5d12d7223b8c4ec5d00544248f1258132d5af2b16d2380cad421fba",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/relocation.json",
+      "sha256": "5dc2b79a8e8850297652061ca48317ee8622747328668a7ba41de20fbeb5f95c",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/replay-tests.txt",
+      "sha256": "f23f4a124888e88c30bf322e6b1685fd27c75f088e01ddf952ce4116dfe76231",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/sealed-review.txt",
+      "sha256": "28f08a10c938936c60704d16111125843dfb2f6069808bef0a17627ca9cc3df2",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/test_replay.py",
+      "sha256": "c0d8c4db0c09e2746d3c4f0f480e9399f46bb1818934c9fa4c9acd6fdce69c2a",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
+    },
+    {
+      "file": "green26-common-blocks/verification/upstream-license-snapshot.json",
+      "sha256": "caf8429832af61fbff741c0f697241ad61c36a43f72e490f666b43e72004316d",
+      "package": "green26-common-blocks",
+      "scope": "For every prime p and fixed block-size bound d, C=(p-1)d suffices in every dimension under one common upper block triangular classifier. Distinct column occurrences give nonzero stacked permanent and native cube sum equals the whole space. Unrestricted H2 remains open; zero registered steps closed."
     }
   ]
 }

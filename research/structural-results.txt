@@ -557,3 +557,16 @@ import edges and115 per-declaration transitive axiom checks. The catalogue
 sorryAx is an explicitly separate positive control. Root read full frozenproof,
 independent review, README and complete driver; all47files and four regression
 tests passed. Source and contributor licenses/notices are retained.
+
+Green26 common bounded blocks — green26-common-blocks/README.md
+For each prime p and block-size bound d, C=(p-1)d is chosen before dimension,
+classifier, inputs and target. One shared upper block triangular classifier
+is required for every input. Distinct basis-column occurrences give the native
+stacked permanent and cube sum conclusions. Unrestricted H2 remains open;
+zero registered steps closed. Ten fresh source modules and eight separate
+leanchecker targets passed in90.315s after relocation, with seven exact private
+import edges and37 per-declaration axiom checks. The actual dependency graphs,
+separate four catalogue placeholder controls, two finite enumerations and five
+driver regressions pass. Root read frozen proof, independent review, package
+README and complete replay driver, verified all68files and reran regressions.
+The p5 control excludes unrestricted C4 only. Source credits and licenses remain.

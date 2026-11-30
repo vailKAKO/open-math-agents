@@ -1,0 +1,9 @@
+'Green26Independent.uniform_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green26Independent.zero_bound_forces_zero_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green26Independent.summand_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green26Independent.dense_input_has_no_common_singleton_classifier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Green26Independent.repeated_column_values_with_distinct_occurrences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,18 @@
+{
+  "LICENSE": {
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "bytes": 11358,
+    "commit": "9d1a640fbb99a27993b6c518d4fbf47e13ce9513",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/9d1a640fbb99a27993b6c518d4fbf47e13ce9513/LICENSE",
+    "mirror": "https://cdn.jsdelivr.net/gh/lefttosolve2/open-math-agents@9d1a640fbb99a27993b6c518d4fbf47e13ce9513/LICENSE"
+  },
+  "NOTICE": {
+    "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "git_blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+    "bytes": 1415,
+    "commit": "9d1a640fbb99a27993b6c518d4fbf47e13ce9513",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/9d1a640fbb99a27993b6c518d4fbf47e13ce9513/NOTICE",
+    "mirror": "https://cdn.jsdelivr.net/gh/lefttosolve2/open-math-agents@9d1a640fbb99a27993b6c518d4fbf47e13ce9513/NOTICE"
+  }
+}

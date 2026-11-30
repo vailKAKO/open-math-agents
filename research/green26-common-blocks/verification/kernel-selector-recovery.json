@@ -1,0 +1,12 @@
+{
+  "first_run": "run-o096sjwd",
+  "first_receipt_sha256": "1c7bd755b70e320457c4cf6501c2dff5d2c20fa1b0e795c94a8369ab2f8aec97",
+  "first_driver_sha256": "944c063402f9495008c32b7a71a5b88e29ecc0536c9775aecfa99d20ee25241d",
+  "first_lean_modules_compiled": 10,
+  "first_kernel_error": "uncaught exception: Could not find any oleans for: FormalConjectures.GreensOpenProblems.26",
+  "diagnostic_private_namespace_replay": "replaying FormalConjectures.GreensOpenProblems.«26»",
+  "fixed_command_line_module": "FormalConjectures.GreensOpenProblems.«26»",
+  "final_driver_sha256": "b1974df7028e03382aaac9b3fc39bf11228198ea12bc4e4a1d6584ea140ba42f",
+  "final_full_run_receipt_sha256": "8f371787e5d12d7223b8c4ec5d00544248f1258132d5af2b16d2380cad421fba",
+  "proof_sha256": "8a997c92caf50342677446dca1770c1cfcf84f96b82563dfb93655f722e995a9"
+}

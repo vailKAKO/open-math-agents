@@ -1,0 +1,6 @@
+'Green26BoundaryControls.cancellation_without_triangular_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Green26BoundaryControls.empty_matrix_and_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green26BoundaryControls.empty_cube_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green26BoundaryControls.one_block_below_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

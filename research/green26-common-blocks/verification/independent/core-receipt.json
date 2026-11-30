@@ -1,0 +1,153 @@
+{
+  "started_utc": "2026-11-30T15:11:02.726111+00:00",
+  "version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "rows": [
+    {
+      "module": "FormalConjectures.GreensOpenProblems.26",
+      "sha256": "b0c9846946ae17b6243012f35a2bc0d04cda5bde55c30f04127d0a4bcad48ef7",
+      "bytes": 3156,
+      "private_dependencies": [],
+      "all_direct_object_names": [
+        "Init.olean",
+        "Init.olean",
+        "FormalConjecturesUtil.olean"
+      ],
+      "exit": 0,
+      "seconds": 4.118,
+      "warnings": [
+        "<src>/FormalConjectures/GreensOpenProblems/26.lean:53:8: warning: declaration uses `sorry`",
+        "<src>/FormalConjectures/GreensOpenProblems/26.lean:61:8: warning: declaration uses `sorry`",
+        "<src>/FormalConjectures/GreensOpenProblems/26.lean:74:8: warning: declaration uses `sorry`",
+        "<src>/FormalConjectures/GreensOpenProblems/26.lean:85:8: warning: declaration uses `sorry`"
+      ],
+      "axioms": {},
+      "log": "logs/FormalConjectures.GreensOpenProblems.26.log"
+    },
+    {
+      "module": "OMAReductions.R_Green26_green_26_variants_open_R1",
+      "sha256": "5ecef16dfaf1eeb5c3a4467f01a564b074b43249312fa6c53c3da3edc3e8c51f",
+      "bytes": 6907,
+      "private_dependencies": [
+        "FormalConjectures.GreensOpenProblems.26"
+      ],
+      "all_direct_object_names": [
+        "Init.olean",
+        "Init.olean",
+        "26.olean"
+      ],
+      "exit": 0,
+      "seconds": 5.596,
+      "warnings": [],
+      "axioms": {},
+      "log": "logs/OMAReductions.R_Green26_green_26_variants_open_R1.log"
+    },
+    {
+      "module": "Green26AcceptedH3",
+      "sha256": "21817f93afbb9b26a0cb4b15693014b05f4a2dd6372e4acd1a930c0611fa58e6",
+      "bytes": 5968,
+      "private_dependencies": [
+        "OMAReductions.R_Green26_green_26_variants_open_R1"
+      ],
+      "all_direct_object_names": [
+        "Init.olean",
+        "Init.olean",
+        "R_Green26_green_26_variants_open_R1.olean",
+        "Mathlib.olean"
+      ],
+      "exit": 0,
+      "seconds": 6.071,
+      "warnings": [
+        "<src>/Green26AcceptedH3.lean:21:8: warning: automatically included section variable(s) unused in theorem `_private.Green26AcceptedH3.0.P8Alon.sum_apply`:",
+        "<src>/Green26AcceptedH3.lean:32:0: warning: automatically included section variable(s) unused in theorem `P8Alon.totalDegree_L`:"
+      ],
+      "axioms": {},
+      "log": "logs/Green26AcceptedH3.log"
+    },
+    {
+      "module": "Green26Structured",
+      "sha256": "8a997c92caf50342677446dca1770c1cfcf84f96b82563dfb93655f722e995a9",
+      "bytes": 14163,
+      "private_dependencies": [
+        "Green26AcceptedH3"
+      ],
+      "all_direct_object_names": [
+        "Init.olean",
+        "Init.olean",
+        "Green26AcceptedH3.olean"
+      ],
+      "exit": 0,
+      "seconds": 6.275,
+      "warnings": [],
+      "axioms": {
+        "Green26BlockPermanent.permanent_blockTriangular": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26BlockPermanent.exists_one_column_per_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26BlockPermanent.exists_stacked_columns_of_common_blocks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26BlockPermanent.sum_cubes_of_common_blocks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "logs/Green26Structured.log"
+    },
+    {
+      "module": "BoundaryControls",
+      "sha256": "be8d2e3568f9a28d594aa29d450f9443dfa83d8d1a41103f6325906a5af48069",
+      "bytes": 2121,
+      "private_dependencies": [
+        "Green26Structured"
+      ],
+      "all_direct_object_names": [
+        "Init.olean",
+        "Init.olean",
+        "Green26Structured.olean"
+      ],
+      "exit": 0,
+      "seconds": 5.071,
+      "warnings": [],
+      "axioms": {
+        "Green26BoundaryControls.cancellation_without_triangular_support": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26BoundaryControls.empty_matrix_and_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26BoundaryControls.empty_cube_family": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Green26BoundaryControls.one_block_below_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "logs/BoundaryControls.log"
+    }
+  ],
+  "status": "passed",
+  "seconds": 27.134,
+  "finished_utc": "2026-11-30T15:11:29.860187+00:00"
+}

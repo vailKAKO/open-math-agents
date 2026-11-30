@@ -1,0 +1,10 @@
+test_catalogue_admissions_are_distinct_from_research_axioms (__main__.ReplayTests.test_catalogue_admissions_are_distinct_from_research_axioms) ... ok
+test_distinct_failures_preserve_earlier_receipt (__main__.ReplayTests.test_distinct_failures_preserve_earlier_receipt) ... ok
+test_generated_declaration_omission_detected (__main__.ReplayTests.test_generated_declaration_omission_detected) ... ok
+test_same_edge_count_with_changed_dependency_is_rejected (__main__.ReplayTests.test_same_edge_count_with_changed_dependency_is_rejected) ... ok
+test_same_name_and_bytes_in_foreign_import_directory_rejected (__main__.ReplayTests.test_same_name_and_bytes_in_foreign_import_directory_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.139s
+
+OK
