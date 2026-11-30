@@ -1,0 +1,50 @@
+{
+  "status": "partial research; no parent conjecture solved",
+  "date": "2026-11-30",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "workers": "three independent gpt-6-astra/max workers, root independently reviewed and compiled exact snapshots",
+  "files": [
+    {
+      "file": "oeis-a190638-composite.lean",
+      "sha256": "e3f2349459150769b57362737ceb12354195f1c46f239ea8c3988efa5ab9e182",
+      "checked_declarations": [
+        "term_pow_one",
+        "term_order_coprime",
+        "prime_square_wieferich",
+        "nine_not_dvd",
+        "twentyfive_not_dvd",
+        "prime_cofactor_divides",
+        "not_term_three_times_prime"
+      ]
+    },
+    {
+      "file": "oeis-a117339-structure.lean",
+      "sha256": "f65ce8f95bf1c23b0883e219b41fe69f75317dea8d3037c68deb4a95b633217e",
+      "checked_declarations": [
+        "reduce_parity",
+        "parity_period_three",
+        "coprime_terms",
+        "prime_growth_obstruction",
+        "three_dvd_period",
+        "three_cycle_fixed"
+      ]
+    },
+    {
+      "file": "oeis-a000959-stage-parity.lean",
+      "sha256": "fccd4da063f9d3462f5d4b273c32386caea7542c1991b699a64c9eb8a12a4381",
+      "checked_declarations": [
+        "stage_translate",
+        "stage_half_antiperiod",
+        "not_small_dyadic_period",
+        "binaryDiff_dyadic",
+        "stage_dyadic_difference_nonzero"
+      ]
+    }
+  ]
+}
