@@ -12,7 +12,9 @@ Source: https://oeis.org/A190638
 New necessary conditions: the order of 2 modulo n is coprime to n(2n-1);
 any prime-square divisor p^2 forces the base-2 Wieferich congruence;
 9 and 25 cannot divide n. For fixed cofactor c>=1 and prime p, a term c*p
-forces p | 2^(c*(2*c-1)-1)-1. In particular no 3*p is a term.
+forces p | 2^(c*(2*c-1)-1)-1. In particular no 3*p, 5*p or 7*p is a term. The complementary factor2*n-1
+is always composite and is not divisible by7. A general prime-factor
+obstruction is also proved and used for the finite cofactor eliminations.
 Remaining: general composite terms may still have residues 0 or 1 modulo 3;
 these lemmas do not prove either open residue-exclusion step.
 

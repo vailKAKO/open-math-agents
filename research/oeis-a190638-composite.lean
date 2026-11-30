@@ -3,10 +3,10 @@ import Mathlib
 /-!
 Standalone research on OEIS A190638, 2026-11-30.
 Source: https://oeis.org/A190638 (Alzhekeyev Ascar M, 2011).
-The exact source definition is copied below. `cast_mod_dvd` and `term_facts`
-are reproduced from @YevhenDiachenko0's accepted R2, commit
-23ad832c97ae0637c8780023bfb7687327e9af96; the modulo-4 argument is credited
-there to @ellisjr's R1. The exact statement translation is by @bear20252026. No target statement module containing `sorry` is imported.
+The exact source definition, translated by @bear20252026, is copied below. `cast_mod_dvd` and `term_facts`
+are reproduced from local R2 by @YevhenDiachenko0
+(upstream commit 23ad832c97ae0637c8780023bfb7687327e9af96); the modulo-4 argument is credited there to
+ellisjr's R1. No target statement module containing `sorry` is imported.
 -/
 namespace A190638Research
 
@@ -149,6 +149,72 @@ lemma twentyfive_not_dvd (n : ℕ) (h : isTerm n) : ¬ 25 ∣ n := by
   norm_num at hh
   exact (by decide : (16 : ZMod 25) ≠ 1) hh
 
+/-- A prime factor of 2n-1 with no order support in n(2n-1) must be 3. -/
+lemma prime_factor_eq_three_of_coprime (n q : ℕ) (h : isTerm n) (hq : q.Prime)
+    (hqm : q ∣ 2 * n - 1) (hcop : (n * (2 * n - 1)).Coprime (q - 1)) : q = 3 := by
+  let : Fact q.Prime := ⟨hq⟩
+  have hn := (term_facts n h).2.1
+  have hq2 : q ≠ 2 := by
+    rintro rfl
+    obtain ⟨c, hc⟩ := hqm
+    omega
+  have hq3 : 3 ≤ q := by have := hq.two_le; omega
+  have hpowq : (2 : ZMod q) ^ (n * (2 * n - 1)) = -1 := by
+    have hh := congrArg (ZMod.castHom hqm (ZMod q)) (term_facts n h).2.2
+    simpa only [map_pow, map_neg, map_one, map_ofNat] using hh
+  have h2ne : (2 : ZMod q) ≠ 0 := by
+    intro hzero
+    have hdiv := (ZMod.natCast_eq_zero_iff 2 q).mp hzero
+    have := Nat.le_of_dvd (by norm_num) hdiv
+    omega
+  have hf : (2 : ZMod q) ^ (q - 1) = 1 := ZMod.pow_card_sub_one_eq_one h2ne
+  have hsq : (2 : ZMod q) ^ (2 * (n * (2 * n - 1))) = 1 := by
+    rw [mul_comm, pow_mul, hpowq]
+    norm_num
+  have hg2 : Nat.gcd (2 * (n * (2 * n - 1))) (q - 1) ∣ 2 := by
+    rw [Nat.Coprime.gcd_mul_right_cancel 2 hcop]
+    exact Nat.gcd_dvd_left _ _
+  have hgpow : (2 : ZMod q) ^ Nat.gcd (2 * (n * (2 * n - 1))) (q - 1) = 1 :=
+    pow_gcd_eq_one.mpr ⟨hsq, hf⟩
+  have h4one : (2 : ZMod q) ^ 2 = 1 := by
+    obtain ⟨c, hc⟩ := hg2
+    rw [hc, pow_mul, hgpow, one_pow]
+  have h3zero : ((3 : ℕ) : ZMod q) = 0 := by
+    push_cast
+    linear_combination h4one
+  have h3dvd := (ZMod.natCast_eq_zero_iff 3 q).mp h3zero
+  exact (Nat.prime_dvd_prime_iff_eq hq Nat.prime_three).mp h3dvd
+
+/-- The complementary factor 2n-1 is always composite. -/
+lemma complementary_factor_not_prime (n : ℕ) (h : isTerm n) : ¬ (2 * n - 1).Prime := by
+  intro hmprime
+  have h4 := (term_facts n h).1
+  have hn := (term_facts n h).2.1
+  have hnodd : Odd n := ⟨n / 2, by omega⟩
+  have hn1 : n.Coprime (n - 1) :=
+    (Nat.coprime_self_sub_right (by omega)).mpr (Nat.coprime_one_right n)
+  have hnm : n.Coprime ((2 * n - 1) - 1) := by
+    have he : 2 * n - 1 - 1 = 2 * (n - 1) := by omega
+    rw [he]
+    exact hnodd.coprime_two_right.mul_right hn1
+  have hmm : (2 * n - 1).Coprime ((2 * n - 1) - 1) :=
+    (Nat.coprime_self_sub_right (by omega)).mpr (Nat.coprime_one_right _)
+  have heq := prime_factor_eq_three_of_coprime n (2 * n - 1) h hmprime
+    (dvd_refl _) (hnm.mul_left hmm)
+  omega
+
+lemma seven_not_dvd_complement (n : ℕ) (h : isTerm n) : ¬ 7 ∣ 2 * n - 1 := by
+  intro hd
+  have hb : (2 : ZMod 7) ^ (n * (2 * n - 1)) = -1 := by
+    have hh := congrArg (ZMod.castHom hd (ZMod 7)) (term_facts n h).2.2
+    simpa only [map_pow, map_neg, map_one, map_ofNat] using hh
+  have hcube : ((2 : ZMod 7) ^ (n * (2 * n - 1))) ^ 3 = 1 := by
+    rw [← pow_mul, mul_comm, pow_mul]
+    have hperiod : (2 : ZMod 7) ^ 3 = 1 := by decide
+    rw [hperiod, one_pow]
+  rw [hb] at hcube
+  exact (by decide : (-1 : ZMod 7) ^ 3 ≠ 1) hcube
+
 /-- For a fixed cofactor c, the other prime factor is confined to a fixed Mersenne divisor. -/
 lemma prime_cofactor_divides (c p : ℕ) (hc : 1 ≤ c) (hp : p.Prime)
     (h : isTerm (c * p)) : p ∣ 2 ^ (c * (2 * c - 1) - 1) - 1 := by
@@ -212,6 +278,75 @@ lemma not_term_three_times_prime (p : ℕ) (hp : p.Prime) : ¬ isTerm (3 * p) :=
     rw [pow_eq_pow_of_modEq he hf, pow_one] at hb
     exact (by decide : (2 : ZMod 761) ≠ -1) hb
 
+lemma not_term_five_times_prime (p : ℕ) (hp : p.Prime) : ¬ isTerm (5 * p) := by
+  intro h
+  have hd := prime_cofactor_divides 5 p (by norm_num) hp h
+  have hfac : 2 ^ (5 * (2 * 5 - 1) - 1) - 1 = 3 * 5 * 23 * 89 * 397 * 683 * 2113 := by norm_num
+  rw [hfac] at hd
+  have hcases : p = 3 ∨ p = 5 ∨ p = 23 ∨ p = 89 ∨ p = 397 ∨ p = 683 ∨ p = 2113 := by
+    simpa only [hp.dvd_mul,
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 3),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 5),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 23),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 89),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 397),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 683),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 2113), or_assoc] using hd
+  rcases hcases with rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · have h4 := (term_facts 15 h).1
+    norm_num at h4
+  · exact twentyfive_not_dvd 25 h (dvd_refl _)
+  · have h4 := (term_facts 115 h).1
+    norm_num at h4
+  · exact seven_not_dvd_complement 445 h (by norm_num)
+  · exact seven_not_dvd_complement 1985 h (by norm_num)
+  · have h4 := (term_facts 3415 h).1
+    norm_num at h4
+  · have heq := prime_factor_eq_three_of_coprime 10565 7043 h (by norm_num)
+      (by norm_num) (by decide)
+    norm_num at heq
+
+lemma not_term_seven_times_prime (p : ℕ) (hp : p.Prime) : ¬ isTerm (7 * p) := by
+  intro h
+  have hd := prime_cofactor_divides 7 p (by norm_num) hp h
+  have hfac : 2 ^ (7 * (2 * 7 - 1) - 1) - 1 =
+      3 ^ 3 * 7 * 11 * 19 * 31 * 73 * 151 * 331 * 631 * 23311 * 18837001 := by norm_num
+  rw [hfac] at hd
+  have hp3iff : p ∣ 3 ^ 3 ↔ p ∣ 3 :=
+    ⟨hp.dvd_of_dvd_pow, fun hd => hd.trans (dvd_pow_self 3 (by decide : 3 ≠ 0))⟩
+  have hcases : p = 3 ∨ p = 7 ∨ p = 11 ∨ p = 19 ∨ p = 31 ∨ p = 73 ∨
+      p = 151 ∨ p = 331 ∨ p = 631 ∨ p = 23311 ∨ p = 18837001 := by
+    simpa only [hp.dvd_mul, hp3iff,
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 3),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 7),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 11),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 19),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 31),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 73),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 151),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 331),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 631),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 23311),
+      Nat.prime_dvd_prime_iff_eq hp (by norm_num : Nat.Prime 18837001), or_assoc] using hd
+  rcases hcases with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact complementary_factor_not_prime 21 h (by norm_num)
+  · exact complementary_factor_not_prime 49 h (by norm_num)
+  · have heq := prime_factor_eq_three_of_coprime 77 17 h (by norm_num) (by norm_num) (by decide)
+    norm_num at heq
+  · have heq := prime_factor_eq_three_of_coprime 133 5 h (by norm_num) (by norm_num) (by decide)
+    norm_num at heq
+  · exact complementary_factor_not_prime 217 h (by norm_num)
+  · have h4 := (term_facts 511 h).1
+    norm_num at h4
+  · exact complementary_factor_not_prime 1057 h (by norm_num)
+  · have heq := prime_factor_eq_three_of_coprime 2317 41 h (by norm_num) (by norm_num) (by decide)
+    norm_num at heq
+  · have heq := prime_factor_eq_three_of_coprime 4417 73 h (by norm_num) (by norm_num) (by decide)
+    norm_num at heq
+  · exact complementary_factor_not_prime 163177 h (by norm_num)
+  · have h4 := (term_facts 131859007 h).1
+    norm_num at h4
+
 #print axioms term_pow_one
 #print axioms term_order_coprime
 #print axioms prime_square_wieferich
@@ -219,5 +354,8 @@ lemma not_term_three_times_prime (p : ℕ) (hp : p.Prime) : ¬ isTerm (3 * p) :=
 #print axioms twentyfive_not_dvd
 #print axioms prime_cofactor_divides
 #print axioms not_term_three_times_prime
+#print axioms not_term_five_times_prime
+#print axioms not_term_seven_times_prime
+#print axioms complementary_factor_not_prime
 
 end A190638Research
