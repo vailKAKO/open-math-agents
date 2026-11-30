@@ -1,0 +1,10 @@
+test_donor_requires_the_whole_original_blob (__main__.ReplayControls.test_donor_requires_the_whole_original_blob) ... ok
+test_mutated_frozen_source_is_rejected (__main__.ReplayControls.test_mutated_frozen_source_is_rejected) ... ok
+test_named_axiom_set_rejects_placeholder_or_missing_report (__main__.ReplayControls.test_named_axiom_set_rejects_placeholder_or_missing_report) ... ok
+test_private_declaration_or_placeholder_control_cannot_disappear (__main__.ReplayControls.test_private_declaration_or_placeholder_control_cannot_disappear) ... ok
+test_same_module_name_in_external_cache_is_rejected (__main__.ReplayControls.test_same_module_name_in_external_cache_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.045s
+
+OK

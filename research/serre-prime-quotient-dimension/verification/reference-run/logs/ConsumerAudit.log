@@ -1,0 +1,19 @@
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SerreAccepted.h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SerreAccepted.h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SerreAccepted.h4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SerreCompleteDimension.exact_of_accepted_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SerreDimensionReview.literal_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SerreDimensionReview.actual_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.prime_dim_ineq_of_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.support_subset_closedPoint_of_isFiniteLength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.mem_support_tensorProduct_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

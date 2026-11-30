@@ -1,0 +1,461 @@
+{
+  "claim": "SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.H3.R1.H1",
+  "remaining_parent_input": "OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.H2",
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "host_files": {
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.Wikipedia.SerreMultiplicityConjectures",
+      "file": "src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+      "bytes": 6611,
+      "sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ],
+      "origin": {
+        "path": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+        "repository": "google-deepmind/formal-conjectures",
+        "ref": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "blob": "b896eb8e72c61c56fa9fcb3e60d46c6821395ba2",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+        "sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1"
+      },
+      "warnings": {
+        "placeholder": 7,
+        "other": 0
+      },
+      "warning_strict": false
+    },
+    {
+      "module": "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1",
+      "file": "src/OMAReductions/R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1.lean",
+      "bytes": 78128,
+      "sha256": "974efc2d30cd2c40b28e5cfa92a5432e94bcb1397fbbdab970d2ec7427be1136",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.Wikipedia.SerreMultiplicityConjectures",
+        "Mathlib"
+      ],
+      "origin": {
+        "path": "reductions/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.lean",
+        "repository": "lefttosolve2/open-math-agents",
+        "ref": "7112f7e7d4e188e800606ea58cea756ade464da6",
+        "blob": "cfde8ef8d5ce0e692f749b7bb4934d0cf5fe6f86",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/7112f7e7d4e188e800606ea58cea756ade464da6/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.lean",
+        "sha256": "974efc2d30cd2c40b28e5cfa92a5432e94bcb1397fbbdab970d2ec7427be1136"
+      },
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": false
+    },
+    {
+      "module": "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1",
+      "file": "src/OMAReductions/R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.lean",
+      "bytes": 2665,
+      "sha256": "19ff275da7d61e1b41ad564d2016e25f8876b2c888741d1a9384ee4cabf8c0f9",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1",
+        "Mathlib"
+      ],
+      "origin": {
+        "path": "reductions/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.H3.R1.lean",
+        "repository": "lefttosolve2/open-math-agents",
+        "ref": "7112f7e7d4e188e800606ea58cea756ade464da6",
+        "blob": "080c14cfd60de7c55612ee14540d0aa5ed5bdf49",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/7112f7e7d4e188e800606ea58cea756ade464da6/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.H3.R1.lean",
+        "sha256": "19ff275da7d61e1b41ad564d2016e25f8876b2c888741d1a9384ee4cabf8c0f9"
+      },
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": false
+    },
+    {
+      "module": "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1",
+      "file": "src/OMAReductions/R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.lean",
+      "bytes": 46815,
+      "sha256": "c894e90fbe658b8ed8d7f5a71e7bb33cdbea728c17486befe6bbd9d82865760b",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.Wikipedia.SerreMultiplicityConjectures"
+      ],
+      "origin": {
+        "path": "reductions/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.lean",
+        "repository": "lefttosolve2/open-math-agents",
+        "ref": "7112f7e7d4e188e800606ea58cea756ade464da6",
+        "blob": "c7ac1e2851c0aa4b00dfc329146dfbd668a977b8",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/7112f7e7d4e188e800606ea58cea756ade464da6/reductions/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.lean",
+        "sha256": "c894e90fbe658b8ed8d7f5a71e7bb33cdbea728c17486befe6bbd9d82865760b"
+      },
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": false
+    },
+    {
+      "module": "SerreAcceptedH2",
+      "file": "src/SerreAcceptedH2.lean",
+      "bytes": 488736,
+      "sha256": "ee455c90520ca99a9a6b5b1f0d8880f09c7de23fe6df420ea8bf5f9d05552b0e",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1",
+        "Mathlib"
+      ],
+      "origin": {
+        "path": "proofs/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H2.lean",
+        "repository": "lefttosolve2/open-math-agents",
+        "ref": "7112f7e7d4e188e800606ea58cea756ade464da6",
+        "blob": "c8f591fa2fcec7acd815921cbf86845bb496c589",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/7112f7e7d4e188e800606ea58cea756ade464da6/proofs/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H2.lean",
+        "sha256": "e73610b5e7f37605d5c917ddc86b23db0c919ddf2ff500af41a302dc3be4fcb6",
+        "endpoint_rename": {
+          "from": "theorem OMA.solution",
+          "to": "theorem SerreAccepted.h2",
+          "occurrences": 1
+        }
+      },
+      "warnings": {
+        "placeholder": 0,
+        "other": 44
+      },
+      "warning_strict": false
+    },
+    {
+      "module": "SerreAcceptedH3",
+      "file": "src/SerreAcceptedH3.lean",
+      "bytes": 172999,
+      "sha256": "a76c91e6165ac73b5c1839edd2c83b03e51ab82b418c896a76633e6e02e41908",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1"
+      ],
+      "origin": {
+        "path": "proofs/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H3.lean",
+        "repository": "lefttosolve2/open-math-agents",
+        "ref": "7112f7e7d4e188e800606ea58cea756ade464da6",
+        "blob": "cef3297fb24ec5fb18fa9fa608f789b4d4c79637",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/7112f7e7d4e188e800606ea58cea756ade464da6/proofs/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H3.lean",
+        "sha256": "c4b8a81c282ddcbea50c35a7ca015966bfe5abab8cd2d8fa1ef137ed9ea8685b",
+        "endpoint_rename": {
+          "from": "theorem OMA.solution",
+          "to": "theorem SerreAccepted.h3",
+          "occurrences": 1
+        }
+      },
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": false
+    },
+    {
+      "module": "SerreAcceptedH4",
+      "file": "src/SerreAcceptedH4.lean",
+      "bytes": 156728,
+      "sha256": "0a22c76e64fb6a9f6c9e9bd656d0a2d5aaedff72c904325cb7e9ced6923c4e00",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1",
+        "Mathlib.RingTheory.HopkinsLevitzki",
+        "Mathlib.RingTheory.Nakayama",
+        "Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian",
+        "Mathlib.RingTheory.RegularLocalRing.Defs",
+        "Mathlib.RingTheory.KrullDimension.Regular",
+        "Mathlib.RingTheory.LocalRing.Length",
+        "Mathlib.Algebra.Homology.HomologySequence",
+        "Mathlib.Algebra.Homology.HomologicalComplexAbelian",
+        "Mathlib.Algebra.Homology.ShortComplex.ModuleCat",
+        "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
+        "Mathlib.LinearAlgebra.TensorProduct.RightExactness"
+      ],
+      "origin": {
+        "path": "proofs/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H4.lean",
+        "repository": "lefttosolve2/open-math-agents",
+        "ref": "7112f7e7d4e188e800606ea58cea756ade464da6",
+        "blob": "0a281954c17c001416c5cc0b4a2ca5c15c2fd6c3",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/7112f7e7d4e188e800606ea58cea756ade464da6/proofs/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H4.lean",
+        "sha256": "c79248aec336ac7a7c6adac72ee9bd8be702dc84a8f20632510552edbb161c4a",
+        "endpoint_rename": {
+          "from": "theorem OMA.solution",
+          "to": "theorem SerreAccepted.h4",
+          "occurrences": 1
+        }
+      },
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": false
+    },
+    {
+      "module": "SerreBridge",
+      "file": "src/SerreBridge.lean",
+      "bytes": 2029,
+      "sha256": "1b6bdfa65af58137b4cf1093c888e3f37aa68594927ab753bfb3536e92fb457f",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1",
+        "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1"
+      ],
+      "origin": null,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": true
+    },
+    {
+      "module": "SerreDimExact",
+      "file": "src/SerreDimExact.lean",
+      "bytes": 759,
+      "sha256": "55039e072a36d4459e17d61fac3d6fd860088e83bc30f8a0890ccde8fbd1890c",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1",
+        "SerreBridge",
+        "SerreAcceptedH2",
+        "SerreAcceptedH3",
+        "SerreAcceptedH4"
+      ],
+      "origin": null,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": true
+    },
+    {
+      "module": "ConsumerAudit",
+      "file": "src/ConsumerAudit.lean",
+      "bytes": 1748,
+      "sha256": "0e8f12f3e60ee29686f9af4323f290fa1edfb23fe1070154c31fc5483af47925",
+      "direct_imports": [
+        "Init",
+        "SerreDimExact"
+      ],
+      "origin": null,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": true
+    },
+    {
+      "module": "ReplayAudit",
+      "file": "verification/ReplayAudit.lean",
+      "bytes": 1595,
+      "sha256": "3a9344eceff2535a446dce396ab6dd9cbe1a3a8c96f195fad94cf34cc692f157",
+      "direct_imports": [
+        "Init",
+        "ConsumerAudit",
+        "Lean"
+      ],
+      "origin": null,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "warning_strict": true
+    }
+  ],
+  "named_axioms": {
+    "ConsumerAudit": {
+      "OMA.solution": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "SerreAccepted.h2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "SerreAccepted.h3": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "SerreAccepted.h4": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "SerreCompleteDimension.exact_of_accepted_obligations": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "SerreDimensionReview.literal_H1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "SerreDimensionReview.actual_parent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.main": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.prime_dim_ineq_of_complete": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.support_subset_closedPoint_of_isFiniteLength": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.mem_support_tensorProduct_of_mem": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReplayAudit": {
+      "SerreReplay.radical_without_finite_length_fails": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "module_declaration_axioms": {
+    "SerreBridge": {
+      "SerreCompleteDimension.exact_of_accepted_obligations": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.SerreBridge.0.SerreCompleteDimension.radical_sup_of_finiteLength": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.SerreBridge.0.SerreCompleteDimension.radical_sup_of_finiteLength.match_1_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "SerreDimExact": {
+      "OMA.solution": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ConsumerAudit": {
+      "SerreDimensionReview.literal_H1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "SerreDimensionReview.actual_parent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "upstream_notice": {
+      "path": "NOTICE",
+      "repository": "lefttosolve2/open-math-agents",
+      "ref": "7112f7e7d4e188e800606ea58cea756ade464da6",
+      "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/7112f7e7d4e188e800606ea58cea756ade464da6/NOTICE",
+      "file": "verification/upstream-NOTICE.txt",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc"
+    }
+  },
+  "reused_contributions": [
+    {
+      "author": "treybeathard-jpg",
+      "title": "SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/7112f7e7d4e188e800606ea58cea756ade464da6/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.lean",
+      "author_evidence": "attribution in archived Left to Solve agent brief for the defining reduction's H3"
+    },
+    {
+      "pr": 111251,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/111251",
+      "author": "theopavlove",
+      "title": "SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.H3.R1"
+    },
+    {
+      "pr": 6323,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/6323",
+      "author": "ItsNotTheGabs",
+      "title": "SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1"
+    },
+    {
+      "pr": 17119,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/17119",
+      "author": "mattdorman",
+      "title": "SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H2"
+    },
+    {
+      "pr": 12944,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/12944",
+      "author": "mattdorman",
+      "title": "SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H3"
+    },
+    {
+      "pr": 9221,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/9221",
+      "author": "physbuzz",
+      "title": "SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H4.R1"
+    },
+    {
+      "pr": 19848,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/19848",
+      "author": "marcusbuffett",
+      "title": "SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H4.R1.H1"
+    },
+    {
+      "pr": 23386,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/23386",
+      "author": "skhakim",
+      "title": "SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim.R1.H4.R1.H2"
+    }
+  ],
+  "independent_review": {
+    "report_sha256": "866caaf4f98eae8dfc95618edaa9a7a91238889631d2dc934a29d6e6de015561",
+    "compiler_receipt_sha256": "a3e49ee25a5cb307e328533ca47460a687d5b4f58394e9e1f2f1812c83cc5370",
+    "compiler_seconds": 181.105
+  }
+}

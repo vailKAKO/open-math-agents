@@ -1,0 +1,36 @@
+Serre's dimension inequality for complete regular local prime quotients
+Research replay by vailKAKO with AI assistance.
+
+The bundled source files and replay materials use the Apache License, Version 2.0.
+See LICENSE and the verbatim Left to Solve notice in verification/upstream-NOTICE.txt.
+
+Formal Conjectures
+------------------
+Copyright 2026 The Formal Conjectures Authors.
+The original Wikipedia/SerreMultiplicityConjectures.lean keeps its source header
+and is unchanged from google-deepmind/formal-conjectures at
+9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+
+Left to Solve
+-------------
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+The three reductions are unchanged from lefttosolve2/open-math-agents at
+7112f7e7d4e188e800606ea58cea756ade464da6. The original non-negativity
+reduction credits @treybeathard-jpg. The defining H3 split is by
+@theopavlove (PR 111251) and the support-dimension reduction is by
+@ItsNotTheGabs (PR 6323).
+
+MODIFIED FILES. This package changes each accepted donor's final theorem
+name from OMA.solution to allow all three files to share one environment.
+
+- src/SerreAcceptedH2.lean renames OMA.solution to SerreAccepted.h2.
+  Accepted proof by @mattdorman (PR 17119).
+- src/SerreAcceptedH3.lean renames OMA.solution to SerreAccepted.h3.
+  Accepted proof by @mattdorman (PR 12944).
+- src/SerreAcceptedH4.lean renames OMA.solution to SerreAccepted.h4.
+  Accepted reduction by @physbuzz (PR 9221), with proofs by
+  @marcusbuffett (PR 19848) and @skhakim (PR 23386).
+
+The complete source identities and changes are listed in provenance.json.
+The proof bridge, exact wrapper, audits and replay tooling are additions to
+the reused sources. The auditors preserve the source bytes in this bundle.

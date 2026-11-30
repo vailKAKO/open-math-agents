@@ -1,0 +1,32 @@
+{
+  "scope": "Byte feasibility for the specified retained shared bodies and their existing Mathlib/native tokens.",
+  "cap_bytes": 524288,
+  "compiled_single_file_candidate": {
+    "bytes": 867587,
+    "sha256": "b1f2825a87035d13e292fecb0cf87706fb600818a33518657cf2a8d33028e789",
+    "evidence": "worker kernel replay archived before modular packaging"
+  },
+  "shared_assembly_size_model": {
+    "input_bytes": {
+      "AcceptedDimensionReduction": 46815,
+      "AcceptedUnramified": 488736,
+      "SharedCohen": 31243,
+      "SharedVanishing": 118143,
+      "DimensionBridge": 2029
+    },
+    "bytes": 686909,
+    "sha256": "c3227a59c5a9202ac031db25badd308a433e18e8b17ff94d220879c4e3eabb1c",
+    "optimistic_three_byte_names_with_conservative_layout": 668259,
+    "remaining_token_bytes_after_erasing_all_eligible_donor_names": 522224,
+    "unchanged_ascii_token_pairs_requiring_separator": 19285,
+    "bound_with_all_line_joins": 541509,
+    "bound_with_same_code_lines": 553211,
+    "feasibility_only": "This source-size model retains the same proof bodies. The three-byte-name estimate was not a compiled renamed proof."
+  },
+  "earlier_measurement": {
+    "unchanged_donor_only_bytes": 638118,
+    "unchanged_token_spelling_bound_bytes": 526021,
+    "size_receipt_sha256": "2f7d612f3ba911d22619054ad123704452cee89dbdb0f2addf4558f4dfed9f24"
+  },
+  "name_compaction_receipt_sha256": "77cdbdb833efe44ed7622f524568a4e56e1e67131534a63d16d3ef5f65e61ce3"
+}

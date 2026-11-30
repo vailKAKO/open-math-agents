@@ -582,3 +582,15 @@ modules replayed in139.942s after relocation, with28 private import edges,
 Exact Fourier, carry, missing-frequency and common-witness controls pass. Root
 read proof, consumer, independent review and full driver, verified all90 files
 and reran five regression tests. Original provenance and licenses are retained.
+
+Serre prime-quotient dimension — serre-prime-quotient-dimension/README.md
+Finite length of the tensor product places the radical of P+Q at the maximal
+ideal; accepted donor results then prove the exact complete regular local
+prime-quotient dimension inequality. The parent strict-dimension vanishing
+input and original nonnegativity remain. Eleven fresh modules passed in
+199.939s compiler time after relocation, with15 private import edges,12named
+axiom reports and six new-declaration audits. Root read proof/consumer,
+independent review, README and complete driver, verified35files, retained
+source pins and11logs, and reran five driver regressions. The867587-byte
+single file exceeds the524288-byte catalogue cap; modular kernel evidence
+does not establish official acceptance. Contributor credits are retained.

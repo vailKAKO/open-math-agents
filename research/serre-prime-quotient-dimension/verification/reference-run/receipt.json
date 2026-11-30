@@ -1,0 +1,364 @@
+{
+  "status": "passed",
+  "started_utc": "2026-11-30T16:12:22+00:00",
+  "current": null,
+  "driver_sha256": "2e0d0ab19ea5232ff6be6999ef650ce524343fc25352cf8a6c3a3257e7edaa0b",
+  "stages": [
+    {
+      "module": "FormalConjectures.Wikipedia.SerreMultiplicityConjectures",
+      "source_sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1",
+      "source_bytes": 6611,
+      "local_imports": [],
+      "external_direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ],
+      "seconds": 4.409,
+      "exit": 0,
+      "warning_strict": false,
+      "warnings": {
+        "placeholder": 7,
+        "other": 0
+      },
+      "log": "logs/FormalConjectures.Wikipedia.SerreMultiplicityConjectures.log",
+      "log_sha256": "96ee7020d79fb4b649600439846dc3b58dcda8abd54cf639dc68db050fe7e1eb"
+    },
+    {
+      "module": "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1",
+      "source_sha256": "974efc2d30cd2c40b28e5cfa92a5432e94bcb1397fbbdab970d2ec7427be1136",
+      "source_bytes": 78128,
+      "local_imports": [
+        "FormalConjectures.Wikipedia.SerreMultiplicityConjectures"
+      ],
+      "external_direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "seconds": 11.222,
+      "exit": 0,
+      "warning_strict": false,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1",
+      "source_sha256": "19ff275da7d61e1b41ad564d2016e25f8876b2c888741d1a9384ee4cabf8c0f9",
+      "source_bytes": 2665,
+      "local_imports": [
+        "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1"
+      ],
+      "external_direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "seconds": 4.728,
+      "exit": 0,
+      "warning_strict": false,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1",
+      "source_sha256": "c894e90fbe658b8ed8d7f5a71e7bb33cdbea728c17486befe6bbd9d82865760b",
+      "source_bytes": 46815,
+      "local_imports": [
+        "FormalConjectures.Wikipedia.SerreMultiplicityConjectures"
+      ],
+      "external_direct_imports": [
+        "Init"
+      ],
+      "seconds": 9.317,
+      "exit": 0,
+      "warning_strict": false,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "SerreAcceptedH2",
+      "source_sha256": "ee455c90520ca99a9a6b5b1f0d8880f09c7de23fe6df420ea8bf5f9d05552b0e",
+      "source_bytes": 488736,
+      "local_imports": [
+        "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1"
+      ],
+      "external_direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "seconds": 94.216,
+      "exit": 0,
+      "warning_strict": false,
+      "warnings": {
+        "placeholder": 0,
+        "other": 44
+      },
+      "log": "logs/SerreAcceptedH2.log",
+      "log_sha256": "f7c2301a026d291d42ce9d608d75ee228d273f330cbfec6abcf1babdf8e4f0a5"
+    },
+    {
+      "module": "SerreAcceptedH3",
+      "source_sha256": "a76c91e6165ac73b5c1839edd2c83b03e51ab82b418c896a76633e6e02e41908",
+      "source_bytes": 172999,
+      "local_imports": [
+        "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1"
+      ],
+      "external_direct_imports": [
+        "Init"
+      ],
+      "seconds": 22.915,
+      "exit": 0,
+      "warning_strict": false,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/SerreAcceptedH3.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "SerreAcceptedH4",
+      "source_sha256": "0a22c76e64fb6a9f6c9e9bd656d0a2d5aaedff72c904325cb7e9ced6923c4e00",
+      "source_bytes": 156728,
+      "local_imports": [
+        "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1"
+      ],
+      "external_direct_imports": [
+        "Init",
+        "Mathlib.RingTheory.HopkinsLevitzki",
+        "Mathlib.RingTheory.Nakayama",
+        "Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian",
+        "Mathlib.RingTheory.RegularLocalRing.Defs",
+        "Mathlib.RingTheory.KrullDimension.Regular",
+        "Mathlib.RingTheory.LocalRing.Length",
+        "Mathlib.Algebra.Homology.HomologySequence",
+        "Mathlib.Algebra.Homology.HomologicalComplexAbelian",
+        "Mathlib.Algebra.Homology.ShortComplex.ModuleCat",
+        "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
+        "Mathlib.LinearAlgebra.TensorProduct.RightExactness"
+      ],
+      "seconds": 32.839,
+      "exit": 0,
+      "warning_strict": false,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/SerreAcceptedH4.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "SerreBridge",
+      "source_sha256": "1b6bdfa65af58137b4cf1093c888e3f37aa68594927ab753bfb3536e92fb457f",
+      "source_bytes": 2029,
+      "local_imports": [
+        "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1",
+        "OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1"
+      ],
+      "external_direct_imports": [
+        "Init"
+      ],
+      "seconds": 4.921,
+      "exit": 0,
+      "warning_strict": true,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/SerreBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "SerreDimExact",
+      "source_sha256": "55039e072a36d4459e17d61fac3d6fd860088e83bc30f8a0890ccde8fbd1890c",
+      "source_bytes": 759,
+      "local_imports": [
+        "OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1",
+        "SerreBridge",
+        "SerreAcceptedH2",
+        "SerreAcceptedH3",
+        "SerreAcceptedH4"
+      ],
+      "external_direct_imports": [
+        "Init"
+      ],
+      "seconds": 4.765,
+      "exit": 0,
+      "warning_strict": true,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/SerreDimExact.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "ConsumerAudit",
+      "source_sha256": "0e8f12f3e60ee29686f9af4323f290fa1edfb23fe1070154c31fc5483af47925",
+      "source_bytes": 1748,
+      "local_imports": [
+        "SerreDimExact"
+      ],
+      "external_direct_imports": [
+        "Init"
+      ],
+      "seconds": 4.92,
+      "exit": 0,
+      "warning_strict": true,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/ConsumerAudit.log",
+      "log_sha256": "e08a896d83568fcecdad13436f607bc4747cf0c18183e02e031766c89ce00d51",
+      "named_axioms": {
+        "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SerreAccepted.h2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SerreAccepted.h3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SerreAccepted.h4": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SerreCompleteDimension.exact_of_accepted_obligations": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SerreDimensionReview.literal_H1": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SerreDimensionReview.actual_parent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.main": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.prime_dim_ineq_of_complete": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.support_subset_closedPoint_of_isFiniteLength": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.mem_support_tensorProduct_of_mem": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "ReplayAudit",
+      "source_sha256": "3a9344eceff2535a446dce396ab6dd9cbe1a3a8c96f195fad94cf34cc692f157",
+      "source_bytes": 1595,
+      "local_imports": [
+        "ConsumerAudit"
+      ],
+      "external_direct_imports": [
+        "Init",
+        "Lean"
+      ],
+      "seconds": 5.687,
+      "exit": 0,
+      "warning_strict": true,
+      "warnings": {
+        "placeholder": 0,
+        "other": 0
+      },
+      "log": "logs/ReplayAudit.log",
+      "log_sha256": "804d630955f7c68dfd0a46a4c28830c0a49e8d61808af21251f41d4806727578",
+      "named_axioms": {
+        "SerreReplay.radical_without_finite_length_fails": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "module_declaration_axioms": {
+        "SerreBridge": {
+          "SerreCompleteDimension.exact_of_accepted_obligations": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "_private.SerreBridge.0.SerreCompleteDimension.radical_sup_of_finiteLength": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "_private.SerreBridge.0.SerreCompleteDimension.radical_sup_of_finiteLength.match_1_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "SerreDimExact": {
+          "OMA.solution": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "ConsumerAudit": {
+          "SerreDimensionReview.literal_H1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SerreDimensionReview.actual_parent": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "original_placeholder_control": "sorryAx"
+    }
+  ],
+  "provenance_sha256": "450ce446f4eee52bf231b7033b9929baa1e5f3410305622f1ee22be2f31fad56",
+  "claim": "SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.H3.R1.H1",
+  "remaining_parent_input": "OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.H2",
+  "source_identity_matches": 7,
+  "environment": {
+    "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "jobs": 2,
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lake_package_heads_checked": 9
+  },
+  "compiler_seconds": 199.939,
+  "finished_utc": "2026-11-30T16:15:43+00:00",
+  "wall_seconds": 200.609
+}

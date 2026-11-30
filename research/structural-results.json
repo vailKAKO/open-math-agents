@@ -6241,6 +6241,216 @@
       "sha256": "fb028803ee416e6710a07e77b3ceff30304da8b96951a2aec2bd8dbf177f3be7",
       "package": "fuglede-periodic-descent",
       "scope": "For positive M,d and a full inverse-image spectrum over Z/M, every physical residue slice has the same smaller spectrum. One common quotient complement lifts uniformly; CommonAt M is discharged when M=p^a*q for distinct primes. Arbitrary positive d may share primes with M. Unrestricted H1/H2 remain open; zero registered steps closed."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/NOTICE",
+      "sha256": "21c87c5e749b560a188a1d89af0c13a6dfb88bfea5a24bcbcc0f6c7478b79603",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/README.md",
+      "sha256": "62bd3a412c997f0c3da8766b438eda19efec9b9e9130caf0d0f2cca3e28a7584",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/SHA256SUMS",
+      "sha256": "c6d83b454ccfd57800fc477ce8385e5bde3ed7d0d6f97e57baf4b668df20e952",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/provenance.json",
+      "sha256": "450ce446f4eee52bf231b7033b9929baa1e5f3410305622f1ee22be2f31fad56",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/replay.py",
+      "sha256": "2e0d0ab19ea5232ff6be6999ef650ce524343fc25352cf8a6c3a3257e7edaa0b",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/ConsumerAudit.lean",
+      "sha256": "0e8f12f3e60ee29686f9af4323f290fa1edfb23fe1070154c31fc5483af47925",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+      "sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/OMAReductions/R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1.lean",
+      "sha256": "974efc2d30cd2c40b28e5cfa92a5432e94bcb1397fbbdab970d2ec7427be1136",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/OMAReductions/R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.lean",
+      "sha256": "19ff275da7d61e1b41ad564d2016e25f8876b2c888741d1a9384ee4cabf8c0f9",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/OMAReductions/R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.lean",
+      "sha256": "c894e90fbe658b8ed8d7f5a71e7bb33cdbea728c17486befe6bbd9d82865760b",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/SerreAcceptedH2.lean",
+      "sha256": "ee455c90520ca99a9a6b5b1f0d8880f09c7de23fe6df420ea8bf5f9d05552b0e",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/SerreAcceptedH3.lean",
+      "sha256": "a76c91e6165ac73b5c1839edd2c83b03e51ab82b418c896a76633e6e02e41908",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/SerreAcceptedH4.lean",
+      "sha256": "0a22c76e64fb6a9f6c9e9bd656d0a2d5aaedff72c904325cb7e9ced6923c4e00",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/SerreBridge.lean",
+      "sha256": "1b6bdfa65af58137b4cf1093c888e3f37aa68594927ab753bfb3536e92fb457f",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/src/SerreDimExact.lean",
+      "sha256": "55039e072a36d4459e17d61fac3d6fd860088e83bc30f8a0890ccde8fbd1890c",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/ReplayAudit.lean",
+      "sha256": "3a9344eceff2535a446dce396ab6dd9cbe1a3a8c96f195fad94cf34cc692f157",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/compaction.json",
+      "sha256": "bb08d7e6fdaea3bc29e8b992d82e07d708c4896d8bb2fd8ede4e134fca3d8741",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/ConsumerAudit.log",
+      "sha256": "e08a896d83568fcecdad13436f607bc4747cf0c18183e02e031766c89ce00d51",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/FormalConjectures.Wikipedia.SerreMultiplicityConjectures.log",
+      "sha256": "96ee7020d79fb4b649600439846dc3b58dcda8abd54cf639dc68db050fe7e1eb",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/OMAReductions.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/OMAReductions.R_SerreMultiplicityConjectures_supportDim_add_supportDim_le_ringKrullDim_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/ReplayAudit.log",
+      "sha256": "804d630955f7c68dfd0a46a4c28830c0a49e8d61808af21251f41d4806727578",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/SerreAcceptedH2.log",
+      "sha256": "f7c2301a026d291d42ce9d608d75ee228d273f330cbfec6abcf1babdf8e4f0a5",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/SerreAcceptedH3.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/SerreAcceptedH4.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/SerreBridge.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/logs/SerreDimExact.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/receipt.json",
+      "sha256": "bef2ac6e7f8fbb2caf90ab719c143593f2de7613677f0d59019ead0b8e375671",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/reference-run/rejected-checkout.json",
+      "sha256": "2095189a71dd21e4b053faf6cba61f3515c2d87d30a25e8d1e357f38e9b86cd0",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/relocation.json",
+      "sha256": "1d382719d05687e2333598eaf205d253d94cac2da90a9275ad6b7d43359f3a90",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/replay-tests.txt",
+      "sha256": "b8718e0e3818c75cfd5396f7155b01abc108cf5e479de31d87a87171cdf6c21b",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/test_replay.py",
+      "sha256": "180456f29490c2bde6726397e3d3c1e552d378bcc4db11aa1dba62c5f027f71f",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "serre-prime-quotient-dimension/verification/upstream-NOTICE.txt",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "serre-prime-quotient-dimension",
+      "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
     }
   ]
 }

@@ -1,0 +1,7 @@
+<run>/src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean:75:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean:85:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean:96:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean:110:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean:121:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean:132:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean:145:8: warning: declaration uses `sorry`

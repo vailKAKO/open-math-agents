@@ -1,0 +1,12 @@
+'SerreReplay.radical_without_finite_length_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+SERRE_DECL SerreBridge SerreCompleteDimension.exact_of_accepted_obligations [propext, Classical.choice, Quot.sound]
+SERRE_DECL SerreBridge _private.SerreBridge.0.SerreCompleteDimension.radical_sup_of_finiteLength [propext,
+ Classical.choice,
+ Quot.sound]
+SERRE_DECL SerreBridge _private.SerreBridge.0.SerreCompleteDimension.radical_sup_of_finiteLength.match_1_1 [propext,
+ Classical.choice,
+ Quot.sound]
+SERRE_DECL SerreDimExact OMA.solution [propext, Classical.choice, Quot.sound]
+SERRE_DECL ConsumerAudit SerreDimensionReview.literal_H1 [propext, Classical.choice, Quot.sound]
+SERRE_DECL ConsumerAudit SerreDimensionReview.actual_parent [propext, Classical.choice, Quot.sound]
+SERRE_CONTROL native_nonnegativity_placeholder sorryAx

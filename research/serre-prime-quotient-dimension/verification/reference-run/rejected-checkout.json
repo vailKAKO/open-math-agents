@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "started_utc": "2026-11-30T16:15:45+00:00",
+  "current": "environment",
+  "driver_sha256": "2e0d0ab19ea5232ff6be6999ef650ce524343fc25352cf8a6c3a3257e7edaa0b",
+  "stages": [],
+  "provenance_sha256": "450ce446f4eee52bf231b7033b9929baa1e5f3410305622f1ee22be2f31fad56",
+  "claim": "SerreMultiplicityConjectures.intersectionMultiplicity_nonneg.R1.H3.R1.H1",
+  "remaining_parent_input": "OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_nonneg_R1_H3_R1.H2",
+  "source_identity_matches": 7,
+  "error": "[Errno 2] No such file or directory: '<fc>/.git/HEAD'",
+  "finished_utc": "2026-11-30T16:15:45+00:00",
+  "wall_seconds": 0.011
+}

@@ -1,0 +1,35 @@
+{
+  "mode": "Fresh compilation of the eleven bundled sources using the prepared pinned external cache",
+  "package_and_run_paths_had_spaces": true,
+  "formal_conjectures_metadata_view": {
+    "read_only_cache": true,
+    "pristine_pinned_lakefile_sha256": "738c804c3de5a7e7146e87ae08e0274dd117d52f477e08cd3dd9f3260cdc579c",
+    "effect": "The replay uses direct Lean, so checker-added Lake library stanzas are unnecessary."
+  },
+  "initial_local_setup_replay": {
+    "compiled_modules": 11,
+    "compiler_seconds": 195.588,
+    "receipt_sha256": "48fdda73e560fc3b384039622f1282ecdbc4e8931a7355dff677b1be0d036a19"
+  },
+  "final_replay": {
+    "receipt": "reference-run/receipt.json",
+    "receipt_sha256": "bef2ac6e7f8fbb2caf90ab719c143593f2de7613677f0d59019ead0b8e375671",
+    "compiler_seconds": 199.939,
+    "wall_seconds": 200.609,
+    "resolved_private_imports": 15,
+    "reconstructed_original_source_identities": 7,
+    "warnings_as_errors_modules": [
+      "SerreBridge",
+      "SerreDimExact",
+      "ConsumerAudit",
+      "ReplayAudit"
+    ]
+  },
+  "failed_checkout_control": {
+    "receipt": "reference-run/rejected-checkout.json",
+    "receipt_sha256": "2095189a71dd21e4b053faf6cba61f3515c2d87d30a25e8d1e357f38e9b86cd0",
+    "exit": 1,
+    "fresh_separate_directory": true,
+    "passed_receipt_byte_identical": true
+  }
+}
