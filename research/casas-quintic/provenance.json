@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "license": "Apache-2.0",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "library_cache": "Prebuilt ordinary FC utility, Mathlib and transitive library objects are trusted external inputs. Compiling the seven packaged Lean modules is mandatory.",
+  "host_inputs": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9"
+  },
+  "fc_sources_sha256": "d296bdb6d41bd9fed0ca13a7814473894e3b81afc78f740216876d8fcdccb782",
+  "mathlib_source_sha256": "3bba06a6dcfac62c11b0b06ffe6bbc953a093a92df1a58473b0daa84bd7e07f8",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules": [
+    {
+      "module": "FormalConjectures.Paper.CasasAlvero",
+      "file": "src/FormalConjectures/Paper/CasasAlvero.lean",
+      "bytes": 6824,
+      "sha256": "3407889ca9e43a7a9c392a1172dd72d70ba718cb72cdda0b8d2cc3ca6f887d92",
+      "blob_sha1": "2bff515e896db68f4f1b81058931ec5483780ff5",
+      "credit": "The Formal Conjectures Authors",
+      "required_axiom_queries": [],
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/CasasAlvero.lean"
+    },
+    {
+      "module": "OMAReductions.R_CasasAlvero_casas_alvero_conjecture_R2",
+      "file": "src/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.lean",
+      "bytes": 2878,
+      "sha256": "ce8910f9bd2738051350327c0fc865dcdd9a557b57edcaa8c6e81064d0a84798",
+      "blob_sha1": "137e3693e5c96cd5b2c8edafa21615e14c35982b",
+      "credit": "@dogaozden",
+      "required_axiom_queries": [],
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/8a39778a7ec676c175309e671e894583a59bdc8e/reductions/CasasAlvero.casas_alvero_conjecture.R2.lean"
+    },
+    {
+      "module": "RegisteredH1",
+      "file": "src/RegisteredH1.lean",
+      "bytes": 4894,
+      "sha256": "dda19d2a72f0cd2071d5173e5c2b52df764be1450c679cc9eac56512a6be272a",
+      "blob_sha1": "be3c3e2eb6cfd0cb2ad6d379dfc9fbcfea4ddcc7",
+      "credit": "@dogaozden",
+      "required_axiom_queries": [],
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/8a39778a7ec676c175309e671e894583a59bdc8e/proofs/CasasAlvero.casas_alvero_conjecture.R2.H1.lean"
+    },
+    {
+      "module": "CasasAlveroGoodQuintic",
+      "file": "src/CasasAlveroGoodQuintic.lean",
+      "bytes": 34136,
+      "sha256": "44d3c5ea14b08d32ea9fe082de64168c1a5abf11fd1f7e98d7b5cbb8a6a93200",
+      "blob_sha1": "dbb8f33c5a85b82e537c960868577a21da0019b2",
+      "credit": "Quintic formalization, retaining the credited @nitdaman valuation proof and the reviewed quartic lifting code",
+      "required_axiom_queries": [
+        "CasasAlveroGoodPrime.contract_normalized",
+        "_private.CasasAlveroGoodQuintic.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p",
+        "CasasAlveroGoodPrime.lift_good_degree",
+        "CasasAlveroQuintic.unit_third_root_impossible",
+        "_private.CasasAlveroGoodQuintic.0.CasasAlveroQuintic.no_normalized_quintic_of_unit_case",
+        "CasasAlveroQuintic.no_normalized_quintic",
+        "CasasAlveroQuintic.five_mul_prime_power",
+        "CasasAlveroQuintic.large_degree_from_complement"
+      ]
+    },
+    {
+      "module": "QuinticBoundaryAudit",
+      "file": "src/QuinticBoundaryAudit.lean",
+      "bytes": 41037,
+      "sha256": "a4a9e603a5083f4e8f399d343bf0910ca66439faf0ae9bcde5a1d69207ab5c83",
+      "blob_sha1": "0306ef0ed7c1009cf5a10005e2ff1c6f44665b02",
+      "credit": "Frozen quintic proof plus residue-field witnesses and boundary theorems",
+      "required_axiom_queries": [
+        "CasasAlveroGoodPrime.contract_normalized",
+        "_private.QuinticBoundaryAudit.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p",
+        "CasasAlveroGoodPrime.lift_good_degree",
+        "CasasAlveroQuintic.unit_third_root_impossible",
+        "_private.QuinticBoundaryAudit.0.CasasAlveroQuintic.no_normalized_quintic_of_unit_case",
+        "CasasAlveroQuintic.no_normalized_quintic",
+        "CasasAlveroQuintic.five_mul_prime_power",
+        "CasasAlveroQuintic.large_degree_from_complement",
+        "CasasAlveroQuinticControls.bad_prime_examples",
+        "CasasAlveroQuintic.characteristic_five_boundary",
+        "CasasAlveroQuintic.prime_field_boundary",
+        "CasasAlveroQuintic.printed_characteristic_three_example",
+        "CasasAlveroQuintic.printed_characteristic_three_notCasasAlvero"
+      ]
+    },
+    {
+      "module": "BoundaryControls",
+      "file": "src/BoundaryControls.lean",
+      "bytes": 3930,
+      "sha256": "c35327925ab265db7dcb960a7d533f42f93bed414009ffaa9b6daff41584a0e6",
+      "blob_sha1": "ff833aef2f673600b188f4d83633b2a06a45562a",
+      "credit": "Independent review controls",
+      "required_axiom_queries": [
+        "QuinticReview.badPrimeCommonFactor",
+        "QuinticReview.commonFactorBoundary",
+        "QuinticReview.charFiveViaDegreeOne",
+        "QuinticReview.correctedThree"
+      ]
+    },
+    {
+      "module": "NativeConsumer",
+      "file": "src/NativeConsumer.lean",
+      "bytes": 1877,
+      "sha256": "2455adea0582b0b8accc81858736b56c99d58440bc2ab6e6410222cbf4b47147",
+      "blob_sha1": "174b695c7d5f6d5c53ce6dffa47acea41a4f2b06",
+      "credit": "Independent review of the native composition and degree specializations",
+      "required_axiom_queries": [
+        "OMA.solution",
+        "OMA.R_CasasAlvero_casas_alvero_conjecture_R2.main",
+        "QuinticReview.nativeFromComplement",
+        "QuinticReview.degreeSixtyFive",
+        "QuinticReview.primeFiveFamily",
+        "QuinticReview.exponentZero",
+        "QuinticReview.degreeTenInComplement"
+      ]
+    }
+  ],
+  "retained_segments": [
+    {
+      "origin": "Reviewed quartic lifting prefix",
+      "bytes": 18838,
+      "quintic_offset": 0,
+      "origin_offset": 0,
+      "sha256": "972beea411f7b74acc5b9a68569bff0664ef194fb2fdbf171e667916691c5290",
+      "origin_bytes": 25669,
+      "origin_sha256": "4e97c8f027df246af2aa4723a195dee05707644c61bd865a0994442c4593f886",
+      "origin_blob_sha1": "92219c70af9872c3409181924e428f0356bb5f40",
+      "source": "https://github.com/vailKAKO/open-math-agents/blob/8b79fcfd6ee6badecc5a7c7d2d6752d0e059ff20/research/casas-quartic/src/ReviewedQuartic.lean"
+    },
+    {
+      "origin": "@nitdaman valuation normalization",
+      "bytes": 11412,
+      "quintic_offset": 62,
+      "origin_offset": 0,
+      "sha256": "9a476805ac05d0bf6460c2c096c4925c5b8d33182c87c19de34859a520478fc7",
+      "origin_bytes": 20380,
+      "origin_sha256": "5ea72e05411b3ca4a1c4db9b306ec2036227930f8e5e11321ed180e590a5008b",
+      "origin_blob_sha1": "5aa92dd76a56f97efa3e0b8f9f5170d2ea679ad5",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/66c6e80b4bf88b32fdb043b3dd98eeebbd29c1eb/proofs/CasasAlvero.casas_alvero.double_prime_power.lean",
+      "original_pull": "https://github.com/lefttosolve2/open-math-agents/pull/1128",
+      "original_merge_commit": "1cff5d8502b3ab7ed16114f35e4684b26d6ed7b4"
+    }
+  ],
+  "symbolic_script_sha256": "2dddbf29c1f4d7c3bd66fab2cc6ffc977748a355a243e726b5f2f02ced9965e5",
+  "literature": [
+    {
+      "authors": [
+        "Mustapha Chellali",
+        "Alain Salinier"
+      ],
+      "title": "La conjecture de Casas Alvero pour les degrés 5p^e",
+      "reference": "arXiv:1211.2059v1, Propositions 1.1 and 2.2, PDF byline",
+      "url": "https://arxiv.org/pdf/1211.2059v1",
+      "pdf_bytes": 94738,
+      "pdf_sha256": "a5c303d60d176a9e078a59612fa80530c99bfc26975d5e33106cd815c3376872",
+      "tex_archive_url": "https://arxiv.org/src/1211.2059v1",
+      "tex_archive_sha256": "8b41d25abcd6041a8ba9ce9f193687387c58ab1badb4735f69d15611335f3171"
+    },
+    {
+      "authors": [
+        "Jan Draisma",
+        "Johan P. de Jong"
+      ],
+      "title": "On the Casas–Alvero conjecture",
+      "reference": "EMS Newsletter 80, June 2011, pp. 29–33, Proposition 9",
+      "url": "https://ems.press/content/serial-issue-files/13698",
+      "pdf_bytes": 2795058,
+      "pdf_sha256": "9babd9ea728de626f8921a4086f6170039537c7305ac5b500f6ba0edda942ad0"
+    },
+    {
+      "authors": [
+        "Hans-Christian Graf von Bothmer",
+        "Oliver Labs",
+        "Josef Schicho",
+        "Christiaan van de Woestijne"
+      ],
+      "title": "The Casas-Alvero conjecture for infinitely many degrees",
+      "reference": "arXiv:math/0605090v2, Propositions 2.2 and 2.6, Journal of Algebra 316 (2007) 224–230",
+      "url": "https://arxiv.org/pdf/math/0605090v2",
+      "doi": "10.1016/j.jalgebra.2007.06.017",
+      "pdf_bytes": 132412,
+      "pdf_sha256": "086fbe59afdcd46c9f729ee38f14d0c44310612cb0c3506189a2119606beecdc"
+    }
+  ],
+  "upstream_record": "review/upstream.json",
+  "prior_check": "review/lifting.json",
+  "licenses": {
+    "NOTICE": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/8a39778a7ec676c175309e671e894583a59bdc8e/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/8a39778a7ec676c175309e671e894583a59bdc8e/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  }
+}

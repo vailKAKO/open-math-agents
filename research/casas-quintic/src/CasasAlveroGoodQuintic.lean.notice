@@ -1,0 +1,13 @@
+Modification notice, 2026-11-30
+
+CasasAlveroGoodQuintic.lean retains the published valuation normalization
+by @nitdaman (Left to Solve PR #1128). The first 11,412 bytes of that
+source begin at byte 62 in this file. The introductory paragraph names
+the donor's double-prime-power theorem.
+
+The first 18,838 bytes of this file come from the reviewed quartic
+formalization, which added an R2 import, contraction and good-prime
+lifting. The subsequent quintic calculation proves Chellali and Salinier's
+published degree family and supplies its conditional R2.H2 consumer.
+The original credit is retained in the Lean source. The complete source
+identities and upstream links are in ../provenance.json. Apache License 2.0.

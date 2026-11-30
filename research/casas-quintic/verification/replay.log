@@ -1,0 +1,9 @@
+Receipt <out>/5d4ff90e112d4b47974c4c90deb27439/receipt.json
+FormalConjectures.Paper.CasasAlvero passed (4.655 s, 0 axiom queries)
+OMAReductions.R_CasasAlvero_casas_alvero_conjecture_R2 passed (6.098 s, 0 axiom queries)
+RegisteredH1 passed (6.322 s, 0 axiom queries)
+CasasAlveroGoodQuintic passed (10.313 s, 8 axiom queries)
+QuinticBoundaryAudit passed (11.618 s, 13 axiom queries)
+BoundaryControls passed (7.293 s, 4 axiom queries)
+NativeConsumer passed (6.064 s, 7 axiom queries)
+passed in 52.993 s

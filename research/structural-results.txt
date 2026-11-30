@@ -488,3 +488,14 @@ Fourteen Lean modules and two independent finite scripts replayed in92.826s,
 with46 named axiom-subset checks and15 fresh bundled import resolutions.
 Root read the complete new proof modules and consumers, independent review,
 README and driver differences; all48 files and6 driver regressions passed.
+
+Casas-Alvero — casas-quintic/README.md
+The published quintic family holds over every characteristic-zero field in
+degrees5*p^k, with p outside{2,3,7,11,131,193,599,3541,8009}, including p=5,k=0.
+The native original consumer supplies merged small-degree H1 and retains the
+complementary degrees>=4. Corrections to printed finite-field examples are
+explicit, without changing the nine-prime exclusion or claiming originality.
+Seven exact packaged modules replayed in52.993s; a sealed copy in43.826s,
+with32 permitted axiom reports and optional exact symbolic controls passing.
+Root read proof and independent review, README/full replay and actual consumer,
+verified all38 files and passed10 driver tests. No full conjecture closure.

@@ -1,0 +1,11 @@
+Modification notice, 2026-11-30
+
+QuinticBoundaryAudit.lean reproduces the complete 34,136-byte
+CasasAlveroGoodQuintic.lean, including the contribution of @nitdaman and
+the reviewed quartic lifting prefix. A 6,901-byte addition supplies the
+nine exceptional-prime examples, the characteristic-five boundary and
+the checks on the printed characteristic-three example.
+
+See CasasAlveroGoodQuintic.lean.notice for the retained source credit,
+../provenance.json for the inputs, and ../LICENSE and ../NOTICE for the
+license and original notices.

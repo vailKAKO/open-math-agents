@@ -1,0 +1,15 @@
+test_forbidden_axioms_and_incomplete_reports (__main__.AxiomReports.test_forbidden_axioms_and_incomplete_reports) ... ok
+test_wrapped_unwrapped_and_empty_subsets (__main__.AxiomReports.test_wrapped_unwrapped_and_empty_subsets) ... ok
+test_atomically_replacing_a_receipt_preserves_it_on_error (__main__.LocalCopies.test_atomically_replacing_a_receipt_preserves_it_on_error) ... ok
+test_frozen_same_size_edit_extra_module_and_donor_segment (__main__.LocalCopies.test_frozen_same_size_edit_extra_module_and_donor_segment) ... ok
+test_inventory_detects_changed_missing_extra_and_aliased_files (__main__.LocalCopies.test_inventory_detects_changed_missing_extra_and_aliased_files) ... ok
+test_late_failure_records_the_completed_module (__main__.LocalCopies.test_late_failure_records_the_completed_module) ... ok
+test_parallel_failed_invocations_keep_an_existing_receipt (__main__.LocalCopies.test_parallel_failed_invocations_keep_an_existing_receipt) ... ok
+test_missing_private_object_cannot_fall_back_to_cache (__main__.PrivateImports.test_missing_private_object_cannot_fall_back_to_cache) ... ok
+test_resolves_both_spellings_of_the_same_private_object (__main__.PrivateImports.test_resolves_both_spellings_of_the_same_private_object) ... ok
+test_stale_shared_object_and_extra_import_rejected (__main__.PrivateImports.test_stale_shared_object_and_extra_import_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.111s
+
+OK

@@ -1,0 +1,31 @@
+{
+  "platform": "Darwin-arm64",
+  "python": "3.14.3",
+  "compiler_and_dependency_pins": "../provenance.json",
+  "macos_temp": {
+    "platform_default_via_getconf": "DARWIN_USER_TEMP_DIR",
+    "python_temp_matches_os_default": true,
+    "default_spelling_var_folders": true,
+    "resolved_spelling_private_var_folders": true,
+    "tempdir_environment_override_by_test": false
+  },
+  "paths": {
+    "package_path_has_spaces": true,
+    "fc_argument_has_spaces": true,
+    "out_argument_has_spaces": true,
+    "fc_argument_resolved_alias": true
+  },
+  "private_import_edges": 9,
+  "external_direct_util_edges": 1,
+  "direct_builtin_init_edges": 7,
+  "named_queries": 32,
+  "single_line_axiom_reports": 27,
+  "wrapped_axiom_reports": 5,
+  "actual_axioms_for_every_query": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "negative_runs": 4,
+  "unit_tests": 10
+}

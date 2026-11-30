@@ -1,0 +1,330 @@
+{
+  "schema": 1,
+  "run_id": "a3a85f23db2547b1b205a76b7326376c",
+  "started_utc": "2026-11-30T14:01:05.022+00:00",
+  "status": "failed",
+  "phase": "symbolic checks",
+  "platform": "Darwin-arm64",
+  "symbolic_requested": true,
+  "modules": [
+    {
+      "module": "FormalConjectures.Paper.CasasAlvero",
+      "source_sha256": "3407889ca9e43a7a9c392a1172dd72d70ba718cb72cdda0b8d2cc3ca6f887d92",
+      "status": "passed",
+      "deps_exit": 0,
+      "direct_oleans": [
+        "<fc-cache>/FormalConjecturesUtil.olean",
+        "<lean>/Init.olean"
+      ],
+      "exit": 0,
+      "output": "<package>/src/FormalConjectures/Paper/CasasAlvero.lean:124:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/Paper/CasasAlvero.lean:135:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/Paper/CasasAlvero.lean:146:8: warning: declaration uses `sorry`\n<package>/src/FormalConjectures/Paper/CasasAlvero.lean:162:8: warning: declaration uses `sorry`\n",
+      "built_olean_sha256": "3a8c1b71a8e94d84ab7a5ed0c6db7475db79451a18827d014f5b28fe9f5e3114",
+      "warning_count": 4,
+      "axioms": {},
+      "seconds": 5.037
+    },
+    {
+      "module": "OMAReductions.R_CasasAlvero_casas_alvero_conjecture_R2",
+      "source_sha256": "ce8910f9bd2738051350327c0fc865dcdd9a557b57edcaa8c6e81064d0a84798",
+      "status": "passed",
+      "deps_exit": 0,
+      "direct_oleans": [
+        "<lean>/Init.olean",
+        "<private>/FormalConjectures/Paper/CasasAlvero.olean"
+      ],
+      "exit": 0,
+      "output": "<package>/src/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.lean:41:2: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n",
+      "built_olean_sha256": "79f97511f9968508b087baf222cbf4c8cf0cee07b47177fa10502cfe178b5005",
+      "warning_count": 1,
+      "axioms": {},
+      "seconds": 5.971
+    },
+    {
+      "module": "RegisteredH1",
+      "source_sha256": "dda19d2a72f0cd2071d5173e5c2b52df764be1450c679cc9eac56512a6be272a",
+      "status": "passed",
+      "deps_exit": 0,
+      "direct_oleans": [
+        "<lean>/Init.olean",
+        "<private>/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.olean"
+      ],
+      "exit": 0,
+      "output": "<package>/src/RegisteredH1.lean:7:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\n<package>/src/RegisteredH1.lean:54:6: warning: This simp argument is unused:\n  derivative_natCast\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Function.iterate_succ, Function.iterate_zero, Function.comp_apply, id, Finset.sum_range_succ,\n    Finset.sum_range_zero, zero_add, pow_zero, mul_one, pow_one, IsRoot.def, eval_add, eval_pow, eval_X, eval_mul,\n    eval_C, derivative_add, derivative_X_pow, derivative_mul, derivative_C, derivative_X, zero_mul, derivative_ofNat,\n    mul_zero] at ha ha2 hβ hβ'\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n<package>/src/RegisteredH1.lean:54:26: warning: This simp argument is unused:\n  derivative_ofNat\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Function.iterate_succ, Function.iterate_zero, Function.comp_apply, id, Finset.sum_range_succ,\n    Finset.sum_range_zero, zero_add, pow_zero, mul_one, pow_one, IsRoot.def, eval_add, eval_pow, eval_X, eval_mul,\n    eval_C, derivative_add, derivative_X_pow, derivative_mul, derivative_C, derivative_X, zero_mul, derivative_natCast,\n    mul_zero] at ha ha2 hβ hβ'\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n<package>/src/RegisteredH1.lean:54:44: warning: This simp argument is unused:\n  mul_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Function.iterate_succ, Function.iterate_zero, Function.comp_apply, id, Finset.sum_range_succ,\n    Finset.sum_range_zero, zero_add, pow_zero, mul_one, pow_one, IsRoot.def, eval_add, eval_pow, eval_X, eval_mul,\n    eval_C, derivative_add, derivative_X_pow, derivative_mul, derivative_C, derivative_X, zero_mul, derivative_natCast,\n    derivative_ofNat] at ha ha2 hβ hβ'\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n<package>/src/RegisteredH1.lean:96:58: warning: This simp argument is unused:\n  neg_neg\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [α', map_div₀, map_neg, map_natCast, hfn]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n",
+      "built_olean_sha256": "9a00d60ffdf0bc8051421b753f111286e914eff578c15c7468eceb63fbb23c65",
+      "warning_count": 5,
+      "axioms": {},
+      "seconds": 5.945
+    },
+    {
+      "module": "CasasAlveroGoodQuintic",
+      "source_sha256": "44d3c5ea14b08d32ea9fe082de64168c1a5abf11fd1f7e98d7b5cbb8a6a93200",
+      "status": "passed",
+      "deps_exit": 0,
+      "direct_oleans": [
+        "<lean>/Init.olean",
+        "<private>/FormalConjectures/Paper/CasasAlvero.olean",
+        "<private>/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.olean"
+      ],
+      "exit": 0,
+      "output": "'CasasAlveroGoodPrime.contract_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.CasasAlveroGoodQuintic.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CasasAlveroGoodPrime.lift_good_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.unit_third_root_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.CasasAlveroGoodQuintic.0.CasasAlveroQuintic.no_normalized_quintic_of_unit_case' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CasasAlveroQuintic.no_normalized_quintic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.five_mul_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.large_degree_from_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "built_olean_sha256": "d7a9eeb08ff06cbe4b200297f8d016d924c36b4815dc9e3f7b70f9c0fae76f57",
+      "warning_count": 0,
+      "axioms": {
+        "CasasAlveroGoodPrime.contract_normalized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "_private.CasasAlveroGoodQuintic.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroGoodPrime.lift_good_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.unit_third_root_impossible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "_private.CasasAlveroGoodQuintic.0.CasasAlveroQuintic.no_normalized_quintic_of_unit_case": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.no_normalized_quintic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.five_mul_prime_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.large_degree_from_complement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "seconds": 8.744
+    },
+    {
+      "module": "QuinticBoundaryAudit",
+      "source_sha256": "a4a9e603a5083f4e8f399d343bf0910ca66439faf0ae9bcde5a1d69207ab5c83",
+      "status": "passed",
+      "deps_exit": 0,
+      "direct_oleans": [
+        "<lean>/Init.olean",
+        "<private>/FormalConjectures/Paper/CasasAlvero.olean",
+        "<private>/OMAReductions/R_CasasAlvero_casas_alvero_conjecture_R2.olean"
+      ],
+      "exit": 0,
+      "output": "'CasasAlveroGoodPrime.contract_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.QuinticBoundaryAudit.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CasasAlveroGoodPrime.lift_good_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.unit_third_root_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.QuinticBoundaryAudit.0.CasasAlveroQuintic.no_normalized_quintic_of_unit_case' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CasasAlveroQuintic.no_normalized_quintic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.five_mul_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.large_degree_from_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuinticControls.bad_prime_examples' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.characteristic_five_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.prime_field_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.printed_characteristic_three_example' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CasasAlveroQuintic.printed_characteristic_three_notCasasAlvero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "built_olean_sha256": "3d467d92710da83c702f9e9cc390d83e93b1252f2a4d28f999feb67a0a50e393",
+      "warning_count": 0,
+      "axioms": {
+        "CasasAlveroGoodPrime.contract_normalized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "_private.QuinticBoundaryAudit.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroGoodPrime.lift_good_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.unit_third_root_impossible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "_private.QuinticBoundaryAudit.0.CasasAlveroQuintic.no_normalized_quintic_of_unit_case": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.no_normalized_quintic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.five_mul_prime_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.large_degree_from_complement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuinticControls.bad_prime_examples": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.characteristic_five_boundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.prime_field_boundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.printed_characteristic_three_example": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CasasAlveroQuintic.printed_characteristic_three_notCasasAlvero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "seconds": 10.842
+    },
+    {
+      "module": "BoundaryControls",
+      "source_sha256": "c35327925ab265db7dcb960a7d533f42f93bed414009ffaa9b6daff41584a0e6",
+      "status": "passed",
+      "deps_exit": 0,
+      "direct_oleans": [
+        "<lean>/Init.olean",
+        "<private>/QuinticBoundaryAudit.olean"
+      ],
+      "exit": 0,
+      "output": "'QuinticReview.badPrimeCommonFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuinticReview.commonFactorBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuinticReview.charFiveViaDegreeOne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuinticReview.correctedThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "built_olean_sha256": "8838dda64a33335f8d4b43950fb8f193a264648301960b0b3846f217d5304b2b",
+      "warning_count": 0,
+      "axioms": {
+        "QuinticReview.badPrimeCommonFactor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuinticReview.commonFactorBoundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuinticReview.charFiveViaDegreeOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuinticReview.correctedThree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "seconds": 6.003
+    },
+    {
+      "module": "NativeConsumer",
+      "source_sha256": "2455adea0582b0b8accc81858736b56c99d58440bc2ab6e6410222cbf4b47147",
+      "status": "passed",
+      "deps_exit": 0,
+      "direct_oleans": [
+        "<lean>/Init.olean",
+        "<private>/CasasAlveroGoodQuintic.olean",
+        "<private>/RegisteredH1.olean"
+      ],
+      "exit": 0,
+      "output": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OMA.R_CasasAlvero_casas_alvero_conjecture_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuinticReview.nativeFromComplement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuinticReview.degreeSixtyFive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuinticReview.primeFiveFamily' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuinticReview.exponentZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuinticReview.degreeTenInComplement' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "built_olean_sha256": "194d1e973e75bfbbdeb24835cf99bb81367c8082ca036d98b3cd7ac699180d22",
+      "warning_count": 0,
+      "axioms": {
+        "OMA.solution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.R_CasasAlvero_casas_alvero_conjecture_R2.main": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuinticReview.nativeFromComplement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuinticReview.degreeSixtyFive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuinticReview.primeFiveFamily": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuinticReview.exponentZero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuinticReview.degreeTenInComplement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "seconds": 5.637
+    }
+  ],
+  "driver_sha256": "9b3409124321e5973cba653e169886e106807c8e1a2deb416270d4bd61fb6790",
+  "invocation": {
+    "package_path_has_spaces": true,
+    "fc_argument_has_spaces": true,
+    "out_argument_has_spaces": true,
+    "fc_argument_resolved_alias": true
+  },
+  "provenance_sha256": "82b2a701b34bbbdff6974c257bf03f843b889da2abb58ddb5c469c8b23af261d",
+  "environment": {
+    "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verified_fc_source_files": 282,
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "locked_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    },
+    "cache_util_olean_sha256": "bae6539276f82d7a9b5e04b5447755ab98900f3de7dbd986e6873910636bb75d",
+    "cache_mathlib_olean_sha256": "35ab1ec9b0fad25ed6f1f267d045812c90505d81472bcaafb6b93d0e05938ff7",
+    "external_cache": "Prebuilt FormalConjecturesUtil, its support modules, Mathlib and transitive packages",
+    "system_temp_alias_resolved": true
+  },
+  "symbolic": {
+    "exit": 1,
+    "seconds": 0.042,
+    "output": "Traceback (most recent call last):\n  File \"<package>/symbolic.py\", line 11, in <module>\n    import mpmath\nModuleNotFoundError: No module named 'mpmath'\n"
+  },
+  "error": {
+    "type": "ValueError",
+    "message": "Symbolic checks failed. See the receipt and requirements-symbolic.txt."
+  },
+  "finished_utc": "2026-11-30T14:01:53.369+00:00",
+  "seconds": 48.348
+}

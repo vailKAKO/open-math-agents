@@ -1,0 +1,48 @@
+[CasasAlveroGoodQuintic]
+CasasAlveroGoodPrime.contract_normalized | 9012 reached | #[propext, Classical.choice, Quot.sound]
+_private.CasasAlveroGoodQuintic.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p | 24982 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroGoodPrime.lift_good_degree | 27445 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.unit_third_root_impossible | 3383 reached | #[propext, Classical.choice, Quot.sound]
+_private.CasasAlveroGoodQuintic.0.CasasAlveroQuintic.no_normalized_quintic_of_unit_case | 23756 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.no_normalized_quintic | 23885 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.five_mul_prime_power | 27633 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.large_degree_from_complement | 27636 reached | #[propext, Classical.choice, Quot.sound]
+
+[QuinticBoundaryAudit]
+CasasAlveroGoodPrime.contract_normalized | 9012 reached | #[propext, Classical.choice, Quot.sound]
+_private.QuinticBoundaryAudit.0.CasasAlveroDoublePrimePower.exists_reduction_mod_p | 24982 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroGoodPrime.lift_good_degree | 27445 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.unit_third_root_impossible | 3383 reached | #[propext, Classical.choice, Quot.sound]
+_private.QuinticBoundaryAudit.0.CasasAlveroQuintic.no_normalized_quintic_of_unit_case | 23756 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.no_normalized_quintic | 23885 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.five_mul_prime_power | 27633 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.large_degree_from_complement | 27636 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuinticControls.bad_prime_examples | 23864 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.characteristic_five_boundary | 23886 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.prime_field_boundary | 24140 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.printed_characteristic_three_example | 23658 reached | #[propext, Classical.choice, Quot.sound]
+CasasAlveroQuintic.printed_characteristic_three_notCasasAlvero | 25495 reached | #[propext, Classical.choice, Quot.sound]
+
+[NativeConsumer]
+OMA.solution | 26472 reached | #[propext, Classical.choice, Quot.sound]
+OMA.R_CasasAlvero_casas_alvero_conjecture_R2.main | 24416 reached | #[propext, Classical.choice, Quot.sound]
+QuinticReview.nativeFromComplement | 28333 reached | #[propext, Classical.choice, Quot.sound]
+  reaches OMA.solution
+  reaches OMA.R_CasasAlvero_casas_alvero_conjecture_R2.H2
+  reaches OMA.R_CasasAlvero_casas_alvero_conjecture_R2.main
+  reaches CasasAlveroQuintic.large_degree_from_complement
+  reaches CasasAlveroQuintic.five_mul_prime_power
+  reaches CasasAlveroQuintic.no_normalized_quintic
+  reaches CasasAlvero.HasCasasAlveroProp
+  all four FC statement placeholders absent from the reachable declaration set
+QuinticReview.degreeSixtyFive | 27647 reached | #[propext, Classical.choice, Quot.sound]
+QuinticReview.primeFiveFamily | 27647 reached | #[propext, Classical.choice, Quot.sound]
+QuinticReview.exponentZero | 2217 reached | #[propext, Classical.choice, Quot.sound]
+QuinticReview.degreeTenInComplement | 2289 reached | #[propext, Classical.choice, Quot.sound]
+
+[BoundaryControls]
+QuinticReview.badPrimeCommonFactor | 24170 reached | #[propext, Classical.choice, Quot.sound]
+QuinticReview.commonFactorBoundary | 26053 reached | #[propext, Classical.choice, Quot.sound]
+QuinticReview.charFiveViaDegreeOne | 25917 reached | #[propext, Classical.choice, Quot.sound]
+QuinticReview.correctedThree | 24001 reached | #[propext, Classical.choice, Quot.sound]
+

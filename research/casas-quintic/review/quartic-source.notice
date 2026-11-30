@@ -1,0 +1,10 @@
+Modification notice, 2026-11-30. ReviewedQuartic.lean retains 11,412 bytes
+from the published Casas–Alvero double-prime-power proof, whose header
+credits @nitdaman (PR #1128). Its original attribution remains in the source.
+The quartic formalization adds the R2 import, prime-power contraction,
+good-prime lifting, the quartic obstruction in allowed characteristics, and
+the registered large-degree consumer. Its new conclusion treats degrees
+4p^k for prime p outside {3, 5, 7}. The inherited introductory paragraph
+describes the donor's result for degrees 2p^k. The full donor source is
+bundled as PublishedDoublePrimePower.lean for comparison. See LICENSE,
+NOTICE, and provenance.json in the package root.

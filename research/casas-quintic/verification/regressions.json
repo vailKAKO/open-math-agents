@@ -1,0 +1,52 @@
+{
+  "success_run_id": "5d4ff90e112d4b47974c4c90deb27439",
+  "preserved_sha256": {
+    "receipt.json": "15a196660c369764f706ee2522ca993d7f63bfba6e685ab2395af2523e821d8c",
+    "symbolic.json": "36a97fd5c983cc8f12c45b38ccd8aaa4bae012a0cc1fa04e1e6501d9cd0851ae"
+  },
+  "release_invocation": {
+    "package_path_has_spaces": true,
+    "fc_argument_has_spaces": true,
+    "out_argument_has_spaces": true,
+    "fc_argument_resolved_alias": true
+  },
+  "release_temp_alias_resolved": true,
+  "expected_failures": {
+    "absent-checkout": {
+      "run_id": "1c4d91dc68b74511b8931f2ca3de68ff",
+      "receipt_sha256": "6d5178a5b38f193a1fa0b46f64f194a19131eb6b1da726ee3e551610f2bace1b",
+      "phase": "compiler and external cache",
+      "message": "Pinned input missing or changed: <fc>/lean-toolchain",
+      "completed_modules": 0,
+      "seconds": 0.003,
+      "earlier_files_unchanged": true
+    },
+    "one-byte-proof-edit": {
+      "run_id": "1a1b9f10e11845e7a0017beedce02f35",
+      "receipt_sha256": "c0ee7ecf28e8ae8f91136fbe8b00b31e0648ddb7ede45239636f09bd2fc3b82a",
+      "phase": "source validation",
+      "message": "Pinned input missing or changed: <package>/src/CasasAlveroGoodQuintic.lean",
+      "completed_modules": 0,
+      "seconds": 0.002,
+      "earlier_files_unchanged": true
+    },
+    "one-byte-fc-utility-edit": {
+      "run_id": "3ad1fba7262f487da23c30f15e38e8b5",
+      "receipt_sha256": "1d1ee7b1837c35016eaacad6ffeb9f6fd0262717055efd06224d3a241cde25d4",
+      "phase": "compiler and external cache",
+      "message": "Pinned input missing or changed: <fc>/FormalConjecturesUtil.lean",
+      "completed_modules": 0,
+      "seconds": 0.012,
+      "earlier_files_unchanged": true
+    },
+    "missing-symbolic-dependencies": {
+      "run_id": "a3a85f23db2547b1b205a76b7326376c",
+      "receipt_sha256": "5c8db20e23354d7d3cf07c15560f178136d7c87d32634e45845103d719a2022f",
+      "phase": "symbolic checks",
+      "message": "Symbolic checks failed. See the receipt and requirements-symbolic.txt.",
+      "completed_modules": 7,
+      "seconds": 48.348,
+      "earlier_files_unchanged": true
+    }
+  }
+}

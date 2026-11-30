@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "run_id": "3ad1fba7262f487da23c30f15e38e8b5",
+  "started_utc": "2026-11-30T14:01:04.848+00:00",
+  "status": "failed",
+  "phase": "compiler and external cache",
+  "platform": "Darwin-arm64",
+  "symbolic_requested": false,
+  "modules": [],
+  "driver_sha256": "9b3409124321e5973cba653e169886e106807c8e1a2deb416270d4bd61fb6790",
+  "invocation": {
+    "package_path_has_spaces": true,
+    "fc_argument_has_spaces": true,
+    "out_argument_has_spaces": true,
+    "fc_argument_resolved_alias": true
+  },
+  "provenance_sha256": "82b2a701b34bbbdff6974c257bf03f843b889da2abb58ddb5c469c8b23af261d",
+  "error": {
+    "type": "ValueError",
+    "message": "Pinned input missing or changed: <fc>/FormalConjecturesUtil.lean"
+  },
+  "finished_utc": "2026-11-30T14:01:04.859+00:00",
+  "seconds": 0.012
+}

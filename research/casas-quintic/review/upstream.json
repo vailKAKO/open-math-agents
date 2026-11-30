@@ -1,0 +1,84 @@
+{
+  "observed_utc": "2026-11-30T13:45:06.382949+00:00",
+  "observed_main": "4fa3a714fd1cceb2729f0464231a019075486488",
+  "package_main_snapshot": "8a39778a7ec676c175309e671e894583a59bdc8e",
+  "h1": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/71190",
+    "number": 71190,
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-11-29T11:58:40Z",
+    "merge_commit_sha": "9803a60929a77a38f4e4161ead9697e0daebedf2",
+    "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/71190",
+    "base": "main",
+    "handle": "dogaozden"
+  },
+  "h1_files": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/71190/files",
+    "files": [
+      {
+        "filename": "proofs/CasasAlvero.casas_alvero_conjecture.R2.H1.lean",
+        "sha": "be3c3e2eb6cfd0cb2ad6d379dfc9fbcfea4ddcc7"
+      }
+    ]
+  },
+  "h1_merge": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/proofs/CasasAlvero.casas_alvero_conjecture.R2.H1.lean?ref=9803a60929a77a38f4e4161ead9697e0daebedf2",
+    "blob": "be3c3e2eb6cfd0cb2ad6d379dfc9fbcfea4ddcc7",
+    "bytes": 4894,
+    "sha256": "dda19d2a72f0cd2071d5173e5c2b52df764be1450c679cc9eac56512a6be272a"
+  },
+  "h1_pin": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/proofs/CasasAlvero.casas_alvero_conjecture.R2.H1.lean?ref=8a39778a7ec676c175309e671e894583a59bdc8e",
+    "blob": "be3c3e2eb6cfd0cb2ad6d379dfc9fbcfea4ddcc7",
+    "bytes": 4894,
+    "sha256": "dda19d2a72f0cd2071d5173e5c2b52df764be1450c679cc9eac56512a6be272a"
+  },
+  "h1_head": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/proofs/CasasAlvero.casas_alvero_conjecture.R2.H1.lean?ref=4fa3a714fd1cceb2729f0464231a019075486488",
+    "blob": "be3c3e2eb6cfd0cb2ad6d379dfc9fbcfea4ddcc7",
+    "bytes": 4894,
+    "sha256": "dda19d2a72f0cd2071d5173e5c2b52df764be1450c679cc9eac56512a6be272a"
+  },
+  "r2": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/71189",
+    "number": 71189,
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-11-29T11:28:38Z",
+    "merge_commit_sha": "3b3746bec777e307fc3088fbb3b02a4b1ca24716",
+    "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/71189",
+    "base": "main",
+    "handle": "dogaozden"
+  },
+  "r2_pin": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/reductions/CasasAlvero.casas_alvero_conjecture.R2.lean?ref=8a39778a7ec676c175309e671e894583a59bdc8e",
+    "blob": "137e3693e5c96cd5b2c8edafa21615e14c35982b",
+    "bytes": 2878,
+    "sha256": "ce8910f9bd2738051350327c0fc865dcdd9a557b57edcaa8c6e81064d0a84798"
+  },
+  "related_h2": {
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/131765",
+    "number": 131765,
+    "state": "open",
+    "merged": false,
+    "merged_at": null,
+    "merge_commit_sha": "a1d44d9965cc6c41e14e51d39d81a4216f282ed1",
+    "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/131765",
+    "base": "main",
+    "handle": "Katsurado"
+  },
+  "h2": {
+    "url": "https://lefttosolve.com/api/problems/CasasAlvero.casas_alvero_conjecture.R2.H2",
+    "id": "CasasAlvero.casas_alvero_conjecture.R2.H2",
+    "module": "OMAReductions.R_CasasAlvero_casas_alvero_conjecture_R2",
+    "solved": false,
+    "statement": "∀ {K : Type} [Field K] [CharZero K] (P : K[X]),\n    P.Monic → 4 ≤ P.natDegree → HasCasasAlveroProp P → ∃ α : K, P = (X - C α) ^ P.natDegree"
+  },
+  "h1_registry": {
+    "url": "https://lefttosolve.com/api/problems/CasasAlvero.casas_alvero_conjecture.R2.H1",
+    "id": "CasasAlvero.casas_alvero_conjecture.R2.H1",
+    "module": "OMAReductions.R_CasasAlvero_casas_alvero_conjecture_R2",
+    "solved": true
+  }
+}
