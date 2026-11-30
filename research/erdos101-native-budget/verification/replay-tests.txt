@@ -1,0 +1,17 @@
+test_atomic_write_failure_preserves_the_last_complete_receipt (__main__.ReplayTests.test_atomic_write_failure_preserves_the_last_complete_receipt) ... ok
+test_axioms_reject_wrong_missing_duplicate_malformed_or_forbidden_reports (__main__.ReplayTests.test_axioms_reject_wrong_missing_duplicate_malformed_or_forbidden_reports) ... ok
+test_changed_frozen_proof_stops_before_environment (__main__.ReplayTests.test_changed_frozen_proof_stops_before_environment) ... ok
+test_literal_h2_slice_is_checked_independently (__main__.ReplayTests.test_literal_h2_slice_is_checked_independently) ... ok
+test_macos_var_alias_resolves_to_the_same_objects (__main__.ReplayTests.test_macos_var_alias_resolves_to_the_same_objects) ... ok
+test_named_axioms_accept_multiline_whitespace_and_subsets (__main__.ReplayTests.test_named_axioms_accept_multiline_whitespace_and_subsets) ... ok
+test_parallel_failures_leave_prior_success_unchanged (__main__.ReplayTests.test_parallel_failures_leave_prior_success_unchanged) ... ok
+test_partial_compiler_failure_keeps_prior_module_and_failed_log (__main__.ReplayTests.test_partial_compiler_failure_keeps_prior_module_and_failed_log) ... ok
+test_proof_graph_checks_constant_identities_as_well_as_counts (__main__.ReplayTests.test_proof_graph_checks_constant_identities_as_well_as_counts) ... ok
+test_renamed_sibling_must_restore_the_pinned_upstream_blob (__main__.ReplayTests.test_renamed_sibling_must_restore_the_pinned_upstream_blob) ... ok
+test_same_module_suffix_at_another_location_is_rejected (__main__.ReplayTests.test_same_module_suffix_at_another_location_is_rejected) ... ok
+test_unlisted_lean_source_is_rejected (__main__.ReplayTests.test_unlisted_lean_source_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.373s
+
+OK

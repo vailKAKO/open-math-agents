@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_version": "4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "open_math_agents_sources": "340d8c0de490475f5fed9113d92e7dce18bbf0d7"
+  },
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjectures/ErdosProblems/101.lean": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25"
+  },
+  "frozen_unit": {
+    "manifest_entries": 99,
+    "manifest_sha256": "7f39c866ba09cb1d102f854d712147c60223b9e14f84b5b5a4e6db290840a22c"
+  },
+  "literal_residual": {
+    "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1",
+    "start_zero_based": 3087,
+    "end_exclusive": 4053,
+    "declaration": "OMA.R_Erdos101_erdos_101_R37_H2_R2_H2_R1.H2",
+    "bytes": 966,
+    "sha256": "c75234d71b1802a06cfb0dad2057f6a17954b17426d81758b2673b697411c4ee",
+    "git_blob": "408b439a7f84ea8c5588c05cba0af4b60798541d"
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.101",
+      "file": "src/FormalConjectures/ErdosProblems/101.lean",
+      "bytes": 1544,
+      "sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+      "git_blob": "1af1a3a211a0652f55b7fbecd48b0fa8d248b203",
+      "upstream": "FC",
+      "credit": "The Formal Conjectures Authors"
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37",
+      "file": "src/OMAReductions/R_Erdos101_erdos_101_R37.lean",
+      "bytes": 11988,
+      "sha256": "2434c2a3d483505bbe08e7e9c68eb8484f7ea010102d89a66493dd816ec28587",
+      "git_blob": "b90b03f292ef89a05d3cc7af6e7dc677860f3144",
+      "upstream": "R37",
+      "credit": "Hankyone"
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2",
+      "file": "src/OMAReductions/R_Erdos101_erdos_101_R37_H2_R2.lean",
+      "bytes": 6654,
+      "sha256": "af271009bb23ce5f957ed52d6d1071484c5d6582d2c0c8f9dbbcdf832acce9fb",
+      "git_blob": "fdddecc64338bbbfb322c4bd6d53b9b079566e71",
+      "upstream": "R37.H2.R2",
+      "credit": "bennybuoy"
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1",
+      "file": "src/OMAReductions/R_Erdos101_erdos_101_R37_H2_R2_H2_R1.lean",
+      "bytes": 13826,
+      "sha256": "779b9153edce74e7ac27230c91650cd992a37171401ffec76d6ede2f58624fb9",
+      "git_blob": "b8bee49293d4c56b46f144916be2f021eef8c721",
+      "upstream": "R37.H2.R2.H2.R1",
+      "credit": "TheBarLab"
+    },
+    {
+      "module": "Erdos101NativeRepair.AcceptedRobustCore",
+      "file": "src/Erdos101NativeRepair/AcceptedRobustCore.lean",
+      "bytes": 5952,
+      "sha256": "e7aa405bb3416c6411f9917a0a1804e4632b03fc89106149625e8c20cdc622a2",
+      "git_blob": "caceec965a5f947b0ed349d6df2ee50666fd69c4",
+      "upstream": "Erdos101.erdos_101.R37.H1",
+      "credit": "Hankyone",
+      "proof_commit": "5741124906f60d274c6f7d5b12f63f22d643b5ac",
+      "export_rename": {
+        "from": "OMA.solution",
+        "to": "Erdos101NativeRepair.acceptedRobustCore"
+      }
+    },
+    {
+      "module": "Erdos101NativeRepair.AcceptedOrderedCut",
+      "file": "src/Erdos101NativeRepair/AcceptedOrderedCut.lean",
+      "bytes": 22855,
+      "sha256": "888696aa4ce41b76b7c470f57560cacc697c5c1c3cffb5854027ffd70da852c5",
+      "git_blob": "f66baedec1f307422cebd2e90df5a157592e663b",
+      "upstream": "Erdos101.erdos_101.R37.H2.R2.H1",
+      "credit": "Cameron-Lyons",
+      "proof_commit": "395fbcc911875a840acde9497fa9c79c54443ffd",
+      "export_rename": {
+        "from": "OMA.solution",
+        "to": "Erdos101NativeRepair.acceptedOrderedCut"
+      }
+    },
+    {
+      "module": "Erdos101NativeRepair.NativePeeling",
+      "file": "src/Erdos101NativeRepair/NativePeeling.lean",
+      "bytes": 9014,
+      "sha256": "713b57f7b5a95b6aa13bee60f2c43769149ce6f69620fb29842c0d0f90e45b7c",
+      "git_blob": "6f6f6586e21b665c2082152fcdf3002207f82f80",
+      "frozen_file": "NativePeeling.lean"
+    },
+    {
+      "module": "Erdos101NativeRepair.OrderedCutConsumer",
+      "file": "src/Erdos101NativeRepair/OrderedCutConsumer.lean",
+      "bytes": 5773,
+      "sha256": "fbb08a7f800ba522bae6b7af26dbef40a69e4dcb80152cd0e94a3d0ab6091ffb",
+      "git_blob": "94af92a1ab275d7621eb5dae26cc3c351e830dee",
+      "frozen_file": "aux/ordered_cut_consumer_11/OrderedCutConsumer.lean"
+    },
+    {
+      "module": "Erdos101NativeRepair.ExactConsumer",
+      "file": "src/Erdos101NativeRepair/ExactConsumer.lean",
+      "bytes": 4677,
+      "sha256": "bebdc681008e91fc275c495a1c771f4442fbd646167ece9adc4a013436e674e9",
+      "git_blob": "86abb95debd82fa518e5fde160e5d2a8b6d348cf",
+      "frozen_file": "ExactConsumer.lean"
+    },
+    {
+      "module": "Erdos101NativeRepair.ImportedEndpoint",
+      "file": "src/Erdos101NativeRepair/ImportedEndpoint.lean",
+      "bytes": 486,
+      "sha256": "9208fe1fcdeb87d0aeb99613d1e756db5f59a8b9aab66183278e162670e53d23",
+      "git_blob": "37026ddb6c9a3bf7f0bbfc2e16b441aaff0c1510",
+      "frozen_file": "probes/ImportedEndpoint.lean"
+    },
+    {
+      "module": "ReviewControls",
+      "file": "src/ReviewControls.lean",
+      "bytes": 9258,
+      "sha256": "d539c8ba36688a0154040ab851caadabc7f132a71803105b9ab67f35c5ea3070",
+      "git_blob": "f9923177f99ba3af6d738cceb2e1e0d8374c3a13",
+      "origin": "Independent root review"
+    }
+  ],
+  "verified_inputs": {
+    "verification/source-comparison.json": "e51e3fed13e61b960b0bab5fe06c774c13b6a453a71b4a7af9c20c650e16cb00",
+    "verification/independent-evidence.json": "c5610b1d76eeb588be31de4fd5ff4a7c0cb4d4a3813ad0a434932117ecb31a4c",
+    "verification/finite_score.py": "907fb479e953de5e32a5347bd794f75a7ccbfeda79aff6091190cab32779c39b",
+    "verification/finite-score.json": "9eae7b4a7d85198bc065b9b2608014408159ab11f47f8c9f30b898b7e17c2a44"
+  }
+}

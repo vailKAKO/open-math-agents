@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "run_id": "run-3nl7g6vz",
+  "status": "passed",
+  "started_utc": "2026-11-30T13:59:13+00:00",
+  "current_stage": "complete",
+  "stages": [
+    {
+      "module": "FormalConjectures.ErdosProblems.101",
+      "bytes": 1544,
+      "source_sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.051,
+        "log": "logs/FormalConjectures.ErdosProblems.101.deps",
+        "output_sha256": "7d710ed4c88d7c70279f6367ccc01d63f294db74bdd3345bb356bdbb21fb8ef0"
+      },
+      "fresh_private_imports": [],
+      "external_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 5.064,
+        "log": "logs/FormalConjectures.ErdosProblems.101.log",
+        "output_sha256": "e161bc39316efe0b87f637edb57517811098a3f9c53bc9d9c423e69ff507fe34"
+      },
+      "warnings": [
+        "declaration uses `sorry`"
+      ],
+      "axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37",
+      "bytes": 11988,
+      "source_sha256": "2434c2a3d483505bbe08e7e9c68eb8484f7ea010102d89a66493dd816ec28587",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.05,
+        "log": "logs/OMAReductions.R_Erdos101_erdos_101_R37.deps",
+        "output_sha256": "acc7b87239a1b87efa12cae0566118d1f8b0d1123ada388a3161ebbae61b920a"
+      },
+      "fresh_private_imports": [
+        "FormalConjectures.ErdosProblems.101"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 7.971,
+        "log": "logs/OMAReductions.R_Erdos101_erdos_101_R37.log",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2",
+      "bytes": 6654,
+      "source_sha256": "af271009bb23ce5f957ed52d6d1071484c5d6582d2c0c8f9dbbcdf832acce9fb",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.05,
+        "log": "logs/OMAReductions.R_Erdos101_erdos_101_R37_H2_R2.deps",
+        "output_sha256": "d2b97ade63894404cd6d030f96c3336e4d24867ba0e6758d05230684c8ff1a5f"
+      },
+      "fresh_private_imports": [
+        "OMAReductions.R_Erdos101_erdos_101_R37"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 5.715,
+        "log": "logs/OMAReductions.R_Erdos101_erdos_101_R37_H2_R2.log",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1",
+      "bytes": 13826,
+      "source_sha256": "779b9153edce74e7ac27230c91650cd992a37171401ffec76d6ede2f58624fb9",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.051,
+        "log": "logs/OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1.deps",
+        "output_sha256": "3359b0c85371c446a36c88b5e47e52e58c9edc25c63b704527e78be91c02c4af"
+      },
+      "fresh_private_imports": [
+        "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2"
+      ],
+      "external_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 6.445,
+        "log": "logs/OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1.log",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "axioms": {}
+    },
+    {
+      "module": "Erdos101NativeRepair.AcceptedRobustCore",
+      "bytes": 5952,
+      "source_sha256": "e7aa405bb3416c6411f9917a0a1804e4632b03fc89106149625e8c20cdc622a2",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.051,
+        "log": "logs/Erdos101NativeRepair.AcceptedRobustCore.deps",
+        "output_sha256": "b5e73fb312a62c3bc13421e9f515b3cfe9edb7d02d42d00eda5fea73109bd465"
+      },
+      "fresh_private_imports": [
+        "OMAReductions.R_Erdos101_erdos_101_R37"
+      ],
+      "external_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 6.497,
+        "log": "logs/Erdos101NativeRepair.AcceptedRobustCore.log",
+        "output_sha256": "a2ad31ac33ab4bad8379754bf138bfbc9ccde822627e085f16b922f3e96ca94c"
+      },
+      "warnings": [
+        "This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file."
+      ],
+      "axioms": {}
+    },
+    {
+      "module": "Erdos101NativeRepair.AcceptedOrderedCut",
+      "bytes": 22855,
+      "source_sha256": "888696aa4ce41b76b7c470f57560cacc697c5c1c3cffb5854027ffd70da852c5",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.051,
+        "log": "logs/Erdos101NativeRepair.AcceptedOrderedCut.deps",
+        "output_sha256": "24caf8adb37a94c70890150d2acad8da7e5a58260c5b55edaa12134c676c53ed"
+      },
+      "fresh_private_imports": [
+        "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 11.662,
+        "log": "logs/Erdos101NativeRepair.AcceptedOrderedCut.log",
+        "output_sha256": "0ed17bd96be78a67c6a8e49146f4c10ef82d43b8f78a76364c17f2112e0ff146"
+      },
+      "warnings": [
+        "This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.",
+        "Variable name `htie` is not explicitly referenced."
+      ],
+      "axioms": {}
+    },
+    {
+      "module": "Erdos101NativeRepair.NativePeeling",
+      "bytes": 9014,
+      "source_sha256": "713b57f7b5a95b6aa13bee60f2c43769149ce6f69620fb29842c0d0f90e45b7c",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.054,
+        "log": "logs/Erdos101NativeRepair.NativePeeling.deps",
+        "output_sha256": "acc7b87239a1b87efa12cae0566118d1f8b0d1123ada388a3161ebbae61b920a"
+      },
+      "fresh_private_imports": [
+        "FormalConjectures.ErdosProblems.101"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 8.441,
+        "log": "logs/Erdos101NativeRepair.NativePeeling.log",
+        "output_sha256": "87893906f786cfa450f9be6768116b766de9407eb4d693c8ad0a900c2eb5b426"
+      },
+      "warnings": [],
+      "axioms": {
+        "Erdos101NativeRepair.exists_induced_min_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.native_peeling": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Erdos101NativeRepair.OrderedCutConsumer",
+      "bytes": 5773,
+      "source_sha256": "fbb08a7f800ba522bae6b7af26dbef40a69e4dcb80152cd0e94a3d0ab6091ffb",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.052,
+        "log": "logs/Erdos101NativeRepair.OrderedCutConsumer.deps",
+        "output_sha256": "24caf8adb37a94c70890150d2acad8da7e5a58260c5b55edaa12134c676c53ed"
+      },
+      "fresh_private_imports": [
+        "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 6.498,
+        "log": "logs/Erdos101NativeRepair.OrderedCutConsumer.log",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "axioms": {}
+    },
+    {
+      "module": "Erdos101NativeRepair.ExactConsumer",
+      "bytes": 4677,
+      "source_sha256": "bebdc681008e91fc275c495a1c771f4442fbd646167ece9adc4a013436e674e9",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.06,
+        "log": "logs/Erdos101NativeRepair.ExactConsumer.deps",
+        "output_sha256": "4e7c59929812b684b20293f626fcc2c2ef0c6658362fbf0e94652316e8c0b5d3"
+      },
+      "fresh_private_imports": [
+        "Erdos101NativeRepair.NativePeeling",
+        "Erdos101NativeRepair.OrderedCutConsumer",
+        "Erdos101NativeRepair.AcceptedRobustCore",
+        "Erdos101NativeRepair.AcceptedOrderedCut",
+        "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 8.187,
+        "log": "logs/Erdos101NativeRepair.ExactConsumer.log",
+        "output_sha256": "85b9849f29744b5e9ee093302f7e14b66960fc8893a955eebfe4f40e1b32483c"
+      },
+      "warnings": [],
+      "axioms": {
+        "Erdos101NativeRepair.budgeted_bound_of_sparsity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.r37_H2_of_sparsity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.erdos101_of_remaining_sparsity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Erdos101NativeRepair.ImportedEndpoint",
+      "bytes": 486,
+      "source_sha256": "9208fe1fcdeb87d0aeb99613d1e756db5f59a8b9aab66183278e162670e53d23",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.061,
+        "log": "logs/Erdos101NativeRepair.ImportedEndpoint.deps",
+        "output_sha256": "02b088529f0593971d2cb7f9a5e1c7f8733aca72f886a573d2839a9bc52442d5"
+      },
+      "fresh_private_imports": [
+        "Erdos101NativeRepair.ExactConsumer"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 6.432,
+        "log": "logs/Erdos101NativeRepair.ImportedEndpoint.log",
+        "output_sha256": "391e7a775c30b54bf722fe53133e11c86395966aad48c418b557ad3d069eafc8"
+      },
+      "warnings": [],
+      "axioms": {
+        "Erdos101NativeRepair.erdos101_of_remaining_sparsity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ReviewControls",
+      "bytes": 9258,
+      "source_sha256": "d539c8ba36688a0154040ab851caadabc7f132a71803105b9ab67f35c5ea3070",
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.051,
+        "log": "logs/ReviewControls.deps",
+        "output_sha256": "02b088529f0593971d2cb7f9a5e1c7f8733aca72f886a573d2839a9bc52442d5"
+      },
+      "fresh_private_imports": [
+        "Erdos101NativeRepair.ExactConsumer"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 6.306,
+        "log": "logs/ReviewControls.log",
+        "output_sha256": "dcafec9087b0ff53d8069befcfe3f1ef6c128d424179c352b6c37d6f3e11acd2"
+      },
+      "warnings": [],
+      "axioms": {
+        "Erdos101NativeRepair.acceptedRobustCore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.acceptedOrderedCut": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.exists_induced_min_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.native_peeling": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.BudgetedSecantBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.r37_H2_of_budgeted_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.budgeted_bound_of_sparsity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.r37_H2_of_sparsity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101NativeRepair.erdos101_of_remaining_sparsity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E101NativeAudit.perPartBudgetDoesNotBoundUnion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E101NativeAudit.fullSecantBoundRestricts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E101NativeAudit.zeroOrderStrictBoundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E101NativeAudit.fourTracePoints": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E101NativeAudit.retainedPositiveTraces": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E101NativeAudit.literalResidual": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E101NativeAudit.exactConditionalEndpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E101NativeAudit.originalCounterexampleWouldRefuteSparsity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "root_graph": {
+        "nodes": 82,
+        "per_module": {
+          "Erdos101NativeRepair.AcceptedOrderedCut": 32,
+          "Erdos101NativeRepair.AcceptedRobustCore": 4,
+          "Erdos101NativeRepair.ExactConsumer": 4,
+          "Erdos101NativeRepair.NativePeeling": 7,
+          "Erdos101NativeRepair.OrderedCutConsumer": 10,
+          "FormalConjectures.ErdosProblems.«101»": 1,
+          "OMAReductions.R_Erdos101_erdos_101_R37": 6,
+          "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2": 2,
+          "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1": 16
+        },
+        "sorted_root_proof_dependencies_sha256": "5a8b378191d5184a0a66fc6087c6c32ead4f94206bfa4937cc63b12db5a52c3b"
+      }
+    }
+  ],
+  "threads": 2,
+  "external_cache": [
+    "Lean standard library",
+    "Mathlib and Lake dependencies",
+    "FormalConjecturesUtil"
+  ],
+  "driver_sha256": "eff658c3bd6c69d678bc807017d80d4ec0fdeca6ef002692fc15e060b72a457f",
+  "provenance_sha256": "8848aed85747c688efa21ee627671d5ac740be4cdf6cd41eeac49df4a2979805",
+  "lean_source_count": 11,
+  "proof_sha256": {
+    "Erdos101NativeRepair.NativePeeling": "713b57f7b5a95b6aa13bee60f2c43769149ce6f69620fb29842c0d0f90e45b7c",
+    "Erdos101NativeRepair.OrderedCutConsumer": "fbb08a7f800ba522bae6b7af26dbef40a69e4dcb80152cd0e94a3d0ab6091ffb",
+    "Erdos101NativeRepair.ExactConsumer": "bebdc681008e91fc275c495a1c771f4442fbd646167ece9adc4a013436e674e9"
+  },
+  "literal_residual": {
+    "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1",
+    "start_zero_based": 3087,
+    "end_exclusive": 4053,
+    "declaration": "OMA.R_Erdos101_erdos_101_R37_H2_R2_H2_R1.H2",
+    "bytes": 966,
+    "sha256": "c75234d71b1802a06cfb0dad2057f6a17954b17426d81758b2673b697411c4ee",
+    "git_blob": "408b439a7f84ea8c5588c05cba0af4b60798541d"
+  },
+  "review_input_sha256": {
+    "verification/source-comparison.json": "e51e3fed13e61b960b0bab5fe06c774c13b6a453a71b4a7af9c20c650e16cb00",
+    "verification/independent-evidence.json": "c5610b1d76eeb588be31de4fd5ff4a7c0cb4d4a3813ad0a434932117ecb31a4c"
+  },
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_version": "4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "open_math_agents_sources": "340d8c0de490475f5fed9113d92e7dce18bbf0d7"
+  },
+  "finite_score": {
+    "exit": 0,
+    "seconds": 0.156,
+    "log": "logs/finite_score.log",
+    "output_sha256": "c41907f0c4322500df1be55d2b6459c1d9f0b2497663c915399664d2f26a340f",
+    "counts": {
+      "family_threshold_pairs": 4823,
+      "maximizing_vertex_sets": 6526,
+      "support_families": 689,
+      "tied_maxima": 973
+    },
+    "source_sha256": "907fb479e953de5e32a5347bd794f75a7ccbfeda79aff6091190cab32779c39b"
+  },
+  "private_import_edges": 14,
+  "axiom_reports": 23,
+  "distinct_axiom_declarations": 17,
+  "finished_utc": "2026-11-30T14:00:34+00:00",
+  "seconds": 81.104
+}

@@ -465,3 +465,15 @@ All45 packaged Lean modules plus exact210 controls replayed in178.628s,
 with44 named permitted-axiom reports and49 fresh direct imports.
 Root reviewed the frozen full proof, independent report, README/driver diff,
 verified103manifest entries and passed6 driver regression tests.
+
+Erdős101 — erdos101-native-budget/README.md
+The caller's union-size budget repairs peeling for the native four-strip input,
+retaining at least3cn²/4 lines and all four trace points with minimum degree cn/4.
+The original endpoint now follows from one literal registered sparsity H2 using
+accepted extraction siblings. The general per-strip H1 stays refuted; the
+remaining H2 and original conjecture are not claimed proved.
+The portable package rebuilds all11 Lean modules, verifies14 private imports,
+checks23 named reports over17 declarations and the82-constant endpoint graph.
+Fresh replay81.104s; independent score controls cover6526 maximizing choices.
+Root read all three proofs, independent review and complete README/driver,
+verified all24 inventory files and passed12 driver regression checks.

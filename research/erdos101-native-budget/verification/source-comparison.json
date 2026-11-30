@@ -1,0 +1,86 @@
+{
+  "immutable_sources": {
+    "FC": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/101.lean",
+      "bytes": 1544,
+      "sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+      "git_blob": "1af1a3a211a0652f55b7fbecd48b0fa8d248b203"
+    },
+    "R37": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/340d8c0de490475f5fed9113d92e7dce18bbf0d7/reductions/Erdos101.erdos_101.R37.lean",
+      "bytes": 11988,
+      "sha256": "2434c2a3d483505bbe08e7e9c68eb8484f7ea010102d89a66493dd816ec28587",
+      "git_blob": "b90b03f292ef89a05d3cc7af6e7dc677860f3144"
+    },
+    "R37.H2.R2": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/340d8c0de490475f5fed9113d92e7dce18bbf0d7/reductions/Erdos101.erdos_101.R37.H2.R2.lean",
+      "bytes": 6654,
+      "sha256": "af271009bb23ce5f957ed52d6d1071484c5d6582d2c0c8f9dbbcdf832acce9fb",
+      "git_blob": "fdddecc64338bbbfb322c4bd6d53b9b079566e71"
+    },
+    "R37.H2.R2.H2.R1": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/340d8c0de490475f5fed9113d92e7dce18bbf0d7/reductions/Erdos101.erdos_101.R37.H2.R2.H2.R1.lean",
+      "bytes": 13826,
+      "sha256": "779b9153edce74e7ac27230c91650cd992a37171401ffec76d6ede2f58624fb9",
+      "git_blob": "b8bee49293d4c56b46f144916be2f021eef8c721"
+    },
+    "Erdos101.erdos_101.R37.H1": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/340d8c0de490475f5fed9113d92e7dce18bbf0d7/proofs/Erdos101.erdos_101.R37.H1.lean",
+      "bytes": 5925,
+      "sha256": "4649f4afe4895bf165ad9b86bee7cc94f379cbb6661eb1d54f55576a5f60e751",
+      "git_blob": "9272a0ccfbce84de97110e0255ad2d11512c2aac"
+    },
+    "Erdos101.erdos_101.R37.H2.R2.H1": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/340d8c0de490475f5fed9113d92e7dce18bbf0d7/proofs/Erdos101.erdos_101.R37.H2.R2.H1.lean",
+      "bytes": 22828,
+      "sha256": "5662ed0cd60ca5029bbdbafcd5a79456f752bccde349d2b9f586651777843412",
+      "git_blob": "661d018ec4495bcc46dfdf0fa44d5cfd006f1436"
+    }
+  },
+  "merged_helper_slice": {
+    "bytes": 974,
+    "sha256": "70fd3f75b9f74a8f68ab9fbee4b18e5f100ed9481303a14af66c3657002a5c2f",
+    "git_blob": "89787464a998c840142b343ed3a8b1249ab2d18e"
+  },
+  "old_bound_body": {
+    "bytes": 660,
+    "sha256": "3a291a73de49d8476eaee3dd2ebd472072dc13c03a74fc0933b38c2f646276a6",
+    "git_blob": "b0aa13a2fb651921a9533196774637596e9ebfe0"
+  },
+  "new_bound_body": {
+    "bytes": 705,
+    "sha256": "b873d865ba8c1c05fbc4c07af2059d9f64dbbf1255e7eaadfb363058d545f9ee",
+    "git_blob": "c0e6a145e6cbd885bfba24aef3f9a427e1c2e722"
+  },
+  "original_ordered_consumer_body": {
+    "bytes": 3166,
+    "sha256": "c771aba7303d10017d12636fc5c176b35c7654d392bb4f8a8cf46c5aea93bcbb",
+    "git_blob": "34887ecd7e684f054f99ec8edb7f25782e3cf525"
+  },
+  "budgeted_ordered_consumer_body": {
+    "bytes": 3202,
+    "sha256": "f034fefa12cc6763c9cd50839f9b3b10616c3b795fbfd76497af0d69ee442685",
+    "git_blob": "1dcddd481d3a3dfe50701a96549dec6cfc2031aa"
+  },
+  "archived_large_rho_arithmetic_body": {
+    "bytes": 831,
+    "sha256": "41093382f73a66a15c50ed63435345b96da78c856fcd7485b67dc4f459d047cc",
+    "git_blob": "c4cea43c032639171f06c65d022c5bf3c9b781d6"
+  },
+  "new_large_rho_arithmetic_body": {
+    "bytes": 829,
+    "sha256": "4271b91a19250aa56d2655c786e5f8571e689384a5d6fc18f393562e3ea62901",
+    "git_blob": "34998c08fcd3ed07230c13ca6eb65534d1761744"
+  },
+  "large_rho_tokens_identical": true,
+  "old_peeling_H1": {
+    "bytes": 767,
+    "sha256": "384367955cde4d99bb2732c66ff58ba159ad257a748aff489ce2dca0a44a7bf7",
+    "git_blob": "bf807ca5f331b908adac63759efe400eebe3be0c"
+  },
+  "unresolved_sparsity_H2": {
+    "bytes": 966,
+    "sha256": "c75234d71b1802a06cfb0dad2057f6a17954b17426d81758b2673b697411c4ee",
+    "git_blob": "408b439a7f84ea8c5588c05cba0af4b60798541d"
+  }
+}

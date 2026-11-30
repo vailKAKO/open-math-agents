@@ -3253,6 +3253,150 @@
       "sha256": "378815a3661903b5f1bbe4459961710e705475636b33d63d070b24be378b285c",
       "package": "fuglede-squarefree",
       "scope": "Known square-free cyclic Fuglede transversality and common kernel complement chosen from modulus and cardinality; unrestricted native clauses and real-line original remain separate."
+    },
+    {
+      "file": "erdos101-native-budget/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/README.md",
+      "sha256": "8968a053305453edfd9d8f80cda3367b84fb13b6a27ffd6e471908dae7e31d39",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/SHA256SUMS",
+      "sha256": "f7d3fa2e955df8ad44d7e01043d9ca5e25cd12bd985aa36c47de5d8c30d6f949",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/provenance.json",
+      "sha256": "8848aed85747c688efa21ee627671d5ac740be4cdf6cd41eeac49df4a2979805",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/replay.py",
+      "sha256": "eff658c3bd6c69d678bc807017d80d4ec0fdeca6ef002692fc15e060b72a457f",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/Erdos101NativeRepair/AcceptedOrderedCut.lean",
+      "sha256": "888696aa4ce41b76b7c470f57560cacc697c5c1c3cffb5854027ffd70da852c5",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/Erdos101NativeRepair/AcceptedRobustCore.lean",
+      "sha256": "e7aa405bb3416c6411f9917a0a1804e4632b03fc89106149625e8c20cdc622a2",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/Erdos101NativeRepair/ExactConsumer.lean",
+      "sha256": "bebdc681008e91fc275c495a1c771f4442fbd646167ece9adc4a013436e674e9",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/Erdos101NativeRepair/ImportedEndpoint.lean",
+      "sha256": "9208fe1fcdeb87d0aeb99613d1e756db5f59a8b9aab66183278e162670e53d23",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/Erdos101NativeRepair/NativePeeling.lean",
+      "sha256": "713b57f7b5a95b6aa13bee60f2c43769149ce6f69620fb29842c0d0f90e45b7c",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/Erdos101NativeRepair/OrderedCutConsumer.lean",
+      "sha256": "fbb08a7f800ba522bae6b7af26dbef40a69e4dcb80152cd0e94a3d0ab6091ffb",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/FormalConjectures/ErdosProblems/101.lean",
+      "sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/OMAReductions/R_Erdos101_erdos_101_R37.lean",
+      "sha256": "2434c2a3d483505bbe08e7e9c68eb8484f7ea010102d89a66493dd816ec28587",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/OMAReductions/R_Erdos101_erdos_101_R37_H2_R2.lean",
+      "sha256": "af271009bb23ce5f957ed52d6d1071484c5d6582d2c0c8f9dbbcdf832acce9fb",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/OMAReductions/R_Erdos101_erdos_101_R37_H2_R2_H2_R1.lean",
+      "sha256": "779b9153edce74e7ac27230c91650cd992a37171401ffec76d6ede2f58624fb9",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/src/ReviewControls.lean",
+      "sha256": "d539c8ba36688a0154040ab851caadabc7f132a71803105b9ab67f35c5ea3070",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/verification/finite-score.json",
+      "sha256": "9eae7b4a7d85198bc065b9b2608014408159ab11f47f8c9f30b898b7e17c2a44",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/verification/finite_score.py",
+      "sha256": "907fb479e953de5e32a5347bd794f75a7ccbfeda79aff6091190cab32779c39b",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/verification/full-replay.json",
+      "sha256": "352ffde72e75393d23961ef08621d07d5bf8b863368717be9723a73ece2abf43",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/verification/independent-evidence.json",
+      "sha256": "c5610b1d76eeb588be31de4fd5ff4a7c0cb4d4a3813ad0a434932117ecb31a4c",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/verification/replay-tests.txt",
+      "sha256": "1ebce3de2b20eed70394f9b66fd71430fc06d4112778d8e60ea5c481c43ed349",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/verification/source-comparison.json",
+      "sha256": "e51e3fed13e61b960b0bab5fe06c774c13b6a453a71b4a7af9c20c650e16cb00",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
+    },
+    {
+      "file": "erdos101-native-budget/verification/test_replay.py",
+      "sha256": "40ae2c59d9e194bd688fb935e13cc9a8083a73f827c0d29a850b93029677f468",
+      "package": "erdos101-native-budget",
+      "scope": "Original Erdos101 endpoint conditional on one literal registered geometric sparsity H2; native union-budget peeling proved; original and remaining H2 stay open."
     }
   ]
 }

@@ -1,0 +1,123 @@
+{
+  "frozen_source_bytes_reproduced": true,
+  "immutable_raw_files_verified": 6,
+  "frozen_manifest_rows": 99,
+  "frozen_manifest_sha256": "7f39c866ba09cb1d102f854d712147c60223b9e14f84b5b5a4e6db290840a22c",
+  "fresh_source_stages": 10,
+  "private_import_edges": 13,
+  "conditions": {
+    "remaining": "OMA.R_Erdos101_erdos_101_R37_H2_R2_H2_R1.H2",
+    "registered_h1_solved": false,
+    "original_solved": false
+  },
+  "main_wall_seconds": 87.156,
+  "tests_lean_seconds": 5.387,
+  "axioms": {
+    "Erdos101NativeRepair.acceptedRobustCore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos101NativeRepair.acceptedOrderedCut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos101NativeRepair.exists_induced_min_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos101NativeRepair.native_peeling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos101NativeRepair.BudgetedSecantBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos101NativeRepair.r37_H2_of_budgeted_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos101NativeRepair.budgeted_bound_of_sparsity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos101NativeRepair.r37_H2_of_sparsity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos101NativeRepair.erdos101_of_remaining_sparsity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "E101NativeAudit.perPartBudgetDoesNotBoundUnion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "E101NativeAudit.fullSecantBoundRestricts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "E101NativeAudit.zeroOrderStrictBoundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "E101NativeAudit.fourTracePoints": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "E101NativeAudit.retainedPositiveTraces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "E101NativeAudit.literalResidual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "E101NativeAudit.exactConditionalEndpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "E101NativeAudit.originalCounterexampleWouldRefuteSparsity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checked_graph": {
+    "nodes": 82,
+    "per_module": {
+      "Erdos101NativeRepair.AcceptedOrderedCut": 32,
+      "Erdos101NativeRepair.AcceptedRobustCore": 4,
+      "Erdos101NativeRepair.ExactConsumer": 4,
+      "Erdos101NativeRepair.NativePeeling": 7,
+      "Erdos101NativeRepair.OrderedCutConsumer": 10,
+      "FormalConjectures.ErdosProblems.\u00ab101\u00bb": 1,
+      "OMAReductions.R_Erdos101_erdos_101_R37": 6,
+      "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2": 2,
+      "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1": 16
+    },
+    "sorted_root_proof_dependencies_sha256": "5a8b378191d5184a0a66fc6087c6c32ead4f94206bfa4937cc63b12db5a52c3b"
+  },
+  "independent_finite_test": {
+    "support_families": 689,
+    "family_threshold_pairs": 4823,
+    "maximizing_vertex_sets": 6526,
+    "tied_maxima": 973
+  }
+}
