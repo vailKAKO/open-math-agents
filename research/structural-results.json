@@ -2323,6 +2323,174 @@
       "sha256": "ec4ef59d032f2fb0bbb7779383fa22905554c3301dc8c55766731eae2a27704e",
       "package": "fuglede-mixed-primes",
       "scope": "Uniform complement at p^n times distinct unused odd primes; removed primes cannot divide the common cardinality. Unrestricted registered consumers remain separate."
+    },
+    {
+      "file": "erdos912-first-moments/.gitattributes",
+      "sha256": "4f7b66641a3914ca496748b301841e25c3b6f34fb27a952b32ebef54c41bc271",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/README.md",
+      "sha256": "46a14ee5d4c5b073da1ab537039c76f3019f936a7f93601cbfaff2b2ea6aebe0",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/SHA256SUMS",
+      "sha256": "a6b6a02d19f41c11477b3409de87b3681c51a97c0629efdefe6dcb11f1e699f8",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/provenance.json",
+      "sha256": "cd1f85b4dd03d4d5920ff13322ea87293a498ef500d3d9728bc00fa59ca9b27f",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/replay.py",
+      "sha256": "5c2c32d436eeda20ceb3c9b2b89fb7f24f7e5ec951c604309a6b5b8d4923bcb5",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/FirstMoments.lean",
+      "sha256": "63a83d232e2afd3886351e8468c375c3282272f9bfedaa2d827067301b4b385b",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/FormalConjectures/ErdosProblems/912.lean",
+      "sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/FrozenWindowMoments.lean",
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/GraphExtracted.lean",
+      "sha256": "1e4b75ddb9a90747e8eef7322c6e1c37abe51ff9fbe5dc78a11305d8ea761346",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/IndependentAudit.lean",
+      "sha256": "dc61f409a3e7b1ecdbcf58986020c811749bd3086c72e358ba8ff9a09037a7fe",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/OMAReductions/R_Erdos912_erdos_912_R2.lean",
+      "sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/OMAReductions/R_Erdos912_erdos_912_R2_H2_R1.lean",
+      "sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/PrimeNumberTheoremDonor.lean",
+      "sha256": "7022567ccc872c7badc4e43c35335534d945923462973a9abe7cc3c168ec8f02",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/src/PrimeNumberTheoremDonor.lean.notice",
+      "sha256": "4aaefc0c70722cbae11ec13996a788fc232be4ec80380bbbb1447089045bfec4",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/test_receipts.py",
+      "sha256": "9206b55783a0e7bd6084108f3db5ed6a63d956a0769a7cad3ec23eb7dccfabeb",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/donor-comparison.json",
+      "sha256": "79f022be60e51659bd27eed6f72138112a945978543b570cfc0a2fd61520c58b",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/donor-graph.json.gz",
+      "sha256": "826ef1aeb8934a6a88ca8dc47fd7149f3dd3ba129c1ae1ae8865f35cc5864f94",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/full-replay.json",
+      "sha256": "d936abf6eb40cf74b8c8f16375dc67559f6a47a938310f5a4c531ace2c281ac8",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/logs/FirstMoments.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/logs/FormalConjectures.ErdosProblems.912.log",
+      "sha256": "51b001bfbe2244576e1bc48a1a17ef561f85aad645a7d15f16ce23a097b26188",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/logs/FrozenWindowMoments.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/logs/GraphExtracted.log.gz",
+      "sha256": "669ac9fd3d2755bc2573effa076a3a9b3f6299743c66a74a6d238f581f7d8b97",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/logs/IndependentAudit.log",
+      "sha256": "ebeecef90ae7490cbf478737c0b55fdabea76b0cbba68de9160f8a3ff8746570",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/logs/OMAReductions.R_Erdos912_erdos_912_R2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/logs/OMAReductions.R_Erdos912_erdos_912_R2_H2_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
+    },
+    {
+      "file": "erdos912-first-moments/verification/logs/PrimeNumberTheoremDonor.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-first-moments",
+      "scope": "Unconditional fixed-window prime first moments and lower pair bound; higher moments/decay and native occupancy convergence remain open."
     }
   ]
 }

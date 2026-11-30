@@ -1,0 +1,41 @@
+{
+  "extracted_local_declarations": 83,
+  "full_local_declarations": 83,
+  "declarations_not_in_both": [],
+  "direct_edge_differences": {},
+  "direct_dependency_edges": 10275,
+  "local_to_local_edges": 137,
+  "unique_external_constants": 1233,
+  "private_declarations": 0,
+  "generated_examples": [
+    "OMAPNT.GX_differentiable._simp_1_1",
+    "OMAPNT.Gq_differentiableOn._simp_1_1",
+    "OMAPNT.Icc_one_eq_Ioc_zero._proof_1_3",
+    "OMAPNT.Icc_one_eq_Ioc_zero._simp_1_1",
+    "OMAPNT.Icc_one_eq_Ioc_zero._simp_1_2"
+  ],
+  "sha256_of_normalized_extraction_graph": "87085c1649bbefed68419600317616d28c6c7795254a2e30ccd0964eaa51f805",
+  "sha256_of_normalized_full_graph": "87085c1649bbefed68419600317616d28c6c7795254a2e30ccd0964eaa51f805",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "historical_check": {
+    "full_donor": {
+      "bytes": 215592,
+      "sha256": "f6c823602d7f9d14ee5669a55399606a6b93ae2d19391c05348405b6d21a44a9",
+      "git_blob": "8ffd41d3fe0f1dccd689e46f4b5a7fc937c04958",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/c9fa7b3e6376772822bd048083eaeb5debed11a0/proofs/Erdos980.erdos_980.variants.erdos_two.lean"
+    },
+    "full_donor_seconds": 70.884,
+    "extracted_kit_seconds": 18.302,
+    "full_graph_probe_seconds": 9.958,
+    "extracted_graph_probe_seconds": 6.867,
+    "full_donor_style_warnings": 30,
+    "generated_declarations_observed": 13,
+    "full_graph_probe_sha256": "1b683e87514cc6634d0d3196c9951f59f71cad70d7022f2c1bdb5f3b19b7d0ae",
+    "extracted_graph_probe_sha256": "1e4b75ddb9a90747e8eef7322c6e1c37abe51ff9fbe5dc78a11305d8ea761346",
+    "scope": "Both previously checked in separate Lean environments. The packaged replay recompiles only the extracted PNT kit and verifies its graph against the complete donor graph."
+  }
+}

@@ -1,0 +1,7 @@
+Extraction notice, 2026-11-30. The 61,868-byte kitPNT section in
+PrimeNumberTheoremDonor.lean is copied verbatim from the public Erdős 980
+Lean proof by @Genbox (Left to Solve PR #5619). Its inclusive prime-counting
+PNT follows the Newman–Zagier route. The extracted module supplies a new
+header importing Mathlib, retains the section's CRLF bytes, and omits the
+unrelated Erdős 980 application. See LICENSE, NOTICE and provenance.json
+for the upstream terms, source commit and exact byte offsets.

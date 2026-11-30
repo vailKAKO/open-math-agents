@@ -1,0 +1,207 @@
+{
+  "run_id": "20261130T132053Z-o_wxqzv8",
+  "status": "passed",
+  "started_utc": "2026-11-30T13:20:53+00:00",
+  "mode": "all bundled sources",
+  "current_stage": "complete",
+  "driver_sha256": "5c2c32d436eeda20ceb3c9b2b89fb7f24f7e5ec951c604309a6b5b8d4923bcb5",
+  "provenance_sha256": "cd1f85b4dd03d4d5920ff13322ea87293a498ef500d3d9728bc00fa59ca9b27f",
+  "threads": 1,
+  "stages": [
+    {
+      "module": "FormalConjectures.ErdosProblems.912",
+      "source_sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "fresh_bundled_imports": [],
+      "seconds": 5.06,
+      "exit": 0,
+      "audits": {},
+      "warnings": 3,
+      "log": "logs/FormalConjectures.ErdosProblems.912.log",
+      "log_sha256": "51b001bfbe2244576e1bc48a1a17ef561f85aad645a7d15f16ce23a097b26188",
+      "checks": []
+    },
+    {
+      "module": "OMAReductions.R_Erdos912_erdos_912_R2",
+      "source_sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "fresh_bundled_imports": [
+        "FormalConjectures.ErdosProblems.912"
+      ],
+      "seconds": 9.284,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "log": "logs/OMAReductions.R_Erdos912_erdos_912_R2.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checks": []
+    },
+    {
+      "module": "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1",
+      "source_sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "fresh_bundled_imports": [
+        "OMAReductions.R_Erdos912_erdos_912_R2"
+      ],
+      "seconds": 8.389,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "log": "logs/OMAReductions.R_Erdos912_erdos_912_R2_H2_R1.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checks": []
+    },
+    {
+      "module": "FrozenWindowMoments",
+      "source_sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "fresh_bundled_imports": [
+        "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1"
+      ],
+      "seconds": 7.821,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "log": "logs/FrozenWindowMoments.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checks": []
+    },
+    {
+      "module": "PrimeNumberTheoremDonor",
+      "source_sha256": "7022567ccc872c7badc4e43c35335534d945923462973a9abe7cc3c168ec8f02",
+      "fresh_bundled_imports": [],
+      "seconds": 21.609,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "log": "logs/PrimeNumberTheoremDonor.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checks": []
+    },
+    {
+      "module": "FirstMoments",
+      "source_sha256": "63a83d232e2afd3886351e8468c375c3282272f9bfedaa2d827067301b4b385b",
+      "fresh_bundled_imports": [
+        "FrozenWindowMoments",
+        "PrimeNumberTheoremDonor"
+      ],
+      "seconds": 10.847,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "log": "logs/FirstMoments.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checks": []
+    },
+    {
+      "module": "IndependentAudit",
+      "source_sha256": "dc61f409a3e7b1ecdbcf58986020c811749bd3086c72e358ba8ff9a09037a7fe",
+      "fresh_bundled_imports": [
+        "FirstMoments"
+      ],
+      "seconds": 10.061,
+      "exit": 0,
+      "audits": {
+        "E912Endpoint.tendsto_primeCounting_endpoint_div_y": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeFirstMoment.first_moment_raw_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeFirstMoment.tendsto_first_moment_between": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeFirstMoment.tendsto_lower_first_moment": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeFirstMoment.tendsto_upper_first_moment": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeFirstMoment.lower_second_moment_eventually": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912WindowMoments.window_of_moments": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912WindowMoments.parent_of_moments": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent912.nativeLower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent912.nativeUpper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent912.one_both_windows": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent912.collision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent912.strict_square": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent912.m2_excludes_vanishing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": 0,
+      "log": "logs/IndependentAudit.log",
+      "log_sha256": "ebeecef90ae7490cbf478737c0b55fdabea76b0cbba68de9160f8a3ff8746570",
+      "checks": []
+    },
+    {
+      "module": "GraphExtracted",
+      "source_sha256": "1e4b75ddb9a90747e8eef7322c6e1c37abe51ff9fbe5dc78a11305d8ea761346",
+      "fresh_bundled_imports": [
+        "PrimeNumberTheoremDonor"
+      ],
+      "seconds": 9.234,
+      "exit": 0,
+      "audits": {
+        "OMAPNT.tendsto_primeCounting_div": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": 0,
+      "log": "logs/GraphExtracted.log.gz",
+      "log_sha256": "669ac9fd3d2755bc2573effa076a3a9b3f6299743c66a74a6d238f581f7d8b97",
+      "checks": [],
+      "donor_graph": {
+        "declarations": 83,
+        "direct_edges": 10275,
+        "sha256": "87085c1649bbefed68419600317616d28c6c7795254a2e30ccd0964eaa51f805"
+      }
+    }
+  ],
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "finished_utc": "2026-11-30T13:22:17+00:00",
+  "seconds": 83.633
+}

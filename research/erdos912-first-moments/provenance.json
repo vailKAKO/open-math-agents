@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "scope": "Unconditional limits at order zero and a one-sided lower bound at order one for the actual frozen quotient-window moments. Native occupancy limits require higher-order information.",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+    "FormalConjectures/ErdosProblems/912.lean": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+    "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f"
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.912",
+      "file": "src/FormalConjectures/ErdosProblems/912.lean",
+      "bytes": 1991,
+      "sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "git_blob_sha1": "23beef719ecfc3f6aea77738511b565e9c05382e",
+      "role": "original pinned factorial-exponent statement",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/912.lean"
+    },
+    {
+      "module": "OMAReductions.R_Erdos912_erdos_912_R2",
+      "file": "src/OMAReductions/R_Erdos912_erdos_912_R2.lean",
+      "bytes": 13380,
+      "sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "git_blob_sha1": "145d0163cf58cc0a144b0090f2549e0b01493d01",
+      "role": "registered large-prime-quotient reduction by @cj-55m",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/18d00ae0c866d264b4de74cb8497adedc19efab6/reductions/Erdos912.erdos_912.R2.lean"
+    },
+    {
+      "module": "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1",
+      "file": "src/OMAReductions/R_Erdos912_erdos_912_R2_H2_R1.lean",
+      "bytes": 8921,
+      "sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "git_blob_sha1": "6c8eba1c001d2bac3bd66f96988535114514af40",
+      "role": "registered two-window reduction by @AlfredMelson",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/18d00ae0c866d264b4de74cb8497adedc19efab6/reductions/Erdos912.erdos_912.R2.H2.R1.lean"
+    },
+    {
+      "module": "FrozenWindowMoments",
+      "file": "src/FrozenWindowMoments.lean",
+      "bytes": 12115,
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "git_blob_sha1": "db2d38408c071e44295ac7a3be884ad10d90891e",
+      "role": "unchanged prior binomial-moment criterion",
+      "source": "https://github.com/vailKAKO/open-math-agents/blob/32279986f52b8f9adb7a6b4d9eb0a75842ac5473/research/erdos912-moments/src/ReviewedMoments.lean"
+    },
+    {
+      "module": "PrimeNumberTheoremDonor",
+      "file": "src/PrimeNumberTheoremDonor.lean",
+      "bytes": 62020,
+      "sha256": "7022567ccc872c7badc4e43c35335534d945923462973a9abe7cc3c168ec8f02",
+      "git_blob_sha1": "1b45507bd5d9ea7d3744d8f69058de91860820c4",
+      "role": "Mathlib-only extraction of the Newman–Zagier PNT kit credited to @Genbox",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/c9fa7b3e6376772822bd048083eaeb5debed11a0/proofs/Erdos980.erdos_980.variants.erdos_two.lean"
+    },
+    {
+      "module": "FirstMoments",
+      "file": "src/FirstMoments.lean",
+      "bytes": 21017,
+      "sha256": "63a83d232e2afd3886351e8468c375c3282272f9bfedaa2d827067301b4b385b",
+      "git_blob_sha1": "0dff3519f96e7d096816db47477c35adba93dd35",
+      "role": "unconditional first-moment limits and lower pair estimate"
+    },
+    {
+      "module": "IndependentAudit",
+      "file": "src/IndependentAudit.lean",
+      "bytes": 4645,
+      "sha256": "dc61f409a3e7b1ecdbcf58986020c811749bd3086c72e358ba8ff9a09037a7fe",
+      "git_blob_sha1": "5c6b75a89ddbca3343a57c3f9be10ce0a2b32136",
+      "role": "native consumer, floor, square, collision and degree-one-window controls"
+    },
+    {
+      "module": "GraphExtracted",
+      "file": "src/GraphExtracted.lean",
+      "bytes": 1473,
+      "sha256": "1e4b75ddb9a90747e8eef7322c6e1c37abe51ff9fbe5dc78a11305d8ea761346",
+      "git_blob_sha1": "6cf0f1b7ae95da1931c31be4cd487b2f3ab11f7e",
+      "role": "enumeration of the extracted PNT dependency graph"
+    }
+  ],
+  "donor": {
+    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/5619",
+    "author": "@Genbox",
+    "whole_source": {
+      "bytes": 215592,
+      "sha256": "f6c823602d7f9d14ee5669a55399606a6b93ae2d19391c05348405b6d21a44a9",
+      "git_blob": "8ffd41d3fe0f1dccd689e46f4b5a7fc937c04958",
+      "source": "https://github.com/lefttosolve2/open-math-agents/blob/c9fa7b3e6376772822bd048083eaeb5debed11a0/proofs/Erdos980.erdos_980.variants.erdos_two.lean"
+    },
+    "extracted_file": "src/PrimeNumberTheoremDonor.lean",
+    "region": {
+      "first_line": 4,
+      "last_line": 1195,
+      "original_offset": 66,
+      "extraction_offset": 152,
+      "bytes": 61868,
+      "sha256": "697d9636eb034eecc562dca955c0d2d3ba9672182eaf4fddf5989e75dc9b964e",
+      "original_endings": "CRLF"
+    },
+    "comparison_file": "verification/donor-comparison.json",
+    "comparison_file_sha256": "79f022be60e51659bd27eed6f72138112a945978543b570cfc0a2fd61520c58b",
+    "normalized_graph_file": "verification/donor-graph.json.gz",
+    "normalized_graph_gzip_sha256": "826ef1aeb8934a6a88ca8dc47fd7149f3dd3ba129c1ae1ae8865f35cc5864f94",
+    "normalized_graph_sha256": "87085c1649bbefed68419600317616d28c6c7795254a2e30ccd0964eaa51f805"
+  },
+  "native_windows": [
+    "Erdos912.erdos_912.R2.H2.R1.H1",
+    "Erdos912.erdos_912.R2.H2.R1.H2"
+  ],
+  "references": {
+    "original_problem": "https://combinatorica.hu/~p_erdos/1982-08.pdf",
+    "sawin": "https://mathoverflow.net/a/413344",
+    "zagier": "https://doi.org/10.1080/00029890.1997.11990704",
+    "parent_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/27957",
+    "window_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/33918"
+  },
+  "license": "Apache-2.0"
+}
