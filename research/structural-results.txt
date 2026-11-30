@@ -324,3 +324,16 @@ not strongly connected, so it is not an H2 counterexample. It satisfies
 the same connectivity-free local encoding at width5, exposing precisely
 why the width4 method cannot simply scale. Root read and compiled all12
 audits. General H2 for W>=5 remains unresolved.
+
+MSE4941096 — mse-4941096-tournament-action.lean
+An infinite tight graph cannot be strongly connected if its outgoing
+neighborhoods cover those of a finite regular tournament bijectively.
+No periodicity, integer voltage, bandwidth or inverse edge maps are
+assumed. Tightness makes projection injective on the union of first and
+two-step endpoints; this yields triangle and diamond identities. Every
+path normalizes to root-triangle maps followed by a canonical path. The
+finite family of root maps is pairwise equal or absorbing, so its strongly
+connected action is finite. Root reviewed this chain and the exact source
+consumer, then compiled all15 permitted-axiom audits (one axiom-free).
+@thehalvo's prior integer-lift projection idea is credited. A general H2
+candidate has no proved such cover; unrestricted H2 remains open.

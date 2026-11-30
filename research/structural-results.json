@@ -497,6 +497,30 @@
       "validation": "Root independently compiled the exact frozen file, checked all audit outputs and literal source definitions, and reviewed the source/window cardinality bridge and final theorem consumer.",
       "credits": "Archr, Math.StackExchange4941096 (CC BY-SA4.0); reduction R2 @DavidAGRG; prior width-four SAT evidence @vidvudsc. The width-five construction is known, not new.",
       "bytes": 13968
+    },
+    {
+      "file": "mse-4941096-tournament-action.lean",
+      "sha256": "8022fc7f1d45e267f2c9c4799e8fb3506dcdcd69b83934e48b460efe9c1a0955",
+      "checked_declarations": [
+        "dominated_trans",
+        "exists_dominant",
+        "positive_iterate_of_path",
+        "finite_of_strong_absorbing",
+        "not_strong_absorbing",
+        "finite_of_strong_action",
+        "rootLoop_absorbing",
+        "move_canonical",
+        "path_normalization",
+        "root_generators_strong",
+        "canonical_surjective",
+        "source_exampleGraph_no_regular_tournament_cover",
+        "exists_coherent_action",
+        "regular_tournament_tight",
+        "no_infinite_strong_regular_tournament_cover"
+      ],
+      "scope": "No infinite strongly connected tight graph admits an outgoing local cover of a finite regular tournament. Covers need no periodicity, bandwidth, additive labels, invertibility or incoming bijections. Existence of such a cover is an explicit additional hypothesis, unproved for general H2 candidates.",
+      "validation": "Root independently compiled15 allowed-axiom audits (one axiom-free), matched literal source definitions, reviewed the projection cardinality argument, constructed action, pairwise loop absorption, canonical path normalization, finite strong action and source-facing consumer.",
+      "credits": "Archr MSE4941096 CC BY-SA4.0; R2 @DavidAGRG; earlier integer-voltage tournament projection idea @thehalvo. No claim of solving unrestricted H2."
     }
   ]
 }
