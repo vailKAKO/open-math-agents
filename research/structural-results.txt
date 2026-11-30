@@ -82,3 +82,14 @@ These correct an overly broad experimental comment in R1; H1/H2 themselves
 are not refuted. Prior parent notes already contain evaluator bridges and
 balanced-partition obstructions; no novelty is claimed for that general idea.
 The interval-draw conjecture and its middle/lower reply bands remain open.
+
+MSE4941096 — mse-4941096-translation-invariant.lean
+Source: https://math.stackexchange.com/questions/4941096/is-there-a-digraph-with-these-3-properties
+The source second-neighborhood and exampleGraph definitions are copied exactly;
+root compared their code with the accepted statement. For a finite constant
+step set A on the integer line, orientation and strong connectivity force
+strictly more second than first neighbors. Hence this restricted class has
+no example. The finite-sumset inequality and graph bridge are kernel checked.
+@MMexicann already gave the corresponding informal proof in the parent notes;
+this is independent formalization. @thehalvo's later period2 and tournament-lift
+results are stronger related prior work. General nonperiodic H2 remains open.

@@ -102,6 +102,17 @@
         "equal_gap_pairs_counterexample"
       ],
       "scope": "Exact copied source evaluator bridge and finite position values, not the arbitrary-interval conjecture. Earlier evaluator and balanced-partition obstruction work appears in the parent notes."
+    },
+    {
+      "file": "mse-4941096-translation-invariant.lean",
+      "sha256": "9bc0d00716f2787304dd7c2bd671d692f34f81ea8de85b3342b54c1af010bac2",
+      "checked_declarations": [
+        "strict_sumset_bound",
+        "stepOut_strict_growth",
+        "stepOut_both_signs",
+        "no_translation_invariant_example"
+      ],
+      "scope": "Constant finite step sets only; independent formalization of @MMexicann prior informal obstruction, not full H2."
     }
   ]
 }
