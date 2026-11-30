@@ -246,6 +246,18 @@
         "H2_original_three_stage_prefix"
       ],
       "scope": "For m>=3 and odd q>2m+1, H2 holds through indexq-3 after exact positional pivots3,2m+1,q. No later third-stage bands or arbitrary-stage preservation claim."
+    },
+    {
+      "file": "oeis-a190638-prime-fourth.lean",
+      "sha256": "5ded57a6492c908900b78be0435ac1e7ae1c29508af4b0218ba81d8a12014a93",
+      "checked_declarations": [
+        "two_factor_fourth_power_impossible",
+        "three_factor_bound",
+        "three_factor_ne_twice_fourth_power",
+        "not_BCompatible_prime_fourth",
+        "not_term_prime_fourth"
+      ],
+      "scope": "Every prime fourth power is excluded from the exact sequence. Stronger exclusion uses B and the proven modulo4 condition alone; no claim about general exponents or all composites."
     }
   ]
 }

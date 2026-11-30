@@ -219,3 +219,16 @@ Root independently reviewed the budget and source bridge and compiled36
 audit outputs. Prior two-stage results are credited, not claimed new. The
 general lucky diagonal and all later third-stage indices remain unresolved;
 the known arbitrary-pivot counterexample prevents unjustified induction.
+
+A190638 — oeis-a190638-prime-fourth.lean
+For every primep, p^4 is not a term, with no extra hypothesis. The proof
+excludes even the weaker B-plus-modulo4 conjunction. The complement2p^4-1
+has no factor3; every prime dependency chain starts atp and the least
+complementary prime is at least2p+1. Four factors are too large. Two factors
+contradict the parity after quotient bounds; three factors contradict an
+explicit product lower bound. All factor cases are assembled in the source.
+Root independently reviewed both arithmetic cases and their application,
+compared isTerm verbatim with the accepted statement, and compiled all five
+audited results using only permitted axioms. R1/R2 and prior searches retain
+their attribution. Prime powers of exponent>=5 and general composite cases
+remain unresolved; no literature-wide novelty claim is made.
