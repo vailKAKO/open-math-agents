@@ -1,0 +1,7 @@
+'OMA.Erdos402SmoothAudit.diagonal_iff_card_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Erdos402SmoothAudit.diagonal_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Erdos402SmoothAudit.distinct_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Erdos402SmoothAudit.powersOfTwo_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Erdos402SmoothAudit.one_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Erdos402SmoothAudit.eq_singleton_of_card_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]

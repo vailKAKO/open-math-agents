@@ -1,0 +1,64 @@
+{
+  "exhaustive_domain": "subsets of {0,...,16}, cardinality at most 5",
+  "sets_checked": 9402,
+  "admissible_by_cardinality": [
+    [],
+    [
+      [
+        1
+      ]
+    ],
+    [],
+    [],
+    [],
+    [
+      [
+        1,
+        2,
+        4,
+        8,
+        16
+      ]
+    ]
+  ],
+  "relaxed_admissible_counts": [
+    0,
+    1,
+    0,
+    0,
+    4,
+    1
+  ],
+  "five_ordered_witnesses": [
+    [
+      8,
+      1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      16,
+      2
+    ]
+  ],
+  "singleton_ordered_witnesses": [
+    [
+      1,
+      1
+    ]
+  ],
+  "five_test_quotient": "16/5",
+  "reversed_16_1_valid": false,
+  "gcd_of_scaled_control": 2,
+  "weak_p3_equality": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    16
+  ],
+  "zero_diagonal_without_positivity": true
+}

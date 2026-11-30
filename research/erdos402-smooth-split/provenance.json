@@ -1,0 +1,184 @@
+{
+  "targets": [
+    "Erdos402.erdos_402.R1.H2.R1.H1",
+    "Erdos402.erdos_402.R1.H2.R1.H2"
+  ],
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "host_files": {
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "FormalConjectures/ErdosProblems/402.lean": "811801ce4561edd56d752478f894e4db372960d88d98a95e3f1b218aadcf4496",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      ".lake/packages/mathlib/lake-manifest.json": "1009a101f52a9d5d8ca57666f0256bae91abdb693e0f27b5a4622cffcc38cf03",
+      ".lake/packages/mathlib/Mathlib/Data/Nat/Prime/Defs.lean": "617c1a2a927a2a282092f11c8d254036454e7ffa2eab12f8dd16880cf83d0d61",
+      ".lake/packages/mathlib/Mathlib/Data/Nat/Prime/Infinite.lean": "21ada6c086aa96941e8e22fb355feb35dbc6e63f97fc9ec25de21349478b0def"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.402",
+      "file": "src/FormalConjectures/ErdosProblems/402.lean",
+      "bytes": 3034,
+      "sha256": "811801ce4561edd56d752478f894e4db372960d88d98a95e3f1b218aadcf4496",
+      "git_blob": "329feaf11bed2738b393aa93d5231b4c6c173c53",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "file": "src/OMAReductions/R_Erdos402_erdos_402_R1.lean",
+      "bytes": 9015,
+      "sha256": "59503a93394e7a3d5bc267185e2ddc1d2ee8a707d44209f96434c5b5c1d8c569",
+      "git_blob": "4a38bed3a186d9918f0c056a55a4dbfc59278a47",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.ErdosProblems.402",
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1_H2_R1",
+      "file": "src/OMAReductions/R_Erdos402_erdos_402_R1_H2_R1.lean",
+      "bytes": 1088,
+      "sha256": "9fe6c4c5e3de476321c47129d4754e809e3fb534fcfc6b1173fa9b462d4843dd",
+      "git_blob": "a8e737a808aef38c1fb066b77d51b935397b6157",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos402_erdos_402_R1",
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Counterexamples",
+      "file": "src/Counterexamples.lean",
+      "bytes": 5168,
+      "sha256": "f0083d37f5954b86bc27dc26f623cef71339c13c79acd0601156b0e80560b51b",
+      "git_blob": "18e23d64b08d27c93b360db2a3cbedd781d9dc57",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos402_erdos_402_R1_H2_R1"
+      ]
+    },
+    {
+      "module": "NativeControls",
+      "file": "src/NativeControls.lean",
+      "bytes": 2437,
+      "sha256": "b6eb5da9850449160308a830cd309c56ea6271b4fbf9f3fef1c459709d30e173",
+      "git_blob": "b543671ecd657ea39fbaad54f86ba6ae9d575487",
+      "direct_imports": [
+        "Init",
+        "Counterexamples"
+      ]
+    },
+    {
+      "module": "ReviewAudit",
+      "file": "src/ReviewAudit.lean",
+      "bytes": 4613,
+      "sha256": "33b8b39b601286180c82a1cfd762bd88388b609ab9be40cfed731e3fb12ef58f",
+      "git_blob": "391be95dfb3b1e76fe3fc8a16f0ff36721a26326",
+      "direct_imports": [
+        "Init",
+        "NativeControls",
+        "Lean"
+      ]
+    },
+    {
+      "module": "AuditSeal",
+      "file": "src/AuditSeal.lean",
+      "bytes": 490,
+      "sha256": "b1794dc38cffb213fa786fa3f8fd22f84c21a7a9748a629b59ce8be3a383f41b",
+      "git_blob": "5e91c25726dc24f35b6298528267801aa9e33a7f",
+      "direct_imports": [
+        "Init",
+        "ReviewAudit",
+        "Lean"
+      ]
+    }
+  ],
+  "native_clauses": {
+    "parent_H2": {
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "offset": 1979,
+      "bytes": 214,
+      "sha256": "b54eb4f79b2a819928cee1ce19261a9e788fe2d1695e08ab35dc388ff692bfab",
+      "file": "native/parent_H2.txt"
+    },
+    "diagonal_H1": {
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1_H2_R1",
+      "offset": 233,
+      "bytes": 215,
+      "sha256": "6fa0d997a72ee391f6962b80939ca1308d718135807d617e3db606e92da6efb9",
+      "file": "native/diagonal_H1.txt"
+    },
+    "distinct_H2": {
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1_H2_R1",
+      "offset": 450,
+      "bytes": 240,
+      "sha256": "bc4fd323535abaa5371afcf6cdbe720cb4546178882b7a929adf80a466519663",
+      "file": "native/distinct_H2.txt"
+    },
+    "erdos_402": {
+      "module": "FormalConjectures.ErdosProblems.402",
+      "offset": 945,
+      "bytes": 150,
+      "sha256": "6ff1f7811fa6ab41fddb1b9f5888f3d33bb361790ad75aa2b1d484fc5acf2ac3",
+      "file": "native/erdos_402.txt"
+    }
+  },
+  "identities": {
+    "finite_controls.py": "2e746e35b14f9026d8943ff9fc1c936e1b9a5b06d86cfaee8edbf3318016f271",
+    "verification/expected-rational-controls.json": "eb5bc64ad80c44fc556c55c46dc5fd4ab116750f8be2c2cd538da3be760c3c45",
+    "verification/expected-kernel.json": "db9f93a7c306682a380f81dce138add123e28856865597d15800a4501f18a778",
+    "native/parent_H2.txt": "b54eb4f79b2a819928cee1ce19261a9e788fe2d1695e08ab35dc388ff692bfab",
+    "native/diagonal_H1.txt": "6fa0d997a72ee391f6962b80939ca1308d718135807d617e3db606e92da6efb9",
+    "native/distinct_H2.txt": "bc4fd323535abaa5371afcf6cdbe720cb4546178882b7a929adf80a466519663",
+    "native/erdos_402.txt": "6ff1f7811fa6ab41fddb1b9f5888f3d33bb361790ad75aa2b1d484fc5acf2ac3"
+  },
+  "upstream": {
+    "original": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/402.lean",
+    "oma_main": "55f5621eee3efb42ad720ce89c0d769dfb5072ec",
+    "parent": "https://github.com/lefttosolve2/open-math-agents/blob/55f5621eee3efb42ad720ce89c0d769dfb5072ec/reductions/Erdos402.erdos_402.R1.lean",
+    "parent_pull": "https://github.com/lefttosolve2/open-math-agents/pull/4807",
+    "parent_credit": "cosmaticdev",
+    "defining": "https://github.com/lefttosolve2/open-math-agents/blob/55f5621eee3efb42ad720ce89c0d769dfb5072ec/reductions/Erdos402.erdos_402.R1.H2.R1.lean",
+    "defining_pull": "https://github.com/lefttosolve2/open-math-agents/pull/101199",
+    "defining_credit": "vantawhiteout",
+    "worker_frozen_manifest": "73ff5486bb1d53864633029a5cd749be21a2ee7f8d48d311cd3f09f4bee7cf54",
+    "worker_replay_log_sha256": "fbe0e7f3c9c83616b8520b14893df68dbbb751b8a5ed2cb85f85dbe4a844da1f",
+    "new_proof": "vailKAKO AI-assisted number-theory effort",
+    "independent_checks_and_replay": "vailKAKO AI-assisted independent review",
+    "published_original": {
+      "credit": "R. Balasubramanian and K. Soundararajan",
+      "title": "On a conjecture of R. L. Graham",
+      "journal": "Acta Arithmetica 75 (1996), 1–38, Theorem 1.1 on p. 2",
+      "doi": "https://doi.org/10.4064/aa-75-1-1-38",
+      "paper": "https://matwbn.icm.edu.pl/ksiazki/aa/aa75/aa7511.pdf#page=2"
+    },
+    "license": "Apache-2.0"
+  },
+  "status": {
+    "official_checker": "unrun",
+    "upstream_submission": "none",
+    "hosted_ci": "unrun",
+    "affirmative_steps_closed": 0,
+    "remaining_formal_obligation": "NontrivialDistinct for each admissible nonsingleton in the smooth parent."
+  }
+}

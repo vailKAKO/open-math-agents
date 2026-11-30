@@ -1,0 +1,3 @@
+theorem erdos_402 (A : Finset ℕ) (h₁ : 0 ∉ A) (h₂ : A.Nonempty) : ∃ᵉ (a ∈ A) (b ∈ A),
+    a.gcd b ≤ (a / A.card : ℚ) := by
+  sorry

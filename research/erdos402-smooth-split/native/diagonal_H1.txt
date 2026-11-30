@@ -1,0 +1,4 @@
+def H1 : Prop :=
+  ∀ (A : Finset ℕ), 0 ∉ A → A.Nonempty → A.gcd id = 1 →
+    (∀ a ∈ A, ∀ p : ℕ, p.Prime → p ∣ a → 2 * p < A.card) →
+    ∃ a ∈ A, (a.gcd a : ℚ) ≤ (a / A.card : ℚ)

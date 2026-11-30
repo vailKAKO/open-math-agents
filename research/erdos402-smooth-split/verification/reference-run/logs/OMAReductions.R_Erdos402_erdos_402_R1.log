@@ -1,0 +1,6 @@
+<run>/src/OMAReductions/R_Erdos402_erdos_402_R1.lean:146:59: warning: Variable name `hgpos` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hgpos
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "run_id": "run-0uaj61jj",
+  "source_and_output_paths_contained_spaces": true,
+  "checked_input_identities": {
+    "replay.py": "945ecd9950751cf411e7c4df8c63a3ad5ae6d7c09aa2bd940fae764ea31c71e2",
+    "provenance.json": "9cfebf0d77a74e287795b37aebcf46e93e1c44bfb8c0b249dd1fd17401fe56a3",
+    "finite_controls.py": "2e746e35b14f9026d8943ff9fc1c936e1b9a5b06d86cfaee8edbf3318016f271",
+    "verification/expected-rational-controls.json": "eb5bc64ad80c44fc556c55c46dc5fd4ab116750f8be2c2cd538da3be760c3c45",
+    "verification/expected-kernel.json": "db9f93a7c306682a380f81dce138add123e28856865597d15800a4501f18a778",
+    "src/AuditSeal.lean": "b1794dc38cffb213fa786fa3f8fd22f84c21a7a9748a629b59ce8be3a383f41b",
+    "src/Counterexamples.lean": "f0083d37f5954b86bc27dc26f623cef71339c13c79acd0601156b0e80560b51b",
+    "src/FormalConjectures/ErdosProblems/402.lean": "811801ce4561edd56d752478f894e4db372960d88d98a95e3f1b218aadcf4496",
+    "src/NativeControls.lean": "b6eb5da9850449160308a830cd309c56ea6271b4fbf9f3fef1c459709d30e173",
+    "src/OMAReductions/R_Erdos402_erdos_402_R1.lean": "59503a93394e7a3d5bc267185e2ddc1d2ee8a707d44209f96434c5b5c1d8c569",
+    "src/OMAReductions/R_Erdos402_erdos_402_R1_H2_R1.lean": "9fe6c4c5e3de476321c47129d4754e809e3fb534fcfc6b1173fa9b462d4843dd",
+    "src/ReviewAudit.lean": "33b8b39b601286180c82a1cfd762bd88388b609ab9be40cfed731e3fb12ef58f",
+    "native/diagonal_H1.txt": "6fa0d997a72ee391f6962b80939ca1308d718135807d617e3db606e92da6efb9",
+    "native/distinct_H2.txt": "bc4fd323535abaa5371afcf6cdbe720cb4546178882b7a929adf80a466519663",
+    "native/erdos_402.txt": "6ff1f7811fa6ab41fddb1b9f5888f3d33bb361790ad75aa2b1d484fc5acf2ac3",
+    "native/parent_H2.txt": "b54eb4f79b2a819928cee1ce19261a9e788fe2d1695e08ab35dc388ff692bfab"
+  },
+  "compiled_modules": 7,
+  "reference_receipt_sha256": "d590566fc57c3347b1112b8a384d915c2d19ec96bf28f7bed5be31a12da10823",
+  "archived_companion_logs": 16,
+  "independent_inventory_comparison": {
+    "proof_probe_inputs": "frozen proof and review sources using previously compiled prerequisite objects",
+    "final_inputs": "independent rebuilt original and both reducers, all packaged sources fresh",
+    "same_kernel_records": 56,
+    "same_compiler_boundaries": 12,
+    "same_project_routes": 7,
+    "fields_compared": [
+      "name",
+      "module",
+      "kind",
+      "axioms",
+      "catalogue_placeholder",
+      "project_dependencies"
+    ],
+    "preliminary_log_sha256": "36acce5fd1221a95c536e972178bbf8ed74f0571ffbb4dc26976e1d7c5c6e36c",
+    "fresh_log_sha256": "36acce5fd1221a95c536e972178bbf8ed74f0571ffbb4dc26976e1d7c5c6e36c"
+  }
+}

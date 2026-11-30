@@ -1,0 +1,10 @@
+test_catalogue_placeholder_is_rejected_in_a_clean_conclusion (__main__.ReplayControls.test_catalogue_placeholder_is_rejected_in_a_clean_conclusion) ... ok
+test_dropped_private_proof_invalidates_full_inventory (__main__.ReplayControls.test_dropped_private_proof_invalidates_full_inventory) ... ok
+test_equal_bytes_in_another_directory_do_not_satisfy_module_resolution (__main__.ReplayControls.test_equal_bytes_in_another_directory_do_not_satisfy_module_resolution) ... ok
+test_mutated_frozen_source_fails_before_environment_and_old_success_survives (__main__.ReplayControls.test_mutated_frozen_source_fails_before_environment_and_old_success_survives) ... ok
+test_wrong_checkout_creates_separate_failed_receipts (__main__.ReplayControls.test_wrong_checkout_creates_separate_failed_receipts) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.026s
+
+OK

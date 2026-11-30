@@ -1,0 +1,4 @@
+<toolchain>/lib/lean/Init.olean
+<toolchain>/lib/lean/Init.olean
+<run>/lib/OMAReductions/R_Erdos402_erdos_402_R1.olean
+<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean

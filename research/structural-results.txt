@@ -620,3 +620,16 @@ archives the actual receipt,48 subprocess logs, complete census and controls.
 Root read full proof/supplement, review, README, complete driver and auditor;
 verified26source files plus59evidence files and all48log hashes/exits.
 The frozen source inventory and every prior986indexed hash are preserved.
+Erdos402 smooth split — erdos402-smooth-split/README.md
+The native universal diagonal hypothesis fails on {1,2,4,8,16}; the
+universal distinct-pair hypothesis fails on {1}. Both original and parent
+statements hold on these witnesses. Parent equivalence places the case choice
+inside the universal quantifier; NontrivialDistinct for card>=2 remains.
+Seven fresh modules and six separate kernel replays passed after relocation
+in63.552s. All56 declarations audited:53clean and three catalogue controls;
+18 frozen proof declarations include every private/generated kernel constant.
+Independent enumeration checks9402 finite sets and minimum obstruction size5.
+Root read full proof, native controls, reviewer, README, replay driver and
+all43 inventory entries/16 logs; five driver regressions passed.44files
+published with original provenance. No official step-disproof verdict claimed.
+

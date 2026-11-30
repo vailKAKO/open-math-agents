@@ -1,0 +1,11 @@
+Counterexamples to the smooth-case split for Erdős 402
+
+Distributed under the Apache License, Version 2.0. See LICENSE and UPSTREAM-NOTICE.
+
+The Formal Conjectures Authors supplied the 2025 original catalogue module ErdosProblems/402.lean. Its source and copyright notice are unchanged. Guillaume Baud and the Left to Solve contributors supplied the upstream project.
+
+cosmaticdev authored the merged R1 reduction in pull request 4807. This package uses its proof of the singleton case and its positive-member lemma. vantawhiteout authored the nested R1.H2.R1 reduction in pull request 101199. Both reduction files retain their exact source bytes and attribution.
+
+The new counterexamples and parent equivalence were formalized by the vailKAKO AI-assisted number-theory effort. Independent review contributed the native consumers, least-cardinality and zero controls, exhaustive finite examples, and declaration audit. The portable driver adapts the Apache-licensed research/erdos120-unbounded-blocker replay infrastructure.
+
+The original Graham inequality and its published proof are credited in README.md and provenance.json. The paper is linked there. The package includes only source code, documentation and text verification records.

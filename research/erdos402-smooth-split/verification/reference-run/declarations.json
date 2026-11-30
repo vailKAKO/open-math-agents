@@ -1,0 +1,949 @@
+{
+  "module_counts": {
+    "FormalConjectures.ErdosProblems.402": {
+      "kernel": 3,
+      "compiler_names": 0
+    },
+    "OMAReductions.R_Erdos402_erdos_402_R1": {
+      "kernel": 16,
+      "compiler_names": 0
+    },
+    "OMAReductions.R_Erdos402_erdos_402_R1_H2_R1": {
+      "kernel": 3,
+      "compiler_names": 0
+    },
+    "Counterexamples": {
+      "kernel": 18,
+      "compiler_names": 7
+    },
+    "NativeControls": {
+      "kernel": 16,
+      "compiler_names": 5
+    }
+  },
+  "declarations": [
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": true,
+      "kind": "theorem",
+      "module": "FormalConjectures.ErdosProblems.«402»",
+      "name": "Erdos402.erdos_402",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": true,
+      "kind": "theorem",
+      "module": "FormalConjectures.ErdosProblems.«402»",
+      "name": "Erdos402.erdos_402.variants.szegedy_zaharescu_weak",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": true,
+      "kind": "theorem",
+      "module": "FormalConjectures.ErdosProblems.«402»",
+      "name": "Erdos402.erdos_402.variants.equality",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_3",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.H1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.H2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.image_zero_not_mem",
+      "project_dependencies": [
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.gcd_pos",
+      "project_dependencies": [
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.image_card",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.main._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.transfer",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.large_prime",
+      "project_dependencies": [
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.main",
+      "project_dependencies": [
+        "OMA.R_Erdos402_erdos_402_R1.H1",
+        "OMA.R_Erdos402_erdos_402_R1.H2",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.card_one",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.gcd_pos",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_card",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_nonempty",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_zero_not_mem",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.large_prime",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.transfer",
+        "OMA.R_Erdos402_erdos_402_R1.main._proof_1_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.card_one",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.image_nonempty",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one",
+      "project_dependencies": [
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_1",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_2",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_3"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1_H2_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1_H2_R1.H1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1_H2_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1_H2_R1.main",
+      "project_dependencies": [
+        "OMA.R_Erdos402_erdos_402_R1.H2",
+        "OMA.R_Erdos402_erdos_402_R1_H2_R1.H1",
+        "OMA.R_Erdos402_erdos_402_R1_H2_R1.H2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "OMAReductions.R_Erdos402_erdos_402_R1_H2_R1",
+      "name": "OMA.R_Erdos402_erdos_402_R1_H2_R1.H2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small._simp_1_3",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.eq_singleton_of_card_le_four._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "Counterexamples",
+      "name": "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.diagonal_false",
+      "project_dependencies": [
+        "OMA.Erdos402SmoothAudit.diagonal_iff_card_one",
+        "OMA.R_Erdos402_erdos_402_R1_H2_R1.H1",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.powersOfTwo_witness",
+      "project_dependencies": [
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.one_witness",
+      "project_dependencies": [
+        "OMA.Erdos402SmoothAudit.diagonal_iff_card_one",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.NontrivialDistinct",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct",
+      "project_dependencies": [
+        "OMA.Erdos402SmoothAudit.NontrivialDistinct",
+        "OMA.Erdos402SmoothAudit.diagonal_iff_card_one",
+        "OMA.R_Erdos402_erdos_402_R1.H2",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct._proof_1_1",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct._proof_1_2",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.card_one"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one_small",
+      "project_dependencies": [
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "Counterexamples",
+      "name": "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo.eq_1",
+      "project_dependencies": [
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small._simp_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.eq_singleton_of_card_le_four",
+      "project_dependencies": [
+        "OMA.Erdos402SmoothAudit.eq_singleton_of_card_le_four._proof_1_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct._proof_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small",
+      "project_dependencies": [
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small._simp_1_2",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small._simp_1_3"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.distinct_false",
+      "project_dependencies": [
+        "OMA.R_Erdos402_erdos_402_R1_H2_R1.H2",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one_small"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "Counterexamples",
+      "name": "OMA.Erdos402SmoothAudit.diagonal_iff_card_one",
+      "project_dependencies": [
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "definition",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.Erdos402Review.five",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.least_nonsingleton_size._proof_1_1",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.original_at_one",
+      "project_dependencies": [
+        "OMA.Erdos402SmoothAudit.one_witness"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.Erdos402Review.smooth_five._simp_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.Erdos402Review.smooth_five._proof_1_4",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.original_at_five",
+      "project_dependencies": [
+        "OMA.Erdos402SmoothAudit.powersOfTwo_witness",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.original_from_repaired",
+      "project_dependencies": [
+        "OMA.Erdos402SmoothAudit.NontrivialDistinct",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct",
+        "OMA.R_Erdos402_erdos_402_R1.H1",
+        "OMA.R_Erdos402_erdos_402_R1.H2",
+        "OMA.R_Erdos402_erdos_402_R1.main"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.smooth_excludes_zero",
+      "project_dependencies": [
+        "Erdos402Review.smooth_excludes_zero._proof_1_1"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.Erdos402Review.five.eq_1",
+      "project_dependencies": [
+        "_private.NativeControls.0.Erdos402Review.five"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.Erdos402Review.smooth_five",
+      "project_dependencies": [
+        "_private.NativeControls.0.Erdos402Review.five",
+        "_private.NativeControls.0.Erdos402Review.smooth_five._proof_1_4",
+        "_private.NativeControls.0.Erdos402Review.smooth_five._simp_1_2",
+        "_private.NativeControls.0.Erdos402Review.smooth_five._simp_1_3"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.zero_diagonal",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.exact_leaf_pair",
+      "project_dependencies": [
+        "OMA.Erdos402SmoothAudit.diagonal_false",
+        "OMA.Erdos402SmoothAudit.distinct_false",
+        "OMA.R_Erdos402_erdos_402_R1_H2_R1.H1",
+        "OMA.R_Erdos402_erdos_402_R1_H2_R1.H2"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.least_nonsingleton_size._proof_1_2",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "_private.NativeControls.0.Erdos402Review.smooth_five._simp_1_3",
+      "project_dependencies": []
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.least_nonsingleton_size",
+      "project_dependencies": [
+        "_private.NativeControls.0.Erdos402Review.five",
+        "_private.NativeControls.0.Erdos402Review.smooth_five",
+        "Erdos402Review.least_nonsingleton_size._proof_1_1",
+        "Erdos402Review.least_nonsingleton_size._proof_1_2",
+        "OMA.Erdos402SmoothAudit.eq_singleton_of_card_le_four"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "catalogue_placeholder": false,
+      "kind": "theorem",
+      "module": "NativeControls",
+      "name": "Erdos402Review.smooth_excludes_zero._proof_1_1",
+      "project_dependencies": []
+    }
+  ],
+  "compiler_names": [
+    [
+      "Counterexamples",
+      "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one._closed_0",
+      false
+    ],
+    [
+      "Counterexamples",
+      "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo._closed_4",
+      false
+    ],
+    [
+      "Counterexamples",
+      "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo._closed_3",
+      false
+    ],
+    [
+      "Counterexamples",
+      "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo._closed_2",
+      false
+    ],
+    [
+      "Counterexamples",
+      "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo._closed_1",
+      false
+    ],
+    [
+      "Counterexamples",
+      "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo._closed_0",
+      false
+    ],
+    [
+      "Counterexamples",
+      "Multiset.ndinsert._at_._private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo.spec_0",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.Erdos402Review.five._closed_4",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.Erdos402Review.five._closed_3",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.Erdos402Review.five._closed_2",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.Erdos402Review.five._closed_1",
+      false
+    ],
+    [
+      "NativeControls",
+      "_private.NativeControls.0.Erdos402Review.five._closed_0",
+      false
+    ]
+  ],
+  "routes": [
+    {
+      "closure": [
+        "OMA.Erdos402SmoothAudit.diagonal_false",
+        "OMA.Erdos402SmoothAudit.diagonal_iff_card_one",
+        "OMA.R_Erdos402_erdos_402_R1_H2_R1.H1",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small._simp_1_2",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo_small._simp_1_3"
+      ],
+      "root": "OMA.Erdos402SmoothAudit.diagonal_false"
+    },
+    {
+      "closure": [
+        "OMA.Erdos402SmoothAudit.distinct_false",
+        "OMA.R_Erdos402_erdos_402_R1_H2_R1.H2",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one_small"
+      ],
+      "root": "OMA.Erdos402SmoothAudit.distinct_false"
+    },
+    {
+      "closure": [
+        "Erdos402Review.original_at_one",
+        "OMA.Erdos402SmoothAudit.diagonal_iff_card_one",
+        "OMA.Erdos402SmoothAudit.one_witness",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.one",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem"
+      ],
+      "root": "Erdos402Review.original_at_one"
+    },
+    {
+      "closure": [
+        "Erdos402Review.original_at_five",
+        "OMA.Erdos402SmoothAudit.powersOfTwo_witness",
+        "_private.Counterexamples.0.OMA.Erdos402SmoothAudit.powersOfTwo"
+      ],
+      "root": "Erdos402Review.original_at_five"
+    },
+    {
+      "closure": [
+        "OMA.Erdos402SmoothAudit.NontrivialDistinct",
+        "OMA.Erdos402SmoothAudit.diagonal_iff_card_one",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct",
+        "OMA.R_Erdos402_erdos_402_R1.H2",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct._proof_1_1",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct._proof_1_2",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.card_one",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem"
+      ],
+      "root": "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct"
+    },
+    {
+      "closure": [
+        "Erdos402Review.least_nonsingleton_size",
+        "_private.NativeControls.0.Erdos402Review.five",
+        "_private.NativeControls.0.Erdos402Review.smooth_five",
+        "Erdos402Review.least_nonsingleton_size._proof_1_1",
+        "Erdos402Review.least_nonsingleton_size._proof_1_2",
+        "OMA.Erdos402SmoothAudit.eq_singleton_of_card_le_four",
+        "_private.NativeControls.0.Erdos402Review.smooth_five._proof_1_4",
+        "_private.NativeControls.0.Erdos402Review.smooth_five._simp_1_2",
+        "_private.NativeControls.0.Erdos402Review.smooth_five._simp_1_3",
+        "OMA.Erdos402SmoothAudit.eq_singleton_of_card_le_four._proof_1_1"
+      ],
+      "root": "Erdos402Review.least_nonsingleton_size"
+    },
+    {
+      "closure": [
+        "Erdos402Review.original_from_repaired",
+        "OMA.Erdos402SmoothAudit.NontrivialDistinct",
+        "OMA.Erdos402SmoothAudit.diagonal_iff_card_one",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct",
+        "OMA.R_Erdos402_erdos_402_R1.H1",
+        "OMA.R_Erdos402_erdos_402_R1.H2",
+        "OMA.R_Erdos402_erdos_402_R1.main",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct._proof_1_1",
+        "OMA.Erdos402SmoothAudit.parent_iff_nontrivialDistinct._proof_1_2",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.card_one",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.gcd_pos",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_card",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_nonempty",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_zero_not_mem",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.large_prime",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.pos_of_mem",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.transfer",
+        "OMA.R_Erdos402_erdos_402_R1.main._proof_1_1",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_1",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_2",
+        "OMA.R_Erdos402_erdos_402_R1.Glue.image_gcd_eq_one._proof_1_3"
+      ],
+      "root": "Erdos402Review.original_from_repaired"
+    }
+  ],
+  "catalogue_positive_controls": [
+    "Erdos402.erdos_402",
+    "Erdos402.erdos_402.variants.equality",
+    "Erdos402.erdos_402.variants.szegedy_zaharescu_weak"
+  ]
+}
