@@ -1,0 +1,59 @@
+{
+  "sampled_slopes": [
+    "1",
+    "5/4",
+    "3/2",
+    "7/4",
+    "2"
+  ],
+  "sampled_open_hole_volume": "5/64",
+  "full_pattern_bad_slopes_in_unit_interval_volume": "1/64",
+  "omitted_slope": "9/8",
+  "omitted_slope_first_value": "9/2",
+  "tail_lower_bound": "9",
+  "largest_hole_endpoint": "1025/128",
+  "geometric_prefix_lengths": [
+    "0",
+    "1/4",
+    "3/8",
+    "7/16",
+    "15/32",
+    "31/64",
+    "63/128",
+    "127/256",
+    "255/512",
+    "511/1024",
+    "1023/2048",
+    "2047/4096",
+    "4095/8192"
+  ],
+  "budgets": [
+    {
+      "hole_volume": "1",
+      "bad_slope_volume": "1/4"
+    },
+    {
+      "hole_volume": "2",
+      "bad_slope_volume": "1/2"
+    },
+    {
+      "hole_volume": "5",
+      "bad_slope_volume": "1"
+    }
+  ],
+  "negative_stage_endpoint": [
+    "-1/2",
+    "-2"
+  ],
+  "zero_scale_stages_checked": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

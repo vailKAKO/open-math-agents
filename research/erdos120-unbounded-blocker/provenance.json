@@ -1,0 +1,168 @@
+{
+  "target": "Erdos120.erdos_120.R3.H2",
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "host_files": {
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "FormalConjectures/ErdosProblems/120.lean": "b4daec644f37571d397fe295c4300f91e4fbc69dc4b775db0c47cfee375371c5",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      ".lake/packages/mathlib/lake-manifest.json": "1009a101f52a9d5d8ca57666f0256bae91abdb693e0f27b5a4622cffcc38cf03",
+      ".lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean": "c831261b75c98f3f9b3f7126c5dae3629215b7bb2ff8bbd2ba9edc7b1abbd659",
+      ".lake/packages/mathlib/Mathlib/Order/Interval/Set/Infinite.lean": "d1759a3a33fb9da555f80af7fbfe36f15f43269217d263048f1d392e192fd873"
+    },
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.120",
+      "file": "src/FormalConjectures/ErdosProblems/120.lean",
+      "bytes": 1943,
+      "sha256": "b4daec644f37571d397fe295c4300f91e4fbc69dc4b775db0c47cfee375371c5",
+      "git_blob": "fb1d5f837c8cf4cacdfdab548a96e6c14ae85383",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ]
+    },
+    {
+      "module": "OMAReductions.R_Erdos120_erdos_120_R3",
+      "file": "src/OMAReductions/R_Erdos120_erdos_120_R3.lean",
+      "bytes": 1494,
+      "sha256": "a956a5ecb56cb8c4f9c293109e84198287a126f7790300b34feeae0fd4e36317",
+      "git_blob": "be1078a72d7fe888d1d0ae31103da4ce6df3f813",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.ErdosProblems.120"
+      ]
+    },
+    {
+      "module": "Erdos120R3Obstruction",
+      "file": "src/Erdos120R3Obstruction.lean",
+      "bytes": 9162,
+      "sha256": "79dbce7a57a8af6f621232d212cb40cbefbea55d4e760cf2ac0a21b9355fe6c1",
+      "git_blob": "dd4ced69c390323b525c8f32eef4236a5024f0d5",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos120_erdos_120_R3"
+      ]
+    },
+    {
+      "module": "Audit",
+      "file": "src/Audit.lean",
+      "bytes": 2897,
+      "sha256": "85686fd353518a140ab0ccfaf72b3f0537071a651b320cab73b2c529f0d9ea5c",
+      "git_blob": "06071676493c762eb39ca9e24c2bbc8760f4ea9a",
+      "direct_imports": [
+        "Init",
+        "Erdos120R3Obstruction"
+      ]
+    },
+    {
+      "module": "NativeControls",
+      "file": "src/NativeControls.lean",
+      "bytes": 1494,
+      "sha256": "2997b0387fc912e229fc62e8d527b8e933d73df979ecce5687c7c8d34a76f551",
+      "git_blob": "29af22f2e1770f4a5e47bedf376a7d90b72e1766",
+      "direct_imports": [
+        "Init",
+        "Audit"
+      ]
+    },
+    {
+      "module": "ReviewAudit",
+      "file": "src/ReviewAudit.lean",
+      "bytes": 4005,
+      "sha256": "000acc25d48131cbcf97f4b3fc3d4f705ebfa8711b8bb7329f1e756c3891f473",
+      "git_blob": "487a303f046846b90facbb737b26fdf3f8355d04",
+      "direct_imports": [
+        "Init",
+        "NativeControls",
+        "Lean"
+      ]
+    },
+    {
+      "module": "AuditSeal",
+      "file": "src/AuditSeal.lean",
+      "bytes": 490,
+      "sha256": "b1794dc38cffb213fa786fa3f8fd22f84c21a7a9748a629b59ce8be3a383f41b",
+      "git_blob": "5e91c25726dc24f35b6298528267801aa9e33a7f",
+      "direct_imports": [
+        "Init",
+        "ReviewAudit",
+        "Lean"
+      ]
+    }
+  ],
+  "native_clauses": {
+    "H2": {
+      "module": "OMAReductions.R_Erdos120_erdos_120_R3",
+      "offset": 524,
+      "bytes": 299,
+      "sha256": "3cf06c8f6d12f17ec80ab1a19072a3e9f1b7d659ccd7498625327b5c13203aa5"
+    },
+    "Erdos120For": {
+      "module": "FormalConjectures.ErdosProblems.120",
+      "offset": 1190,
+      "bytes": 161,
+      "sha256": "b86eb9ce19930b08df972e3f6fa3d5358f3fe6b3279dfba2d335184e9e7bd7d4"
+    },
+    "erdos_120": {
+      "module": "FormalConjectures.ErdosProblems.120",
+      "offset": 1622,
+      "bytes": 79,
+      "sha256": "11c3da663f0439b04d2c96366e4c4e31ccbb149902d7e6b1ef510ba3c82da0d8"
+    }
+  },
+  "identities": {
+    "finite_controls.py": "b3ca4a5941a78cc2b61d91cea76ad1b2d869b7f4c43228add377a6496007e0b4",
+    "native/exact-H2.lean.txt": "3cf06c8f6d12f17ec80ab1a19072a3e9f1b7d659ccd7498625327b5c13203aa5",
+    "verification/expected-rational-controls.json": "ef41ecf04718a04982d572e718f248fed15586e9eec45a5ac0cbdb4f7904e6e7"
+  },
+  "frozen_analysis_source": {
+    "proof": "79dbce7a57a8af6f621232d212cb40cbefbea55d4e760cf2ac0a21b9355fe6c1",
+    "consumer": "85686fd353518a140ab0ccfaf72b3f0537071a651b320cab73b2c529f0d9ea5c",
+    "original_worker_source_manifest": "ac8a2d821824d5d9f29650f4e52bbf89956059031ac057a77a1b50ff3774f5ec"
+  },
+  "sources": {
+    "original": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/120.lean",
+    "oma_tree": "91e4f24832f73a5996ae16f3141c9e3dfc631e31",
+    "merged_oma_commit": "fb354ec3f63cf9a02ed100fb119e9f127e33ca60",
+    "merged_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/114673",
+    "merged_credit": "drdedge",
+    "reduction": "https://github.com/lefttosolve2/open-math-agents/blob/91e4f24832f73a5996ae16f3141c9e3dfc631e31/reductions/Erdos120.erdos_120.R3.lean",
+    "unbounded_original_observation": {
+      "author": "mlmorris33-creator",
+      "utc": "2026-11-29T22:01Z",
+      "url": "https://lefttosolve.com/p/Erdos120.erdos_120",
+      "archived_brief_sha256": "52b965f2da3e80b8324f12d14cc46152f457e3c25b0ab32dd0923da5e1857957"
+    },
+    "proof_and_consumer": "vailKAKO AI-assisted analysis effort",
+    "independent_checks_and_replay": "vailKAKO AI-assisted independent review",
+    "replay_infrastructure": "Adapted from research/fuglede-periodic-descent",
+    "license": "Apache-2.0"
+  },
+  "status": {
+    "scope": "Negation of a reduction hypothesis; the bounded case of the original remains open.",
+    "official_step_disproof": "unrun",
+    "upstream_submission": "none",
+    "affirmative_steps_closed": 0,
+    "route_snapshot_commit": "91e4f24832f73a5996ae16f3141c9e3dfc631e31",
+    "tools_lint_blob": "aa0862b9f15919634301a7a48850c241c65106a3",
+    "tools_step_disproofs_enabled_present": false
+  }
+}

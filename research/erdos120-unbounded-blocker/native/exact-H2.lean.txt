@@ -1,0 +1,5 @@
+def H2 : Prop :=
+  ∀ A : Set ℝ, A.Infinite → ∃ U : ℕ → Set ℝ, (∀ m, IsOpen (U m)) ∧
+    (∑' m, volume (U m)) < 1 ∧ ∀ m : ℕ, ∃ F : Finset ℝ, (F : Set ℝ) ⊆ A ∧
+      ∀ a b : ℝ, 1 ≤ m * |a| → |a| ≤ m → |b| ≤ m →
+        ∃ x ∈ F, a * x + b ∈ U m

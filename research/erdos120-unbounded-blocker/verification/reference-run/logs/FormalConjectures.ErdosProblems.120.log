@@ -1,0 +1,2 @@
+<run>/src/FormalConjectures/ErdosProblems/120.lean:48:8: warning: declaration uses `sorry`
+<run>/src/FormalConjectures/ErdosProblems/120.lean:55:8: warning: declaration uses `sorry`

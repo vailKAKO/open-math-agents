@@ -6451,6 +6451,246 @@
       "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
       "package": "serre-prime-quotient-dimension",
       "scope": "Exact complete-regular-local prime-quotient dimension leaf proved by accepted donor assembly; original nonnegativity and parent strict-dimension vanishing remain. Modular kernel replay only; retained single-file source exceeds catalogue size cap."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/NOTICE",
+      "sha256": "ff1b3aa8ef706ea45dc678a55a0844a42ef1faf72a1d723fe4fff454bb9ccab0",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/README.md",
+      "sha256": "f9fb846a44d031bf2ee8bbc72079fe6c28f1b18fcc5e11ea2e1776a9b428b265",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/REVIEW.md",
+      "sha256": "7856756146528af0531156c33684343a55bb066a1b71719cb708929c2e090e4e",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/SHA256SUMS",
+      "sha256": "b5917005488d930feeb01fbb891f0820c3959536c4f4eae87857af3fa41aa157",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/UPSTREAM-NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/finite_controls.py",
+      "sha256": "b3ca4a5941a78cc2b61d91cea76ad1b2d869b7f4c43228add377a6496007e0b4",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/native/exact-H2.lean.txt",
+      "sha256": "3cf06c8f6d12f17ec80ab1a19072a3e9f1b7d659ccd7498625327b5c13203aa5",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/provenance.json",
+      "sha256": "19592575b839079b5e45c45e53bc420d76a5a09a94df6e654ec4063517d301f1",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/replay.py",
+      "sha256": "1bc5a20ee4e13c08b6ae488917b51fa1ca59a73c1a086149abafdd41754da92c",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/src/Audit.lean",
+      "sha256": "85686fd353518a140ab0ccfaf72b3f0537071a651b320cab73b2c529f0d9ea5c",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/src/AuditSeal.lean",
+      "sha256": "b1794dc38cffb213fa786fa3f8fd22f84c21a7a9748a629b59ce8be3a383f41b",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/src/Erdos120R3Obstruction.lean",
+      "sha256": "79dbce7a57a8af6f621232d212cb40cbefbea55d4e760cf2ac0a21b9355fe6c1",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/src/FormalConjectures/ErdosProblems/120.lean",
+      "sha256": "b4daec644f37571d397fe295c4300f91e4fbc69dc4b775db0c47cfee375371c5",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/src/NativeControls.lean",
+      "sha256": "2997b0387fc912e229fc62e8d527b8e933d73df979ecce5687c7c8d34a76f551",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/src/OMAReductions/R_Erdos120_erdos_120_R3.lean",
+      "sha256": "a956a5ecb56cb8c4f9c293109e84198287a126f7790300b34feeae0fd4e36317",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/src/ReviewAudit.lean",
+      "sha256": "000acc25d48131cbcf97f4b3fc3d4f705ebfa8711b8bb7329f1e756c3891f473",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/driver-regressions.log",
+      "sha256": "084c02ebfa86521776b4f4eb0e665e906d1bb1e87330738e4b5d12516bca30fe",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/expected-rational-controls.json",
+      "sha256": "ef41ecf04718a04982d572e718f248fed15586e9eec45a5ac0cbdb4f7904e6e7",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/declarations.json",
+      "sha256": "ef9d75b406d5398b022f3f1628589a99e75533cafa33507ac1635a04911c4ff3",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/Audit.deps",
+      "sha256": "5a8e6ad4bda84b71fb481604fd86ee989de5aa8325d4b62f79765f4153ec2d46",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/Audit.log",
+      "sha256": "796a3d7ff92a66de692eb3267efcf95c54fa8bfe50b1950f236b2206e85fa130",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/AuditSeal.deps",
+      "sha256": "83ae1a0f6d29f409e4cb94b779a5be06692724cba9205ad6f224ee6913995b7b",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/AuditSeal.log",
+      "sha256": "ce7370a5d1cd91b70c0ca48e35f2edae89a4c44278176123a49acbb8b124feef",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/Erdos120R3Obstruction.deps",
+      "sha256": "1db977eedbb8525d42d0be41d309d8f2066b6047f53ae8b85ff40795ec8bfb84",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/Erdos120R3Obstruction.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/FormalConjectures.ErdosProblems.120.deps",
+      "sha256": "a19f580f24467f89806a79395ec4a7cc5426eb71bace5680f29b80dc818d353c",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/FormalConjectures.ErdosProblems.120.log",
+      "sha256": "78e75f85898c6fa03e1180efe930245a4298f0e32e5b39c0d75d29b157d2556d",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/NativeControls.deps",
+      "sha256": "e6d5f79e0e7c399e32408c9d20c21dd56f7ccd23700a782ff4a9f674e86af517",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/NativeControls.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/OMAReductions.R_Erdos120_erdos_120_R3.deps",
+      "sha256": "875d7d4df225623e42ac639fcc55500567c0b38ba9da906f92096c14a68dd071",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/OMAReductions.R_Erdos120_erdos_120_R3.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/ReviewAudit.deps",
+      "sha256": "bf97b6a27dd709227ff411cad23fb1a480b64ab61ada200dc61096c8fc0dd942",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/ReviewAudit.log",
+      "sha256": "02c659e0f243c9caaee559c6b0b15dd949bb72730bf99512d31972eee3a3b447",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/finite-controls.log",
+      "sha256": "ef41ecf04718a04982d572e718f248fed15586e9eec45a5ac0cbdb4f7904e6e7",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/logs/kernel.log",
+      "sha256": "7035901d0100da9e7a1ce85ace18db93494e46679a6679868282e828fb11b232",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/rational-controls.json",
+      "sha256": "ef41ecf04718a04982d572e718f248fed15586e9eec45a5ac0cbdb4f7904e6e7",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/reference-run/receipt.json",
+      "sha256": "fed1c96992cfc9f88efd9fe2271e0045b75f07edd9e2bff65a94a59e23b133e1",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/relocation.json",
+      "sha256": "25a8a4af692f26a4f95858deec98be366ae6daac9bd5641ceedd1f3a4e69e925",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos120-unbounded-blocker/verification/test_replay.py",
+      "sha256": "bb4de24274c6a69d7daec60aa31c9890c566b888fb6afabf9f53ec5b3c795783",
+      "package": "erdos120-unbounded-blocker",
+      "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
     }
   ]
 }

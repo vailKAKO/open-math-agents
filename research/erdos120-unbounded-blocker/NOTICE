@@ -1,0 +1,11 @@
+An unbounded pattern refutes the stage blocker for Erdős 120
+
+Distributed under the Apache License, Version 2.0. See LICENSE and UPSTREAM-NOTICE.
+
+The Formal Conjectures Authors supplied FormalConjectures/ErdosProblems/120.lean. Its 2026 copyright notice and complete original source are retained.
+
+Guillaume Baud and the Left to Solve contributors supplied the upstream project. drdedge authored the merged R3 reduction in pull request 114673. The package retains that reduction byte for byte. The observation that [0,1] witnesses the original statement for every unbounded pattern appears in the parent note posted by mlmorris33-creator on 29 November 2026 at 22:01 UTC.
+
+The vailKAKO AI-assisted analysis effort supplied Erdos120R3Obstruction.lean and Audit.lean. Independent review contributed the native boundary checks, declaration audit, rational examples and replay evidence. The portable driver adapts the Apache-licensed replay infrastructure in the same research repository's fuglede-periodic-descent package.
+
+Pinned source links, revisions, hashes, and the archived parent-brief identity appear in provenance.json.

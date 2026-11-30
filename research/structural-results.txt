@@ -594,3 +594,15 @@ independent review, README and complete driver, verified35files, retained
 source pins and11logs, and reran five driver regressions. The867587-byte
 single file exceeds the524288-byte catalogue cap; modular kernel evidence
 does not establish official acceptance. Contributor credits are retained.
+
+Erdos120 stage blocker — erdos120-unbounded-blocker/README.md
+The unbounded pattern{4*2^n} refutes exact merged R3.H2 while satisfying
+the original with[0,1]. One slope avoids the whole pattern, hence every
+finite sample, under the native hole budget. BoundedBlockers remains an
+explicit premise of the repaired parent route; original unresolved here.
+Seven fresh modules and six separate kernel replays passed in61.812s
+after relocation. All34 kernel declarations audited:32clean and two
+original catalogue sorryAx controls. Root read full proof/consumer,
+independent review, native controls, README and complete replay driver;
+verified40files/16logs and reran four meaningful driver regressions.
+Research only: no official step-disproof verdict or affirmative closure.
