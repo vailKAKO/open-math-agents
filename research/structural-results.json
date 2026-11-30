@@ -1459,6 +1459,180 @@
       "sha256": "6bafca592c933da8a904f67a394bcf6f0bd501b0fc7d06449365bec70ed74d0a",
       "package": "erdos912-moments",
       "scope": "Conditional inclusion-exclusion moment criterion for the two registered windows; higher-moment convergence and coefficient decay remain assumptions."
+    },
+    {
+      "file": "fuglede-primepower/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/README.md",
+      "sha256": "e621abeb01acd5e9923c84af150a4014392801212369fcde13f64bd3feabba47",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/SHA256SUMS",
+      "sha256": "72a6eaad771fa0a2aa5e105c2a0308c9c9ea3fca1eea2f5624c13a1e813e9914",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/provenance.json",
+      "sha256": "a497631cf8c10c003aafe928f756f57ec6446cc8b15af5b46d596a104287db96",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/replay.py",
+      "sha256": "919e49a0fe921a54ec7932c4b34b5b608e7f4bf18a077ec2123aa540e42fee17",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/FormalConjectures/Wikipedia/Fuglede.lean",
+      "sha256": "dc6adc0f52c79bba603a383b03b225071cc1999c68c6e6a3ea22e3647d997b52",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/FugledePrimePower.lean",
+      "sha256": "0126ecee877f7dda49bc77902e8ce12257d3c45be6828e3a1576c5a09d65afaf",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/IndependentChecks.lean",
+      "sha256": "3c217fbdbdbf0eaf33de49c3352f0ca53f3ac5b3a022c2047003ddd003af19c0",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1.lean",
+      "sha256": "da4c54a9ec05fdc71e240b55bf599132f658338117f142ecd9698df4827f524a",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.lean",
+      "sha256": "7613608acf851452c4c846aba9e81f0a3a0bf6d9348c00577d964fa14d05476c",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/OMAReductions/R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.lean",
+      "sha256": "772f79a2bee7f03f13e9ceafc755692071177e1b02fe54807fc0fc43e05d83a1",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/ProofAxioms.lean",
+      "sha256": "569a8cb3186ce7a58de0f96863ab0314f642c86a81bf33f5376b77f9119e4a00",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/ReviewControls.lean",
+      "sha256": "53b7ef97b20d0f74e61383e824584abc0ca64d1b71c83cdc6c46436a3de864d1",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/src/ReviewDependencies.lean",
+      "sha256": "d6c2cf5b294683f61802ceab99a1b2d377dacaf8b495bc33f9737181011eae5c",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/exact_small.py",
+      "sha256": "a577d3e9f3042e7d33a48eda7236b60ad5eb2e7009a41b24e40a5f0676f46e75",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/FormalConjectures.Wikipedia.Fuglede.log",
+      "sha256": "1717b167dcfd08699e84bd4a248dc21efb1f7494dfd39614a87d1d5d8d1e8e94",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/FugledePrimePower.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/IndependentChecks.log",
+      "sha256": "35387ae8beef4cfbd77ffdc7da871fd1357eb310b3d65464d015290dd7e4bec6",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/OMAReductions.R_Fuglede_FugledeConjecture_variants_dim_1_R1_H4_R1_H2_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/ProofAxioms.log",
+      "sha256": "22897ed434014e0c0ed0188ab17dd19110f822971a968d95b21fb55becb4bc01",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/ReviewControls.log",
+      "sha256": "024672928d73d2f1ca3cfe7ba77737d9f32696269cdd1389ac644c00fcbb03cf",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/ReviewDependencies.log",
+      "sha256": "93b161cf64bc42f5195410448edd3d6a69a703953c6b25110ad752de923c0207",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/receipt.json",
+      "sha256": "8d69299a6b1bb13df69d3244b7e45a1d0738c9ae1c5f6b55c2f596ce5eefc1a7",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reference-run/small_cyclic_groups.log",
+      "sha256": "c7108415e46be4d66b67377f81cf0eaa0f1796e5ccb8bb6784867ed66f6bf6c0",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/reporting-tests.txt",
+      "sha256": "69881e7bcd8fa420582521bffad3e6e1333f807ea24e04103599c8c14cc1f9c0",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
+    },
+    {
+      "file": "fuglede-primepower/verification/test_replay.py",
+      "sha256": "cd3f24a0415e81a2afb7b8a853d7b33562fd0c9bf4cf976bffd4121b1ad22c00",
+      "package": "fuglede-primepower",
+      "scope": "One complement chosen from the common spectrum for all eligible sets at N=p^n; arbitrary mixed-prime moduli remain outside this package."
     }
   ]
 }

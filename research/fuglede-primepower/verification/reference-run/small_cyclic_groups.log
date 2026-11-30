@@ -1,0 +1,74 @@
+[
+  {
+    "p": 2,
+    "exponent": 0,
+    "N": 1,
+    "spectra_checked": 2,
+    "spectra_with_eligible_W": 1,
+    "spectra_without_eligible_W": 1,
+    "eligible_ordered_K_W_pairs": 1
+  },
+  {
+    "p": 2,
+    "exponent": 1,
+    "N": 2,
+    "spectra_checked": 4,
+    "spectra_with_eligible_W": 3,
+    "spectra_without_eligible_W": 1,
+    "eligible_ordered_K_W_pairs": 5
+  },
+  {
+    "p": 2,
+    "exponent": 2,
+    "N": 4,
+    "spectra_checked": 16,
+    "spectra_with_eligible_W": 11,
+    "spectra_without_eligible_W": 5,
+    "eligible_ordered_K_W_pairs": 33
+  },
+  {
+    "p": 2,
+    "exponent": 3,
+    "N": 8,
+    "spectra_checked": 256,
+    "spectra_with_eligible_W": 59,
+    "spectra_without_eligible_W": 197,
+    "eligible_ordered_K_W_pairs": 337
+  },
+  {
+    "p": 3,
+    "exponent": 1,
+    "N": 3,
+    "spectra_checked": 8,
+    "spectra_with_eligible_W": 4,
+    "spectra_without_eligible_W": 4,
+    "eligible_ordered_K_W_pairs": 10
+  },
+  {
+    "p": 3,
+    "exponent": 2,
+    "N": 9,
+    "spectra_checked": 512,
+    "spectra_with_eligible_W": 40,
+    "spectra_without_eligible_W": 472,
+    "eligible_ordered_K_W_pairs": 244
+  },
+  {
+    "p": 5,
+    "exponent": 1,
+    "N": 5,
+    "spectra_checked": 32,
+    "spectra_with_eligible_W": 6,
+    "spectra_without_eligible_W": 26,
+    "eligible_ordered_K_W_pairs": 26
+  },
+  {
+    "p": 7,
+    "exponent": 1,
+    "N": 7,
+    "spectra_checked": 128,
+    "spectra_with_eligible_W": 8,
+    "spectra_without_eligible_W": 120,
+    "eligible_ordered_K_W_pairs": 50
+  }
+]

@@ -1,0 +1,9 @@
+test_bad_checkout_gets_new_failed_receipt (__main__.ReceiptTests.test_bad_checkout_gets_new_failed_receipt) ... ok
+test_edited_math_source_fails_before_environment (__main__.ReceiptTests.test_edited_math_source_fails_before_environment) ... ok
+test_late_compiler_failure_retains_partial_evidence (__main__.ReceiptTests.test_late_compiler_failure_retains_partial_evidence) ... ok
+test_missing_extra_or_unexpected_axioms_fail (__main__.ReceiptTests.test_missing_extra_or_unexpected_axioms_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.164s
+
+OK
