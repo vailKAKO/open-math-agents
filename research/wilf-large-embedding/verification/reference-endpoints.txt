@@ -1,0 +1,96 @@
+'WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'WilfNumericalSemigroupConjecture.wilf_conjecture_embedding_dim_le_three' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.H2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WilfLargeEmbedding.large_multiplicity_leaf_from_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilfLargeEmbedding.large_multiplicity_leaf_iff_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.multiplicity [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.decomposable [propext]
+DECL_AXIOMS WilfLargeEmbedding.apery [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.positiveApery [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.decomposableApery [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.multiplicity_spec [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.multiplicity_le [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.mem_apery_iff [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.apery_lt [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.mem_positiveApery_iff [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.apery_le_of_same_residue [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.residue_inj [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.exists_apery_of_residue [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.apery_card [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.zero_mem_apery [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.positiveApery_card [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.multiplicity_indecomposable [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.embeddingDim_eq_apery_atoms [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.decomposable_card [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.apery_of_add_mem_apery [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.decomposable_apery_witness [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.sporadics [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.mem_sporadics [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.card_sporadics [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.columnBefore [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.columnBefore_remainder [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.columnBefore_quotient_lt [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.columnBefore_mem_submonoid [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.card_columnBefore [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.columnBefore_disjoint [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.card_columnBefore_triple [propext,
+ Classical.choice,
+ Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.threeColumns [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.card_threeColumns [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.mem_threeColumns_remainders [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.mem_threeColumns_tail [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.columnBefore_subset_whole_blocks [propext,
+ Classical.choice,
+ Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.columnBefore_subset_last_block [propext,
+ Classical.choice,
+ Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.threeColumns_subset_sporadics [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.extendedColumns [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.card_extendedColumns [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.extendedColumns_subset_sporadics [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.extendedColumns_count_le_sporadicCount [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.PeakCounting.peak [propext]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.PeakCounting.count_peaks [propext,
+ Classical.choice,
+ Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.peak [propext]
+DECL_AXIOMS WilfLargeEmbedding.wilf_of_few_decomposables [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.quotient_bound [propext, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.quotient_sum_bound [propext, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.remainder_sum_lt_of_quotient_sum_eq [propext, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_full_counts [propext, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_counts_and_tail [propext, Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.pred_conductor_not_mem [propext,
+ Classical.choice,
+ Quot.sound]
+DECL_AXIOMS _private.WilfLargeEmbedding.0.WilfLargeEmbedding.wilf_with_many_decomposables [propext,
+ Classical.choice,
+ Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.large_multiplicity_leaf_from_complement [propext, Classical.choice, Quot.sound]
+DECL_AXIOMS WilfLargeEmbedding.large_multiplicity_leaf_iff_complement [propext, Classical.choice, Quot.sound]
+ENDPOINT WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim reachable=7618 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+ENDPOINT WilfLargeEmbedding.large_multiplicity_leaf_from_complement reachable=7620 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+ENDPOINT WilfLargeEmbedding.large_multiplicity_leaf_iff_complement reachable=7622 axioms=[propext,
+ Classical.choice,
+ Quot.sound]

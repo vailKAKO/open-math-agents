@@ -1,0 +1,1125 @@
+{
+  "schema_version": 1,
+  "run_id": "run-_60m5x81",
+  "status": "passed",
+  "started_utc": "2026-11-30T14:24:18+00:00",
+  "current_stage": "complete",
+  "modules": [
+    {
+      "module": "FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup",
+      "source_sha256": "b80e3bfc854545fb857551b25cf135d666bf8d28093ce4f45ff8e0e46d76f6c3",
+      "bytes": 3488,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.05,
+        "log": "logs/FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup.deps",
+        "log_sha256": "8df5d8d5b1e6bb1a126d57e173c308c69b751b0feeebe71c93e06c29a0e48db7"
+      },
+      "private_imports": [],
+      "external_imports": [
+        "Init",
+        "Mathlib.Algebra.Group.Submonoid.Operations",
+        "Mathlib.Data.Set.Card",
+        "Mathlib.Order.Lattice.Nat"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 1.238,
+        "log": "logs/FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup.log",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "object_sha256": "ee8f745a0ec01af40ab1795d0743c24c150ee32de17787f61910e93dfcbe5be0",
+      "printed_axioms": {}
+    },
+    {
+      "module": "FormalConjecturesForMathlib",
+      "source_sha256": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+      "bytes": 20155,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.053,
+        "log": "logs/FormalConjecturesForMathlib.deps",
+        "log_sha256": "6a424f2504940ce1320488aa1771d4c44171753b3964e2ed937fb6a07a6f89d0"
+      },
+      "private_imports": [
+        "FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup"
+      ],
+      "external_imports": [
+        "FormalConjecturesForMathlib.Algebra.GCDMonoid.Finset",
+        "FormalConjecturesForMathlib.Algebra.GradedMonoid",
+        "FormalConjecturesForMathlib.Algebra.Group.Action.Pointwise.Set.Basic",
+        "FormalConjecturesForMathlib.Algebra.Group.GrowthFunction",
+        "FormalConjecturesForMathlib.Algebra.Group.Indicator",
+        "FormalConjecturesForMathlib.Algebra.Group.Pointwise.Finset.Basic",
+        "FormalConjecturesForMathlib.Algebra.Homology.DerivedCategory.Ext.GradedAlgebra",
+        "FormalConjecturesForMathlib.Algebra.MvPolynomial.PoissonBracket",
+        "FormalConjecturesForMathlib.Algebra.MvPolynomial.RegularFunction",
+        "FormalConjecturesForMathlib.Algebra.Order.Group.Pointwise.Interval",
+        "FormalConjecturesForMathlib.Algebra.Polynomial.Algebra",
+        "FormalConjecturesForMathlib.Algebra.Polynomial.Basic",
+        "FormalConjecturesForMathlib.Algebra.Polynomial.HasseDeriv",
+        "FormalConjecturesForMathlib.Algebra.Polynomial.Irreducible",
+        "FormalConjecturesForMathlib.Algebra.Powerfree",
+        "FormalConjecturesForMathlib.Algebra.QuadraticAlgebra.Instances",
+        "FormalConjecturesForMathlib.Algebra.Ring.PythagorasNumber",
+        "FormalConjecturesForMathlib.Algebra.WeylAlgebra",
+        "FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.GlobalPeriod",
+        "FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.MinimalDiscriminant",
+        "FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.Regulator",
+        "FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.Tamagawa",
+        "FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.TateShafarevich",
+        "FormalConjecturesForMathlib.AlgebraicGeometry.ProjectiveSpace",
+        "FormalConjecturesForMathlib.AlgebraicGeometry.VectorBundle",
+        "FormalConjecturesForMathlib.Analysis.Asymptotics.Basic",
+        "FormalConjecturesForMathlib.Analysis.Equidistribution.ModOne",
+        "FormalConjecturesForMathlib.Analysis.Fourier.SpectralSets",
+        "FormalConjecturesForMathlib.Analysis.HasGaps",
+        "FormalConjecturesForMathlib.Analysis.Matrix.Spectrum",
+        "FormalConjecturesForMathlib.Analysis.MvPolynomial.MahlerMeasure",
+        "FormalConjecturesForMathlib.Analysis.Real.Cardinality",
+        "FormalConjecturesForMathlib.Analysis.SpecialFunctions.AdditiveCharacter",
+        "FormalConjecturesForMathlib.Analysis.SpecialFunctions.Log.Basic",
+        "FormalConjecturesForMathlib.Analysis.SpecialFunctions.LogIntegral",
+        "FormalConjecturesForMathlib.Analysis.SpecialFunctions.NthRoot",
+        "FormalConjecturesForMathlib.Combinatorics.AP.Basic",
+        "FormalConjecturesForMathlib.Combinatorics.Additive.Basis",
+        "FormalConjecturesForMathlib.Combinatorics.Additive.Convolution",
+        "FormalConjecturesForMathlib.Combinatorics.Additive.Coset",
+        "FormalConjecturesForMathlib.Combinatorics.Additive.DifferenceBasis",
+        "FormalConjecturesForMathlib.Combinatorics.Additive.GowersNorm",
+        "FormalConjecturesForMathlib.Combinatorics.Additive.RestrictedSumset",
+        "FormalConjecturesForMathlib.Combinatorics.Additive.VCDim",
+        "FormalConjecturesForMathlib.Combinatorics.Basic",
+        "FormalConjecturesForMathlib.Combinatorics.Digraph.Tournament",
+        "FormalConjecturesForMathlib.Combinatorics.DistinctSubsetProducts",
+        "FormalConjecturesForMathlib.Combinatorics.Enumerative.Partition.Basic",
+        "FormalConjecturesForMathlib.Combinatorics.Hypergraph.Basic",
+        "FormalConjecturesForMathlib.Combinatorics.Hypergraph.Extremal",
+        "FormalConjecturesForMathlib.Combinatorics.Hypergraph.Finite",
+        "FormalConjecturesForMathlib.Combinatorics.Hypergraph.Uniform",
+        "FormalConjecturesForMathlib.Combinatorics.LatinSquare",
+        "FormalConjecturesForMathlib.Combinatorics.LimitObjects.Graphon",
+        "FormalConjecturesForMathlib.Combinatorics.LimitObjects.Tournamenton",
+        "FormalConjecturesForMathlib.Combinatorics.Ramsey",
+        "FormalConjecturesForMathlib.Combinatorics.Ramsey.Diagonal",
+        "FormalConjecturesForMathlib.Combinatorics.Roommates",
+        "FormalConjecturesForMathlib.Combinatorics.SetFamily.PropertyB",
+        "FormalConjecturesForMathlib.Combinatorics.SetFamily.Sunflower",
+        "FormalConjecturesForMathlib.Combinatorics.SetFamily.UnionFree",
+        "FormalConjecturesForMathlib.Combinatorics.SetFamily.VCDim",
+        "FormalConjecturesForMathlib.Combinatorics.SetTheory.PartitionRelation",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.AnnihilationNumber",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Balanced",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Boundary",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Chordal",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Circumference",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Coloring.List",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Coloring.Vertex",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.CompleteGraphEdgeCount",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Connectivity",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Cvetkovic",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Cycle",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.CycleRank",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Decomposition",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Degeneracy",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Degrees",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.DiamExtra",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Domination",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Eccentricity",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.EdgeColouring",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.FractionalAlpha",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.FractionalChromaticNumber",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.HarmonicIndex",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.HomDensity",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Homogeneous",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Hypercube",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Independence",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Induced",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.InducedTreeNeighborhood",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Johnson",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.LargestInducedTree",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.LovaszTheta",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Matching",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Mycielski",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.PathCover",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Petersen",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Prod",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.QuasiLineGraph",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Ramsey",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Residue",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Saturation",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SizeRamsey",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SpanningTree",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SubgraphIsomorphism",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SzegedIndex",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Temperature",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.TotalColouring",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.UnitDistancePlaneGraph",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.VertexDistance",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.WellTotallyDominated",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.WienerIndex",
+        "FormalConjecturesForMathlib.Combinatorics.StableMarriage",
+        "FormalConjecturesForMathlib.Combinatorics.StableMarriage.Unbalanced",
+        "FormalConjecturesForMathlib.Combinatorics.YoungDiagram",
+        "FormalConjecturesForMathlib.Computability.AutomaticSequence",
+        "FormalConjecturesForMathlib.Computability.BitstringEncoding",
+        "FormalConjecturesForMathlib.Computability.Complexity",
+        "FormalConjecturesForMathlib.Computability.DFA",
+        "FormalConjecturesForMathlib.Computability.Primrec",
+        "FormalConjecturesForMathlib.Computability.TuringMachine.BusyBeavers",
+        "FormalConjecturesForMathlib.Computability.TuringMachine.Notation",
+        "FormalConjecturesForMathlib.Computability.TuringMachine.PostTuringMachine",
+        "FormalConjecturesForMathlib.Data.Bool.Basic",
+        "FormalConjecturesForMathlib.Data.Finset.Card",
+        "FormalConjecturesForMathlib.Data.Finset.Powerset",
+        "FormalConjecturesForMathlib.Data.Finset.Prod",
+        "FormalConjecturesForMathlib.Data.Finset.ReciprocalSum",
+        "FormalConjecturesForMathlib.Data.Int.IntermediateValue",
+        "FormalConjecturesForMathlib.Data.Int.Order.Basic",
+        "FormalConjecturesForMathlib.Data.Nat.Factorization.Basic",
+        "FormalConjecturesForMathlib.Data.Nat.Full",
+        "FormalConjecturesForMathlib.Data.Nat.Init",
+        "FormalConjecturesForMathlib.Data.Nat.MaxPrimeFac",
+        "FormalConjecturesForMathlib.Data.Nat.PerfectPower",
+        "FormalConjecturesForMathlib.Data.Nat.Prime.Composite",
+        "FormalConjecturesForMathlib.Data.Nat.Prime.Defs",
+        "FormalConjecturesForMathlib.Data.Nat.Prime.Finset",
+        "FormalConjecturesForMathlib.Data.Nat.Prime.Infinite",
+        "FormalConjecturesForMathlib.Data.Nat.Prime.Nth",
+        "FormalConjecturesForMathlib.Data.Nat.Squarefree",
+        "FormalConjecturesForMathlib.Data.Real.Constants",
+        "FormalConjecturesForMathlib.Data.Real.NearestInt",
+        "FormalConjecturesForMathlib.Data.Set.CountUpTo",
+        "FormalConjecturesForMathlib.Data.Set.Density",
+        "FormalConjecturesForMathlib.Data.Set.Interval",
+        "FormalConjecturesForMathlib.Data.Set.Triplewise",
+        "FormalConjecturesForMathlib.Data.Sym.Sym2",
+        "FormalConjecturesForMathlib.Data.ZMod.Fp",
+        "FormalConjecturesForMathlib.Data.ZMod.PerfectDifferenceSet",
+        "FormalConjecturesForMathlib.Dynamics.SymbolicDynamics.BlockComplexity",
+        "FormalConjecturesForMathlib.FieldTheory.AbsoluteGaloisGroup",
+        "FormalConjecturesForMathlib.FieldTheory.MilnorKTheory",
+        "FormalConjecturesForMathlib.FieldTheory.MvRatFunc.Defs",
+        "FormalConjecturesForMathlib.Geometry.2d",
+        "FormalConjecturesForMathlib.Geometry.3d",
+        "FormalConjecturesForMathlib.Geometry.Euclidean",
+        "FormalConjecturesForMathlib.Geometry.Group.Hyperbolic",
+        "FormalConjecturesForMathlib.Geometry.Group.WordMetric",
+        "FormalConjecturesForMathlib.Geometry.Group.WordProd",
+        "FormalConjecturesForMathlib.Geometry.Manifold.LieGroupPresentation",
+        "FormalConjecturesForMathlib.Geometry.Metric",
+        "FormalConjecturesForMathlib.Geometry.OrdinaryLines",
+        "FormalConjecturesForMathlib.GroupTheory.DerivedLength",
+        "FormalConjecturesForMathlib.GroupTheory.ElementOrders",
+        "FormalConjecturesForMathlib.GroupTheory.GroupAction.InvolutionFixedPoints",
+        "FormalConjecturesForMathlib.GroupTheory.GroupAction.MovedPoints",
+        "FormalConjecturesForMathlib.GroupTheory.GroupAction.OrbitCounts",
+        "FormalConjecturesForMathlib.GroupTheory.GroupAction.TransitivityDegree",
+        "FormalConjecturesForMathlib.GroupTheory.PrimeDivisors",
+        "FormalConjecturesForMathlib.GroupTheory.RationalClasses",
+        "FormalConjecturesForMathlib.GroupTheory.SubgroupCounts",
+        "FormalConjecturesForMathlib.GroupTheory.Torsion",
+        "FormalConjecturesForMathlib.InformationTheory.FiniteEntropy",
+        "FormalConjecturesForMathlib.Lean.Elab.InfoTree.Util",
+        "FormalConjecturesForMathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+        "FormalConjecturesForMathlib.LinearAlgebra.GeneralLinearGroup",
+        "FormalConjecturesForMathlib.LinearAlgebra.QuadraticForm.UInvariant",
+        "FormalConjecturesForMathlib.LinearAlgebra.SpecialLinearGroup",
+        "FormalConjecturesForMathlib.Logic.Equiv.Fin.Rotate",
+        "FormalConjecturesForMathlib.ModelTheory.Decidability",
+        "FormalConjecturesForMathlib.ModelTheory.Encoding",
+        "FormalConjecturesForMathlib.ModelTheory.Real",
+        "FormalConjecturesForMathlib.NumberTheory.AdditionChain",
+        "FormalConjecturesForMathlib.NumberTheory.AdditiveComplement",
+        "FormalConjecturesForMathlib.NumberTheory.AdditivelyComplete",
+        "FormalConjecturesForMathlib.NumberTheory.AlmostPrime",
+        "FormalConjecturesForMathlib.NumberTheory.Amicable",
+        "FormalConjecturesForMathlib.NumberTheory.AntichainPowers",
+        "FormalConjecturesForMathlib.NumberTheory.ArithmeticFunction.PrimeSeries",
+        "FormalConjecturesForMathlib.NumberTheory.AutomaticNumber",
+        "FormalConjecturesForMathlib.NumberTheory.AutomorphicForm.BorelJacquet",
+        "FormalConjecturesForMathlib.NumberTheory.AutomorphicForm.BorelJacquet.CenterAction",
+        "FormalConjecturesForMathlib.NumberTheory.AutomorphicForm.BorelJacquet.LieDeriv",
+        "FormalConjecturesForMathlib.NumberTheory.AutomorphicForm.BorelJacquet.Subgroups",
+        "FormalConjecturesForMathlib.NumberTheory.BeurlingPrimes",
+        "FormalConjecturesForMathlib.NumberTheory.Carmichael",
+        "FormalConjecturesForMathlib.NumberTheory.CoveringSystem",
+        "FormalConjecturesForMathlib.NumberTheory.DiophantineApproximation.ZNumber",
+        "FormalConjecturesForMathlib.NumberTheory.DirichletCharacter.Basic",
+        "FormalConjecturesForMathlib.NumberTheory.Divisors",
+        "FormalConjecturesForMathlib.NumberTheory.ExpansionEntropy",
+        "FormalConjecturesForMathlib.NumberTheory.Harmonic",
+        "FormalConjecturesForMathlib.NumberTheory.Lacunary",
+        "FormalConjecturesForMathlib.NumberTheory.LegendreSymbol.Basic",
+        "FormalConjecturesForMathlib.NumberTheory.MultiplicativelyIndependent",
+        "FormalConjecturesForMathlib.NumberTheory.NormalNumber",
+        "FormalConjecturesForMathlib.NumberTheory.NumberField.FundamentalDiscriminant",
+        "FormalConjecturesForMathlib.NumberTheory.NumberField.Quadratic",
+        "FormalConjecturesForMathlib.NumberTheory.PerfectNumber",
+        "FormalConjecturesForMathlib.NumberTheory.PisotNumber",
+        "FormalConjecturesForMathlib.NumberTheory.PolygonalNumber",
+        "FormalConjecturesForMathlib.NumberTheory.PracticalNumbers",
+        "FormalConjecturesForMathlib.NumberTheory.PrimeGap",
+        "FormalConjecturesForMathlib.NumberTheory.PrimesInAP",
+        "FormalConjecturesForMathlib.NumberTheory.Primitive",
+        "FormalConjecturesForMathlib.NumberTheory.PrimitivePrimeDivisor",
+        "FormalConjecturesForMathlib.NumberTheory.Refactorable",
+        "FormalConjecturesForMathlib.NumberTheory.RiemannZetaZeros",
+        "FormalConjecturesForMathlib.NumberTheory.SierpinskiNumber",
+        "FormalConjecturesForMathlib.NumberTheory.SmoothScale",
+        "FormalConjecturesForMathlib.NumberTheory.Untouchable",
+        "FormalConjecturesForMathlib.NumberTheory.WallSunSunPrimes",
+        "FormalConjecturesForMathlib.NumberTheory.WieferichPrime",
+        "FormalConjecturesForMathlib.Order.Bounds.Basic",
+        "FormalConjecturesForMathlib.Order.Filter.Cofinite",
+        "FormalConjecturesForMathlib.Order.Filter.atTopBot.Finset",
+        "FormalConjecturesForMathlib.Order.Interval.Finset.Basic",
+        "FormalConjecturesForMathlib.Order.Interval.Finset.Nat",
+        "FormalConjecturesForMathlib.Order.Nat",
+        "FormalConjecturesForMathlib.Order.Unimodular",
+        "FormalConjecturesForMathlib.Probability.FiniteMethod",
+        "FormalConjecturesForMathlib.RepresentationTheory.CharacterDegree",
+        "FormalConjecturesForMathlib.RepresentationTheory.Homological.ContCohomology.Sha",
+        "FormalConjecturesForMathlib.RingTheory.Bialgebra.Cohomology",
+        "FormalConjecturesForMathlib.RingTheory.Bialgebra.TrivialModule",
+        "FormalConjecturesForMathlib.RingTheory.CohenMacaulayModule",
+        "FormalConjecturesForMathlib.RingTheory.Ideal.Basic",
+        "FormalConjecturesForMathlib.RingTheory.Ideal.Defs",
+        "FormalConjecturesForMathlib.RingTheory.Ideal.Maximal",
+        "FormalConjecturesForMathlib.RingTheory.IntersectionMultiplicity",
+        "FormalConjecturesForMathlib.RingTheory.MvPolynomial.LexPlusPowers",
+        "FormalConjecturesForMathlib.RingTheory.Noetherian.Defs",
+        "FormalConjecturesForMathlib.RingTheory.SystemOfParameters",
+        "FormalConjecturesForMathlib.RingTheory.Valuation.LocalUniformization",
+        "FormalConjecturesForMathlib.SetTheory.Cardinal.Arithmetic",
+        "FormalConjecturesForMathlib.SetTheory.Cardinal.Continuum",
+        "FormalConjecturesForMathlib.SetTheory.Cardinal.ContinuumHypothesis",
+        "FormalConjecturesForMathlib.SetTheory.Cardinal.SimpleGraph",
+        "FormalConjecturesForMathlib.SetTheory.Ordinal.PartitionRelation",
+        "FormalConjecturesForMathlib.Tactic.Linter.Term",
+        "FormalConjecturesForMathlib.Topology.AbsoluteNeighborhoodRetract",
+        "FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Group",
+        "FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Order",
+        "FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Real",
+        "FormalConjecturesForMathlib.Topology.CardinalInvariants",
+        "FormalConjecturesForMathlib.Topology.Discrete",
+        "FormalConjecturesForMathlib.Topology.GDelta",
+        "FormalConjecturesForMathlib.Topology.Homogeneous",
+        "FormalConjecturesForMathlib.Topology.LebesgueCoveringDimension",
+        "FormalConjecturesForMathlib.Topology.MetricSpace.GromovProduct",
+        "FormalConjecturesForMathlib.Topology.MetricSpace.Hyperbolic",
+        "FormalConjecturesForMathlib.Topology.MetricSpace.MetricSeparated",
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 3.735,
+        "log": "logs/FormalConjecturesForMathlib.log",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "object_sha256": "35bc8032d3903f9f1d1b67813d8757cb01e062fa453b4d5a650157d80b7cc44f",
+      "printed_axioms": {}
+    },
+    {
+      "module": "FormalConjecturesUtil",
+      "source_sha256": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "bytes": 1636,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.049,
+        "log": "logs/FormalConjecturesUtil.deps",
+        "log_sha256": "ba095a574b3e4a50e6fbb19e3ee11b6f545a93cb98ef5dcec69c871d7ab648de"
+      },
+      "private_imports": [
+        "FormalConjecturesForMathlib"
+      ],
+      "external_imports": [
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Eccentricity",
+        "FormalConjecturesForMathlib.Combinatorics.SimpleGraph.VertexDistance",
+        "FormalConjecturesUtil.Linters.AMSLinter",
+        "FormalConjecturesUtil.Linters.CategoryDocstringLinter",
+        "FormalConjecturesUtil.Linters.CategoryLinter",
+        "FormalConjecturesUtil.Linters.CopyrightLinter",
+        "FormalConjecturesUtil.Linters.ExistsImplicationLinter",
+        "FormalConjecturesUtil.Linters.FormalProofLinter",
+        "FormalConjecturesUtil.Linters.ImportLinter",
+        "FormalConjecturesUtil.Linters.LatexDocstringLinter",
+        "FormalConjecturesUtil.Linters.ModuleDocstringLinter",
+        "FormalConjecturesUtil.Linters.NamespaceLinter",
+        "FormalConjecturesUtil.Linters.StubLinter",
+        "Init",
+        "Mathlib"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 4.441,
+        "log": "logs/FormalConjecturesUtil.log",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "object_sha256": "b3f90115a7754dfaaca6b0c0578d851425fdb84243f94265773f340aad3199b5",
+      "printed_axioms": {}
+    },
+    {
+      "module": "FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture",
+      "source_sha256": "f6f3fe8071cac76de187fc88b0c0b588fe78548cc3a69eea309ddbed56bf3621",
+      "bytes": 5343,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.051,
+        "log": "logs/FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture.deps",
+        "log_sha256": "5f2b881282e054476b0e89a9552caf5622417da8f01d4a62681fcc02ca753ea0"
+      },
+      "private_imports": [
+        "FormalConjecturesUtil"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 4.687,
+        "log": "logs/FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture.log",
+        "log_sha256": "e166df023d6e9b6fa2c9119656e380f70cd49fb1b37890b564e7afb58d5cb294"
+      },
+      "warnings": [
+        {
+          "line": 97,
+          "column": 8,
+          "message": "declaration uses `sorry`"
+        },
+        {
+          "line": 104,
+          "column": 8,
+          "message": "declaration uses `sorry`"
+        }
+      ],
+      "object_sha256": "16caf0d1ec7f418a88cb9e317f7a4295d77c59c66bdb6bc49dff8930025c8e2e",
+      "printed_axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2",
+      "source_sha256": "52f6eec8b42c1e5a4ea9b8e6b17afff4ba8abf6af1c2eb712d4ce567005d3185",
+      "bytes": 1482,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.048,
+        "log": "logs/OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.deps",
+        "log_sha256": "2dc43b3c2ccfb8814d06074a619ec390b2a0824920568f62d170c9f8c1758a6a"
+      },
+      "private_imports": [
+        "FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 5.005,
+        "log": "logs/OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.log",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "object_sha256": "703aaf6a8d0a83e400dc58ecc53154e378487fa9d12562b07a8738493da015b0",
+      "printed_axioms": {}
+    },
+    {
+      "module": "WilfLargeEmbedding",
+      "source_sha256": "8f2b8c98b886bccc994aae59f89c15f8640dfaccf3f47544aaa31c35ec458295",
+      "bytes": 35801,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.05,
+        "log": "logs/WilfLargeEmbedding.deps",
+        "log_sha256": "856a7568c47093ae519f1a8fc1b5b15499ca3aaf144668d9fe51ee55caf64c2b"
+      },
+      "private_imports": [
+        "OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 6.95,
+        "log": "logs/WilfLargeEmbedding.log",
+        "log_sha256": "760dea017cdf9be110e4dbd683b0f7f57b33da68a167d2c8bc150b286e46c795"
+      },
+      "warnings": [],
+      "object_sha256": "a20322be2a4d9fae7f0bcca7edc711b83b89a43eb40c108bc8800c92f72b24e2",
+      "printed_axioms": {
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.quotient_sum_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.remainder_sum_lt_of_quotient_sum_eq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_full_counts": [
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_counts_and_tail": [
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.wilf_of_few_decomposables": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.wilf_with_many_decomposables": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.large_multiplicity_leaf_from_complement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.large_multiplicity_leaf_iff_complement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "AcceptedDonor",
+      "source_sha256": "59b2ab064f9e0f4fbcaebab02e047b673f4f38fbb0278b31836ab1aa00cedc2d",
+      "bytes": 13464,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.049,
+        "log": "logs/AcceptedDonor.deps",
+        "log_sha256": "2dc43b3c2ccfb8814d06074a619ec390b2a0824920568f62d170c9f8c1758a6a"
+      },
+      "private_imports": [
+        "FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 6.301,
+        "log": "logs/AcceptedDonor.log",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "warnings": [],
+      "object_sha256": "c2b9fc4825470f3c4462c2cbc601b8cfe2a3d7c485a1ee36dbaabdce6ab6337b",
+      "printed_axioms": {}
+    },
+    {
+      "module": "NativeControls",
+      "source_sha256": "f4b539ac88a10709fdea3c44d8e47c1ba8ea659b200d42fbfd21d445e64e89c5",
+      "bytes": 10935,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.048,
+        "log": "logs/NativeControls.deps",
+        "log_sha256": "08f92bae3f15ba39e2da673afb6407adea698a4b83f83a0315429cc4b05f5d74"
+      },
+      "private_imports": [
+        "WilfLargeEmbedding"
+      ],
+      "external_imports": [
+        "Init"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 7.617,
+        "log": "logs/NativeControls.log",
+        "log_sha256": "183b0e17bb17aaea7bedf548fab02af4993a6c54c6169334ca366a5fb59a7ea0"
+      },
+      "warnings": [],
+      "object_sha256": "6bd6b0c2ac743ea91a13791a858d899f3bfaea2ff795aff6991e86daa06baeac",
+      "printed_axioms": {
+        "WilfReviewExamples.all_naturals": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewExamples.ordinary_family": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewExamples.few_two_decomposable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewExamples.quotient_equal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewExamples.strict_extra": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewExamples.strict_no_extra": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewExamples.complement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewExamples.sparse_tail_at_e": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewExamples.column_examples": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "BranchArithmetic",
+      "source_sha256": "e03d747894f314f550e898d6d2e39e5cc5ee4fd0c4a2ef4374b12cc91af67e2a",
+      "bytes": 1096,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.049,
+        "log": "logs/BranchArithmetic.deps",
+        "log_sha256": "f708ed7e00e090fa490b768311d1fe487887bb3224fbe41182fa10dd301f4153"
+      },
+      "private_imports": [],
+      "external_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 4.805,
+        "log": "logs/BranchArithmetic.log",
+        "log_sha256": "38f03fd0039516b5ddb2c83ad9158c8c83fc1350c42dcdc9203a4abbab4fd8f1"
+      },
+      "warnings": [],
+      "object_sha256": "e0707ec4f1ced048ac27f3f2895d383919477c36b95dfdb897451990488e2993",
+      "printed_axioms": {
+        "WilfReviewArithmetic.base_margin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewArithmetic.full_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfReviewArithmetic.exceptional_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "EndpointAudit",
+      "source_sha256": "200372f587f7f21e373802e70d9f0de1f3ccee60eab554329bfeca626a9a1327",
+      "bytes": 7224,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.049,
+        "log": "logs/EndpointAudit.deps",
+        "log_sha256": "f3c01e0fd209154694832d58037aad4275c06a32d7b6ddead2ddee5d61c84ea2"
+      },
+      "private_imports": [
+        "WilfLargeEmbedding"
+      ],
+      "external_imports": [
+        "Init",
+        "Lean"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 5.313,
+        "log": "logs/EndpointAudit.log",
+        "log_sha256": "d41d722a7f1f5da822b5624f752202058ea03b3bb28034f069af2267915bd8f9"
+      },
+      "warnings": [],
+      "object_sha256": "c28522628475abe7a7a648234e6aa7ab18f8edfe931e357a21f957a522ff0baa",
+      "printed_axioms": {
+        "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "WilfNumericalSemigroupConjecture.wilf_conjecture_embedding_dim_le_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.main": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.H2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.large_multiplicity_leaf_from_complement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.large_multiplicity_leaf_iff_complement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "written_axioms": {
+        "WilfLargeEmbedding.multiplicity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.decomposable": [
+          "propext"
+        ],
+        "WilfLargeEmbedding.apery": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.positiveApery": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.decomposableApery": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.multiplicity_spec": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.multiplicity_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.mem_apery_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.apery_lt": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.mem_positiveApery_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.apery_le_of_same_residue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.residue_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.exists_apery_of_residue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.apery_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.zero_mem_apery": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.positiveApery_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.multiplicity_indecomposable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.embeddingDim_eq_apery_atoms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.decomposable_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.apery_of_add_mem_apery": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.decomposable_apery_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.sporadics": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.mem_sporadics": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.card_sporadics": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.columnBefore": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.columnBefore_remainder": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.columnBefore_quotient_lt": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.columnBefore_mem_submonoid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.card_columnBefore": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.columnBefore_disjoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.card_columnBefore_triple": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.threeColumns": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.card_threeColumns": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.mem_threeColumns_remainders": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.mem_threeColumns_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.columnBefore_subset_whole_blocks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.columnBefore_subset_last_block": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.threeColumns_subset_sporadics": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.extendedColumns": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.card_extendedColumns": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.extendedColumns_subset_sporadics": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.extendedColumns_count_le_sporadicCount": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.PeakCounting.peak": [
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.PeakCounting.count_peaks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.peak": [
+          "propext"
+        ],
+        "WilfLargeEmbedding.wilf_of_few_decomposables": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.quotient_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.quotient_sum_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.remainder_sum_lt_of_quotient_sum_eq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_full_counts": [
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_counts_and_tail": [
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.pred_conductor_not_mem": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.wilf_with_many_decomposables": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.large_multiplicity_leaf_from_complement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WilfLargeEmbedding.large_multiplicity_leaf_iff_complement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "closures": {
+        "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim": {
+          "file": "audits/WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim.txt",
+          "count": 7618,
+          "sha256": "78e6ea568bd0560cb0f75cdace42a4ea8512986aa971f3c73adc1137d39b6adb"
+        },
+        "WilfLargeEmbedding.large_multiplicity_leaf_from_complement": {
+          "file": "audits/WilfLargeEmbedding.large_multiplicity_leaf_from_complement.txt",
+          "count": 7620,
+          "sha256": "d3b86bc833b9845f95bc395eaf868051803cc4447c5e5c280c1d848d419d9231"
+        },
+        "WilfLargeEmbedding.large_multiplicity_leaf_iff_complement": {
+          "file": "audits/WilfLargeEmbedding.large_multiplicity_leaf_iff_complement.txt",
+          "count": 7622,
+          "sha256": "5f50befcba824072c690efb8342596fdc0eabcb643e3365b0246b18846a13760"
+        }
+      }
+    },
+    {
+      "module": "DonorAudit",
+      "source_sha256": "1d873464c79fbb531320d3446c4743ac2024163cba2eb45eec34dc71c645e0e8",
+      "bytes": 3549,
+      "dependencies": {
+        "exit": 0,
+        "seconds": 0.049,
+        "log": "logs/DonorAudit.deps",
+        "log_sha256": "c3e926f98481d93c56277c824f8fd75955c449c17e27c8382044a649aa55294d"
+      },
+      "private_imports": [
+        "WilfLargeEmbedding",
+        "AcceptedDonor"
+      ],
+      "external_imports": [
+        "Init",
+        "Lean"
+      ],
+      "compiler": {
+        "exit": 0,
+        "seconds": 5.202,
+        "log": "logs/DonorAudit.log",
+        "log_sha256": "0436c79fee5888c3d2e2ee0cb43faedfa80f40765958588e7eab2975879f42f7"
+      },
+      "warnings": [],
+      "object_sha256": "ef38788ef497894b5afa3967a1b25eee1f72ee11d710416211770a7fbad9a10c",
+      "printed_axioms": {},
+      "matching_types_and_bodies": [
+        "WilfLargeEmbedding.PeakCounting.count_peaks",
+        "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_1",
+        "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_2",
+        "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_3",
+        "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_4",
+        "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_5",
+        "WilfLargeEmbedding.PeakCounting.peak"
+      ],
+      "donor_and_copy_axioms": {
+        "peak": [
+          "propext"
+        ],
+        "count_peaks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "donor_imports": {
+        "file": "audits/peak-imports.txt",
+        "count": 5030,
+        "sha256": "01db5c4d9d16de3f9ed651c555d5cf20a73ccf053370b74687dfe77ad1a7b1e7"
+      }
+    }
+  ],
+  "threads": 2,
+  "driver_sha256": "dae6c8c6de64c5c8dda0b006134ceb3aecc1884dab33d8f6ed4d42a760b97184",
+  "release_manifest_sha256": "71e36962b80727a15097e28aee81b53f98dd9085ac1d8c5db2461bd1fd34e189",
+  "provenance_sha256": "9e471dc38a74a18c64ad64083f6ba5cdb20e467fa0b486e260a132539671154d",
+  "slices": {
+    "donor_excerpt": {
+      "bytes": 1751,
+      "sha256": "3c62f3c08ad933faddbea8b8032732c5b29ac5e81d7267516d21e65c00d7eedc",
+      "git_blob": "6640dd5c18306f12d428e60cdeca9ffcbd6bac9f"
+    },
+    "R2_H2": {
+      "bytes": 184,
+      "sha256": "c2c54382d2c582a1cbc4c9de06cbfda500315ed1f20e58f966b67eb15aa90e95",
+      "git_blob": "dcb8a8cebbb367d68430e9a99d88ba4c9052d704"
+    }
+  },
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    },
+    "lean_version": "4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "open_math_agents": "340d8c0de490475f5fed9113d92e7dce18bbf0d7",
+    "accepted_donor_revision": "40a289617a438da709fbbf4378771add070a9429"
+  },
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "external_cache": [
+    "Lean standard library",
+    "pinned Mathlib and Lake packages",
+    "FC support siblings and utility submodules"
+  ],
+  "kernel_replay": {
+    "exit": 0,
+    "seconds": 31.025,
+    "log": "logs/kernel.log",
+    "log_sha256": "6634a3c6d9bdd05ff2b31652ce8e223516beb3d17c7b4f809977bb98760adff1",
+    "origin": "this invocation",
+    "modules": [
+      "FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture",
+      "FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup",
+      "OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2",
+      "WilfLargeEmbedding"
+    ]
+  },
+  "finite_controls": {
+    "independent": {
+      "exit": 0,
+      "seconds": 1.328,
+      "log": "logs/independent.log",
+      "log_sha256": "c0de75c7dc6d7b92bd791e0303445e9ee9e9f62c1e39124fe7e4aac45b7c4b26"
+    },
+    "compare_probe": {
+      "exit": 0,
+      "seconds": 0.978,
+      "log": "logs/compare_probe.log",
+      "log_sha256": "6d28bd02ee7268dbb89b7d53e435c86cf6f68c05f781bdc75b86532db40a8396"
+    },
+    "comparison": {
+      "counts": {
+        "equal_quotient_sum": 699,
+        "few_decomposables": 29518,
+        "strict_no_extra": 20,
+        "strict_with_extra": 4904
+      },
+      "matched_rows": 35141,
+      "ordered_records_sha256": "665eca2971abf23c6f7355158772fba5b4cd5412a06f1389c4743327958dfb14",
+      "original_stdout_sha256": "b4c8ff8e8cb71f3560af6734e3bbf34d8269a99c2ab5d78abfb32560d544012b"
+    }
+  },
+  "private_import_edges": 10,
+  "finished_utc": "2026-11-30T14:25:47+00:00",
+  "seconds": 89.475
+}

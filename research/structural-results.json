@@ -4447,6 +4447,174 @@
       "sha256": "d604cdfdef855dda7aa3c35ae40885b2e7da96705a0720dd7b98b7e57d6d443b",
       "package": "weighing-doubling",
       "scope": "Known weighing matrices at every weight for orders2^r and24*2^r; skew weights strictly below order. Corrected historical header, unchanged mathematical body; other orders and R1.H1 remain."
+    },
+    {
+      "file": "wilf-large-embedding/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/README.md",
+      "sha256": "a40ab429f937a50be9f89b32ea1e997377ff361162a29b5528376f34073a56fc",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/SHA256SUMS",
+      "sha256": "5feaa98868405f5be5218049c353d406da0f34e090a253d27b3503453c7512dd",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/provenance.json",
+      "sha256": "9e471dc38a74a18c64ad64083f6ba5cdb20e467fa0b486e260a132539671154d",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/replay.py",
+      "sha256": "dae6c8c6de64c5c8dda0b006134ceb3aecc1884dab33d8f6ed4d42a760b97184",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/AcceptedDonor.lean",
+      "sha256": "59b2ab064f9e0f4fbcaebab02e047b673f4f38fbb0278b31836ab1aa00cedc2d",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/BranchArithmetic.lean",
+      "sha256": "e03d747894f314f550e898d6d2e39e5cc5ee4fd0c4a2ef4374b12cc91af67e2a",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/DonorAudit.lean",
+      "sha256": "1d873464c79fbb531320d3446c4743ac2024163cba2eb45eec34dc71c645e0e8",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/EndpointAudit.lean",
+      "sha256": "200372f587f7f21e373802e70d9f0de1f3ccee60eab554329bfeca626a9a1327",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean",
+      "sha256": "f6f3fe8071cac76de187fc88b0c0b588fe78548cc3a69eea309ddbed56bf3621",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/FormalConjecturesForMathlib/NumberTheory/NumericalSemigroup.lean",
+      "sha256": "b80e3bfc854545fb857551b25cf135d666bf8d28093ce4f45ff8e0e46d76f6c3",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/FormalConjecturesForMathlib.lean",
+      "sha256": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/FormalConjecturesUtil.lean",
+      "sha256": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/NativeControls.lean",
+      "sha256": "f4b539ac88a10709fdea3c44d8e47c1ba8ea659b200d42fbfd21d445e64e89c5",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/OMAReductions/R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.lean",
+      "sha256": "52f6eec8b42c1e5a4ea9b8e6b17afff4ba8abf6af1c2eb712d4ce567005d3185",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/src/WilfLargeEmbedding.lean",
+      "sha256": "8f2b8c98b886bccc994aae59f89c15f8640dfaccf3f47544aaa31c35ec458295",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/compare_probe.py",
+      "sha256": "668fe7a0b28c8ac352607c0302ca47f6c982e289c1c158095bf0cbfa8c61be10",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/finite-expected.json",
+      "sha256": "ac596e9c73f2cbbb36526f4210415dbcc0708df8cdc3ebfd6b35a6b614be4b32",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/finite_probe.py",
+      "sha256": "919e842f4a8d4ccdfe2e2bf0ea1bd2b6d574813a8130a0e3c66d65be29f1211d",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/independent.py",
+      "sha256": "fe66fc3c8e7aacc9d2f669654d4cc2482f29208a511c2da3ce40c03f885e45c8",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/reference-donor.txt",
+      "sha256": "0436c79fee5888c3d2e2ee0cb43faedfa80f40765958588e7eab2975879f42f7",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/reference-endpoints.txt",
+      "sha256": "d41d722a7f1f5da822b5624f752202058ea03b3bb28034f069af2267915bd8f9",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/reference-kernel.txt",
+      "sha256": "6634a3c6d9bdd05ff2b31652ce8e223516beb3d17c7b4f809977bb98760adff1",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/reference-replay.json",
+      "sha256": "bb3e40f3fed4f20f3c26668754fb691c2163a372eebed977dc9c72a6d9a9c15c",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/replay-tests.txt",
+      "sha256": "9dbf2b5ecdfdcf91941388ae12df30785e0869451a93f12adbcf454e52cfb33e",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/review-expectations.json",
+      "sha256": "98c7d335d73ad3a396ebb7afbd389fbf020ffc5cc3f8d6ff7c0eced40d229300",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
+    },
+    {
+      "file": "wilf-large-embedding/verification/test_replay.py",
+      "sha256": "47b0fd494b54a3199f14a15328ee8fa2f350e2f53511fd5fc18e5f59b149d7a2",
+      "package": "wilf-large-embedding",
+      "scope": "Sammartano large-embedding theorem c<=e*n for m<=2e, including m=2e and c=0; merged R2.H2 equivalent to remaining universal 2e<m. Unrestricted Wilf remains."
     }
   ]
 }

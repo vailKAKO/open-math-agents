@@ -1,0 +1,18 @@
+test_atomic_interruption_preserves_the_last_complete_json (__main__.ReplayTests.test_atomic_interruption_preserves_the_last_complete_json) ... ok
+test_exact_named_axioms_and_expected_upstream_sorry (__main__.ReplayTests.test_exact_named_axioms_and_expected_upstream_sorry) ... ok
+test_exact_private_object_and_canonical_alias (__main__.ReplayTests.test_exact_private_object_and_canonical_alias) ... ok
+test_excerpt_newline_and_exact_consumer_are_checked (__main__.ReplayTests.test_excerpt_newline_and_exact_consumer_are_checked) ... ok
+test_failed_compiler_keeps_prior_module_and_the_failing_log (__main__.ReplayTests.test_failed_compiler_keeps_prior_module_and_the_failing_log) ... ok
+test_frozen_proof_tamper_is_rejected (__main__.ReplayTests.test_frozen_proof_tamper_is_rejected) ... ok
+test_generated_terms_and_import_names_not_just_graph_size (__main__.ReplayTests.test_generated_terms_and_import_names_not_just_graph_size) ... ok
+test_mac_filesystem_aliases (__main__.ReplayTests.test_mac_filesystem_aliases) ... ok
+test_provenance_pin_is_independent_of_the_distribution_manifest (__main__.ReplayTests.test_provenance_pin_is_independent_of_the_distribution_manifest) ... ok
+test_quoted_geometry_imports_in_the_actual_umbrella (__main__.ReplayTests.test_quoted_geometry_imports_in_the_actual_umbrella) ... ok
+test_rehashing_changed_native_support_cannot_change_the_pin (__main__.ReplayTests.test_rehashing_changed_native_support_cannot_change_the_pin) ... ok
+test_two_failures_preserve_a_previous_receipt (__main__.ReplayTests.test_two_failures_preserve_a_previous_receipt) ... ok
+test_unlisted_file_and_relisted_extra_lean_source (__main__.ReplayTests.test_unlisted_file_and_relisted_extra_lean_source) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.483s
+
+OK

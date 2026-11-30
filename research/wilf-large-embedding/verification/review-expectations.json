@@ -1,0 +1,491 @@
+{
+  "origin": "accepted independent review before packaging",
+  "review_sha256": "88586b283e43c4b56202dc5273e0337a869dc5c1142fe0eeb383676e85555fbc",
+  "review_manifest_sha256": "9f5bb069ffa7e865d5967f613af89dfb03015b293d58f5ba74c5f88ab07a5771",
+  "printed_axioms": {
+    "FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup": {},
+    "FormalConjecturesForMathlib": {},
+    "FormalConjecturesUtil": {},
+    "FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture": {},
+    "OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2": {},
+    "WilfLargeEmbedding": {
+      "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.quotient_sum_bound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.remainder_sum_lt_of_quotient_sum_eq": [
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_full_counts": [
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_counts_and_tail": [
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfLargeEmbedding.wilf_of_few_decomposables": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.wilf_with_many_decomposables": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfLargeEmbedding.large_multiplicity_leaf_from_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfLargeEmbedding.large_multiplicity_leaf_iff_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "AcceptedDonor": {},
+    "NativeControls": {
+      "WilfReviewExamples.all_naturals": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewExamples.ordinary_family": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewExamples.few_two_decomposable": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewExamples.quotient_equal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewExamples.strict_extra": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewExamples.strict_no_extra": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewExamples.complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewExamples.sparse_tail_at_e": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewExamples.column_examples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BranchArithmetic": {
+      "WilfReviewArithmetic.base_margin": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewArithmetic.full_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfReviewArithmetic.exceptional_tail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "EndpointAudit": {
+      "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "WilfNumericalSemigroupConjecture.wilf_conjecture_embedding_dim_le_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.main": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.H2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfLargeEmbedding.large_multiplicity_leaf_from_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WilfLargeEmbedding.large_multiplicity_leaf_iff_complement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "DonorAudit": {}
+  },
+  "written_axioms": {
+    "WilfLargeEmbedding.multiplicity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.decomposable": [
+      "propext"
+    ],
+    "WilfLargeEmbedding.apery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.positiveApery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.decomposableApery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.multiplicity_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.multiplicity_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.mem_apery_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.apery_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.mem_positiveApery_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.apery_le_of_same_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.residue_inj": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.exists_apery_of_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.apery_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.zero_mem_apery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.positiveApery_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.multiplicity_indecomposable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.embeddingDim_eq_apery_atoms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.decomposable_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.apery_of_add_mem_apery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.decomposable_apery_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.sporadics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.mem_sporadics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.card_sporadics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.columnBefore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.columnBefore_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.columnBefore_quotient_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.columnBefore_mem_submonoid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.card_columnBefore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.columnBefore_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.card_columnBefore_triple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.threeColumns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.card_threeColumns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.mem_threeColumns_remainders": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.mem_threeColumns_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.columnBefore_subset_whole_blocks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.columnBefore_subset_last_block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.threeColumns_subset_sporadics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.extendedColumns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.card_extendedColumns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.extendedColumns_subset_sporadics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.extendedColumns_count_le_sporadicCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.PeakCounting.peak": [
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.PeakCounting.count_peaks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.peak": [
+      "propext"
+    ],
+    "WilfLargeEmbedding.wilf_of_few_decomposables": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.quotient_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.quotient_sum_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.remainder_sum_lt_of_quotient_sum_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_full_counts": [
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.bound_from_two_counts_and_tail": [
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.pred_conductor_not_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "_private.WilfLargeEmbedding.0.WilfLargeEmbedding.wilf_with_many_decomposables": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.large_multiplicity_leaf_from_complement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WilfLargeEmbedding.large_multiplicity_leaf_iff_complement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "endpoints": {
+    "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim": {
+      "count": 7618,
+      "names_sha256": "78e6ea568bd0560cb0f75cdace42a4ea8512986aa971f3c73adc1137d39b6adb"
+    },
+    "WilfLargeEmbedding.large_multiplicity_leaf_from_complement": {
+      "count": 7620,
+      "names_sha256": "d3b86bc833b9845f95bc395eaf868051803cc4447c5e5c280c1d848d419d9231"
+    },
+    "WilfLargeEmbedding.large_multiplicity_leaf_iff_complement": {
+      "count": 7622,
+      "names_sha256": "5f50befcba824072c690efb8342596fdc0eabcb643e3365b0246b18846a13760"
+    }
+  },
+  "donor": {
+    "matched_types_and_bodies": [
+      "WilfLargeEmbedding.PeakCounting.count_peaks",
+      "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_1",
+      "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_2",
+      "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_3",
+      "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_4",
+      "WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_5",
+      "WilfLargeEmbedding.PeakCounting.peak"
+    ],
+    "external_count": 5030,
+    "sorted_external_names_sha256": "01db5c4d9d16de3f9ed651c555d5cf20a73ccf053370b74687dfe77ad1a7b1e7",
+    "axioms": {
+      "peak": [
+        "propext"
+      ],
+      "count_peaks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "negative_controls": [
+    "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture",
+    "WilfNumericalSemigroupConjecture.wilf_conjecture_embedding_dim_le_three"
+  ],
+  "prior_kernel_replay": {
+    "program": "leanchecker -v",
+    "exit": 0,
+    "target": "WilfLargeEmbedding",
+    "seconds": 8.85,
+    "additional_modules": [
+      "FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup",
+      "FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture",
+      "OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2"
+    ],
+    "additional_exit": 0,
+    "additional_seconds": 18.56
+  },
+  "finite": {
+    "expected_file": "verification/finite-expected.json",
+    "eligible": 35141,
+    "ordered_records_sha256": "665eca2971abf23c6f7355158772fba5b4cd5412a06f1389c4743327958dfb14",
+    "original_stdout_sha256": "b4c8ff8e8cb71f3560af6734e3bbf34d8269a99c2ab5d78abfb32560d544012b"
+  }
+}

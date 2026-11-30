@@ -1,0 +1,10 @@
+MATCHED_TYPE_AND_BODY WilfLargeEmbedding.PeakCounting.count_peaks
+MATCHED_TYPE_AND_BODY WilfLargeEmbedding.PeakCounting.peak
+MATCHED_TYPE_AND_BODY WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_1
+MATCHED_TYPE_AND_BODY WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_2
+MATCHED_TYPE_AND_BODY WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_3
+MATCHED_TYPE_AND_BODY WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_4
+MATCHED_TYPE_AND_BODY WilfLargeEmbedding.PeakCounting.count_peaks._proof_1_5
+DONOR_AND_COPY_AXIOMS peak [propext]
+DONOR_AND_COPY_AXIOMS count_peaks [propext, Classical.choice, Quot.sound]
+PEAK_CLOSURES_EQUAL locals=7 imports=5030

@@ -523,3 +523,14 @@ Fresh final relocated replay41.304s,21standard3 audits,three exact dependency
 walks and independent integer reconstruction passed. Root read fullproof,
 independentreview,README/full driver andprimaryp302; all34hashes and7tests passed.
 
+Wilf numerical semigroups — wilf-large-embedding/README.md
+Sammartano's known inequality c<=e*n holds for m<=2e, including equality
+and the whole naturals. Merged R2.H2 is equivalent to the residual 2e<m;
+that universal claim and unrestricted Wilf are not proved by this package.
+All eleven Lean sources rebuilt in the final relocated replay in83.027s,
+with ten private import edges and a separate four-module kernel replay.
+Endpoint dependencies exclude the two inherited sorryAx negative controls.
+Seven donor types and bodies, including five generated terms, match;
+two finite enumerations agree on35141 eligible semigroups. Root read the
+full proof and independent review, README and full driver, verified all28
+files and sealed final receipt, and passed thirteen driver regressions.

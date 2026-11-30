@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "theorem": "WilfLargeEmbedding.wilf_of_multiplicity_le_twice_embeddingDim",
+  "disposition": "bounded known theorem and conditional equivalence for merged R2.H2",
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lake_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    },
+    "lean_version": "4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "open_math_agents": "340d8c0de490475f5fed9113d92e7dce18bbf0d7",
+    "accepted_donor_revision": "40a289617a438da709fbbf4378771add070a9429"
+  },
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9"
+  },
+  "frozen_unit": {
+    "manifest_sha256": "4f0ab120ea35e4c60c2f7777fdedc7f42236730beda604231d1f154a1102878a",
+    "manifest_entries_checked": 67
+  },
+  "modules": [
+    {
+      "module": "FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup",
+      "file": "src/FormalConjecturesForMathlib/NumberTheory/NumericalSemigroup.lean",
+      "bytes": 3488,
+      "sha256": "b80e3bfc854545fb857551b25cf135d666bf8d28093ce4f45ff8e0e46d76f6c3",
+      "git_blob": "2a60b3b4e4dfba697c2ccf3d7922ed61a409f7dd",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/NumberTheory/NumericalSemigroup.lean"
+    },
+    {
+      "module": "FormalConjecturesForMathlib",
+      "file": "src/FormalConjecturesForMathlib.lean",
+      "bytes": 20155,
+      "sha256": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+      "git_blob": "9b401aa0e2220b89ba4c9ca9f0cf1ab4e8db72c0",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib.lean"
+    },
+    {
+      "module": "FormalConjecturesUtil",
+      "file": "src/FormalConjecturesUtil.lean",
+      "bytes": 1636,
+      "sha256": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "git_blob": "3ef5aa095bc3148f063574f108e2d42f51513ff7",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesUtil.lean"
+    },
+    {
+      "module": "FormalConjectures.Wikipedia.WilfNumericalSemigroupConjecture",
+      "file": "src/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean",
+      "bytes": 5343,
+      "sha256": "f6f3fe8071cac76de187fc88b0c0b588fe78548cc3a69eea309ddbed56bf3621",
+      "git_blob": "5e34e410f5de8bc1200d672db85606a4b8d60d0f",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean"
+    },
+    {
+      "module": "OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2",
+      "file": "src/OMAReductions/R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.lean",
+      "bytes": 1482,
+      "sha256": "52f6eec8b42c1e5a4ea9b8e6b17afff4ba8abf6af1c2eb712d4ce567005d3185",
+      "git_blob": "585eb310f49fcc630bba5d8bdbe874a1d3622dc3",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/340d8c0de490475f5fed9113d92e7dce18bbf0d7/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R2.lean"
+    },
+    {
+      "module": "WilfLargeEmbedding",
+      "file": "src/WilfLargeEmbedding.lean",
+      "bytes": 35801,
+      "sha256": "8f2b8c98b886bccc994aae59f89c15f8640dfaccf3f47544aaa31c35ec458295",
+      "git_blob": "6c0e3654ae81b0d14f889932339b8354eb8c02db",
+      "source": "frozen proof"
+    },
+    {
+      "module": "AcceptedDonor",
+      "file": "src/AcceptedDonor.lean",
+      "bytes": 13464,
+      "sha256": "59b2ab064f9e0f4fbcaebab02e047b673f4f38fbb0278b31836ab1aa00cedc2d",
+      "git_blob": "3ca26adc880ce28281f9af0c4a1ed02406a1080b",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/40a289617a438da709fbbf4378771add070a9429/proofs/WilfNumericalSemigroupConjecture.wilf_conjecture_embedding_dim_le_three.lean"
+    },
+    {
+      "module": "NativeControls",
+      "file": "src/NativeControls.lean",
+      "bytes": 10935,
+      "sha256": "f4b539ac88a10709fdea3c44d8e47c1ba8ea659b200d42fbfd21d445e64e89c5",
+      "git_blob": "374bcce83cfc8153be44e09fa0ef864526c19602",
+      "source": "accepted independent review"
+    },
+    {
+      "module": "BranchArithmetic",
+      "file": "src/BranchArithmetic.lean",
+      "bytes": 1096,
+      "sha256": "e03d747894f314f550e898d6d2e39e5cc5ee4fd0c4a2ef4374b12cc91af67e2a",
+      "git_blob": "bdb5aa8a56807f00505cb2c91a3010cd7050e3ca",
+      "source": "accepted independent review"
+    },
+    {
+      "module": "EndpointAudit",
+      "file": "src/EndpointAudit.lean",
+      "bytes": 7224,
+      "sha256": "200372f587f7f21e373802e70d9f0de1f3ccee60eab554329bfeca626a9a1327",
+      "git_blob": "8f6cfd813891de0f80f41d86f991ebddf074ed8b",
+      "source": "accepted independent review"
+    },
+    {
+      "module": "DonorAudit",
+      "file": "src/DonorAudit.lean",
+      "bytes": 3549,
+      "sha256": "1d873464c79fbb531320d3446c4743ac2024163cba2eb45eec34dc71c645e0e8",
+      "git_blob": "a4be09570b54ad679710b0941814399efeac9a8b",
+      "source": "accepted independent review"
+    }
+  ],
+  "literal_H2": {
+    "module": "OMAReductions.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2",
+    "declaration": "OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R2.H2",
+    "start_byte": 957,
+    "end_byte_exclusive": 1141,
+    "bytes": 184,
+    "sha256": "c2c54382d2c582a1cbc4c9de06cbfda500315ed1f20e58f966b67eb15aa90e95",
+    "git_blob": "dcb8a8cebbb367d68430e9a99d88ba4c9052d704"
+  },
+  "copied_peak": {
+    "donor_module": "AcceptedDonor",
+    "donor_lines_inclusive": [
+      27,
+      52
+    ],
+    "target_module": "WilfLargeEmbedding",
+    "target_lines_inclusive": [
+      369,
+      394
+    ],
+    "bytes": 1751,
+    "sha256": "3c62f3c08ad933faddbea8b8032732c5b29ac5e81d7267516d21e65c00d7eedc",
+    "git_blob": "6640dd5c18306f12d428e60cdeca9ffcbd6bac9f",
+    "authors": [
+      "irwincollin",
+      "yooeonwoo",
+      "Cameron-Lyons"
+    ],
+    "donor_revision": "40a289617a438da709fbbf4378771add070a9429",
+    "contribution_commits": [
+      "40a289617a438da709fbbf4378771add070a9429",
+      "50686c8197b8229686d1230f9ae1215191b0edbc",
+      "928ddd4f9e0034890e8875363e92ea89c1bd2e61"
+    ]
+  },
+  "paper": {
+    "author": "Alessio Sammartano",
+    "title": "Numerical semigroups with large embedding dimension satisfy Wilf’s conjecture",
+    "arxiv": "1111.1863v3",
+    "theorem": 18,
+    "pdf_page": 10,
+    "url": "https://arxiv.org/pdf/1111.1863v3#page=10",
+    "archived_pdf_bytes": 136602,
+    "archived_pdf_sha256": "7c5628d0ea8b48c9d3e626dd318e4ab394e4b2a7a6291f7657a2131d79a8e276"
+  },
+  "licenses": {
+    "LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/340d8c0de490475f5fed9113d92e7dce18bbf0d7/LICENSE"
+    },
+    "NOTICE": {
+      "bytes": 1415,
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "git_blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/340d8c0de490475f5fed9113d92e7dce18bbf0d7/NOTICE"
+    }
+  },
+  "verified_inputs": {
+    "verification/review-expectations.json": "98c7d335d73ad3a396ebb7afbd389fbf020ffc5cc3f8d6ff7c0eced40d229300",
+    "verification/finite-expected.json": "ac596e9c73f2cbbb36526f4210415dbcc0708df8cdc3ebfd6b35a6b614be4b32",
+    "verification/independent.py": "fe66fc3c8e7aacc9d2f669654d4cc2482f29208a511c2da3ce40c03f885e45c8",
+    "verification/finite_probe.py": "919e842f4a8d4ccdfe2e2bf0ea1bd2b6d574813a8130a0e3c66d65be29f1211d",
+    "verification/compare_probe.py": "668fe7a0b28c8ac352607c0302ca47f6c982e289c1c158095bf0cbfa8c61be10"
+  }
+}
