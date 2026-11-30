@@ -357,6 +357,23 @@
       "prior_overlap": "The pinned @uwe-schwarz archive already has [3,p] for all integer p >= 5 and [3,7,q] for integer q > 7. A bounded audit found no unconditional all-index result for arbitrary odd 7 <= p < q; no literature-wide novelty claim.",
       "source_archive": "https://gist.github.com/uwe-schwarz/c3d8d005badd6d46f43c60599d98c33c/83bfec701a2576b91bbdfd812ac23f47ec123907",
       "validation": "Root independently compiled the frozen standalone file, checked 52 audit outputs (50 standard-three, 2 axiom-free), reviewed the source bridge, the exact compression/locality theorem, both high-merge orientations, four-cell budget and unbounded assembly."
+    },
+    {
+      "file": "oeis-a190638-single-three.lean",
+      "sha256": "f7e606c138deb2fd1fded8323f44d7baea6c992f9cc12bfd3c7a0f60ee134bdc",
+      "checked_declarations": [
+        "dependency_cubic_bound",
+        "prime_eq_three_of_two_pow_three_mul_eq_neg_one_of_coprime",
+        "exists_prime_dvd_exponent_and_sub_one_of_ne_three",
+        "complementary_dependency_after_three",
+        "not_BCompatible_three_times_prime_cube",
+        "not_term_three_times_prime_cube",
+        "not_BCompatible_three_times_semiprime_range",
+        "not_term_three_times_semiprime_range"
+      ],
+      "scope": "No term is 3*p^3 for any prime p. Also excludes 3*p*q for primes with 3*p < 2*q and 3*q+2 < 4*p^2. Both exclude the weaker BCompatible predicate; general H1/H2 remain unresolved.",
+      "validation": "Root compiled all eight permitted-axiom audits, checked the verbatim source predicate and reviewed the exponent-three pruning, dependency graph, cubic bound and both consumers.",
+      "credits": "A190638 by Alzhekeyev Ascar M; translation @bear20252026, R1 @ellisjr, R2 @YevhenDiachenko0. Prior Wieferich/no9 and searches @leonidasbuechler note501098. One exponent-pruning helper gpt-6.2-sol/max, assembly gpt-6-astra/max."
     }
   ]
 }

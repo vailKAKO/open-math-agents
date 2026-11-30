@@ -271,3 +271,13 @@ axioms. The @uwe-schwarz archive already covers [3,p] and [3,7,q]; those
 special cases are credited. The bounded archive check found no matching
 all-p,q theorem, but establishes no wider novelty. The original lucky diagonal
 and the next-stage induction remain unresolved.
+
+A190638 — oeis-a190638-single-three.lean
+For every prime p, 3*p^3 is excluded. Primes p,q with 3*p < 2*q and
+3*q+2 < 4*p^2 also give exclusion of 3*p*q. Both follow from BCompatible,
+without the first A power equation. A prime q with 2^(3c)=-1 mod q and
+gcd(c,q-1)=1 must be 3 when c is odd. Removing this exponent factor prunes
+the dependency graph, so the existing cubic lower bound applies. Root
+reviewed the pruning, bound and consumers, matched the source predicate
+verbatim and compiled all eight allowed-axiom audits. Original H1/H2 remain
+open. The single Sol helper and Astra assembly are not a model comparison.
