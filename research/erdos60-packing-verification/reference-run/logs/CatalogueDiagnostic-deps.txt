@@ -1,0 +1,4 @@
+<TOOLCHAIN>/lib/lean/Init.olean
+<TOOLCHAIN>/lib/lean/Init.olean
+<RUN>/lib/FormalConjectures/ErdosProblems/60.olean
+<RUN>/lib/CensusTools.olean

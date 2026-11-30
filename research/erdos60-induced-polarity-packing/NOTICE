@@ -1,0 +1,27 @@
+Induced vertex deletions in projective polarity graphs
+
+The vailKAKO AI-assisted mathematics project supplies the packing, its applications,
+the polarity auxiliary, the review consumers, and the finite and replay checks.
+The original package contributions are distributed under the Apache License 2.0.
+
+FormalConjectures/ErdosProblems/60.lean is Copyright 2026 The Formal Conjectures
+Authors. Its Apache 2.0 header and its three original declarations are preserved.
+
+The registered reduction was contributed by PianothShaveck, the merged path-to-cycle
+proof by amp2600, and the merged He–Ma–Yang formalization by fecheteluca, to Left
+to Solve. The full files retain their original bytes. The integrated copy of H2
+renames its export and changes its module documentation marker. The independent
+polarity auxiliary follows the four-point and plane-cardinality arguments of the
+He–Ma–Yang formalization. Its integrated copy changes the module documentation marker.
+
+speech115 supplied the original Erdos60PolaritySplit.lean. The full source is
+retained as PublishedSplit.lean. SplitControl.lean copies the graph and path
+definitions into a new namespace and proves the stronger old-endpoint bound.
+The published split revision carries the same Apache 2.0 license and upstream
+notice. See LICENSE and LICENSES/Left-to-Solve-NOTICE.txt.
+
+Mathematical precedents include He, Ma and Yang, Some exact results on 4-cycles,
+Lemma 2.8, and Howe, Huffman, Kohlmeyer and Kruer, Four-cycles one edge above the
+extremal threshold. Exact source revisions, paths, credits and hashes appear in
+provenance.json. The replay's module inventory and cache isolation follow the
+Apache-licensed Fuglede periodic descent package's verification design.

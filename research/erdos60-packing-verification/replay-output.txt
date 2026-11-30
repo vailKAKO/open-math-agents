@@ -1,0 +1,1 @@
+passed run-gszlok_x/evidence/receipt.json

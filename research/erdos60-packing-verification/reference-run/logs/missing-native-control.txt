@@ -1,0 +1,14 @@
+<RUN>/controls/stale module/src/ReadMarker.lean:1:0: error: unknown module prefix 'FormalConjectures'
+
+No directory 'FormalConjectures' or file 'FormalConjectures.olean' in the search path entries:
+<RUN>/lib
+<RUN>/fc-utilities
+<FC>/.lake/packages/mathlib/.lake/build/lib/lean
+<FC>/.lake/packages/plausible/.lake/build/lib/lean
+<FC>/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+<FC>/.lake/packages/importGraph/.lake/build/lib/lean
+<FC>/.lake/packages/proofwidgets/.lake/build/lib/lean
+<FC>/.lake/packages/aesop/.lake/build/lib/lean
+<FC>/.lake/packages/Qq/.lake/build/lib/lean
+<FC>/.lake/packages/batteries/.lake/build/lib/lean
+<TOOLCHAIN>/lib/lean

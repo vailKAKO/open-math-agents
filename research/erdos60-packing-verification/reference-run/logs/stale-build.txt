@@ -1,0 +1,1 @@
+<RUN>/controls/stale module/src/FormalConjectures/ErdosProblems/60.lean:2:16: warning: declaration uses `sorry`

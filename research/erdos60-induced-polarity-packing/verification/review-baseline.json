@@ -1,0 +1,833 @@
+{
+  "audit_groups": {
+    "Aux": {
+      "boundary_modules": [
+        "PolarAux"
+      ],
+      "census_modules": [
+        "PolarAux"
+      ],
+      "imports": [
+        "PolarAux"
+      ],
+      "kernel_edge_graph_sha256": "4d78dec7ffe4152c874dee21dd8f85e4880df16a254331fba2b62a9c7069a1d8",
+      "roots": [
+        "Unit11.Polarity.Point",
+        "Unit11.Polarity.P",
+        "Unit11.Polarity.P_adj",
+        "Unit11.Polarity.P_free",
+        "Unit11.Polarity.exists_common_neighbor",
+        "Unit11.Polarity.adjacent_common_neighbor_iff",
+        "Unit11.Polarity.neighbor_card_ge",
+        "Unit11.Polarity.degree_ge",
+        "Unit11.Polarity.neighbor_card_of_self_orthogonal",
+        "Unit11.Polarity.degree_add_self_orthogonal"
+      ]
+    },
+    "Donor": {
+      "boundary_modules": [
+        "HMYDonor"
+      ],
+      "census_modules": [
+        "DonorConsumer",
+        "HMYDonor"
+      ],
+      "imports": [
+        "DonorConsumer"
+      ],
+      "kernel_edge_graph_sha256": "a4539085f215bbf9c383a8724374bf23a2e3cd67ecf7ef76ca1e90daec6df2ee",
+      "roots": [
+        "HMY.polG",
+        "HMY.polG_adj",
+        "HMY.polG_free",
+        "HMY.polG_count"
+      ]
+    },
+    "H2": {
+      "boundary_modules": [
+        "AcceptedH2"
+      ],
+      "census_modules": [
+        "AcceptedH2"
+      ],
+      "imports": [
+        "AcceptedH2"
+      ],
+      "kernel_edge_graph_sha256": "81139e8fd0e32f24c795f89616e0cb191271da7072beebf113726be570badb13",
+      "roots": [
+        "OMA.solution"
+      ]
+    },
+    "Integrated": {
+      "boundary_modules": [
+        "NativeConsumer",
+        "SplitControl",
+        "Erdos60Packing",
+        "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1",
+        "FormalConjectures.ErdosProblems.60"
+      ],
+      "census_modules": [
+        "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1",
+        "Erdos60Packing",
+        "SplitControl",
+        "NativeConsumer"
+      ],
+      "imports": [
+        "NativeConsumer",
+        "SplitControl"
+      ],
+      "kernel_edge_graph_sha256": "0e747554149a6ed51d4b780461a225454eb4e04cb79ea09849f530152f3b195b",
+      "roots": [
+        "Unit11.TwoSteps",
+        "Unit11.paths",
+        "Unit11.common_unique",
+        "Unit11.Packing",
+        "Unit11.distant",
+        "Unit11.exists_packing",
+        "Unit11.retained",
+        "Unit11.packing_loss",
+        "Unit11.packing_for_all_deletions",
+        "Unit11.degree_le_retained",
+        "Unit11.distant_eq_empty",
+        "Unit11.retained_image",
+        "Unit11.induced_path_bound",
+        "Unit11.path_starts_inj",
+        "Unit11.path_card_eq_reachable",
+        "Unit11.exact_at_two_steps",
+        "Unit11.sharp_deletion",
+        "Unit11.Polarity.Point",
+        "Unit11.Polarity.P",
+        "Unit11.Polarity.P_adj",
+        "Unit11.Polarity.P_free",
+        "Unit11.Polarity.exists_common_neighbor",
+        "Unit11.Polarity.adjacent_common_neighbor_iff",
+        "Unit11.Polarity.neighbor_card_ge",
+        "Unit11.Polarity.degree_ge",
+        "Unit11.Polarity.neighbor_card_of_self_orthogonal",
+        "Unit11.Polarity.degree_add_self_orthogonal",
+        "Unit11.Polarity.exact_path_count",
+        "Unit11.Polarity.minimum_iff_absolute",
+        "Unit11.Polarity.induced_polar_bound",
+        "Unit11.Polarity.old_pair_in_extension",
+        "Unit11.Polarity.char_two_equality",
+        "Unit11.Polarity.char_two_sharp_deletions",
+        "Unit11.path_count_symm",
+        "Unit11.obstruction",
+        "Unit11.HasHost",
+        "Unit11.hasHost_of_embedding",
+        "Unit11.two_paths_of_host",
+        "Unit11.Residual",
+        "Unit11.native_of_residual",
+        "OMAProof.Erdos60ClosePath.cyc",
+        "OMAProof.Erdos60ClosePath.Distinct",
+        "OMAProof.Erdos60ClosePath.cyc_injective",
+        "OMAProof.Erdos60ClosePath.cyc_adj",
+        "OMAProof.Erdos60ClosePath.cycCopy",
+        "OMAProof.Erdos60ClosePath.toSubgraph_adj_iff",
+        "Unit11.merged_close_path",
+        "Unit11.parent_of_residual",
+        "Unit11.Polarity.copies_after_adding",
+        "PackingReview.inducedCount",
+        "PackingReview.inducedLower",
+        "PackingReview.inducedSharp",
+        "PackingReview.literalH1",
+        "PackingReview.literalParent",
+        "PackingReview.nativeH1",
+        "PackingReview.nativeParent",
+        "PackingReview.residualScope",
+        "Unit11.SplitControl.old_pair_paths_plus_two",
+        "Unit11.SplitControl.Remaining",
+        "Unit11.SplitControl.Vertex",
+        "Unit11.SplitControl.low",
+        "Unit11.SplitControl.high",
+        "Unit11.SplitControl.old",
+        "Unit11.SplitControl.split",
+        "Unit11.SplitControl.threePaths"
+      ]
+    },
+    "Split": {
+      "boundary_modules": [
+        "PublishedSplit"
+      ],
+      "census_modules": [
+        "SplitConsumer",
+        "PublishedSplit"
+      ],
+      "imports": [
+        "SplitConsumer"
+      ],
+      "kernel_edge_graph_sha256": "ac14fd53ab65492ecc79dbf4f6af9004754431ae292ba183b3c08326fd319d5f",
+      "roots": [
+        "Erdos60PolaritySplit.Remaining",
+        "Erdos60PolaritySplit.Vertex",
+        "Erdos60PolaritySplit.low",
+        "Erdos60PolaritySplit.high",
+        "Erdos60PolaritySplit.old",
+        "Erdos60PolaritySplit.split",
+        "Erdos60PolaritySplit.threePaths",
+        "Erdos60PolaritySplit.old_pair_paths"
+      ]
+    }
+  },
+  "dependency_comparisons": {
+    "auxiliary_polarity": {
+      "canonical_adjacency_sha256": "5fb470387ffc876cf5b37ef9c9bb7510e1ff513fc460d6e911894733ecc34ffd",
+      "compared_local_declarations": 15,
+      "external_constants": 226,
+      "integrated_local_names": [
+        "Unit11.Polarity.P",
+        "Unit11.Polarity.P._proof_1",
+        "Unit11.Polarity.P._proof_2",
+        "Unit11.Polarity.P_adj",
+        "Unit11.Polarity.P_free",
+        "Unit11.Polarity.Point",
+        "Unit11.Polarity.adjacent_common_neighbor_iff",
+        "Unit11.Polarity.degree_add_self_orthogonal",
+        "Unit11.Polarity.degree_ge",
+        "Unit11.Polarity.exists_common_neighbor",
+        "Unit11.Polarity.neighbor_card_ge",
+        "Unit11.Polarity.neighbor_card_of_self_orthogonal",
+        "_private.Erdos60Packing.0.Unit11.Polarity.neighborSet_eq_polar_line_sdiff",
+        "_private.Erdos60Packing.0.Unit11.Polarity.polar_line_card",
+        "_private.Erdos60Packing.0.Unit11.Polarity.polar_line_card._proof_1_1"
+      ],
+      "integrated_module": "Erdos60Packing",
+      "integrated_roots": [
+        "Unit11.Polarity.Point",
+        "Unit11.Polarity.P",
+        "Unit11.Polarity.P_adj",
+        "Unit11.Polarity.P_free",
+        "Unit11.Polarity.exists_common_neighbor",
+        "Unit11.Polarity.adjacent_common_neighbor_iff",
+        "Unit11.Polarity.neighbor_card_ge",
+        "Unit11.Polarity.degree_ge",
+        "Unit11.Polarity.neighbor_card_of_self_orthogonal",
+        "Unit11.Polarity.degree_add_self_orthogonal"
+      ],
+      "original_module": "PolarAux",
+      "original_roots": [
+        "Unit11.Polarity.Point",
+        "Unit11.Polarity.P",
+        "Unit11.Polarity.P_adj",
+        "Unit11.Polarity.P_free",
+        "Unit11.Polarity.exists_common_neighbor",
+        "Unit11.Polarity.adjacent_common_neighbor_iff",
+        "Unit11.Polarity.neighbor_card_ge",
+        "Unit11.Polarity.degree_ge",
+        "Unit11.Polarity.neighbor_card_of_self_orthogonal",
+        "Unit11.Polarity.degree_add_self_orthogonal"
+      ]
+    },
+    "merged_H2": {
+      "canonical_adjacency_sha256": "b28d59d6f9d281c6c1d23b384e9138996bbab4489478f165edbcbb95583d9c23",
+      "compared_local_declarations": 15,
+      "external_constants": 167,
+      "integrated_local_names": [
+        "OMAProof.Erdos60ClosePath.Distinct",
+        "OMAProof.Erdos60ClosePath.Distinct.mk",
+        "OMAProof.Erdos60ClosePath.Distinct.p12",
+        "OMAProof.Erdos60ClosePath.Distinct.p1v",
+        "OMAProof.Erdos60ClosePath.Distinct.p2v",
+        "OMAProof.Erdos60ClosePath.Distinct.u1",
+        "OMAProof.Erdos60ClosePath.Distinct.u2",
+        "OMAProof.Erdos60ClosePath.Distinct.uv",
+        "OMAProof.Erdos60ClosePath.cyc",
+        "OMAProof.Erdos60ClosePath.cycCopy",
+        "OMAProof.Erdos60ClosePath.cyc_adj",
+        "OMAProof.Erdos60ClosePath.cyc_injective",
+        "OMAProof.Erdos60ClosePath.toSubgraph_adj_iff",
+        "Unit11.merged_close_path",
+        "Unit11.merged_close_path._simp_1_1"
+      ],
+      "integrated_module": "Erdos60Packing",
+      "integrated_roots": [
+        "Unit11.merged_close_path"
+      ],
+      "original_module": "AcceptedH2",
+      "original_roots": [
+        "OMA.solution"
+      ]
+    },
+    "published_split_definitions": {
+      "canonical_adjacency_sha256": "519da1ee45914ff57a4db0e4fbbc00db05fad6eaed2d7e0432be1a0adac20706",
+      "compared_local_declarations": 13,
+      "external_constants": 67,
+      "integrated_local_names": [
+        "Unit11.SplitControl.Point",
+        "Unit11.SplitControl.Remaining",
+        "Unit11.SplitControl.Vertex",
+        "Unit11.SplitControl.high",
+        "Unit11.SplitControl.low",
+        "Unit11.SplitControl.old",
+        "Unit11.SplitControl.split",
+        "Unit11.SplitControl.split._proof_1",
+        "Unit11.SplitControl.split._proof_2",
+        "Unit11.SplitControl.threePaths",
+        "_private.SplitControl.0.Unit11.SplitControl.adjacent",
+        "_private.SplitControl.0.Unit11.SplitControl.adjacent._sparseCasesOn_1",
+        "_private.SplitControl.0.Unit11.SplitControl.adjacent.match_1"
+      ],
+      "integrated_module": "SplitControl",
+      "integrated_roots": [
+        "Unit11.SplitControl.Remaining",
+        "Unit11.SplitControl.Vertex",
+        "Unit11.SplitControl.low",
+        "Unit11.SplitControl.high",
+        "Unit11.SplitControl.old",
+        "Unit11.SplitControl.split",
+        "Unit11.SplitControl.threePaths"
+      ],
+      "original_module": "PublishedSplit",
+      "original_roots": [
+        "Erdos60PolaritySplit.Remaining",
+        "Erdos60PolaritySplit.Vertex",
+        "Erdos60PolaritySplit.low",
+        "Erdos60PolaritySplit.high",
+        "Erdos60PolaritySplit.old",
+        "Erdos60PolaritySplit.split",
+        "Erdos60PolaritySplit.threePaths"
+      ]
+    }
+  },
+  "finite_result_sha256": {
+    "controls/independent.py": "c60c47f93ef35ace57b25558a7cccc262e75e98e1382de042d878648eb6f94a6",
+    "controls/polarity_fields.py": "154afed71eab2dbde63bace4cdfc11862d3783d15235d3ced9c2383f788eb237",
+    "controls/small_graphs.py": "711ab5f0b2c684bf4ec71ee3ac765cbb8798c42d2469c5d0c43ae879e442ceb9"
+  },
+  "named_axioms": {
+    "AcceptedH2": {
+      "OMA.solution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "DonorConsumer": {
+      "PackingReview.donorGraphAfterDeletion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.samePolarity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "Erdos60Packing": {
+      "OMAProof.Erdos60ClosePath.Distinct": [],
+      "OMAProof.Erdos60ClosePath.cyc": [
+        "propext"
+      ],
+      "OMAProof.Erdos60ClosePath.cycCopy": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "OMAProof.Erdos60ClosePath.cyc_adj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "OMAProof.Erdos60ClosePath.cyc_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "OMAProof.Erdos60ClosePath.toSubgraph_adj_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.HasHost": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Packing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.P": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.P_adj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.P_free": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.Point": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.adjacent_common_neighbor_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.char_two_equality": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.char_two_sharp_deletions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.copies_after_adding": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.degree_add_self_orthogonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.degree_ge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.exact_path_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.exists_common_neighbor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.induced_polar_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.minimum_iff_absolute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.neighbor_card_ge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.neighbor_card_of_self_orthogonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.old_pair_in_extension": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Residual": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.TwoSteps": [],
+      "Unit11.common_unique": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.degree_le_retained": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.distant": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.distant_eq_empty": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.exact_at_two_steps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.exists_packing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.hasHost_of_embedding": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.induced_path_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.merged_close_path": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.native_of_residual": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.obstruction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.packing_for_all_deletions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.packing_loss": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.parent_of_residual": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.path_card_eq_reachable": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.path_count_symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.path_starts_inj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.paths": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.retained": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.retained_image": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.sharp_deletion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.two_paths_of_host": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "HMYDonor": {
+      "HMY.polG": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "HMY.polG_adj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "HMY.polG_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "HMY.polG_free": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "OMA.solution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "NativeConsumer": {
+      "PackingReview.inducedCount": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.inducedLower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.inducedSharp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.literalH1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.literalParent": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.nativeH1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.nativeParent": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.residualScope": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1": {
+      "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "PolarAux": {
+      "Unit11.Polarity.P": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.P_adj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.P_free": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.Point": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.adjacent_common_neighbor_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.degree_add_self_orthogonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.degree_ge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.exists_common_neighbor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.neighbor_card_ge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Unit11.Polarity.neighbor_card_of_self_orthogonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "PublishedSplit": {
+      "Erdos60PolaritySplit.absolute_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.balanced_exchange": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.cheaper_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.cheaper_paths": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.cycle_edge_exchange": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.delete_shared": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.number_of_cheaper_targets": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.old_pair_paths": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.order_eq_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.outside_paths": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.path_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.paths_to_exclusive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.private_transfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos60PolaritySplit.survives_one_deletion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "SplitConsumer": {
+      "PackingReview.publishedPlusThree": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PackingReview.publishedPlusTwo": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "SplitControl": {
+      "Unit11.SplitControl.old_pair_paths_plus_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "prior_review": {
+    "files": 134,
+    "inventory_sha256": "604fca337f0ab46b80c4bba1d7f6b3a76b5e284ea9e0544dbc77366201b6500b",
+    "local_replay_exit_code": 0,
+    "registered_closures": 0
+  },
+  "required_routes": {
+    "PackingReview.inducedSharp": {
+      "contains": [
+        "PackingReview.inducedCount",
+        "Unit11.Polarity.char_two_sharp_deletions",
+        "Unit11.sharp_deletion"
+      ],
+      "local_count": 62
+    },
+    "PackingReview.literalParent": {
+      "contains": [
+        "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main",
+        "Unit11.Residual",
+        "Unit11.parent_of_residual"
+      ],
+      "local_count": 63
+    },
+    "PackingReview.nativeParent": {
+      "contains": [
+        "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main",
+        "PackingReview.nativeH1",
+        "Unit11.Residual",
+        "Unit11.merged_close_path"
+      ],
+      "local_count": 63
+    },
+    "Unit11.Polarity.copies_after_adding": {
+      "contains": [
+        "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.cycleCount",
+        "Unit11.Polarity.induced_polar_bound",
+        "Unit11.merged_close_path"
+      ],
+      "local_count": 66
+    },
+    "Unit11.SplitControl.old_pair_paths_plus_two": {
+      "contains": [
+        "Unit11.Polarity.induced_polar_bound",
+        "Unit11.Polarity.old_pair_in_extension",
+        "Unit11.packing_loss",
+        "Unit11.retained_image"
+      ],
+      "local_count": 58
+    },
+    "Unit11.parent_of_residual": {
+      "contains": [
+        "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main",
+        "Unit11.Residual",
+        "Unit11.merged_close_path",
+        "Unit11.native_of_residual"
+      ],
+      "local_count": 62
+    }
+  }
+}

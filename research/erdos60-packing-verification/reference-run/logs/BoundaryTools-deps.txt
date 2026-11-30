@@ -1,0 +1,4 @@
+<TOOLCHAIN>/lib/lean/Init.olean
+<TOOLCHAIN>/lib/lean/Init.olean
+<TOOLCHAIN>/lib/lean/Lean/Elab/Command.olean
+<TOOLCHAIN>/lib/lean/Lean/Util/ForEachExpr.olean

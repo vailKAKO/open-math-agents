@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-11-30T16:26:37.137988+00:00",
+  "argv_relative_to_review": [
+    "python3",
+    "-I",
+    "-B",
+    "packaging-work/Relocated Replay/Packing Sources/replay.py",
+    "--fc",
+    "packaging-work/Relocated Replay/Formal Conjectures",
+    "--output",
+    "packaging-work/Relocated Replay/Replay Outputs"
+  ],
+  "working_directory": "<REVIEW>",
+  "before_source_copy_identical": true,
+  "files_compared": 26,
+  "inventory_sha256": "8c9b9371d0ccfdbd47d92e68abdcb64d00e70594462cbc14235e58ff5791989b",
+  "prior_output_exists": false,
+  "relocated_sources_fc_and_output_arguments_contain_spaces": true
+}

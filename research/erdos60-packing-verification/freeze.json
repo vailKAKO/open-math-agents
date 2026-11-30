@@ -1,0 +1,9 @@
+{
+  "package": "research/erdos60-induced-polarity-packing",
+  "file_count_including_inventory": 26,
+  "inventory_entries": 25,
+  "inventory_sha256": "8c9b9371d0ccfdbd47d92e68abdcb64d00e70594462cbc14235e58ff5791989b",
+  "provenance_sha256": "54eabb7e9e77bb7923213802b37c7b3d062871535746822f8e459c0696684d64",
+  "replay_sha256": "174ef777fb7e193d3e78986bd9fe65d50838b1b4b0fff9ac4f6505bc9ecdb45f",
+  "payload_bytes_including_inventory": 262992
+}

@@ -1,0 +1,1 @@
+CENSUS {"compiler_only":[],"declarations":[{"axioms":[],"kind":"definition","name":"PackingStaleMarker","private":false,"unsafe":false},{"axioms":["sorryAx"],"kind":"theorem","name":"_private.FormalConjectures.ErdosProblems.«60».0.staleUnused","private":true,"unsafe":false}],"module":"FormalConjectures.ErdosProblems.«60»","serialized_count":2}

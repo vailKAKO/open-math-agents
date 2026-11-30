@@ -6691,6 +6691,516 @@
       "sha256": "bb4de24274c6a69d7daec60aa31c9890c566b888fb6afabf9f53ec5b3c795783",
       "package": "erdos120-unbounded-blocker",
       "scope": "Exact negation of Erdos120 R3.H2 stage blocker via an unbounded geometric pattern; the same pattern satisfies the original. Conditional bounded-blocker repair is explicit; original remains open. Research-only, no official verdict or affirmative closure."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/.gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/LICENSES/Left-to-Solve-NOTICE.txt",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/NOTICE",
+      "sha256": "b7aeb14f06d529f773d53d42006aef6e775d4d3b2d2e411662af4c642be5ff2f",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/README.md",
+      "sha256": "dfed5b785f628ce2b5907b61fd9f6aae3a82a08e9e05b86fd3e00ded679b08ab",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/REVIEW.md",
+      "sha256": "1809a2c3cff90e969ccaa923aa26d5f1d869ae6d131f7014d0da7c6857f7eb5e",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/SHA256SUMS",
+      "sha256": "8c9b9371d0ccfdbd47d92e68abdcb64d00e70594462cbc14235e58ff5791989b",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/controls/independent.py",
+      "sha256": "d4a71c2d455a4251f46d95c07327b081fb0591f90cf58a1f7b6989b0fd0b1cf7",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/controls/polarity_fields.py",
+      "sha256": "38aa658ab5cfb55d49b05e1897aa333a1bfa5c4e3ba32705cff41464a3a3c5e1",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/controls/small_graphs.py",
+      "sha256": "8b37f90ed62d2502ebd87ebde7e53c419fc2c5ec571a69f3e8752424c0d665c0",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/provenance.json",
+      "sha256": "54eabb7e9e77bb7923213802b37c7b3d062871535746822f8e459c0696684d64",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/replay.py",
+      "sha256": "174ef777fb7e193d3e78986bd9fe65d50838b1b4b0fff9ac4f6505bc9ecdb45f",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/AcceptedH2.lean",
+      "sha256": "5894bcff895a134afc3054087f7c68020e71aaa662ed84e692ec19bed797f5ed",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/BoundaryTools.lean",
+      "sha256": "ceeb085cd237af9872952967cc6902bcb5aa1563480350ec8f164944aa96e74f",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/CensusTools.lean",
+      "sha256": "6a17bb4dde205f3d111b555592a68cca3eca1e84421bdeb5ea71551c9571dd2d",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/DonorConsumer.lean",
+      "sha256": "bbe9cfb9126dc2377e9737f0758aefe3ccb24222f0edcd5084e0db68fe5705d6",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/Erdos60Packing.lean",
+      "sha256": "5b693d43dce62190fa33d26d514f7a225c82e213124393b456a43f23c4887033",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/FormalConjectures/ErdosProblems/60.lean",
+      "sha256": "3da429c5fe00ec4b0b3e1a9abbeb9ca52c21866fb5a45e82ce27a25e3cae47a6",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/HMYDonor.lean",
+      "sha256": "250f93639c97124d05195418ded394057edd60ad9efd4d72232bfa7afe2dbb33",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/NativeConsumer.lean",
+      "sha256": "0c97106ae656c5605651c7bd94d023e520f55006fde39d85e17ce7010733680b",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/OMAReductions/R_Erdos60_erdos_60_variants_two_copies_R1.lean",
+      "sha256": "6526e42264bf4a55444f782917b8029b367ec1ea143fd50484c5934aea3c112c",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/PolarAux.lean",
+      "sha256": "a94169af054d29fc127872e47b1d136f5334c70741c8c14e022647f0b8f6867b",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/PublishedSplit.lean",
+      "sha256": "596253ab96980d6c3e9ba470794cd1edfc10eb61f5271baa0bf9626868cb1b51",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/SplitConsumer.lean",
+      "sha256": "21e67659d4a6441aa884ce2856a86f7ba98da1eddaa85198fca2d574c09d8e5a",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/src/SplitControl.lean",
+      "sha256": "465c76fa2eea2d5493b1360702a04e74080dcb8138fdc558313145ca1f55fb91",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-induced-polarity-packing/verification/review-baseline.json",
+      "sha256": "b26cc2df20c90f4ec8d2ce647ca2d2a62bb951402f34e3ba84ccba352143d4d1",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/SHA256SUMS",
+      "sha256": "7bbc35a52e282fc09d876e715a997508f5c655747cc7b66e3d4b33fc9ed9f9c9",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/freeze.json",
+      "sha256": "621d386a4f2b12c211faf03068d5f11475b03d615cb3d4542fadc5d0a0d1bfdf",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/handoff.json",
+      "sha256": "79ca319eb6bd9a9eefa5daa86bcd93e0ac8c465781dccf61054825d8d55e85d2",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/axiom-census.json",
+      "sha256": "04f4d9393bf03c1403aa412c0e08c1bd8ee9c8f4a94d8fac29b0fcd4d2445eb2",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/boundaries.json",
+      "sha256": "e58249d60297b57fd4d1f7171916762d9c782f17b85d3ed17b21aa0be72949b5",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/catalogue-diagnostic.json",
+      "sha256": "29c5ebf79410811c85f9d4579effd2ad417d9f4ee883efc0cde0119a308f6fc0",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/finite-controls.json",
+      "sha256": "6c5a29f3644c6a48bd96451a33db30f276be844db4bb20bce89f88526cb8836f",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/AcceptedH2-deps.txt",
+      "sha256": "a80f1a91799b6de2e18382269b4b84e563c4a3096373cfa339345060dde67789",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/AcceptedH2.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/BoundaryTools-deps.txt",
+      "sha256": "6389f78358e6ee7143c9bff8c843b43feb202073404659dba1423436d0d60c95",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/BoundaryTools.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CatalogueDiagnostic-deps.txt",
+      "sha256": "19f61c0e336009df56b4d992f2136c5d232ad22e986966bd56b269744be4eef9",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CatalogueDiagnostic.txt",
+      "sha256": "2ca659053c588dbc87ddfc1eee334b5f945192707cb8f283bf4e096549fbcd72",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusAux-deps.txt",
+      "sha256": "0f7941af1452334cb132c095e7dd4cf02b4a03d0ed43e0955575a9b52fa532ff",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusAux.txt",
+      "sha256": "1058b265b89c365869c7606542b36c146a964f9e060c88f4402b7c56945da648",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusDonor-deps.txt",
+      "sha256": "983825d7b248d0b6708a7e90971ac3044f50d88c13174b480ce777fa3549f79e",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusDonor.txt",
+      "sha256": "324962bcf964bbbc648c1ecef289b8f2b1dfe7b574dcf396d8cab11c71c530c4",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusH2-deps.txt",
+      "sha256": "d71b95f5376b40e344eeaa4916f629ac4ff7c58263c54b00f56e558c83a09d1e",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusH2.txt",
+      "sha256": "6af6284a1a8fe33061d7e8f497d938ee0cc0b08e8078e46891d5111f5c47526a",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusIntegrated-deps.txt",
+      "sha256": "96080e47f7ab74dabbe6d88ea385cbfb270ab4b1a853f2a8186c348ee41d69b6",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusIntegrated.txt",
+      "sha256": "f9f500632d2c33225ef3a47f21651fd09346ab3950559ef42f1f9eb020319bf8",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusSplit-deps.txt",
+      "sha256": "cea4061afff439f4aca0cd0bc8cd41bd75112e066eb41257f9db6a2e1529257a",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusSplit.txt",
+      "sha256": "44c8d9aefd6e237b72f4141a0e172ee1e23d0e475ecebccc6c8ad11b024e3adb",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusTools-deps.txt",
+      "sha256": "c7abdd15fff59e035016bdb3e2545f067266cac1683e39bc0f0b5e0ec3860f62",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/CensusTools.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/DonorConsumer-deps.txt",
+      "sha256": "f53969af60d0bac99de3dfce1fda7afd7606fd1018b480fcac8af58d3ed103d9",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/DonorConsumer.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/Erdos60Packing-deps.txt",
+      "sha256": "a80f1a91799b6de2e18382269b4b84e563c4a3096373cfa339345060dde67789",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/Erdos60Packing.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/FormalConjectures.ErdosProblems.60-deps.txt",
+      "sha256": "244fc55af9d7b91a5878e00820cc8e7420c0c96b857206144aacc74753fb3b5b",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/FormalConjectures.ErdosProblems.60.txt",
+      "sha256": "67fc0c8cd0d5b50f327ed81f3fb8f4abe18e714abab9a40d152d1cc70586d49f",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/HMYDonor-deps.txt",
+      "sha256": "97098fed9b8d47986d417eb0969f5e44d4e26a1b412a69cb607ebc0095dd2a65",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/HMYDonor.txt",
+      "sha256": "c3fa58b5b1e52aa2706f992c4745a5c2cca662dc3ed4b54c6737fb0a11be4977",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/NativeConsumer-deps.txt",
+      "sha256": "391ca08512813a128e4a485bf8a748320a66c180a327d8c84a32db9f3ce1e69d",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/NativeConsumer.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1-deps.txt",
+      "sha256": "97098fed9b8d47986d417eb0969f5e44d4e26a1b412a69cb607ebc0095dd2a65",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/PolarAux-deps.txt",
+      "sha256": "8a444f09953005981f46b5f022efea43234208ebea1c03d768d360cc39bd31dc",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/PolarAux.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/PublishedSplit-deps.txt",
+      "sha256": "8a444f09953005981f46b5f022efea43234208ebea1c03d768d360cc39bd31dc",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/PublishedSplit.txt",
+      "sha256": "240cf7fa304e552d91a81af4b29bc903421bedcb17fcdedf76413dd916f5c36c",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/SplitConsumer-deps.txt",
+      "sha256": "60524679e82d67b04ce404f2f34e9797a42cdb00900ee1093d4f154f8c82edae",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/SplitConsumer.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/SplitControl-deps.txt",
+      "sha256": "89d3ae4c29430aee665075d69f921138a2acf709f54282d5f0e237fa70a6eb71",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/SplitControl.txt",
+      "sha256": "8290055f1efd3e20c9937025970eeaecd54e6d51314550b41f20793028dcad70",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/changed-source.txt",
+      "sha256": "83095ff30a4310acea199d2eadd96f7bb8fb8828936c527f54eb56daabb41710",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/compiler-prefix.txt",
+      "sha256": "3e746f2b1760c145d3c255a5129bbebeb611b8e25df519eb2e3bea7bf15c260b",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/compiler-version.txt",
+      "sha256": "4762d596346ad354e28668de62b7eeae7de5d531b9a7b1c182ca59cfacd81bdd",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/finite-independent.txt",
+      "sha256": "90468cec4e5f3e8b83027435eacd2f76e7a5768f230c2f17f31f0a39b1c33118",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/finite-polarity_fields.txt",
+      "sha256": "214b6bf7631b7afb5a8c722822d435f7b758f25dd438ef2e7c40ffd3b404de0d",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/finite-small_graphs.txt",
+      "sha256": "08bce180059772335ad3909a51ba4aa5d26a579d2df4d6ec1beed9c89643352f",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/kernel-recheck.txt",
+      "sha256": "4190fb505bba1f126ba24d2a64a773926c39a30764e2ad8a0bc3d6d7eb893c17",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/missing-native-control.txt",
+      "sha256": "8c2e134fd87a7e5e4d375eda8ab58efe4fc87013de2dd9af30aa16d8f4b6ca99",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/stale-build.txt",
+      "sha256": "a70b0e7ffd15ff9afbba462945702037f3a3effaa2fb995412665eb254050897",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/logs/stale-visible-control.txt",
+      "sha256": "81f6b8f566e5e438077eb3d04d6314f3bf01c9f41bc5821aae36358d6ed99fba",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/reference-run/receipt.json",
+      "sha256": "e282d3a079c3703ac894c37f90024a7ebef457d6d1a3a33d4ae7c31ae97268ea",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/relocation-start.json",
+      "sha256": "2fb672e0433b617f7397e6a6e72221ef8d425206c5fa4d8ea6fc5786183084de",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/relocation.json",
+      "sha256": "bc38621a724239cc67733a25a887f070d638d6c51953b0a70d39b753cfad88dc",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
+    },
+    {
+      "file": "erdos60-packing-verification/replay-output.txt",
+      "sha256": "7102c8efa3cc56eaf7b036b45aae02bdf0573b255915284aaf78e3e3eaeead88",
+      "package": "erdos60-induced-polarity-packing",
+      "scope": "Induced-deletion lower bound max(0,q-1-k), fixed-endpoint sharpness in characteristic two for k<q, and old-endpoint split q-2 bound for arbitrary S,T. All-extremal H1 and native parent retain Unit11.Residual; zero registered closures."
     }
   ]
 }

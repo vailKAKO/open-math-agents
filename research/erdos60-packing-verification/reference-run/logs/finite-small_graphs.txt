@@ -1,0 +1,33 @@
+{
+  "exhaustive": {
+    "graphs": 1098,
+    "c4free": 612,
+    "pairs": 7066,
+    "deletion_sets": 54930,
+    "attained": 744
+  },
+  "named": {
+    "Petersen": {
+      "pairs": 60,
+      "deletion_sets": 15360,
+      "attained": 300
+    }
+  },
+  "friendship_paths": [
+    [
+      0,
+      4
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "five_cycle_paths": [
+    [
+      4,
+      3
+    ]
+  ],
+  "removed_edge_paths": []
+}

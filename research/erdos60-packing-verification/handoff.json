@@ -1,0 +1,202 @@
+{
+  "package": "research/erdos60-induced-polarity-packing",
+  "source_files_including_checksum_inventory": 26,
+  "inventory_entries_excluding_itself": 25,
+  "inventory_sha256": "8c9b9371d0ccfdbd47d92e68abdcb64d00e70594462cbc14235e58ff5791989b",
+  "original_and_relocated_source_trees_equal_before_and_after": true,
+  "whole_package_shasum_actual_exit_code": 0,
+  "one_relocated_replay": {
+    "argv_relative_to_review": [
+      "python3",
+      "-I",
+      "-B",
+      "packaging-work/Relocated Replay/Packing Sources/replay.py",
+      "--fc",
+      "packaging-work/Relocated Replay/Formal Conjectures",
+      "--output",
+      "packaging-work/Relocated Replay/Replay Outputs"
+    ],
+    "actual_exit_code": 0,
+    "started_utc": "2026-11-30T16:26:37.137988+00:00",
+    "finished_utc": "2026-11-30T16:28:58.452775+00:00",
+    "receipt": "reference-run/receipt.json",
+    "receipt_sha256": "e282d3a079c3703ac894c37f90024a7ebef457d6d1a3a33d4ae7c31ae97268ea",
+    "stages": [
+      {
+        "name": "source-identity",
+        "status": "passed"
+      },
+      {
+        "name": "changed-source-control",
+        "status": "passed"
+      },
+      {
+        "name": "pinned-environment",
+        "status": "passed"
+      },
+      {
+        "name": "census-tool",
+        "status": "passed"
+      },
+      {
+        "name": "stale-object-and-missing-import-controls",
+        "status": "passed"
+      },
+      {
+        "name": "fresh-source-build",
+        "status": "passed"
+      },
+      {
+        "name": "complete-mathematical-census",
+        "status": "passed"
+      },
+      {
+        "name": "elaborated-boundaries",
+        "status": "passed"
+      },
+      {
+        "name": "original-placeholder-diagnostic",
+        "status": "passed"
+      },
+      {
+        "name": "finite-controls",
+        "status": "passed"
+      },
+      {
+        "name": "kernel-recheck",
+        "status": "passed"
+      }
+    ],
+    "subprocess_exit_counts": {
+      "0": 46,
+      "1": 2
+    },
+    "expected_nonzero": {
+      "changed-source": 1,
+      "missing-native-control": 1
+    },
+    "console": "replay-output.txt"
+  },
+  "compiled_source_modules": 13,
+  "verified_private_object_parts": 17,
+  "fresh_import_probes": [
+    "CatalogueDiagnostic",
+    "CensusAux",
+    "CensusDonor",
+    "CensusH2",
+    "CensusIntegrated",
+    "CensusSplit"
+  ],
+  "log_sha256_checks": 48,
+  "clean_census": {
+    "declarations": 532,
+    "private": 83,
+    "modules": {
+      "AcceptedH2": {
+        "declarations": 23,
+        "private": 0
+      },
+      "DonorConsumer": {
+        "declarations": 2,
+        "private": 0
+      },
+      "Erdos60Packing": {
+        "declarations": 117,
+        "private": 5
+      },
+      "HMYDonor": {
+        "declarations": 177,
+        "private": 0
+      },
+      "NativeConsumer": {
+        "declarations": 14,
+        "private": 0
+      },
+      "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1": {
+        "declarations": 12,
+        "private": 0
+      },
+      "PolarAux": {
+        "declarations": 15,
+        "private": 3
+      },
+      "PublishedSplit": {
+        "declarations": 150,
+        "private": 69
+      },
+      "SplitConsumer": {
+        "declarations": 3,
+        "private": 0
+      },
+      "SplitControl": {
+        "declarations": 19,
+        "private": 6
+      }
+    },
+    "allowed_axioms_observed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "compiler_only_names_without_kernel_declarations": 152
+  },
+  "catalogue_diagnostic_separate": [
+    "Erdos60.erdos_60",
+    "Erdos60.erdos_60.variants.he_ma_yang",
+    "Erdos60.erdos_60.variants.two_copies"
+  ],
+  "kernel_rechecked": [
+    "SplitConsumer",
+    "NativeConsumer",
+    "SplitControl",
+    "Erdos60Packing"
+  ],
+  "boundary_comparisons": {
+    "auxiliary_polarity": {
+      "canonical_adjacency_sha256": "5fb470387ffc876cf5b37ef9c9bb7510e1ff513fc460d6e911894733ecc34ffd",
+      "external": 226,
+      "local": 15
+    },
+    "merged_H2": {
+      "canonical_adjacency_sha256": "b28d59d6f9d281c6c1d23b384e9138996bbab4489478f165edbcbb95583d9c23",
+      "external": 167,
+      "local": 15
+    },
+    "published_split_definitions": {
+      "canonical_adjacency_sha256": "519da1ee45914ff57a4db0e4fbbc00db05fad6eaed2d7e0432be1a0adac20706",
+      "external": 67,
+      "local": 13
+    }
+  },
+  "finite_controls": {
+    "exhaustive_small_graphs": {
+      "attained": 744,
+      "c4free": 612,
+      "deletion_sets": 54930,
+      "graphs": 1098,
+      "pairs": 7066
+    },
+    "Petersen": {
+      "deletions": 15360,
+      "ordered_nonedges": 60
+    },
+    "field_orders_original": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "field_orders_independent": [
+      2,
+      3,
+      4,
+      9
+    ],
+    "q2_all_split_neighborhood_pairs": 4096,
+    "q4_empty_split_attained_paths": 2
+  },
+  "registered_closures": 0,
+  "remaining_mathematical_obligation": "Unit11.Residual for all-extremal H1 and the native parent"
+}

@@ -1,0 +1,43 @@
+{
+  "compiler_only": [],
+  "declarations": [
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "Erdos60.erdos_60",
+      "private": false,
+      "unsafe": false
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "Erdos60.erdos_60.variants.he_ma_yang",
+      "private": false,
+      "unsafe": false
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "Erdos60.erdos_60.variants.two_copies",
+      "private": false,
+      "unsafe": false
+    }
+  ],
+  "module": "FormalConjectures.ErdosProblems.«60»",
+  "serialized_count": 3
+}

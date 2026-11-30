@@ -1,0 +1,1089 @@
+{
+  "catalogue_diagnostic": {
+    "contains_sorryAx": [
+      "Erdos60.erdos_60",
+      "Erdos60.erdos_60.variants.he_ma_yang",
+      "Erdos60.erdos_60.variants.two_copies"
+    ],
+    "included_in_clean_census": false
+  },
+  "clean_census": {
+    "allowlist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "axiom-census.json",
+    "modules": {
+      "AcceptedH2": 23,
+      "DonorConsumer": 2,
+      "Erdos60Packing": 117,
+      "HMYDonor": 177,
+      "NativeConsumer": 14,
+      "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1": 12,
+      "PolarAux": 15,
+      "PublishedSplit": 150,
+      "SplitConsumer": 3,
+      "SplitControl": 19
+    },
+    "private_names": 83,
+    "sha256": "04f4d9393bf03c1403aa412c0e08c1bd8ee9c8f4a94d8fac29b0fcd4d2445eb2",
+    "total": 532
+  },
+  "conditional_premise": "Unit11.Residual",
+  "controls": {
+    "changed_source": {
+      "altered_sha256": "451757e7431044cca43fcc78aa0397830a79df684a3bdb90e383e816091c4769",
+      "change": "k < q to k ≤ q",
+      "child_exit_code": 1,
+      "file": "src/Erdos60Packing.lean",
+      "ordinary_checksum_recomputed": true,
+      "original_sha256": "5b693d43dce62190fa33d26d514f7a225c82e213124393b456a43f23c4887033",
+      "pinned_source_check": "rejected"
+    },
+    "stale_object": {
+      "canary_in_production_search_path": false,
+      "module": "FormalConjectures.ErdosProblems.60",
+      "object_sha256": "42782ae2a2ae27a1fd1c16c8ff57ee538ceeebfd4491562753310c69a8753d40",
+      "private_missing_import_exit": 1,
+      "unused_private_rejected": {
+        "axioms": [
+          "sorryAx"
+        ],
+        "kind": "theorem",
+        "name": "_private.FormalConjectures.ErdosProblems.«60».0.staleUnused",
+        "private": true,
+        "unsafe": false
+      },
+      "visible_control_exit": 0
+    }
+  },
+  "environment": {
+    "cache_entry_sha256": {
+      "FormalConjecturesForMathlib": "97df7b99ba67a227073abee52e474f49f31d653f9195d62366aefd6a4919727c",
+      "FormalConjecturesUtil": "bae6539276f82d7a9b5e04b5447755ab98900f3de7dbd986e6873910636bb75d",
+      "Mathlib": "35ab1ec9b0fad25ed6f1f267d045812c90505d81472bcaafb6b93d0e05938ff7"
+    },
+    "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "compiler_binary_sha256": "1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554",
+    "fc_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "lake_packages": {
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+    },
+    "search_path": [
+      "<RUN>/lib",
+      "<RUN>/fc-utilities",
+      "<FC>/.lake/packages/mathlib/.lake/build/lib/lean",
+      "<FC>/.lake/packages/plausible/.lake/build/lib/lean",
+      "<FC>/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+      "<FC>/.lake/packages/importGraph/.lake/build/lib/lean",
+      "<FC>/.lake/packages/proofwidgets/.lake/build/lib/lean",
+      "<FC>/.lake/packages/aesop/.lake/build/lib/lean",
+      "<FC>/.lake/packages/Qq/.lake/build/lib/lean",
+      "<FC>/.lake/packages/batteries/.lake/build/lib/lean",
+      "<TOOLCHAIN>/lib/lean"
+    ]
+  },
+  "finished_utc": "2026-11-30T16:28:58.442+00:00",
+  "format": 1,
+  "fresh_imports": {
+    "CatalogueDiagnostic": {
+      "CensusTools": "<RUN>/lib/CensusTools.olean",
+      "FormalConjectures.ErdosProblems.60": "<RUN>/lib/FormalConjectures/ErdosProblems/60.olean",
+      "Init": "<TOOLCHAIN>/lib/lean/Init.olean"
+    },
+    "CensusAux": {
+      "BoundaryTools": "<RUN>/lib/BoundaryTools.olean",
+      "CensusTools": "<RUN>/lib/CensusTools.olean",
+      "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+      "PolarAux": "<RUN>/lib/PolarAux.olean"
+    },
+    "CensusDonor": {
+      "BoundaryTools": "<RUN>/lib/BoundaryTools.olean",
+      "CensusTools": "<RUN>/lib/CensusTools.olean",
+      "DonorConsumer": "<RUN>/lib/DonorConsumer.olean",
+      "Init": "<TOOLCHAIN>/lib/lean/Init.olean"
+    },
+    "CensusH2": {
+      "AcceptedH2": "<RUN>/lib/AcceptedH2.olean",
+      "BoundaryTools": "<RUN>/lib/BoundaryTools.olean",
+      "CensusTools": "<RUN>/lib/CensusTools.olean",
+      "Init": "<TOOLCHAIN>/lib/lean/Init.olean"
+    },
+    "CensusIntegrated": {
+      "BoundaryTools": "<RUN>/lib/BoundaryTools.olean",
+      "CensusTools": "<RUN>/lib/CensusTools.olean",
+      "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+      "NativeConsumer": "<RUN>/lib/NativeConsumer.olean",
+      "SplitControl": "<RUN>/lib/SplitControl.olean"
+    },
+    "CensusSplit": {
+      "BoundaryTools": "<RUN>/lib/BoundaryTools.olean",
+      "CensusTools": "<RUN>/lib/CensusTools.olean",
+      "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+      "SplitConsumer": "<RUN>/lib/SplitConsumer.olean"
+    }
+  },
+  "inventory_sha256": "8c9b9371d0ccfdbd47d92e68abdcb64d00e70594462cbc14235e58ff5791989b",
+  "kernel_rechecked_modules": [
+    "Erdos60Packing",
+    "SplitControl",
+    "NativeConsumer",
+    "SplitConsumer"
+  ],
+  "lean_modules": 13,
+  "modules": {
+    "AcceptedH2": {
+      "direct_imports": {
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1": "<RUN>/lib/OMAReductions/R_Erdos60_erdos_60_variants_two_copies_R1.olean"
+      },
+      "object_hashes": {
+        ".olean": "095bb7969145b5ea401b51d6751fc6a49219c6508c2e19160d8fe905a33778bf"
+      },
+      "source_bytes": 4638,
+      "source_sha256": "5894bcff895a134afc3054087f7c68020e71aaa662ed84e692ec19bed797f5ed",
+      "warning_count": 0
+    },
+    "BoundaryTools": {
+      "direct_imports": {
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+        "Lean.Elab.Command": "<TOOLCHAIN>/lib/lean/Lean/Elab/Command.olean",
+        "Lean.Util.ForEachExpr": "<TOOLCHAIN>/lib/lean/Lean/Util/ForEachExpr.olean"
+      },
+      "object_hashes": {
+        ".olean": "74ca10d6c0441a865236a9e3dd5d02868b459a18265f30c9b0d728e4caa20858"
+      },
+      "source_bytes": 2447,
+      "source_sha256": "ceeb085cd237af9872952967cc6902bcb5aa1563480350ec8f164944aa96e74f",
+      "warning_count": 0
+    },
+    "CensusTools": {
+      "direct_imports": {
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+        "Lean.Elab.Command": "<TOOLCHAIN>/lib/lean/Lean/Elab/Command.olean",
+        "Lean.Util.CollectAxioms": "<TOOLCHAIN>/lib/lean/Lean/Util/CollectAxioms.olean"
+      },
+      "object_hashes": {
+        ".olean": "a2d4f2403a4d3d3ed9511939c5293356cca2f6260882ac766065569ba1f0fc2e"
+      },
+      "source_bytes": 2593,
+      "source_sha256": "6a17bb4dde205f3d111b555592a68cca3eca1e84421bdeb5ea71551c9571dd2d",
+      "warning_count": 0
+    },
+    "DonorConsumer": {
+      "direct_imports": {
+        "Erdos60Packing": "<RUN>/lib/Erdos60Packing.olean",
+        "HMYDonor": "<RUN>/lib/HMYDonor.olean",
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean"
+      },
+      "object_hashes": {
+        ".olean": "65afc31434116655c64bc104db3716262034a30704cfffd401076c291ca1713e"
+      },
+      "source_bytes": 602,
+      "source_sha256": "bbe9cfb9126dc2377e9737f0758aefe3ccb24222f0edcd5084e0db68fe5705d6",
+      "warning_count": 0
+    },
+    "Erdos60Packing": {
+      "direct_imports": {
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1": "<RUN>/lib/OMAReductions/R_Erdos60_erdos_60_variants_two_copies_R1.olean"
+      },
+      "object_hashes": {
+        ".olean": "5ad2d0b9e6ffaf1747b2a1000a3502c77d60aa6ea515fa530942f50e0bb263b3"
+      },
+      "source_bytes": 39076,
+      "source_sha256": "5b693d43dce62190fa33d26d514f7a225c82e213124393b456a43f23c4887033",
+      "warning_count": 0
+    },
+    "FormalConjectures.ErdosProblems.60": {
+      "direct_imports": {
+        "FormalConjecturesUtil": "<FC>/.lake/build/lib/lean/FormalConjecturesUtil.olean",
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean"
+      },
+      "object_hashes": {
+        ".ir": "e31a092a8f540843bd62d7bb79bc81703280e3132d96404d07ed5ce58cf528d5",
+        ".ir.sig": "e54776061389dba46eba6c8043d99d4ea3b7256a7342b4828ae58723bea9c4f5",
+        ".olean": "551c8557e2ddba94770d0f9078f07720b9d34f4001ab9102f748e2db7b8ce878",
+        ".olean.private": "de43a78d7d3bf6234c6961983358654778e2e007157ec0b16cf0258fa70e66ff",
+        ".olean.server": "57e72668639d8bab7227a91427649b31996d3ac622bc41546f6d88f9db55416c"
+      },
+      "source_bytes": 2647,
+      "source_sha256": "3da429c5fe00ec4b0b3e1a9abbeb9ca52c21866fb5a45e82ce27a25e3cae47a6",
+      "warning_count": 3
+    },
+    "HMYDonor": {
+      "direct_imports": {
+        "FormalConjectures.ErdosProblems.60": "<RUN>/lib/FormalConjectures/ErdosProblems/60.olean",
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean"
+      },
+      "object_hashes": {
+        ".olean": "28e448604f10224e7e8c53b0a4292bca557e0ce64ec06e9c7a84c86ff996d4dd"
+      },
+      "source_bytes": 47897,
+      "source_sha256": "250f93639c97124d05195418ded394057edd60ad9efd4d72232bfa7afe2dbb33",
+      "warning_count": 39
+    },
+    "NativeConsumer": {
+      "direct_imports": {
+        "Erdos60Packing": "<RUN>/lib/Erdos60Packing.olean",
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1": "<RUN>/lib/OMAReductions/R_Erdos60_erdos_60_variants_two_copies_R1.olean"
+      },
+      "object_hashes": {
+        ".olean": "539390bc63eeb9cdcc1226576a4ea80af0022c848098cbc502b7b452fbc2e7b7"
+      },
+      "source_bytes": 3675,
+      "source_sha256": "0c97106ae656c5605651c7bd94d023e520f55006fde39d85e17ce7010733680b",
+      "warning_count": 0
+    },
+    "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1": {
+      "direct_imports": {
+        "FormalConjectures.ErdosProblems.60": "<RUN>/lib/FormalConjectures/ErdosProblems/60.olean",
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean"
+      },
+      "object_hashes": {
+        ".olean": "e369fe20f2f7b4c8975153867dd73e8b4981d2cc32d34d295f429de1ab05d7db"
+      },
+      "source_bytes": 3527,
+      "source_sha256": "6526e42264bf4a55444f782917b8029b367ec1ea143fd50484c5934aea3c112c",
+      "warning_count": 0
+    },
+    "PolarAux": {
+      "direct_imports": {
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+        "Mathlib": "<FC>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "object_hashes": {
+        ".olean": "4ecee06754d1b027646c72fb0bb1bcd0d461dbe7681992a76a4d6cf67b614c9f"
+      },
+      "source_bytes": 6340,
+      "source_sha256": "a94169af054d29fc127872e47b1d136f5334c70741c8c14e022647f0b8f6867b",
+      "warning_count": 0
+    },
+    "PublishedSplit": {
+      "direct_imports": {
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+        "Mathlib": "<FC>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "object_hashes": {
+        ".olean": "0b12bec4b67f5f2af1228bf1815a6e7b489002bd0f1aed2f101e0cdd09d3033d"
+      },
+      "source_bytes": 38652,
+      "source_sha256": "596253ab96980d6c3e9ba470794cd1edfc10eb61f5271baa0bf9626868cb1b51",
+      "warning_count": 0
+    },
+    "SplitConsumer": {
+      "direct_imports": {
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean",
+        "PublishedSplit": "<RUN>/lib/PublishedSplit.olean",
+        "SplitControl": "<RUN>/lib/SplitControl.olean"
+      },
+      "object_hashes": {
+        ".olean": "217a09be3f02ad55679ca5666e17d81f16aeb817926769758f144bacf1fa7fae"
+      },
+      "source_bytes": 740,
+      "source_sha256": "21e67659d4a6441aa884ce2856a86f7ba98da1eddaa85198fca2d574c09d8e5a",
+      "warning_count": 0
+    },
+    "SplitControl": {
+      "direct_imports": {
+        "Erdos60Packing": "<RUN>/lib/Erdos60Packing.olean",
+        "Init": "<TOOLCHAIN>/lib/lean/Init.olean"
+      },
+      "object_hashes": {
+        ".olean": "fef3dcff2bacab036ab5c9d362c239234293091d37d815378acb30e596a36da4"
+      },
+      "source_bytes": 3343,
+      "source_sha256": "465c76fa2eea2d5493b1360702a04e74080dcb8138fdc558313145ca1f55fb91",
+      "warning_count": 0
+    }
+  },
+  "package_files": 26,
+  "path_tokens": {
+    "<FC>": "supplied checkout",
+    "<HOME>": "user home directory",
+    "<LEAN-LAUNCHER>": "installed compiler launcher",
+    "<OUTPUT>": "user-supplied output parent",
+    "<PACKAGE>": "portable source bundle",
+    "<PYTHON>": "Python interpreter",
+    "<RUN>": "this unique run directory",
+    "<TOOLCHAIN>": "verified compiler prefix"
+  },
+  "processes": [
+    {
+      "argv": [
+        "<PYTHON>",
+        "-I",
+        "-B",
+        "<RUN>/controls/altered source/replay.py",
+        "--check-package"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 1,
+      "expected_exit": 1,
+      "label": "changed-source",
+      "log": "logs/changed-source.txt",
+      "log_sha256": "83095ff30a4310acea199d2eadd96f7bb8fb8828936c527f54eb56daabb41710",
+      "seconds": 0.059
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--print-prefix"
+      ],
+      "cwd": "<FC>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "compiler-prefix",
+      "log": "logs/compiler-prefix.txt",
+      "log_sha256": "3e746f2b1760c145d3c255a5129bbebeb611b8e25df519eb2e3bea7bf15c260b",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--version"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "compiler-version",
+      "log": "logs/compiler-version.txt",
+      "log_sha256": "4762d596346ad354e28668de62b7eeae7de5d531b9a7b1c182ca59cfacd81bdd",
+      "seconds": 0.048
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/CensusTools.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusTools-deps",
+      "log": "logs/CensusTools-deps.txt",
+      "log_sha256": "c7abdd15fff59e035016bdb3e2545f067266cac1683e39bc0f0b5e0ec3860f62",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/CensusTools.olean",
+        "<RUN>/src/CensusTools.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusTools",
+      "log": "logs/CensusTools.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.511
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/controls/stale module/src",
+        "-o",
+        "<RUN>/controls/stale module/lib/FormalConjectures/ErdosProblems/60.olean",
+        "<RUN>/controls/stale module/src/FormalConjectures/ErdosProblems/60.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "stale-build",
+      "log": "logs/stale-build.txt",
+      "log_sha256": "a70b0e7ffd15ff9afbba462945702037f3a3effaa2fb995412665eb254050897",
+      "seconds": 0.261
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/controls/stale module/src",
+        "<RUN>/controls/stale module/src/ReadMarker.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "stale-visible-control",
+      "log": "logs/stale-visible-control.txt",
+      "log_sha256": "81f6b8f566e5e438077eb3d04d6314f3bf01c9f41bc5821aae36358d6ed99fba",
+      "seconds": 0.511
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/controls/stale module/src",
+        "<RUN>/controls/stale module/src/ReadMarker.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 1,
+      "expected_exit": 1,
+      "label": "missing-native-control",
+      "log": "logs/missing-native-control.txt",
+      "log_sha256": "8c2e134fd87a7e5e4d375eda8ab58efe4fc87013de2dd9af30aa16d8f4b6ca99",
+      "seconds": 0.209
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/FormalConjectures/ErdosProblems/60.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "FormalConjectures.ErdosProblems.60-deps",
+      "log": "logs/FormalConjectures.ErdosProblems.60-deps.txt",
+      "log_sha256": "244fc55af9d7b91a5878e00820cc8e7420c0c96b857206144aacc74753fb3b5b",
+      "seconds": 0.048
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/FormalConjectures/ErdosProblems/60.olean",
+        "<RUN>/src/FormalConjectures/ErdosProblems/60.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "FormalConjectures.ErdosProblems.60",
+      "log": "logs/FormalConjectures.ErdosProblems.60.txt",
+      "log_sha256": "67fc0c8cd0d5b50f327ed81f3fb8f4abe18e714abab9a40d152d1cc70586d49f",
+      "seconds": 4.662
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/OMAReductions/R_Erdos60_erdos_60_variants_two_copies_R1.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1-deps",
+      "log": "logs/OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1-deps.txt",
+      "log_sha256": "97098fed9b8d47986d417eb0969f5e44d4e26a1b412a69cb607ebc0095dd2a65",
+      "seconds": 0.051
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/OMAReductions/R_Erdos60_erdos_60_variants_two_copies_R1.olean",
+        "<RUN>/src/OMAReductions/R_Erdos60_erdos_60_variants_two_copies_R1.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1",
+      "log": "logs/OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 5.736
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/Erdos60Packing.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "Erdos60Packing-deps",
+      "log": "logs/Erdos60Packing-deps.txt",
+      "log_sha256": "a80f1a91799b6de2e18382269b4b84e563c4a3096373cfa339345060dde67789",
+      "seconds": 0.051
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/Erdos60Packing.olean",
+        "<RUN>/src/Erdos60Packing.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "Erdos60Packing",
+      "log": "logs/Erdos60Packing.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 8.311
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/SplitControl.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "SplitControl-deps",
+      "log": "logs/SplitControl-deps.txt",
+      "log_sha256": "89d3ae4c29430aee665075d69f921138a2acf709f54282d5f0e237fa70a6eb71",
+      "seconds": 0.047
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/SplitControl.olean",
+        "<RUN>/src/SplitControl.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "SplitControl",
+      "log": "logs/SplitControl.txt",
+      "log_sha256": "8290055f1efd3e20c9937025970eeaecd54e6d51314550b41f20793028dcad70",
+      "seconds": 4.963
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/AcceptedH2.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "AcceptedH2-deps",
+      "log": "logs/AcceptedH2-deps.txt",
+      "log_sha256": "a80f1a91799b6de2e18382269b4b84e563c4a3096373cfa339345060dde67789",
+      "seconds": 0.048
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/AcceptedH2.olean",
+        "<RUN>/src/AcceptedH2.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "AcceptedH2",
+      "log": "logs/AcceptedH2.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 6.058
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/PolarAux.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "PolarAux-deps",
+      "log": "logs/PolarAux-deps.txt",
+      "log_sha256": "8a444f09953005981f46b5f022efea43234208ebea1c03d768d360cc39bd31dc",
+      "seconds": 0.05
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/PolarAux.olean",
+        "<RUN>/src/PolarAux.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "PolarAux",
+      "log": "logs/PolarAux.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 5.115
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/PublishedSplit.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "PublishedSplit-deps",
+      "log": "logs/PublishedSplit-deps.txt",
+      "log_sha256": "8a444f09953005981f46b5f022efea43234208ebea1c03d768d360cc39bd31dc",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/PublishedSplit.olean",
+        "<RUN>/src/PublishedSplit.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "PublishedSplit",
+      "log": "logs/PublishedSplit.txt",
+      "log_sha256": "240cf7fa304e552d91a81af4b29bc903421bedcb17fcdedf76413dd916f5c36c",
+      "seconds": 8.026
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/HMYDonor.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "HMYDonor-deps",
+      "log": "logs/HMYDonor-deps.txt",
+      "log_sha256": "97098fed9b8d47986d417eb0969f5e44d4e26a1b412a69cb607ebc0095dd2a65",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/HMYDonor.olean",
+        "<RUN>/src/HMYDonor.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "HMYDonor",
+      "log": "logs/HMYDonor.txt",
+      "log_sha256": "c3fa58b5b1e52aa2706f992c4745a5c2cca662dc3ed4b54c6737fb0a11be4977",
+      "seconds": 11.373
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/NativeConsumer.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "NativeConsumer-deps",
+      "log": "logs/NativeConsumer-deps.txt",
+      "log_sha256": "391ca08512813a128e4a485bf8a748320a66c180a327d8c84a32db9f3ce1e69d",
+      "seconds": 0.048
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/NativeConsumer.olean",
+        "<RUN>/src/NativeConsumer.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "NativeConsumer",
+      "log": "logs/NativeConsumer.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 4.889
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/SplitConsumer.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "SplitConsumer-deps",
+      "log": "logs/SplitConsumer-deps.txt",
+      "log_sha256": "60524679e82d67b04ce404f2f34e9797a42cdb00900ee1093d4f154f8c82edae",
+      "seconds": 0.048
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/SplitConsumer.olean",
+        "<RUN>/src/SplitConsumer.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "SplitConsumer",
+      "log": "logs/SplitConsumer.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 5.086
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/DonorConsumer.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "DonorConsumer-deps",
+      "log": "logs/DonorConsumer-deps.txt",
+      "log_sha256": "f53969af60d0bac99de3dfce1fda7afd7606fd1018b480fcac8af58d3ed103d9",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/DonorConsumer.olean",
+        "<RUN>/src/DonorConsumer.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "DonorConsumer",
+      "log": "logs/DonorConsumer.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 4.797
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/BoundaryTools.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "BoundaryTools-deps",
+      "log": "logs/BoundaryTools-deps.txt",
+      "log_sha256": "6389f78358e6ee7143c9bff8c843b43feb202073404659dba1423436d0d60c95",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "-o",
+        "<RUN>/lib/BoundaryTools.olean",
+        "<RUN>/src/BoundaryTools.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "BoundaryTools",
+      "log": "logs/BoundaryTools.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.493
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/CensusAux.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusAux-deps",
+      "log": "logs/CensusAux-deps.txt",
+      "log_sha256": "0f7941af1452334cb132c095e7dd4cf02b4a03d0ed43e0955575a9b52fa532ff",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "<RUN>/src/CensusAux.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusAux",
+      "log": "logs/CensusAux.txt",
+      "log_sha256": "1058b265b89c365869c7606542b36c146a964f9e060c88f4402b7c56945da648",
+      "seconds": 4.883
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/CensusDonor.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusDonor-deps",
+      "log": "logs/CensusDonor-deps.txt",
+      "log_sha256": "983825d7b248d0b6708a7e90971ac3044f50d88c13174b480ce777fa3549f79e",
+      "seconds": 0.048
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "<RUN>/src/CensusDonor.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusDonor",
+      "log": "logs/CensusDonor.txt",
+      "log_sha256": "324962bcf964bbbc648c1ecef289b8f2b1dfe7b574dcf396d8cab11c71c530c4",
+      "seconds": 5.543
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/CensusH2.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusH2-deps",
+      "log": "logs/CensusH2-deps.txt",
+      "log_sha256": "d71b95f5376b40e344eeaa4916f629ac4ff7c58263c54b00f56e558c83a09d1e",
+      "seconds": 0.048
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "<RUN>/src/CensusH2.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusH2",
+      "log": "logs/CensusH2.txt",
+      "log_sha256": "6af6284a1a8fe33061d7e8f497d938ee0cc0b08e8078e46891d5111f5c47526a",
+      "seconds": 5.965
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/CensusIntegrated.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusIntegrated-deps",
+      "log": "logs/CensusIntegrated-deps.txt",
+      "log_sha256": "96080e47f7ab74dabbe6d88ea385cbfb270ab4b1a853f2a8186c348ee41d69b6",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "<RUN>/src/CensusIntegrated.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusIntegrated",
+      "log": "logs/CensusIntegrated.txt",
+      "log_sha256": "f9f500632d2c33225ef3a47f21651fd09346ab3950559ef42f1f9eb020319bf8",
+      "seconds": 9.179
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/CensusSplit.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusSplit-deps",
+      "log": "logs/CensusSplit-deps.txt",
+      "log_sha256": "cea4061afff439f4aca0cd0bc8cd41bd75112e066eb41257f9db6a2e1529257a",
+      "seconds": 0.049
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "<RUN>/src/CensusSplit.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CensusSplit",
+      "log": "logs/CensusSplit.txt",
+      "log_sha256": "44c8d9aefd6e237b72f4141a0e172ee1e23d0e475ecebccc6c8ad11b024e3adb",
+      "seconds": 6.635
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--deps",
+        "<RUN>/src/CatalogueDiagnostic.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CatalogueDiagnostic-deps",
+      "log": "logs/CatalogueDiagnostic-deps.txt",
+      "log_sha256": "19f61c0e336009df56b4d992f2136c5d232ad22e986966bd56b269744be4eef9",
+      "seconds": 0.051
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>",
+        "--root=<RUN>/src",
+        "<RUN>/src/CatalogueDiagnostic.lean"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "CatalogueDiagnostic",
+      "log": "logs/CatalogueDiagnostic.txt",
+      "log_sha256": "2ca659053c588dbc87ddfc1eee334b5f945192707cb8f283bf4e096549fbcd72",
+      "seconds": 6.032
+    },
+    {
+      "argv": [
+        "<PYTHON>",
+        "-I",
+        "-B",
+        "<RUN>/controls/independent.py"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "finite-independent",
+      "log": "logs/finite-independent.txt",
+      "log_sha256": "90468cec4e5f3e8b83027435eacd2f76e7a5768f230c2f17f31f0a39b1c33118",
+      "seconds": 0.333
+    },
+    {
+      "argv": [
+        "<PYTHON>",
+        "-I",
+        "-B",
+        "<RUN>/controls/polarity_fields.py"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "finite-polarity_fields",
+      "log": "logs/finite-polarity_fields.txt",
+      "log_sha256": "214b6bf7631b7afb5a8c722822d435f7b758f25dd438ef2e7c40ffd3b404de0d",
+      "seconds": 0.084
+    },
+    {
+      "argv": [
+        "<PYTHON>",
+        "-I",
+        "-B",
+        "<RUN>/controls/small_graphs.py"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "finite-small_graphs",
+      "log": "logs/finite-small_graphs.txt",
+      "log_sha256": "08bce180059772335ad3909a51ba4aa5d26a579d2df4d6ec1beed9c89643352f",
+      "seconds": 0.074
+    },
+    {
+      "argv": [
+        "<LEAN-LAUNCHER>checker",
+        "-v",
+        "Erdos60Packing",
+        "SplitControl",
+        "NativeConsumer",
+        "SplitConsumer"
+      ],
+      "cwd": "<RUN>",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "label": "kernel-recheck",
+      "log": "logs/kernel-recheck.txt",
+      "log_sha256": "4190fb505bba1f126ba24d2a64a773926c39a30764e2ad8a0bc3d6d7eb893c17",
+      "seconds": 30.246
+    }
+  ],
+  "provenance_sha256": "54eabb7e9e77bb7923213802b37c7b3d062871535746822f8e459c0696684d64",
+  "published_split_consumer": {
+    "export": "PackingReview.publishedPlusTwo",
+    "uses": [
+      "Erdos60PolaritySplit.split",
+      "Erdos60PolaritySplit.threePaths",
+      "Unit11.SplitControl.old_pair_paths_plus_two"
+    ]
+  },
+  "registered_closures": 0,
+  "seconds": 141.253,
+  "stage": "complete",
+  "stages": [
+    {
+      "name": "source-identity",
+      "status": "passed"
+    },
+    {
+      "name": "changed-source-control",
+      "status": "passed"
+    },
+    {
+      "name": "pinned-environment",
+      "status": "passed"
+    },
+    {
+      "name": "census-tool",
+      "status": "passed"
+    },
+    {
+      "name": "stale-object-and-missing-import-controls",
+      "status": "passed"
+    },
+    {
+      "name": "fresh-source-build",
+      "status": "passed"
+    },
+    {
+      "name": "complete-mathematical-census",
+      "status": "passed"
+    },
+    {
+      "name": "elaborated-boundaries",
+      "status": "passed"
+    },
+    {
+      "name": "original-placeholder-diagnostic",
+      "status": "passed"
+    },
+    {
+      "name": "finite-controls",
+      "status": "passed"
+    },
+    {
+      "name": "kernel-recheck",
+      "status": "passed"
+    }
+  ],
+  "started_utc": "2026-11-30T16:26:37.189+00:00",
+  "status": "passed"
+}

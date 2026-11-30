@@ -1,0 +1,75 @@
+{
+  "conditional_premise": "Unit11.Residual",
+  "copies": {
+    "auxiliary_polarity": {
+      "canonical_adjacency_sha256": "5fb470387ffc876cf5b37ef9c9bb7510e1ff513fc460d6e911894733ecc34ffd",
+      "external": 226,
+      "local": 15
+    },
+    "merged_H2": {
+      "canonical_adjacency_sha256": "b28d59d6f9d281c6c1d23b384e9138996bbab4489478f165edbcbb95583d9c23",
+      "external": 167,
+      "local": 15
+    },
+    "published_split_definitions": {
+      "canonical_adjacency_sha256": "519da1ee45914ff57a4db0e4fbbc00db05fad6eaed2d7e0432be1a0adac20706",
+      "external": 67,
+      "local": 13
+    }
+  },
+  "family_scope": "restricted induced subgraphs",
+  "registered_closures": 0,
+  "routes": {
+    "PackingReview.inducedSharp": {
+      "contains": [
+        "PackingReview.inducedCount",
+        "Unit11.Polarity.char_two_sharp_deletions",
+        "Unit11.sharp_deletion"
+      ],
+      "local_count": 62
+    },
+    "PackingReview.literalParent": {
+      "contains": [
+        "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main",
+        "Unit11.Residual",
+        "Unit11.parent_of_residual"
+      ],
+      "local_count": 63
+    },
+    "PackingReview.nativeParent": {
+      "contains": [
+        "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main",
+        "PackingReview.nativeH1",
+        "Unit11.Residual",
+        "Unit11.merged_close_path"
+      ],
+      "local_count": 63
+    },
+    "Unit11.Polarity.copies_after_adding": {
+      "contains": [
+        "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.cycleCount",
+        "Unit11.Polarity.induced_polar_bound",
+        "Unit11.merged_close_path"
+      ],
+      "local_count": 66
+    },
+    "Unit11.SplitControl.old_pair_paths_plus_two": {
+      "contains": [
+        "Unit11.Polarity.induced_polar_bound",
+        "Unit11.Polarity.old_pair_in_extension",
+        "Unit11.packing_loss",
+        "Unit11.retained_image"
+      ],
+      "local_count": 58
+    },
+    "Unit11.parent_of_residual": {
+      "contains": [
+        "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main",
+        "Unit11.Residual",
+        "Unit11.merged_close_path",
+        "Unit11.native_of_residual"
+      ],
+      "local_count": 62
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "graphs": {
+    "C5_ordered_0_to_2": [
+      [
+        4,
+        3
+      ]
+    ],
+    "C5_minus_edge_0_to_4": [],
+    "friendship_all": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "friendship_packing": [
+      [
+        2,
+        0
+      ]
+    ],
+    "deleted_vertex": 0,
+    "Petersen": {
+      "ordered_nonedges": 60,
+      "deletions": 15360
+    },
+    "unlabelled_cycles_on_same_four_vertices": {
+      "closed_path": 1,
+      "complete_graph": 3
+    }
+  },
+  "fields": {
+    "2": {
+      "points": 7,
+      "degrees": {
+        "2": 3,
+        "3": 4
+      },
+      "ordered_nonedge_paths": {
+        "1": 6,
+        "2": 18
+      },
+      "fixed_pair": [
+        5,
+        4
+      ],
+      "sharp": [
+        {
+          "k": 0,
+          "D": [],
+          "paths_and_unlabelled_cycles": 1
+        },
+        {
+          "k": 1,
+          "D": [
+            0
+          ],
+          "paths_and_unlabelled_cycles": 0
+        }
+      ],
+      "distinct_D_checked": 32,
+      "deletion_preserving_all": {
+        "D": [
+          2
+        ],
+        "paths": 1
+      },
+      "split": {
+        "removed": 0,
+        "S_T_choices": 4096,
+        "ordered_pair_checks": 73728,
+        "unlabelled_cycles_with_S_T_both_full": 41,
+        "all_S_T": true,
+        "minimum_with_S_T_empty": 0,
+        "attainments_over_checked_cases": 3392
+      }
+    },
+    "3": {
+      "points": 13,
+      "degrees": {
+        "3": 4,
+        "4": 9
+      },
+      "ordered_nonedge_paths": {
+        "2": 12,
+        "3": 72,
+        "4": 24
+      },
+      "split": {
+        "removed": 0,
+        "S_T_choices": 36,
+        "ordered_pair_checks": 3312,
+        "unlabelled_cycles_with_S_T_both_full": 202,
+        "all_S_T": false,
+        "minimum_with_S_T_empty": 2,
+        "attainments_over_checked_cases": 0
+      }
+    },
+    "4": {
+      "points": 21,
+      "degrees": {
+        "4": 5,
+        "5": 16
+      },
+      "ordered_nonedge_paths": {
+        "3": 20,
+        "4": 180,
+        "5": 120
+      },
+      "fixed_pair": [
+        9,
+        6
+      ],
+      "sharp": [
+        {
+          "k": 0,
+          "D": [],
+          "paths_and_unlabelled_cycles": 3
+        },
+        {
+          "k": 1,
+          "D": [
+            0
+          ],
+          "paths_and_unlabelled_cycles": 2
+        },
+        {
+          "k": 2,
+          "D": [
+            0,
+            11
+          ],
+          "paths_and_unlabelled_cycles": 1
+        },
+        {
+          "k": 3,
+          "D": [
+            0,
+            11,
+            12
+          ],
+          "paths_and_unlabelled_cycles": 0
+        }
+      ],
+      "distinct_D_checked": 1160,
+      "deletion_preserving_all": {
+        "D": [
+          2
+        ],
+        "paths": 3
+      },
+      "split": {
+        "removed": 0,
+        "S_T_choices": 36,
+        "ordered_pair_checks": 10440,
+        "unlabelled_cycles_with_S_T_both_full": 602,
+        "all_S_T": false,
+        "minimum_with_S_T_empty": 2,
+        "attainments_over_checked_cases": 26
+      },
+      "same_path_and_mixed_charges": [
+        {
+          "D": [
+            0,
+            1
+          ],
+          "lost_paths": 1
+        },
+        {
+          "D": [
+            0,
+            18
+          ],
+          "lost_paths": 2
+        }
+      ]
+    },
+    "9": {
+      "points": 91,
+      "degrees": {
+        "9": 10,
+        "10": 81
+      },
+      "ordered_nonedge_paths": {
+        "8": 90,
+        "9": 2160,
+        "10": 5040
+      }
+    }
+  }
+}

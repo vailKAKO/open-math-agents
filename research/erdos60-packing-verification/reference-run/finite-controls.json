@@ -1,0 +1,305 @@
+{
+  "controls/independent.py": {
+    "fields": {
+      "2": {
+        "degrees": {
+          "2": 3,
+          "3": 4
+        },
+        "deletion_preserving_all": {
+          "D": [
+            2
+          ],
+          "paths": 1
+        },
+        "distinct_D_checked": 32,
+        "fixed_pair": [
+          5,
+          4
+        ],
+        "ordered_nonedge_paths": {
+          "1": 6,
+          "2": 18
+        },
+        "points": 7,
+        "sharp": [
+          {
+            "D": [],
+            "k": 0,
+            "paths_and_unlabelled_cycles": 1
+          },
+          {
+            "D": [
+              0
+            ],
+            "k": 1,
+            "paths_and_unlabelled_cycles": 0
+          }
+        ],
+        "split": {
+          "S_T_choices": 4096,
+          "all_S_T": true,
+          "attainments_over_checked_cases": 3392,
+          "minimum_with_S_T_empty": 0,
+          "ordered_pair_checks": 73728,
+          "removed": 0,
+          "unlabelled_cycles_with_S_T_both_full": 41
+        }
+      },
+      "3": {
+        "degrees": {
+          "3": 4,
+          "4": 9
+        },
+        "ordered_nonedge_paths": {
+          "2": 12,
+          "3": 72,
+          "4": 24
+        },
+        "points": 13,
+        "split": {
+          "S_T_choices": 36,
+          "all_S_T": false,
+          "attainments_over_checked_cases": 0,
+          "minimum_with_S_T_empty": 2,
+          "ordered_pair_checks": 3312,
+          "removed": 0,
+          "unlabelled_cycles_with_S_T_both_full": 202
+        }
+      },
+      "4": {
+        "degrees": {
+          "4": 5,
+          "5": 16
+        },
+        "deletion_preserving_all": {
+          "D": [
+            2
+          ],
+          "paths": 3
+        },
+        "distinct_D_checked": 1160,
+        "fixed_pair": [
+          9,
+          6
+        ],
+        "ordered_nonedge_paths": {
+          "3": 20,
+          "4": 180,
+          "5": 120
+        },
+        "points": 21,
+        "same_path_and_mixed_charges": [
+          {
+            "D": [
+              0,
+              1
+            ],
+            "lost_paths": 1
+          },
+          {
+            "D": [
+              0,
+              18
+            ],
+            "lost_paths": 2
+          }
+        ],
+        "sharp": [
+          {
+            "D": [],
+            "k": 0,
+            "paths_and_unlabelled_cycles": 3
+          },
+          {
+            "D": [
+              0
+            ],
+            "k": 1,
+            "paths_and_unlabelled_cycles": 2
+          },
+          {
+            "D": [
+              0,
+              11
+            ],
+            "k": 2,
+            "paths_and_unlabelled_cycles": 1
+          },
+          {
+            "D": [
+              0,
+              11,
+              12
+            ],
+            "k": 3,
+            "paths_and_unlabelled_cycles": 0
+          }
+        ],
+        "split": {
+          "S_T_choices": 36,
+          "all_S_T": false,
+          "attainments_over_checked_cases": 26,
+          "minimum_with_S_T_empty": 2,
+          "ordered_pair_checks": 10440,
+          "removed": 0,
+          "unlabelled_cycles_with_S_T_both_full": 602
+        }
+      },
+      "9": {
+        "degrees": {
+          "10": 81,
+          "9": 10
+        },
+        "ordered_nonedge_paths": {
+          "10": 5040,
+          "8": 90,
+          "9": 2160
+        },
+        "points": 91
+      }
+    },
+    "graphs": {
+      "C5_minus_edge_0_to_4": [],
+      "C5_ordered_0_to_2": [
+        [
+          4,
+          3
+        ]
+      ],
+      "Petersen": {
+        "deletions": 15360,
+        "ordered_nonedges": 60
+      },
+      "deleted_vertex": 0,
+      "friendship_all": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "friendship_packing": [
+        [
+          2,
+          0
+        ]
+      ],
+      "unlabelled_cycles_on_same_four_vertices": {
+        "closed_path": 1,
+        "complete_graph": 3
+      }
+    }
+  },
+  "controls/polarity_fields.py": {
+    "2": {
+      "cycles_after_sharp_deletions": [
+        1,
+        0
+      ],
+      "distribution": {
+        "1": 6,
+        "2": 18
+      },
+      "ordered_nonedges": 24,
+      "points": 7
+    },
+    "3": {
+      "distribution": {
+        "2": 12,
+        "3": 72,
+        "4": 24
+      },
+      "ordered_nonedges": 108,
+      "points": 13
+    },
+    "4": {
+      "cycles_after_sharp_deletions": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "distribution": {
+        "3": 20,
+        "4": 180,
+        "5": 120
+      },
+      "ordered_nonedges": 320,
+      "points": 21
+    },
+    "5": {
+      "distribution": {
+        "4": 30,
+        "5": 360,
+        "6": 360
+      },
+      "ordered_nonedges": 750,
+      "points": 31
+    },
+    "7": {
+      "distribution": {
+        "6": 56,
+        "7": 1008,
+        "8": 1680
+      },
+      "ordered_nonedges": 2744,
+      "points": 57
+    },
+    "8": {
+      "cycles_after_sharp_deletions": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "distribution": {
+        "7": 72,
+        "8": 1512,
+        "9": 3024
+      },
+      "ordered_nonedges": 4608,
+      "points": 73
+    }
+  },
+  "controls/small_graphs.py": {
+    "exhaustive": {
+      "attained": 744,
+      "c4free": 612,
+      "deletion_sets": 54930,
+      "graphs": 1098,
+      "pairs": 7066
+    },
+    "five_cycle_paths": [
+      [
+        4,
+        3
+      ]
+    ],
+    "friendship_paths": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "named": {
+      "Petersen": {
+        "attained": 300,
+        "deletion_sets": 15360,
+        "pairs": 60
+      }
+    },
+    "removed_edge_paths": []
+  }
+}

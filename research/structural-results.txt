@@ -606,3 +606,17 @@ original catalogue sorryAx controls. Root read full proof/consumer,
 independent review, native controls, README and complete replay driver;
 verified40files/16logs and reran four meaningful driver regressions.
 Research only: no official step-disproof verdict or affirmative closure.
+
+Erdos60 induced polarity packing — erdos60-induced-polarity-packing/README.md
+Every k-vertex deletion retains at least max(0,q-1-k) three-edge paths
+between surviving nonadjacent endpoints of a polarity graph. Fixed endpoints
+in characteristic two attain the bound for every k<q. Old-endpoint vertex
+splits retain q-2 paths for arbitrary S,T, strengthening the published q-3.
+All-extremal H1 and the parent retain explicit Unit11.Residual; zero exact
+registered closures. Thirteen fresh modules,532mathematical declarations
+(including83private names) and four additional kernel replays passed after
+relocation in141.253s. The separate erdos60-packing-verification directory
+archives the actual receipt,48 subprocess logs, complete census and controls.
+Root read full proof/supplement, review, README, complete driver and auditor;
+verified26source files plus59evidence files and all48log hashes/exits.
+The frozen source inventory and every prior986indexed hash are preserved.

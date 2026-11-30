@@ -1,0 +1,279 @@
+{
+  "auxiliary_inputs": {
+    "LICENSE": {
+      "blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/Left-to-Solve-NOTICE.txt": {
+      "blob_sha1": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+      "bytes": 1415,
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc"
+    },
+    "controls/independent.py": {
+      "blob_sha1": "53b4c893c0973e15a31936e4e5f43e85ed253d5c",
+      "bytes": 9573,
+      "sha256": "d4a71c2d455a4251f46d95c07327b081fb0591f90cf58a1f7b6989b0fd0b1cf7"
+    },
+    "controls/polarity_fields.py": {
+      "blob_sha1": "91df2fd29a8b473ab026d1f07ef8fc31a28ab0d8",
+      "bytes": 2465,
+      "sha256": "38aa658ab5cfb55d49b05e1897aa333a1bfa5c4e3ba32705cff41464a3a3c5e1"
+    },
+    "controls/small_graphs.py": {
+      "blob_sha1": "096990738fc033b89e6b483859d8e92249a3f4f0",
+      "bytes": 3004,
+      "sha256": "8b37f90ed62d2502ebd87ebde7e53c419fc2c5ec571a69f3e8752424c0d665c0"
+    },
+    "verification/review-baseline.json": {
+      "blob_sha1": "b1bcdc016708be218d806caeb9316f81a5889daf",
+      "bytes": 23201,
+      "sha256": "b26cc2df20c90f4ec8d2ce647ca2d2a62bb951402f34e3ba84ccba352143d4d1"
+    }
+  },
+  "credits": {
+    "fc_license": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/LICENSE",
+    "h2_contribution": "https://github.com/lefttosolve2/open-math-agents/commit/6327e673e45b04cd60ef2ca2b78e6a5f6a6c12e6",
+    "oma_license": "https://github.com/lefttosolve2/open-math-agents/blob/e4deeb9337312c4d17a3235c4913c9d5a63c2e1f/LICENSE",
+    "split_construction_reference": "https://hexagonmath.org/2611.00751v1",
+    "split_license": "https://github.com/speech115/open-math-agents/blob/03c0098bb769e8287532fecfa93d1ef40732533a/LICENSE",
+    "split_notice": "https://github.com/speech115/open-math-agents/blob/03c0098bb769e8287532fecfa93d1ef40732533a/NOTICE",
+    "undeleted_count": "https://arxiv.org/abs/1912.00986"
+  },
+  "embedded_spans": {
+    "H2": {
+      "bytes": 4584,
+      "sha256": "3749e08a2eadc3d0f0da5ffd01dabbf33577f95e0c2c833407bba354ef7fc3a3"
+    },
+    "PolarAux": {
+      "bytes": 6322,
+      "sha256": "c16806caea59df2af21e963a761e76ec11efa534972593c226f0fc52b345eabc"
+    },
+    "split_definitions": {
+      "bytes": 1107,
+      "sha256": "d81a313b42e6ebfe9f346a6232b4781f4e875e2c4a32f8a3831d150f5862e07b"
+    }
+  },
+  "environment": {
+    "fc_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "host_file_sha256": {
+      "FormalConjectures/ErdosProblems/60.lean": "3da429c5fe00ec4b0b3e1a9abbeb9ca52c21866fb5a45e82ce27a25e3cae47a6",
+      "FormalConjecturesForMathlib.lean": "fd4f61c57597cddb49e3bfa05f96321cee1bbe7dedc799380da7624931db876b",
+      "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+      "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    "lake_packages": {
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+    },
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "toolchain": "leanprover/lean4:v4.33.1"
+  },
+  "format": 1,
+  "license": "Apache-2.0",
+  "modules": [
+    {
+      "blob_sha1": "83ad036abf69d5dcda0e7bf058c893aaee91a91b",
+      "bytes": 2647,
+      "credit": "The Formal Conjectures Authors",
+      "direct_imports": [
+        "Init",
+        "FormalConjecturesUtil"
+      ],
+      "file": "src/FormalConjectures/ErdosProblems/60.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "FormalConjectures.ErdosProblems.60",
+      "role": "native-diagnostic",
+      "sha256": "3da429c5fe00ec4b0b3e1a9abbeb9ca52c21866fb5a45e82ce27a25e3cae47a6",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/60.lean"
+    },
+    {
+      "blob_sha1": "7e92dc3196c1cf7f2ae60047ba4a09d5c07740ca",
+      "bytes": 3527,
+      "credit": "PianothShaveck",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.ErdosProblems.60"
+      ],
+      "file": "src/OMAReductions/R_Erdos60_erdos_60_variants_two_copies_R1.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1",
+      "role": "mathematics",
+      "sha256": "6526e42264bf4a55444f782917b8029b367ec1ea143fd50484c5934aea3c112c",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/e4deeb9337312c4d17a3235c4913c9d5a63c2e1f/reductions/Erdos60.erdos_60.variants.two_copies.R1.lean"
+    },
+    {
+      "blob_sha1": "093e96a709fb725aa69363ca12c4c9cf839f0545",
+      "bytes": 39076,
+      "credit": "vailKAKO AI-assisted research",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1"
+      ],
+      "file": "src/Erdos60Packing.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "Erdos60Packing",
+      "role": "mathematics",
+      "sha256": "5b693d43dce62190fa33d26d514f7a225c82e213124393b456a43f23c4887033"
+    },
+    {
+      "blob_sha1": "78e66d886b36ba56fad57d5a9a79ac6648e4d21d",
+      "bytes": 3343,
+      "credit": "vailKAKO AI-assisted research",
+      "direct_imports": [
+        "Init",
+        "Erdos60Packing"
+      ],
+      "file": "src/SplitControl.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "SplitControl",
+      "role": "mathematics",
+      "sha256": "465c76fa2eea2d5493b1360702a04e74080dcb8138fdc558313145ca1f55fb91"
+    },
+    {
+      "blob_sha1": "bd14bc70a5e83653f1d016a99ded9f2175d73eea",
+      "bytes": 4638,
+      "credit": "amp2600",
+      "direct_imports": [
+        "Init",
+        "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1"
+      ],
+      "file": "src/AcceptedH2.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "AcceptedH2",
+      "role": "mathematics",
+      "sha256": "5894bcff895a134afc3054087f7c68020e71aaa662ed84e692ec19bed797f5ed",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/e4deeb9337312c4d17a3235c4913c9d5a63c2e1f/proofs/Erdos60.erdos_60.variants.two_copies.R1.H2.lean"
+    },
+    {
+      "blob_sha1": "606d9361022d16f34ec6445ec6042a6814ee0ec6",
+      "bytes": 6340,
+      "credit": "vailKAKO AI-assisted research",
+      "direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "file": "src/PolarAux.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "PolarAux",
+      "role": "mathematics",
+      "sha256": "a94169af054d29fc127872e47b1d136f5334c70741c8c14e022647f0b8f6867b"
+    },
+    {
+      "blob_sha1": "ee6c250ca3361f142917c2fa35c0057597d8aa82",
+      "bytes": 38652,
+      "credit": "speech115",
+      "direct_imports": [
+        "Init",
+        "Mathlib"
+      ],
+      "file": "src/PublishedSplit.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "PublishedSplit",
+      "role": "mathematics",
+      "sha256": "596253ab96980d6c3e9ba470794cd1edfc10eb61f5271baa0bf9626868cb1b51",
+      "url": "https://github.com/speech115/open-math-agents/blob/03c0098bb769e8287532fecfa93d1ef40732533a/research/erdos60/Erdos60PolaritySplit.lean"
+    },
+    {
+      "blob_sha1": "8f293f3b759c64fb29e02f2362f6e585ba91ef9d",
+      "bytes": 47897,
+      "credit": "fecheteluca",
+      "direct_imports": [
+        "Init",
+        "FormalConjectures.ErdosProblems.60"
+      ],
+      "file": "src/HMYDonor.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "HMYDonor",
+      "role": "mathematics",
+      "sha256": "250f93639c97124d05195418ded394057edd60ad9efd4d72232bfa7afe2dbb33",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/e4deeb9337312c4d17a3235c4913c9d5a63c2e1f/proofs/Erdos60.erdos_60.variants.he_ma_yang.lean"
+    },
+    {
+      "blob_sha1": "261e86a21b61337e8fd43068c77248700a1154e2",
+      "bytes": 3675,
+      "credit": "vailKAKO independent verification",
+      "direct_imports": [
+        "Init",
+        "Erdos60Packing",
+        "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1"
+      ],
+      "file": "src/NativeConsumer.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "NativeConsumer",
+      "role": "mathematics",
+      "sha256": "0c97106ae656c5605651c7bd94d023e520f55006fde39d85e17ce7010733680b"
+    },
+    {
+      "blob_sha1": "ce4ec7886ca695a5eb87cf53571d345d33756e09",
+      "bytes": 740,
+      "credit": "vailKAKO independent verification",
+      "direct_imports": [
+        "Init",
+        "PublishedSplit",
+        "SplitControl"
+      ],
+      "file": "src/SplitConsumer.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "SplitConsumer",
+      "role": "mathematics",
+      "sha256": "21e67659d4a6441aa884ce2856a86f7ba98da1eddaa85198fca2d574c09d8e5a"
+    },
+    {
+      "blob_sha1": "6f570bc5285b956c7b3d3b91ba5d27363f1a4690",
+      "bytes": 602,
+      "credit": "vailKAKO independent verification",
+      "direct_imports": [
+        "Init",
+        "HMYDonor",
+        "Erdos60Packing"
+      ],
+      "file": "src/DonorConsumer.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "DonorConsumer",
+      "role": "mathematics",
+      "sha256": "bbe9cfb9126dc2377e9737f0758aefe3ccb24222f0edcd5084e0db68fe5705d6"
+    },
+    {
+      "blob_sha1": "3381b9d4a67e339e3186563632a6e5928f8c3ec8",
+      "bytes": 2447,
+      "credit": "vailKAKO independent verification",
+      "direct_imports": [
+        "Init",
+        "Lean.Elab.Command",
+        "Lean.Util.ForEachExpr"
+      ],
+      "file": "src/BoundaryTools.lean",
+      "identity": "byte-identical to sealed review input or probe",
+      "module": "BoundaryTools",
+      "role": "audit-tool",
+      "sha256": "ceeb085cd237af9872952967cc6902bcb5aa1563480350ec8f164944aa96e74f"
+    },
+    {
+      "blob_sha1": "d8ee5b71c5a87a5565fe2fc2e6db41a8799ae3c9",
+      "bytes": 2593,
+      "credit": "vailKAKO independent verification",
+      "direct_imports": [
+        "Init",
+        "Lean.Elab.Command",
+        "Lean.Util.CollectAxioms"
+      ],
+      "file": "src/CensusTools.lean",
+      "module": "CensusTools",
+      "role": "audit-tool",
+      "sha256": "6a17bb4dde205f3d111b555592a68cca3eca1e84421bdeb5ea71551c9571dd2d"
+    }
+  ],
+  "registered_closures": 0,
+  "registered_id": "Erdos60.erdos_60.variants.two_copies.R1.H1",
+  "remaining_premise": "Unit11.Residual",
+  "title": "Three-edge paths after induced vertex deletions"
+}

@@ -1,0 +1,5831 @@
+{
+  "AcceptedH2": {
+    "compiler_only": [
+      "OMAProof.Erdos60ClosePath.cycCopy._redArg",
+      "OMAProof.Erdos60ClosePath.cyc._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._closed_0",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_3._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_3",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_2._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_2",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_1._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_1",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_0._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_0"
+    ],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.solution",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.solution._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "inductive",
+        "name": "OMAProof.Erdos60ClosePath.Distinct",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.cyc",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.cycCopy",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cyc_adj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cyc_injective",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.toSubgraph_adj_iff",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.casesOn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "constructor",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.mk",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.p12",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.p1v",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.p2v",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "recursor",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.rec",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.recOn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.u1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.u2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.uv",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cyc.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cycCopy.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cycCopy.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "SimpleGraph.Copy.mk.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.mk._flat_ctor",
+        "private": false,
+        "unsafe": false
+      }
+    ],
+    "module": "AcceptedH2",
+    "serialized_count": 23
+  },
+  "DonorConsumer": {
+    "compiler_only": [],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.donorGraphAfterDeletion",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.samePolarity",
+        "private": false,
+        "unsafe": false
+      }
+    ],
+    "module": "DonorConsumer",
+    "serialized_count": 2
+  },
+  "Erdos60Packing": {
+    "compiler_only": [
+      "OMAProof.Erdos60ClosePath.cycCopy._redArg",
+      "OMAProof.Erdos60ClosePath.cyc._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._closed_0",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_3._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_3",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_2._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_2",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_1._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_1",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_0._boxed",
+      "OMAProof.Erdos60ClosePath.cyc._redArg._lam_0",
+      "Unit11.Polarity.P._boxed"
+    ],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.HasHost",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "inductive",
+        "name": "Unit11.Packing",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Residual",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "Unit11.TwoSteps",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.common_unique",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.degree_le_retained",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.distant",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.distant_eq_empty",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.exact_at_two_steps",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.exists_packing",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.hasHost_of_embedding",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.induced_path_bound",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.merged_close_path",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.native_of_residual",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.obstruction",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.packing_for_all_deletions",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.packing_loss",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.parent_of_residual",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.path_card_eq_reachable",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.path_count_symm",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.path_starts_inj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.paths",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.retained",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.retained_image",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.sharp_deletion",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.two_paths_of_host",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "inductive",
+        "name": "OMAProof.Erdos60ClosePath.Distinct",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.cyc",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.cycCopy",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cyc_adj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cyc_injective",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.toSubgraph_adj_iff",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing._sizeOf_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing._sizeOf_inst",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing.casesOn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing.ctorIdx",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Packing.first_inj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "constructor",
+        "name": "Unit11.Packing.mk",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing.noConfusion",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing.noConfusionType",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing.pairs",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "recursor",
+        "name": "Unit11.Packing.rec",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing.recOn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Packing.second_inj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Packing.separate",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Packing.valid",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Polarity.P",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.P_adj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.P_free",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Polarity.Point",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.adjacent_common_neighbor_iff",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.char_two_equality",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.char_two_sharp_deletions",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.copies_after_adding",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.degree_add_self_orthogonal",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.degree_ge",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.exact_path_count",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.exists_common_neighbor",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.induced_polar_bound",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.minimum_iff_absolute",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.neighbor_card_ge",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.neighbor_card_of_self_orthogonal",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.old_pair_in_extension",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Polarity.pointsFintype",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.common_unique._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.degree_le_retained._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.distant.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.exists_packing._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.exists_packing._simp_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.merged_close_path._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.native_of_residual._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.obstruction._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.packing_for_all_deletions._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.packing_loss._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.paths.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.sharp_deletion._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.two_paths_of_host._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.Erdos60Packing.0.Unit11.Polarity.card_points",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.Erdos60Packing.0.Unit11.Polarity.neighborSet_eq_polar_line_sdiff",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.Erdos60Packing.0.Unit11.Polarity.polar_line_card",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.casesOn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "constructor",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.mk",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.p12",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.p1v",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.p2v",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "recursor",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.rec",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.recOn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.u1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.u2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.uv",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cyc.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cycCopy.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMAProof.Erdos60ClosePath.cycCopy.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "SimpleGraph.Copy.mk.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing.mk._flat_ctor",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Packing.mk.inj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Packing.mk.injEq",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Packing.mk.noConfusion",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Packing.mk.sizeOf_spec",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.P._proof_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.P._proof_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.char_two_equality._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.char_two_equality._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.char_two_sharp_deletions._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.char_two_sharp_deletions._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.copies_after_adding._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.exact_path_count._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.exact_path_count._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.exact_path_count._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.exact_path_count._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.minimum_iff_absolute._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.minimum_iff_absolute._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.old_pair_in_extension._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.pointsFintype._proof_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.Erdos60Packing.0.Unit11.Polarity.card_points._proof_1_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.Erdos60Packing.0.Unit11.Polarity.polar_line_card._proof_1_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "OMAProof.Erdos60ClosePath.Distinct.mk._flat_ctor",
+        "private": false,
+        "unsafe": false
+      }
+    ],
+    "module": "Erdos60Packing",
+    "serialized_count": 117
+  },
+  "HMYDonor": {
+    "compiler_only": [
+      "HMY.polG._boxed",
+      "HMY.cn._redArg",
+      "HMY.cn._redArg._lam_0._boxed",
+      "HMY.cn._redArg._lam_0",
+      "HMY.adjM._redArg",
+      "HMY.clf._redArg",
+      "HMY.clf._redArg._lam_0._boxed",
+      "HMY.clf._redArg._lam_0",
+      "HMY.af._redArg",
+      "HMY.af._redArg._lam_0._boxed",
+      "HMY.af._redArg._lam_0",
+      "HMY.lf._redArg",
+      "HMY.lf._redArg._lam_0._boxed",
+      "HMY.lf._redArg._lam_0",
+      "HMY.mf._redArg",
+      "HMY.mf._redArg._lam_0._boxed",
+      "HMY.mf._redArg._lam_0",
+      "HMY.alp._boxed",
+      "HMY.alp._redArg._boxed",
+      "HMY.alp._redArg",
+      "HMY.lam._boxed",
+      "HMY.lam._redArg._boxed",
+      "HMY.lam._redArg",
+      "HMY.Asf._redArg",
+      "HMY.Asf._redArg._lam_0._boxed",
+      "HMY.Asf._redArg._lam_0",
+      "HMY.pf._redArg",
+      "HMY.pf._redArg._lam_0",
+      "HMY.zf._redArg",
+      "HMY.zf._redArg._lam_0",
+      "HMY.zf._redArg._lam_0._closed_0",
+      "HMY.cdf._redArg",
+      "HMY.cdf._redArg._lam_0",
+      "HMY.sv._boxed",
+      "HMY.sv._redArg._boxed",
+      "HMY.sv._redArg",
+      "HMY.sv._redArg._closed_0",
+      "HMY.dg._redArg",
+      "HMY.dg._redArg._lam_0"
+    ],
+    "declarations": [
+      {
+        "axioms": [],
+        "kind": "inductive",
+        "name": "HMY.Adm",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.Asf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.Asf_ge",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.E_eq",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.abs_point",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "HMY.adjM",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.adm_adjM",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.af",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.af_le_dg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.af_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.alp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.alp_le_one",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.alp_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.aux_k",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.bil",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.bil_E",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.c4_count",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.c4_inj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.c4_map_rel",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.cdf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.cdf_adjM",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.cdf_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.cdf_self",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.clf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_le_cdf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_self",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_sum",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_term",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.cn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.dc1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.dg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.dg_adjM",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.dg_eq",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.even_sym_sum",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC10",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC7",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC8",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC9",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqK",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.lam",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_cases",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_le_one",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_sq",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_sv_sum",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.lf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lf_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.local_id",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.main_bound",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.mf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.mf_add_lf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.mf_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.neg_Asf_le",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.parity",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.pf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pf_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.polG",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.polG_adj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.polG_count",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.polG_free",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.polarity_lower",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pv",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_alp_mf_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_cdf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_dg_adjM",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_lam_af_sq",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_lam_af_sq_le",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_sv",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.supersat",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.sv",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.walks",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "HMY.zf",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.zf_nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.solution",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "HMY.Adm.casesOn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "HMY.Adm.diag",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "HMY.Adm.h01",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.Adm.le_one",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "constructor",
+        "name": "HMY.Adm.mk",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.Adm.nonneg",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "recursor",
+        "name": "HMY.Adm.rec",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "HMY.Adm.recOn",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.Adm.sq",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "HMY.Adm.sym",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.Asf_ge._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.Asf_ge._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.Asf_ge._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.E_eq._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.adjM.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.af_le_dg._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_6",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_7",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_8",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith0._proof_1_9",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith1._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith1._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith1._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith1._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith1._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2._proof_1_6",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2._proof_1_7",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith2._proof_1_8",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_10",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_11",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_12",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_13",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_6",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_7",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_8",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.arith3._proof_1_9",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_le_cdf._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_sum._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_term._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_term._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.clf_term._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.cn.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC5._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC5._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC5._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqC5._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqK._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.ineqK._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_cases._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_cases._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_cases._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.lam_cases._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.main_bound._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.main_bound._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.main_bound._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.main_bound._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.mf_nonneg._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.neg_Asf_le._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.parity._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.parity._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.parity._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.parity._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pf.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.polG._proof_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.polG._proof_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.polG_count._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.polG_count._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pv._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pv._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pv._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pv._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pv._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.pv._proof_1_6",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_cdf._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_cdf._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.sum_lam_af_sq_le._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.supersat._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.supersat._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "HMY.supersat._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "HMY.Adm.mk._flat_ctor",
+        "private": false,
+        "unsafe": false
+      }
+    ],
+    "module": "HMYDonor",
+    "serialized_count": 177
+  },
+  "NativeConsumer": {
+    "compiler_only": [
+      "PackingReview.afterDeletion._boxed"
+    ],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "PackingReview.Keep",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "PackingReview.afterDeletion",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.inducedCount",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.inducedLower",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.inducedSharp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.literalH1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.literalParent",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.nativeH1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.nativeParent",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "PackingReview.planeFintype",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.residualScope",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.inducedLower._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.inducedSharp._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.planeFintype._proof_1",
+        "private": false,
+        "unsafe": false
+      }
+    ],
+    "module": "NativeConsumer",
+    "serialized_count": 14
+  },
+  "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1": {
+    "compiler_only": [],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.H1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.H2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.cycleCount",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.edgeCount",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.ncard_eq_filter_card",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.cycleCount.match_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.cycleCount.match_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.main._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.ncard_eq_filter_card._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "OMA.R_Erdos60_erdos_60_variants_two_copies_R1.ncard_eq_filter_card._simp_1_2",
+        "private": false,
+        "unsafe": false
+      }
+    ],
+    "module": "OMAReductions.R_Erdos60_erdos_60_variants_two_copies_R1",
+    "serialized_count": 12
+  },
+  "PolarAux": {
+    "compiler_only": [
+      "Unit11.Polarity.P._boxed"
+    ],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Polarity.P",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.P_adj",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.P_free",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.Polarity.Point",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.adjacent_common_neighbor_iff",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.degree_add_self_orthogonal",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.degree_ge",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.exists_common_neighbor",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.neighbor_card_ge",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.neighbor_card_of_self_orthogonal",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PolarAux.0.Unit11.Polarity.neighborSet_eq_polar_line_sdiff",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PolarAux.0.Unit11.Polarity.polar_line_card",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.P._proof_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.Polarity.P._proof_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PolarAux.0.Unit11.Polarity.polar_line_card._proof_1_1",
+        "private": true,
+        "unsafe": false
+      }
+    ],
+    "module": "PolarAux",
+    "serialized_count": 15
+  },
+  "PublishedSplit": {
+    "compiler_only": [
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._closed_0",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_4._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_4",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_3._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_3",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_2._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_2",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_1._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_1",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_0._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._redArg._lam_0",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.originalPoint._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.originalPoint._redArg._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.originalPoint._redArg",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.splitter._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.splitter._redArg",
+      "Erdos60PolaritySplit.oldNucleus._boxed",
+      "Erdos60PolaritySplit.oldNucleus._redArg",
+      "Erdos60PolaritySplit.split._boxed",
+      "Erdos60PolaritySplit.old._boxed",
+      "Erdos60PolaritySplit.old._redArg",
+      "Erdos60PolaritySplit.high._boxed",
+      "Erdos60PolaritySplit.high._closed_0",
+      "Erdos60PolaritySplit.low._boxed",
+      "Erdos60PolaritySplit.nucleus._redArg",
+      "Erdos60PolaritySplit.nucleus._redArg._closed_0",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___unexpand_Projectivization_orthogonal_1._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___unexpand_Projectivization_orthogonal_1._closed_1",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___unexpand_Projectivization_orthogonal_1._closed_0",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._boxed",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_8",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_7",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_6",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_5",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_4",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_3",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_2",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_1",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1._closed_0",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_11",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_10",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_9",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_8",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_7",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_6",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_5",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_4",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_3",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_2",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_1",
+      "_private.PublishedSplit.0.Erdos60PolaritySplit.termO._closed_0"
+    ],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.Point",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.Remaining",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.Vertex",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.absolute_iff",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.balanced_exchange",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_paths",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cycle_edge_exchange",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.delete_shared",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.high",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.low",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.nucleus",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.number_of_cheaper_targets",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.old",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.oldNucleus",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.old_pair_paths",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.order_eq_card",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.outside_paths",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.path_count",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.paths_to_exclusive",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.private_transfer",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.split",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.survives_one_deletion",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.threePaths",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___macroRules__private_PublishedSplit_0_Erdos60PolaritySplit_termO_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit._aux_PublishedSplit___unexpand_Projectivization_orthogonal_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.count_by_first",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.cut_start",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.degree_as_ncard",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.erase_account",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.erase_lower",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.high_fiber",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.ite_irrel",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.low_neighbors",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.mem_threePaths",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.middle",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.nucleus_not_absolute",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_degree",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_fiber",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_incidences",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_middle",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.ones_ne",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.originalPoint",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.polar_line_size",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.reverse_count",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.separate_absolutes",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.small_common",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.split_degrees",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.tangent_meet",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.termO",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.unique_polar",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.uses_deleted",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.balanced_exchange._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.balanced_exchange._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.balanced_exchange._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_10",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_11",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_12",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_13",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_6",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_7",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_8",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_iff._proof_1_9",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_paths._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_paths._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_paths._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cheaper_paths._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cycle_edge_exchange._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cycle_edge_exchange._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.cycle_edge_exchange._proof_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.delete_shared._simp_1_13",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.delete_shared._simp_1_14",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.high.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.low.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.number_of_cheaper_targets._proof_1_6",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.number_of_cheaper_targets._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.number_of_cheaper_targets._simp_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.number_of_cheaper_targets._simp_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.old.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.oldNucleus._proof_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.oldNucleus.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.old_pair_paths._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.old_pair_paths._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.old_pair_paths._simp_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.old_pair_paths._simp_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.outside_paths._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.path_count._simp_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.private_transfer._proof_1_20",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.private_transfer._proof_1_21",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.private_transfer._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.private_transfer._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.private_transfer._simp_1_16",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.private_transfer._simp_1_17",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Erdos60PolaritySplit.private_transfer.match_1_18",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.split._proof_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.split._proof_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.split.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.survives_one_deletion._proof_1_4",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.survives_one_deletion._proof_1_5",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.survives_one_deletion._simp_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.survives_one_deletion._simp_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.survives_one_deletion._simp_1_3",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Erdos60PolaritySplit.threePaths.eq_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent._sparseCasesOn_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.eq_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.eq_2",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.eq_3",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.eq_4",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.eq_5",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.eq_6",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.eq_7",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.eq_8",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.cut_start._proof_1_2",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.cut_start._simp_1_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.erase_lower._proof_1_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.erase_lower._proof_1_2",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.middle.eq_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_degree._proof_1_14",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_degree._proof_1_15",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_degree._proof_1_16",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_degree._simp_1_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_degree._simp_1_2",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.old_degree._simp_1_3",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.originalPoint.match_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.small_common._proof_1_3",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.split_degrees._simp_1_14",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._proof_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon._proof_2",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.squareOfCommon.eq_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.uses_deleted._simp_1_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.uses_deleted._simp_1_2",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "theorem",
+        "name": "SimpleGraph.Copy.mk.congr_simp",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent._sparseCasesOn_1.else_eq",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.eq_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.eq_2",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.eq_3",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.eq_4",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.eq_5",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.eq_6",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.eq_7",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.eq_8",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.PublishedSplit.0.Erdos60PolaritySplit.adjacent.match_1.splitter",
+        "private": true,
+        "unsafe": false
+      }
+    ],
+    "module": "PublishedSplit",
+    "serialized_count": 150
+  },
+  "SplitConsumer": {
+    "compiler_only": [],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.publishedPlusThree",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.publishedPlusTwo",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "PackingReview.publishedPlusThree._proof_1_1",
+        "private": false,
+        "unsafe": false
+      }
+    ],
+    "module": "SplitConsumer",
+    "serialized_count": 3
+  },
+  "SplitControl": {
+    "compiler_only": [
+      "Unit11.SplitControl.split._boxed",
+      "Unit11.SplitControl.old._boxed",
+      "Unit11.SplitControl.old._redArg",
+      "Unit11.SplitControl.high._boxed",
+      "Unit11.SplitControl.high._closed_0",
+      "Unit11.SplitControl.low._boxed",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___unexpand_Projectivization_orthogonal_1._boxed",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___unexpand_Projectivization_orthogonal_1._closed_1",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___unexpand_Projectivization_orthogonal_1._closed_0",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._boxed",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_8",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_7",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_6",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_5",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_4",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_3",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_2",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_1",
+      "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1._closed_0",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_12",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_11",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_10",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_9",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_8",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_7",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_6",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_5",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_4",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_3",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_2",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_1",
+      "_private.SplitControl.0.Unit11.SplitControl.termO._closed_0"
+    ],
+    "declarations": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.SplitControl.Point",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.SplitControl.Remaining",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.SplitControl.Vertex",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.SplitControl.high",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.SplitControl.low",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.SplitControl.old",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.SplitControl.old_pair_paths_plus_two",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.SplitControl.split",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "Unit11.SplitControl.threePaths",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___macroRules__private_SplitControl_0_Unit11_SplitControl_termO_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "_private.SplitControl.0.Unit11.SplitControl._aux_SplitControl___unexpand_Projectivization_orthogonal_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.SplitControl.0.Unit11.SplitControl.adjacent",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [],
+        "kind": "definition",
+        "name": "_private.SplitControl.0.Unit11.SplitControl.termO",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.SplitControl.old_pair_paths_plus_two._proof_1_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.SplitControl.old_pair_paths_plus_two._proof_1_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.SplitControl.split._proof_1",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "theorem",
+        "name": "Unit11.SplitControl.split._proof_2",
+        "private": false,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "kind": "definition",
+        "name": "_private.SplitControl.0.Unit11.SplitControl.adjacent._sparseCasesOn_1",
+        "private": true,
+        "unsafe": false
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "kind": "definition",
+        "name": "_private.SplitControl.0.Unit11.SplitControl.adjacent.match_1",
+        "private": true,
+        "unsafe": false
+      }
+    ],
+    "module": "SplitControl",
+    "serialized_count": 19
+  }
+}
