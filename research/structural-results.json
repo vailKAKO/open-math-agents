@@ -859,6 +859,26 @@
       "validation": "Root read the full irrational-radius construction, pinned-distance injectivity, cubic collision encoding and fiber count. The declaration is byte-identical to merged reduction H2. Root built the actual registered reduction from matching source SHA and independently compiled the full negation against that imported H2, with only standard3 axioms. The submission lint rejected only the disabled step-disproof feature after import/shape fixes; no official acceptance is claimed and no disproof PR was opened.",
       "credits": "Two-ray counterfamily and triple encoding by @perturbedmuffin, higher_dim parent desk notes2026-11-30T07:06, with the coefficient correction following note622877. Registered reduction by @Pixelstorm44, PR28403, source Git blob b4c9f1c865a9bfc5222f84a976ae848b765f517c. Formalization by vailKAKO using Astra/max auxiliary and Sol/max main; root independently checked the exact source and mathematical chain.",
       "license": "Apache-2.0"
+    },
+    {
+      "file": "erdos-985-finite-certificate.tar.xz",
+      "sha256": "fa21090edaf276c0002382cf7b0d52af5fb21c0bcf560da52a8a1b60b78301a6",
+      "checked_declarations": [
+        "OMA.solution"
+      ],
+      "scope": "Complete local formal proof of the finite registered leaf Erdos985.erdos_985.R1.H2.R1.H2.R1.H2. Prime p in [32768,10^8), with at least five distinct prime factors of p-1, has a prime primitive-root witness at most 223. Known Paszkiewicz-Schinzel bound; no original conjecture or new numerical result claimed. Single-file source exceeds upstream limits, so this is a research artifact, not an accepted submission.",
+      "validation": "All 382 blocks in 191 groups passed full kernel replay; corrected exact join passed with standard three axioms. Independent review checked all masks, support rows and trace chunks, selected modular tests, checker soundness, actual imported consumer, and recompiled Core, record group, prerequisites and final theorem using verified objects for other groups. Root verified archive inventory and hashes and all 193 proof source modules against the reviewed sources. Full replay 2028.02 seconds on arm64 macOS; Linux CI unverified.",
+      "credits": "Paszkiewicz and Schinzel (2002), Mathematics of Computation 71, section2 Table4, DOI10.1090/S0025-5718-02-01370-4. Source identified by BulletproofXXII and independently corroborated by i-kacba. Merged reduction #22363 and preceding reductions retained with attribution. Formalization by vailKAKO using Sol/max and Astra/max reviewers.",
+      "license": "Apache-2.0; bundled upstream notices retained; external checkout dependencies retain their own licenses."
+    },
+    {
+      "file": "erdos-985-finite-certificate.md",
+      "sha256": "6a5516652cb2a86879e45c3ffdfb780ac216e7162cd49cff4d9f04705ea6019d",
+      "checked_declarations": [],
+      "scope": "Complete local formal proof of the finite registered leaf Erdos985.erdos_985.R1.H2.R1.H2.R1.H2. Prime p in [32768,10^8), with at least five distinct prime factors of p-1, has a prime primitive-root witness at most 223. Known Paszkiewicz-Schinzel bound; no original conjecture or new numerical result claimed. Single-file source exceeds upstream limits, so this is a research artifact, not an accepted submission.",
+      "validation": "All 382 blocks in 191 groups passed full kernel replay; corrected exact join passed with standard three axioms. Independent review checked all masks, support rows and trace chunks, selected modular tests, checker soundness, actual imported consumer, and recompiled Core, record group, prerequisites and final theorem using verified objects for other groups. Root verified archive inventory and hashes and all 193 proof source modules against the reviewed sources. Full replay 2028.02 seconds on arm64 macOS; Linux CI unverified.",
+      "credits": "Paszkiewicz and Schinzel (2002), Mathematics of Computation 71, section2 Table4, DOI10.1090/S0025-5718-02-01370-4. Source identified by BulletproofXXII and independently corroborated by i-kacba. Merged reduction #22363 and preceding reductions retained with attribution. Formalization by vailKAKO using Sol/max and Astra/max reviewers.",
+      "license": "Apache-2.0; bundled upstream notices retained; external checkout dependencies retain their own licenses."
     }
   ]
 }
