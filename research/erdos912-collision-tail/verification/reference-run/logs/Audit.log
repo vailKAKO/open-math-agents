@@ -1,0 +1,29 @@
+Erdos912.erdos_912 : ∃ c > 0,
+  Asymptotics.IsEquivalent atTop (fun n => ↑(Erdos912.h n)) fun n => c * (↑n / Real.log ↑n) ^ (1 / 2)
+OMA.R_Erdos912_erdos_912_R2_H2_R1.main : OMA.R_Erdos912_erdos_912_R2_H2_R1.H1 →
+  OMA.R_Erdos912_erdos_912_R2_H2_R1.H2 → OMA.R_Erdos912_erdos_912_R2.H2
+'OMA.R_Erdos912_erdos_912_R2_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912WindowMoments.window_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos884.prime_pairs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMAPNT.tendsto_primeCounting_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.mem_primeFibre_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.second_moment_eq_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.tailOccupied_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.first_tail_moment_eq_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.abs_tail_occupancy_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.scale_pos_of_one_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.scale_sq_mul_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.tailCollision_eq_zero_of_short_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos912PrimeCollisionTail.uniform_tail_collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.window_second_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.uniform_tail_occupancy_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.tailPrimes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.tendsto_tail_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912PrimeCollisionTail.tendsto_tail_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912CollisionAudit.native_fibre_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912CollisionAudit.strict_cut_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912CollisionAudit.closed_prime_endpoint_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos912CollisionAudit.equal_first_two_moments_different_occupancy' depends on axioms: [propext]
+'Erdos912CollisionAudit.tendsto_fourthRootLog_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

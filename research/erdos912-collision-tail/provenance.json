@@ -1,0 +1,458 @@
+{
+  "format": 1,
+  "statement_names": [
+    "Erdos912PrimeCollisionTail.uniform_tail_collision_bound",
+    "Erdos912PrimeCollisionTail.tendsto_tail_primes",
+    "Erdos912PrimeCollisionTail.tendsto_tail_occupied"
+  ],
+  "registered_fixed_window_consumers": [
+    "Erdos912.erdos_912.R2.H2.R1.H1",
+    "Erdos912.erdos_912.R2.H2.R1.H2"
+  ],
+  "remaining": "Fixed-window convergence on both native intervals and the original full asymptotic remain unresolved by these results.",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "open_math_agents_commit": "b597f8be9840bd61c5fee3e55db29e5adda05b2d",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+    "FormalConjectures/ErdosProblems/912.lean": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+    "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+    "FormalConjectures/ErdosProblems/980.lean": "b040b1fa34844eb4e13d485fa16c3fe9ea07fa0ac6a34c1937e8950b1349cf07"
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.912",
+      "file": "src/FormalConjectures/ErdosProblems/912.lean",
+      "bytes": 1991,
+      "sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "private_imports": [],
+      "role": "original pinned factorial-exponent statement",
+      "audits": [],
+      "warnings_count": 3,
+      "warning_fingerprint": "475875acba5dfc52ce89e45072d0e3f18c31262a9b174c4763eaf2105f89c535"
+    },
+    {
+      "module": "OMAReductions.R_Erdos912_erdos_912_R2",
+      "file": "src/OMAReductions/R_Erdos912_erdos_912_R2.lean",
+      "bytes": 13380,
+      "sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.912"
+      ],
+      "role": "registered large-prime-quotient reduction by @cj-55m",
+      "audits": [],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1",
+      "file": "src/OMAReductions/R_Erdos912_erdos_912_R2_H2_R1.lean",
+      "bytes": 8921,
+      "sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "private_imports": [
+        "OMAReductions.R_Erdos912_erdos_912_R2"
+      ],
+      "role": "registered two-window reduction by @AlfredMelson",
+      "audits": [],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "FrozenWindowMoments",
+      "file": "src/FrozenWindowMoments.lean",
+      "bytes": 12115,
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "private_imports": [
+        "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1"
+      ],
+      "role": "unchanged prior binomial-moment criterion",
+      "audits": [],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "PrimeNumberTheoremDonor",
+      "file": "src/PrimeNumberTheoremDonor.lean",
+      "bytes": 62020,
+      "sha256": "7022567ccc872c7badc4e43c35335534d945923462973a9abe7cc3c168ec8f02",
+      "private_imports": [],
+      "role": "Mathlib-only extraction of the Newman–Zagier PNT kit credited to @Genbox",
+      "audits": [],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "FirstMoments",
+      "file": "src/FirstMoments.lean",
+      "bytes": 21017,
+      "sha256": "63a83d232e2afd3886351e8468c375c3282272f9bfedaa2d827067301b4b385b",
+      "private_imports": [
+        "FrozenWindowMoments",
+        "PrimeNumberTheoremDonor"
+      ],
+      "role": "unconditional first-moment limits and lower pair estimate",
+      "audits": [],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "PrimePairSieveDonor",
+      "file": "src/PrimePairSieveDonor.lean",
+      "bytes": 168171,
+      "sha256": "e1da862492328b7666d7f2ce4aa54d396386a0a7227bac20704bce8f2eb18b8a",
+      "private_imports": [],
+      "role": "All increasing prime pairs within the specified short gap, from the merged Selfridge source.",
+      "audits": [],
+      "warnings_count": 9,
+      "warning_fingerprint": "28667258033f06c8edd0e565e8b85e9b564040c9b3e7f332f42f79096d18b3a8"
+    },
+    {
+      "module": "PairCounts",
+      "file": "src/PairCounts.lean",
+      "bytes": 5996,
+      "sha256": "6d42abb140bba4f95afda61fd8eac2db11a24030819c8a05c167b73b8455dd4a",
+      "private_imports": [
+        "FrozenWindowMoments"
+      ],
+      "role": "Native fibres, binomial moments, prime witnesses and the occupancy deficit.",
+      "audits": [],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "CollisionBound",
+      "file": "src/CollisionBound.lean",
+      "bytes": 11451,
+      "sha256": "43960171cff0577cee8e38ffbb847a1bc9907ad589d518332946928900df5675",
+      "private_imports": [
+        "PairCounts",
+        "PrimePairSieveDonor"
+      ],
+      "role": "Absolute bound uniform over all real cutoffs above a fixed positive lower bound.",
+      "audits": [],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "TailAsymptotic",
+      "file": "src/TailAsymptotic.lean",
+      "bytes": 13762,
+      "sha256": "dbb1930627ea9f800e2d082da6a9369b80e1ed1e1ced803734caa6447bea3765",
+      "private_imports": [
+        "CollisionBound",
+        "FirstMoments"
+      ],
+      "role": "PNT at two rounded endpoints and the occupied upper-tail asymptotic.",
+      "audits": [],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Audit",
+      "file": "src/Audit.lean",
+      "bytes": 5230,
+      "sha256": "286fa0640739fd0c52010333a1de8f6a73250bb816c99007f849802ac76420bf",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.912",
+        "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1",
+        "TailAsymptotic"
+      ],
+      "role": "Native consumers, sample fibres, moment obstruction and a fourth-root-log specialization.",
+      "audits": [
+        "OMA.R_Erdos912_erdos_912_R2_H2_R1.main",
+        "Erdos912WindowMoments.window_of_moments",
+        "Erdos884.prime_pairs_bound",
+        "OMAPNT.tendsto_primeCounting_div",
+        "Erdos912PrimeCollisionTail.mem_primeFibre_iff",
+        "Erdos912PrimeCollisionTail.second_moment_eq_pairs",
+        "Erdos912PrimeCollisionTail.tailOccupied_eq",
+        "Erdos912PrimeCollisionTail.first_tail_moment_eq_primes",
+        "Erdos912PrimeCollisionTail.abs_tail_occupancy_deficit",
+        "Erdos912PrimeCollisionTail.scale_pos_of_one_lt",
+        "Erdos912PrimeCollisionTail.scale_sq_mul_log",
+        "Erdos912PrimeCollisionTail.tailCollision_eq_zero_of_short_gap",
+        "Erdos912PrimeCollisionTail.uniform_tail_collision_bound",
+        "Erdos912PrimeCollisionTail.window_second_moment_bound",
+        "Erdos912PrimeCollisionTail.uniform_tail_occupancy_deficit",
+        "Erdos912PrimeCollisionTail.tailPrimes_eq",
+        "Erdos912PrimeCollisionTail.tendsto_tail_primes",
+        "Erdos912PrimeCollisionTail.tendsto_tail_occupied",
+        "Erdos912CollisionAudit.native_fibre_controls",
+        "Erdos912CollisionAudit.strict_cut_control",
+        "Erdos912CollisionAudit.closed_prime_endpoint_control",
+        "Erdos912CollisionAudit.equal_first_two_moments_different_occupancy",
+        "Erdos912CollisionAudit.tendsto_fourthRootLog_tail"
+      ],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "ReviewControls",
+      "file": "src/ReviewControls.lean",
+      "bytes": 6399,
+      "sha256": "d0d31a83ad7356318d6fde70e415e4ba174be2c23a32d6ec5c18c8b373a54849",
+      "private_imports": [
+        "Audit"
+      ],
+      "role": "Independent image, support, boundary and quantifier tests plus proof dependency walks.",
+      "audits": [
+        "E912CollisionReview.primeImage",
+        "E912CollisionReview.beyondSupport",
+        "E912CollisionReview.nativeThirtyNine",
+        "E912CollisionReview.uniformDiagonals",
+        "E912CollisionReview.unitWindowsEmpty",
+        "E912CollisionReview.registeredConsumer"
+      ],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "SelfridgeOriginal",
+      "file": "src/SelfridgeOriginal.lean",
+      "bytes": 191613,
+      "sha256": "ece0175041630738d3d74d6141bc49b7554b03e9349f7ad96f1b575a0ba8fe43",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.912"
+      ],
+      "role": "Complete merged Selfridge proof for separate sieve graph elaboration.",
+      "audits": [],
+      "warnings_count": 9,
+      "warning_fingerprint": "2ae3116debad720942529a5adfff355fe495fe2a00da2f8856829d3fa374ff00"
+    },
+    {
+      "module": "SieveGraphFull",
+      "file": "src/SieveGraphFull.lean",
+      "bytes": 1469,
+      "sha256": "0d1a7cd812aef7fd19e2c95b761a83058fa73b904a9bef64ca490bb1869248f6",
+      "private_imports": [
+        "SelfridgeOriginal"
+      ],
+      "role": "Checked sieve dependency rows for the complete source.",
+      "audits": [
+        "Erdos884.prime_pairs_bound"
+      ],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "SieveGraph",
+      "file": "src/SieveGraph.lean",
+      "bytes": 1473,
+      "sha256": "1c53f60595ad5caf432844328dd5da32f54338f65aa90d73009fbb0b7097b525",
+      "private_imports": [
+        "PrimePairSieveDonor"
+      ],
+      "role": "Checked sieve dependency rows for the extracted module.",
+      "audits": [
+        "Erdos884.prime_pairs_bound"
+      ],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "FormalConjectures.ErdosProblems.980",
+      "file": "src/FormalConjectures/ErdosProblems/980.lean",
+      "bytes": 3348,
+      "sha256": "b040b1fa34844eb4e13d485fa16c3fe9ea07fa0ac6a34c1937e8950b1349cf07",
+      "private_imports": [],
+      "role": "Original pinned host statement for the complete PNT donor comparison.",
+      "audits": [],
+      "warnings_count": 2,
+      "warning_fingerprint": "c91bfe76b1359420aef480f2b7e95ac1be80fbf69625ae22727e3f4f456a76cf"
+    },
+    {
+      "module": "Original980Donor",
+      "file": "src/Original980Donor.lean",
+      "bytes": 215592,
+      "sha256": "f6c823602d7f9d14ee5669a55399606a6b93ae2d19391c05348405b6d21a44a9",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.980"
+      ],
+      "role": "Complete merged @Genbox proof for separate PNT graph elaboration.",
+      "audits": [],
+      "warnings_count": 30,
+      "warning_fingerprint": "0b501069d5f5ed78621798d7a8431b8dc310149ab9a680dbfc6b737719916170"
+    },
+    {
+      "module": "PntGraphFull",
+      "file": "src/PntGraphFull.lean",
+      "bytes": 1459,
+      "sha256": "1b683e87514cc6634d0d3196c9951f59f71cad70d7022f2c1bdb5f3b19b7d0ae",
+      "private_imports": [
+        "Original980Donor"
+      ],
+      "role": "Checked PNT dependency rows for the complete source.",
+      "audits": [
+        "OMAPNT.tendsto_primeCounting_div"
+      ],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "PntGraphExtracted",
+      "file": "src/PntGraphExtracted.lean",
+      "bytes": 1473,
+      "sha256": "1e4b75ddb9a90747e8eef7322c6e1c37abe51ff9fbe5dc78a11305d8ea761346",
+      "private_imports": [
+        "PrimeNumberTheoremDonor"
+      ],
+      "role": "Checked PNT dependency rows for the extracted module.",
+      "audits": [
+        "OMAPNT.tendsto_primeCounting_div"
+      ],
+      "warnings_count": 0,
+      "warning_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "donor_graphs": {
+    "sieve": {
+      "root": "Erdos884.prime_pairs_bound",
+      "modules": [
+        "SieveGraphFull",
+        "SieveGraph"
+      ],
+      "marker": "SIEVE_DEP",
+      "file": "verification/reference/sieve-graph.json.gz",
+      "sha256": "bf6cd0fb3ec04712a44c2911d764db7f746facc512b59e012a22f0daa5b4cbb6",
+      "canonical_sha256": "b8744d90cc8e2fa9ac8e648d452adb52ddf0acd3102ce96d16a3bb8d0333886f",
+      "declarations": 278,
+      "outgoing_references": 22737,
+      "internal_references": 434
+    },
+    "pnt": {
+      "root": "OMAPNT.tendsto_primeCounting_div",
+      "modules": [
+        "PntGraphFull",
+        "PntGraphExtracted"
+      ],
+      "marker": "PNT_DEP",
+      "file": "verification/reference/pnt-graph.json.gz",
+      "sha256": "826ef1aeb8934a6a88ca8dc47fd7149f3dd3ba129c1ae1ae8865f35cc5864f94",
+      "canonical_sha256": "87085c1649bbefed68419600317616d28c6c7795254a2e30ccd0964eaa51f805",
+      "declarations": 83,
+      "outgoing_references": 10275,
+      "internal_references": 137
+    }
+  },
+  "project_walk_counts": {
+    "Erdos912PrimeCollisionTail.tendsto_tail_occupied": {
+      "CollisionBound": 15,
+      "FirstMoments": 7,
+      "FrozenWindowMoments": 12,
+      "PairCounts": 22,
+      "PrimeNumberTheoremDonor": 83,
+      "PrimePairSieveDonor": 278,
+      "TailAsymptotic": 17
+    },
+    "Erdos912PrimeCollisionTail.uniform_tail_collision_bound": {
+      "CollisionBound": 14,
+      "FrozenWindowMoments": 5,
+      "PairCounts": 16,
+      "PrimePairSieveDonor": 278
+    }
+  },
+  "sieve_extraction": {
+    "complete_module": "SelfridgeOriginal",
+    "extracted_module": "PrimePairSieveDonor",
+    "original_offset": 19085,
+    "extraction_offset": 15,
+    "bytes": 168156,
+    "sha256": "4145e3b59a6716b332cc519473eb1432ae0d505c85f5373b317f0c4d2e5349eb"
+  },
+  "pnt_extraction": {
+    "complete_module": "Original980Donor",
+    "extracted_module": "PrimeNumberTheoremDonor",
+    "first_line": 4,
+    "last_line": 1195,
+    "original_offset": 66,
+    "extraction_offset": 152,
+    "bytes": 61868,
+    "sha256": "697d9636eb034eecc562dca955c0d2d3ba9672182eaf4fddf5989e75dc9b964e",
+    "original_endings": "CRLF"
+  },
+  "public_source_identities": {
+    "selfridge": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/b597f8be9840bd61c5fee3e55db29e5adda05b2d/proofs/Erdos912.erdos_912.variants.selfridge.lean",
+      "bytes": 191613,
+      "sha256": "ece0175041630738d3d74d6141bc49b7554b03e9349f7ad96f1b575a0ba8fe43",
+      "git_blob": "9e42e352791eb6999acc1f21bc752f4b4b26fd6b"
+    },
+    "pnt_full": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/c9fa7b3e6376772822bd048083eaeb5debed11a0/proofs/Erdos980.erdos_980.variants.erdos_two.lean",
+      "bytes": 215592,
+      "sha256": "f6c823602d7f9d14ee5669a55399606a6b93ae2d19391c05348405b6d21a44a9",
+      "git_blob": "8ffd41d3fe0f1dccd689e46f4b5a7fc937c04958"
+    },
+    "original": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/912.lean",
+      "bytes": 1991,
+      "sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "git_blob": "23beef719ecfc3f6aea77738511b565e9c05382e"
+    },
+    "R2": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/b597f8be9840bd61c5fee3e55db29e5adda05b2d/reductions/Erdos912.erdos_912.R2.lean",
+      "bytes": 13380,
+      "sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "git_blob": "145d0163cf58cc0a144b0090f2549e0b01493d01"
+    },
+    "R2.H2.R1": {
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/b597f8be9840bd61c5fee3e55db29e5adda05b2d/reductions/Erdos912.erdos_912.R2.H2.R1.lean",
+      "bytes": 8921,
+      "sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "git_blob": "6c8eba1c001d2bac3bd66f96988535114514af40"
+    }
+  },
+  "prior_inputs": {
+    "FrozenWindowMoments": {
+      "bytes": 12115,
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "git_blob": "db2d38408c071e44295ac7a3be884ad10d90891e"
+    },
+    "FirstMoments": {
+      "bytes": 21017,
+      "sha256": "63a83d232e2afd3886351e8468c375c3282272f9bfedaa2d827067301b4b385b",
+      "git_blob": "0dff3519f96e7d096816db47477c35adba93dd35"
+    },
+    "PrimeNumberTheoremDonor": {
+      "bytes": 62020,
+      "sha256": "7022567ccc872c7badc4e43c35335534d945923462973a9abe7cc3c168ec8f02",
+      "git_blob": "1b45507bd5d9ea7d3744d8f69058de91860820c4"
+    }
+  },
+  "frozen_worker_manifest_sha256": "c3066fa69b08f6fd463998d99c70a11c3fdef688c27a582bed7b293a072f398f",
+  "frozen_worker_dependency_manifest_sha256": "8687f6ce35e5e8e2b853844f0932b2dc55e5b001d16ff294e359bf56f771b932",
+  "finite_control": {
+    "file": "verification/finite_control.py",
+    "sha256": "b12e61986b9c533b57af962ceb59861bdbdadf46d4cfe8f459d9ba3ad1055b63",
+    "expected_file": "verification/reference/finite.json",
+    "expected_sha256": "5abb47673665be301192a06facd232e82dc5751819f50b94b29eed19357652e2"
+  },
+  "references": {
+    "erdos_1982": {
+      "url": "https://www.renyi.hu/~p_erdos/1982-08.pdf",
+      "printed_pages": "Theorem 1 on pp. 25–26 proves order-of-magnitude bounds for h(n). Its proof on p. 26 uses an all-pairs Brun bound. Equation (4) on p. 27 states the conjectural full asymptotic for h(n)."
+    },
+    "sawin": "https://mathoverflow.net/a/413344",
+    "parent_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/27957",
+    "window_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/33918",
+    "selberg_pr": "https://github.com/lefttosolve2/open-math-agents/pull/4474",
+    "pnt_pr": "https://github.com/lefttosolve2/open-math-agents/pull/5619",
+    "zagier": "https://doi.org/10.1080/00029890.1997.11990704"
+  },
+  "source_credits": {
+    "R2": "@cj-55m",
+    "R2.H2.R1": "@AlfredMelson",
+    "full_selfridge_pr": "@dk8827 contributed the Chebyshev part. The reproduced Selberg sieve development credits Daniel Larsen, Jake Mallen and Arend Mellendijk.",
+    "pnt": "@Genbox, merged PR 5619, Newman–Zagier PNT.",
+    "prior_window_criterion": {
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "source": "https://github.com/vailKAKO/open-math-agents/blob/32279986f52b8f9adb7a6b4d9eb0a75842ac5473/research/erdos912-moments/src/ReviewedMoments.lean"
+    },
+    "prior_first_moments": "See the erdos912-first-moments research package and its matching input identities."
+  },
+  "license": "Apache-2.0"
+}

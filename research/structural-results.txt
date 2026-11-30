@@ -499,3 +499,16 @@ Seven exact packaged modules replayed in52.993s; a sealed copy in43.826s,
 with32 permitted axiom reports and optional exact symbolic controls passing.
 Root read proof and independent review, README/full replay and actual consumer,
 verified all38 files and passed10 driver tests. No full conjecture closure.
+
+Erdős912 — erdos912-collision-tail/README.md
+The actual upper-tail pair moment is bounded by C/a³, uniformly for every
+a>=a0 after a threshold depending on a0. Prime witness count and occupied
+quotients have the same scaled moving-tail limit2 when A->infinity and
+A/sqrt(log n)->0. Fixed-window occupancy and the original remain unresolved.
+All19 Lean modules replayed in269.072s, including both complete accepted
+donors and their byte-preserved extractions. The Selberg278-declaration and
+PNT83-declaration dependency graphs matched every outgoing reference.
+The33 allowed-axiom reports,20 private imports and18555 integer cutoff tests
+passed. Root read all new proofs, independent review and README/full driver,
+verified all55 files with preservedCRLF and passed8 regression tests.
+Theorem1pp25-26 gives order bounds; Eq4p27 of the original paper is conjectural.

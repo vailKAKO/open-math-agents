@@ -1,0 +1,116 @@
+<package>/src/Original980Donor.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:26:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:228:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:372:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:443:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:790:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:942:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:1117:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:1198:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:1320:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:1436:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:1716:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:2049:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:2266:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<package>/src/Original980Donor.lean:2631:30: warning: unused name: h2
+<package>/src/Original980Donor.lean:2600:32: warning: This simp argument is unused:
+  false_imp_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.not_lt_zero, imp_true_iff, and_true, IsEmpty.forall_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<package>/src/Original980Donor.lean:2603:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<package>/src/Original980Donor.lean:2624:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<package>/src/Original980Donor.lean:2628:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<package>/src/Original980Donor.lean:2603:9: warning: Unused tactic linter: `ext r` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<package>/src/Original980Donor.lean:2603:16: warning: Unused tactic linter: `simp [Nat.coprime_comm]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<package>/src/Original980Donor.lean:2624:59: warning: Unused tactic linter: `(norm_num at this)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<package>/src/Original980Donor.lean:2782:39: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<package>/src/Original980Donor.lean:3139:15: warning: This simp argument is unused:
+  Finset.mem_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_filter, Finset.mem_Icc] at hq ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<package>/src/Original980Donor.lean:3149:15: warning: This simp argument is unused:
+  Finset.mem_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_filter, Finset.mem_Icc, not_not] at hq ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<package>/src/Original980Donor.lean:3164:15: warning: This simp argument is unused:
+  Finset.mem_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_filter, Finset.mem_Icc, not_not] at hq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<package>/src/Original980Donor.lean:3592:4: warning: Unused tactic linter: `push_cast at this` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<package>/src/Original980Donor.lean:3837:34: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<package>/src/Original980Donor.lean:3958:5: warning: Variable name `hs0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<package>/src/Original980Donor.lean:4060:13: warning: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

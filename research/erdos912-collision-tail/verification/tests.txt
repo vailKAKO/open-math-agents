@@ -1,0 +1,13 @@
+test_changed_pnt_crlf_fails_before_any_compilation (__main__.ReplayTests.test_changed_pnt_crlf_fails_before_any_compilation) ... ok
+test_detached_and_worktree_checkout_pins (__main__.ReplayTests.test_detached_and_worktree_checkout_pins) ... ok
+test_failed_reruns_keep_each_receipt_and_prior_success (__main__.ReplayTests.test_failed_reruns_keep_each_receipt_and_prior_success) ... ok
+test_graph_compares_each_edge_and_requires_reachability (__main__.ReplayTests.test_graph_compares_each_edge_and_requires_reachability) ... ok
+test_import_resolver_rejects_a_cached_same_name_module (__main__.ReplayTests.test_import_resolver_rejects_a_cached_same_name_module) ... ok
+test_multiline_axioms_require_exact_names_and_allowed_subset (__main__.ReplayTests.test_multiline_axioms_require_exact_names_and_allowed_subset) ... ok
+test_process_failure_preserves_completed_and_failed_stage_logs (__main__.ReplayTests.test_process_failure_preserves_completed_and_failed_stage_logs) ... ok
+test_reference_diagnostics_check_both_message_and_location (__main__.ReplayTests.test_reference_diagnostics_check_both_message_and_location) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.240s
+
+OK

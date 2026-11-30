@@ -3913,6 +3913,336 @@
       "sha256": "bc64e59011a0c2c74a6a91defc6cb3081590fe62233a27f10ac47da95cd7d3b4",
       "package": "casas-quintic",
       "scope": "Known Casas-Alvero degrees5*p^k over all characteristic-zero fields outside nine excluded residue primes; actual original consumer uses merged small-degree H1 and retains complementary degrees>=4."
+    },
+    {
+      "file": "erdos912-collision-tail/.gitattributes",
+      "sha256": "4f7b66641a3914ca496748b301841e25c3b6f34fb27a952b32ebef54c41bc271",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/NOTICE",
+      "sha256": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/README.md",
+      "sha256": "7d0ebc235ac1e19d30bbe52c083dc6b2cbd0282d97006bb44fe984e46e2c3091",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/SHA256SUMS",
+      "sha256": "062f4e77e99959258d8ceb855f97c8c173245c33e45f1c16376e33407f81b914",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/provenance.json",
+      "sha256": "a290d3d73332cd7ec22d72f8c39e553b609c00e92e72520ded257efe496b418b",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/replay.py",
+      "sha256": "9d6d3907074541c34426010e20868d4ee837667bf9b3ae6595d7a34dd12d1c6a",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/Audit.lean",
+      "sha256": "286fa0640739fd0c52010333a1de8f6a73250bb816c99007f849802ac76420bf",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/CollisionBound.lean",
+      "sha256": "43960171cff0577cee8e38ffbb847a1bc9907ad589d518332946928900df5675",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/FirstMoments.lean",
+      "sha256": "63a83d232e2afd3886351e8468c375c3282272f9bfedaa2d827067301b4b385b",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/FormalConjectures/ErdosProblems/912.lean",
+      "sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/FormalConjectures/ErdosProblems/980.lean",
+      "sha256": "b040b1fa34844eb4e13d485fa16c3fe9ea07fa0ac6a34c1937e8950b1349cf07",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/FrozenWindowMoments.lean",
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/OMAReductions/R_Erdos912_erdos_912_R2.lean",
+      "sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/OMAReductions/R_Erdos912_erdos_912_R2_H2_R1.lean",
+      "sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/Original980Donor.lean",
+      "sha256": "f6c823602d7f9d14ee5669a55399606a6b93ae2d19391c05348405b6d21a44a9",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/PairCounts.lean",
+      "sha256": "6d42abb140bba4f95afda61fd8eac2db11a24030819c8a05c167b73b8455dd4a",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/PntGraphExtracted.lean",
+      "sha256": "1e4b75ddb9a90747e8eef7322c6e1c37abe51ff9fbe5dc78a11305d8ea761346",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/PntGraphFull.lean",
+      "sha256": "1b683e87514cc6634d0d3196c9951f59f71cad70d7022f2c1bdb5f3b19b7d0ae",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/PrimeNumberTheoremDonor.lean",
+      "sha256": "7022567ccc872c7badc4e43c35335534d945923462973a9abe7cc3c168ec8f02",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/PrimePairSieveDonor.lean",
+      "sha256": "e1da862492328b7666d7f2ce4aa54d396386a0a7227bac20704bce8f2eb18b8a",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/ReviewControls.lean",
+      "sha256": "d0d31a83ad7356318d6fde70e415e4ba174be2c23a32d6ec5c18c8b373a54849",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/SelfridgeOriginal.lean",
+      "sha256": "ece0175041630738d3d74d6141bc49b7554b03e9349f7ad96f1b575a0ba8fe43",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/SieveGraph.lean",
+      "sha256": "1c53f60595ad5caf432844328dd5da32f54338f65aa90d73009fbb0b7097b525",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/SieveGraphFull.lean",
+      "sha256": "0d1a7cd812aef7fd19e2c95b761a83058fa73b904a9bef64ca490bb1869248f6",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/src/TailAsymptotic.lean",
+      "sha256": "dbb1930627ea9f800e2d082da6a9369b80e1ed1e1ced803734caa6447bea3765",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/expected-failure.json",
+      "sha256": "8d4a041978a8f558905d78860e23b3e081a54d1d9706cd82af650db87b4a20ee",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/finite_control.py",
+      "sha256": "b12e61986b9c533b57af962ceb59861bdbdadf46d4cfe8f459d9ba3ad1055b63",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/Audit.log",
+      "sha256": "574e1ccd3556c3e98af26d8f7d4ea968f1cb562ee34376446678d28238941dee",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/CollisionBound.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/FirstMoments.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/FormalConjectures.ErdosProblems.912.log",
+      "sha256": "51b001bfbe2244576e1bc48a1a17ef561f85aad645a7d15f16ce23a097b26188",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/FormalConjectures.ErdosProblems.980.log",
+      "sha256": "d249b9693af041304147e2da7d7dbaa775837ecc47871bc7c400d071926d1624",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/FrozenWindowMoments.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/OMAReductions.R_Erdos912_erdos_912_R2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/OMAReductions.R_Erdos912_erdos_912_R2_H2_R1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/Original980Donor.log",
+      "sha256": "5994d7f867eae2b589b899c9d1980d298e25d0d4fca7bc80c31806b7ef4c4605",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/PairCounts.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/PntGraphExtracted.log.gz",
+      "sha256": "669ac9fd3d2755bc2573effa076a3a9b3f6299743c66a74a6d238f581f7d8b97",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/PntGraphFull.log.gz",
+      "sha256": "669ac9fd3d2755bc2573effa076a3a9b3f6299743c66a74a6d238f581f7d8b97",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/PrimeNumberTheoremDonor.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/PrimePairSieveDonor.log",
+      "sha256": "e50c1aa260c013c3919bfdd294466fe0ecaed07f3c6eacf7470bcd78beee0612",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/ReviewControls.log.gz",
+      "sha256": "f084e7252eed7d9c2255dc1b10916057e1df5a7de754f568e58664d5e4d38cd0",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/SelfridgeOriginal.log",
+      "sha256": "d6d3c74b118b2fa2bd6707e72d367206b20d066ecde814d67d9b9c8c21720f59",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/SieveGraph.log.gz",
+      "sha256": "7ea42a1faf38730d654df402200e749a63cbc85f11c96990264041ae5b48122f",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/SieveGraphFull.log.gz",
+      "sha256": "034f64e74b47699b22f62f3139d9a1161c7fc5f2bd359415b6f303f45e610792",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/TailAsymptotic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/logs/finite_control.log",
+      "sha256": "46aeb9ba2570cb2dea77d9bd5215e3612fc4f7f29b82ad1b4981b18eefa1fcf2",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference-run/receipt.json",
+      "sha256": "3c85c237ee3459beae2df39908979269f13a1c40e56eac3ff8730bd081c741ec",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference/finite.json",
+      "sha256": "5abb47673665be301192a06facd232e82dc5751819f50b94b29eed19357652e2",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference/pnt-graph.json.gz",
+      "sha256": "826ef1aeb8934a6a88ca8dc47fd7149f3dd3ba129c1ae1ae8865f35cc5864f94",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/reference/sieve-graph.json.gz",
+      "sha256": "bf6cd0fb3ec04712a44c2911d764db7f746facc512b59e012a22f0daa5b4cbb6",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/source-identity.json",
+      "sha256": "465a23273c41a55512c996ec11ae95ccb75ae57559f241d2cb8c17492de798f9",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/test_replay.py",
+      "sha256": "8db620f21921e7faf2f4ae05e10f27f362ed2b09d8dcee3a6e324fa4b86b4375",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
+    },
+    {
+      "file": "erdos912-collision-tail/verification/tests.txt",
+      "sha256": "32bf775c8f2f485f1cc17ed4779b6328aad29af0e375af7780ec6a11335752bb",
+      "package": "erdos912-collision-tail",
+      "scope": "Uniform actual prime-collision bound C/a^3 and moving occupied-tail limit2 for A->infinity and A/sqrt(log n)->0; fixed-window convergence and original factorial asymptotic remain."
     }
   ]
 }

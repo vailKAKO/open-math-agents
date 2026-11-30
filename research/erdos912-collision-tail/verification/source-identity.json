@@ -1,0 +1,139 @@
+{
+  "identical_sources": 19,
+  "total_lean_bytes": 746880,
+  "matched_modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.912",
+      "reviewed_origin": "pinned_formal_conjectures",
+      "source_bytes": 1991,
+      "crlf_pairs": 0,
+      "sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921"
+    },
+    {
+      "module": "OMAReductions.R_Erdos912_erdos_912_R2",
+      "reviewed_origin": "frozen_collision_dependencies",
+      "source_bytes": 13380,
+      "crlf_pairs": 0,
+      "sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf"
+    },
+    {
+      "module": "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1",
+      "reviewed_origin": "frozen_collision_dependencies",
+      "source_bytes": 8921,
+      "crlf_pairs": 0,
+      "sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe"
+    },
+    {
+      "module": "FrozenWindowMoments",
+      "reviewed_origin": "frozen_collision_dependencies",
+      "source_bytes": 12115,
+      "crlf_pairs": 0,
+      "sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6"
+    },
+    {
+      "module": "PrimeNumberTheoremDonor",
+      "reviewed_origin": "frozen_collision_dependencies",
+      "source_bytes": 62020,
+      "crlf_pairs": 1197,
+      "sha256": "7022567ccc872c7badc4e43c35335534d945923462973a9abe7cc3c168ec8f02"
+    },
+    {
+      "module": "FirstMoments",
+      "reviewed_origin": "frozen_collision_dependencies",
+      "source_bytes": 21017,
+      "crlf_pairs": 0,
+      "sha256": "63a83d232e2afd3886351e8468c375c3282272f9bfedaa2d827067301b4b385b"
+    },
+    {
+      "module": "PrimePairSieveDonor",
+      "reviewed_origin": "frozen_collision_dependencies",
+      "source_bytes": 168171,
+      "crlf_pairs": 0,
+      "sha256": "e1da862492328b7666d7f2ce4aa54d396386a0a7227bac20704bce8f2eb18b8a"
+    },
+    {
+      "module": "PairCounts",
+      "reviewed_origin": "frozen_collision_work",
+      "source_bytes": 5996,
+      "crlf_pairs": 0,
+      "sha256": "6d42abb140bba4f95afda61fd8eac2db11a24030819c8a05c167b73b8455dd4a"
+    },
+    {
+      "module": "CollisionBound",
+      "reviewed_origin": "frozen_collision_work",
+      "source_bytes": 11451,
+      "crlf_pairs": 0,
+      "sha256": "43960171cff0577cee8e38ffbb847a1bc9907ad589d518332946928900df5675"
+    },
+    {
+      "module": "TailAsymptotic",
+      "reviewed_origin": "frozen_collision_work",
+      "source_bytes": 13762,
+      "crlf_pairs": 0,
+      "sha256": "dbb1930627ea9f800e2d082da6a9369b80e1ed1e1ced803734caa6447bea3765"
+    },
+    {
+      "module": "Audit",
+      "reviewed_origin": "frozen_collision_work",
+      "source_bytes": 5230,
+      "crlf_pairs": 0,
+      "sha256": "286fa0640739fd0c52010333a1de8f6a73250bb816c99007f849802ac76420bf"
+    },
+    {
+      "module": "ReviewControls",
+      "reviewed_origin": "independent_collision_review",
+      "source_bytes": 6399,
+      "crlf_pairs": 0,
+      "sha256": "d0d31a83ad7356318d6fde70e415e4ba174be2c23a32d6ec5c18c8b373a54849"
+    },
+    {
+      "module": "SelfridgeOriginal",
+      "reviewed_origin": "accepted_full_pair_source",
+      "source_bytes": 191613,
+      "crlf_pairs": 0,
+      "sha256": "ece0175041630738d3d74d6141bc49b7554b03e9349f7ad96f1b575a0ba8fe43"
+    },
+    {
+      "module": "SieveGraphFull",
+      "reviewed_origin": "independent_collision_review",
+      "source_bytes": 1469,
+      "crlf_pairs": 0,
+      "sha256": "0d1a7cd812aef7fd19e2c95b761a83058fa73b904a9bef64ca490bb1869248f6"
+    },
+    {
+      "module": "SieveGraph",
+      "reviewed_origin": "frozen_collision_work",
+      "source_bytes": 1473,
+      "crlf_pairs": 0,
+      "sha256": "1c53f60595ad5caf432844328dd5da32f54338f65aa90d73009fbb0b7097b525"
+    },
+    {
+      "module": "FormalConjectures.ErdosProblems.980",
+      "reviewed_origin": "pinned_formal_conjectures",
+      "source_bytes": 3348,
+      "crlf_pairs": 0,
+      "sha256": "b040b1fa34844eb4e13d485fa16c3fe9ea07fa0ac6a34c1937e8950b1349cf07"
+    },
+    {
+      "module": "Original980Donor",
+      "reviewed_origin": "accepted_full_pnt_source",
+      "source_bytes": 215592,
+      "crlf_pairs": 4351,
+      "sha256": "f6c823602d7f9d14ee5669a55399606a6b93ae2d19391c05348405b6d21a44a9"
+    },
+    {
+      "module": "PntGraphFull",
+      "reviewed_origin": "previous_independent_pnt_comparison",
+      "source_bytes": 1459,
+      "crlf_pairs": 0,
+      "sha256": "1b683e87514cc6634d0d3196c9951f59f71cad70d7022f2c1bdb5f3b19b7d0ae"
+    },
+    {
+      "module": "PntGraphExtracted",
+      "reviewed_origin": "previous_independent_pnt_comparison",
+      "source_bytes": 1473,
+      "crlf_pairs": 0,
+      "sha256": "1e4b75ddb9a90747e8eef7322c6e1c37abe51ff9fbe5dc78a11305d8ea761346"
+    }
+  ]
+}

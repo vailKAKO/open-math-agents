@@ -1,0 +1,52 @@
+<package>/src/PrimePairSieveDonor.lean:585:35: warning: Ambiguous namespace `SelbergSieve`: it is interpreted as `_root_.Erdos884.SelbergSieve` because this `open` occurs inside `namespace Erdos884`, while `_root_.SelbergSieve` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.Erdos884.SelbergSieve`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+<package>/src/PrimePairSieveDonor.lean:587:69: warning: Ambiguous namespace `SelbergSieve`: it is interpreted as `_root_.Erdos884.SelbergSieve` because this `open` occurs inside `namespace Erdos884`, while `_root_.SelbergSieve` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.Erdos884.SelbergSieve`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+<package>/src/PrimePairSieveDonor.lean:1020:19: warning: Ambiguous namespace `SelbergSieve`: it is interpreted as `_root_.Erdos884.SelbergSieve` because this `open` occurs inside `namespace Erdos884`, while `_root_.SelbergSieve` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.Erdos884.SelbergSieve`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+<package>/src/PrimePairSieveDonor.lean:2495:12: warning: Ambiguous namespace `ArithmeticFunction`: it is interpreted as `_root_.Erdos884.ArithmeticFunction` because this `open` occurs inside `namespace Erdos884`, while `_root_.ArithmeticFunction` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.Erdos884.ArithmeticFunction`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+<package>/src/PrimePairSieveDonor.lean:2615:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<package>/src/PrimePairSieveDonor.lean:2616:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<package>/src/PrimePairSieveDonor.lean:2617:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<package>/src/PrimePairSieveDonor.lean:2645:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<package>/src/PrimePairSieveDonor.lean:2646:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

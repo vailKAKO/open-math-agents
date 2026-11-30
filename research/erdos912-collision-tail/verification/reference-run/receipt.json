@@ -1,0 +1,504 @@
+{
+  "run_id": "2d160b75f5bf4d8197d57318576c1719",
+  "status": "passed",
+  "started_utc": "2026-11-30T14:00:13+00:00",
+  "current_stage": "complete",
+  "stages": [
+    {
+      "stage": "FormalConjectures.ErdosProblems.912",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 6.224,
+      "source_sha256": "59f25752c6fc2ba7ca6711099f577ab8945da5a4ded75336cbb2779c971f8921",
+      "log": "logs/FormalConjectures.ErdosProblems.912.log",
+      "log_sha256": "51b001bfbe2244576e1bc48a1a17ef561f85aad645a7d15f16ce23a097b26188",
+      "private_imports": [],
+      "warnings": 3,
+      "axioms": {}
+    },
+    {
+      "stage": "OMAReductions.R_Erdos912_erdos_912_R2",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 9.237,
+      "source_sha256": "6d754221b78b97356c815c871d6b5599db8ea9d1a8a1913a284f158c5285baaf",
+      "log": "logs/OMAReductions.R_Erdos912_erdos_912_R2.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.912"
+      ],
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "stage": "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 8.815,
+      "source_sha256": "083f13304a141ea49e532fc3df8b15f7a23c6abdcb988063cb54a7f05a7c26fe",
+      "log": "logs/OMAReductions.R_Erdos912_erdos_912_R2_H2_R1.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "private_imports": [
+        "OMAReductions.R_Erdos912_erdos_912_R2"
+      ],
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "stage": "FrozenWindowMoments",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 7.372,
+      "source_sha256": "2c35a576cc30214470a4786bef0a22ce83784aa5ad81d8a4160b8829747035c6",
+      "log": "logs/FrozenWindowMoments.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "private_imports": [
+        "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1"
+      ],
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "stage": "PrimeNumberTheoremDonor",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 19.498,
+      "source_sha256": "7022567ccc872c7badc4e43c35335534d945923462973a9abe7cc3c168ec8f02",
+      "log": "logs/PrimeNumberTheoremDonor.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "private_imports": [],
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "stage": "FirstMoments",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 7.959,
+      "source_sha256": "63a83d232e2afd3886351e8468c375c3282272f9bfedaa2d827067301b4b385b",
+      "log": "logs/FirstMoments.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "private_imports": [
+        "FrozenWindowMoments",
+        "PrimeNumberTheoremDonor"
+      ],
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "stage": "PrimePairSieveDonor",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 33.078,
+      "source_sha256": "e1da862492328b7666d7f2ce4aa54d396386a0a7227bac20704bce8f2eb18b8a",
+      "log": "logs/PrimePairSieveDonor.log",
+      "log_sha256": "e50c1aa260c013c3919bfdd294466fe0ecaed07f3c6eacf7470bcd78beee0612",
+      "private_imports": [],
+      "warnings": 9,
+      "axioms": {}
+    },
+    {
+      "stage": "PairCounts",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 6.272,
+      "source_sha256": "6d42abb140bba4f95afda61fd8eac2db11a24030819c8a05c167b73b8455dd4a",
+      "log": "logs/PairCounts.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "private_imports": [
+        "FrozenWindowMoments"
+      ],
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "stage": "CollisionBound",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 6.708,
+      "source_sha256": "43960171cff0577cee8e38ffbb847a1bc9907ad589d518332946928900df5675",
+      "log": "logs/CollisionBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "private_imports": [
+        "PairCounts",
+        "PrimePairSieveDonor"
+      ],
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "stage": "TailAsymptotic",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 6.658,
+      "source_sha256": "dbb1930627ea9f800e2d082da6a9369b80e1ed1e1ced803734caa6447bea3765",
+      "log": "logs/TailAsymptotic.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "private_imports": [
+        "CollisionBound",
+        "FirstMoments"
+      ],
+      "warnings": 0,
+      "axioms": {}
+    },
+    {
+      "stage": "Audit",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 5.315,
+      "source_sha256": "286fa0640739fd0c52010333a1de8f6a73250bb816c99007f849802ac76420bf",
+      "log": "logs/Audit.log",
+      "log_sha256": "574e1ccd3556c3e98af26d8f7d4ea968f1cb562ee34376446678d28238941dee",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.912",
+        "OMAReductions.R_Erdos912_erdos_912_R2_H2_R1",
+        "TailAsymptotic"
+      ],
+      "warnings": 0,
+      "axioms": {
+        "OMA.R_Erdos912_erdos_912_R2_H2_R1.main": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912WindowMoments.window_of_moments": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos884.prime_pairs_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMAPNT.tendsto_primeCounting_div": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.mem_primeFibre_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.second_moment_eq_pairs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.tailOccupied_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.first_tail_moment_eq_primes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.abs_tail_occupancy_deficit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.scale_pos_of_one_lt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.scale_sq_mul_log": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.tailCollision_eq_zero_of_short_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.uniform_tail_collision_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.window_second_moment_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.uniform_tail_occupancy_deficit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.tailPrimes_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.tendsto_tail_primes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912PrimeCollisionTail.tendsto_tail_occupied": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912CollisionAudit.native_fibre_controls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912CollisionAudit.strict_cut_control": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912CollisionAudit.closed_prime_endpoint_control": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos912CollisionAudit.equal_first_two_moments_different_occupancy": [
+          "propext"
+        ],
+        "Erdos912CollisionAudit.tendsto_fourthRootLog_tail": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "stage": "ReviewControls",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 6.82,
+      "source_sha256": "d0d31a83ad7356318d6fde70e415e4ba174be2c23a32d6ec5c18c8b373a54849",
+      "log": "logs/ReviewControls.log.gz",
+      "log_sha256": "f084e7252eed7d9c2255dc1b10916057e1df5a7de754f568e58664d5e4d38cd0",
+      "private_imports": [
+        "Audit"
+      ],
+      "warnings": 0,
+      "axioms": {
+        "E912CollisionReview.primeImage": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E912CollisionReview.beyondSupport": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E912CollisionReview.nativeThirtyNine": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E912CollisionReview.uniformDiagonals": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E912CollisionReview.unitWindowsEmpty": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E912CollisionReview.registeredConsumer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "project_walk": {
+        "Erdos912PrimeCollisionTail.uniform_tail_collision_bound": {
+          "PrimePairSieveDonor": 278,
+          "CollisionBound": 14,
+          "PairCounts": 16,
+          "FrozenWindowMoments": 5
+        },
+        "Erdos912PrimeCollisionTail.tendsto_tail_occupied": {
+          "PrimePairSieveDonor": 278,
+          "PrimeNumberTheoremDonor": 83,
+          "CollisionBound": 15,
+          "FirstMoments": 7,
+          "FrozenWindowMoments": 12,
+          "TailAsymptotic": 17,
+          "PairCounts": 22
+        }
+      }
+    },
+    {
+      "stage": "SelfridgeOriginal",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 37.318,
+      "source_sha256": "ece0175041630738d3d74d6141bc49b7554b03e9349f7ad96f1b575a0ba8fe43",
+      "log": "logs/SelfridgeOriginal.log",
+      "log_sha256": "d6d3c74b118b2fa2bd6707e72d367206b20d066ecde814d67d9b9c8c21720f59",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.912"
+      ],
+      "warnings": 9,
+      "axioms": {}
+    },
+    {
+      "stage": "SieveGraphFull",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 8.7,
+      "source_sha256": "0d1a7cd812aef7fd19e2c95b761a83058fa73b904a9bef64ca490bb1869248f6",
+      "log": "logs/SieveGraphFull.log.gz",
+      "log_sha256": "034f64e74b47699b22f62f3139d9a1161c7fc5f2bd359415b6f303f45e610792",
+      "private_imports": [
+        "SelfridgeOriginal"
+      ],
+      "warnings": 0,
+      "axioms": {
+        "Erdos884.prime_pairs_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "graph": {
+        "root": "Erdos884.prime_pairs_bound",
+        "canonical_sha256": "b8744d90cc8e2fa9ac8e648d452adb52ddf0acd3102ce96d16a3bb8d0333886f",
+        "declarations": 278,
+        "outgoing_references": 22737,
+        "internal_references": 434
+      }
+    },
+    {
+      "stage": "SieveGraph",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 7.984,
+      "source_sha256": "1c53f60595ad5caf432844328dd5da32f54338f65aa90d73009fbb0b7097b525",
+      "log": "logs/SieveGraph.log.gz",
+      "log_sha256": "7ea42a1faf38730d654df402200e749a63cbc85f11c96990264041ae5b48122f",
+      "private_imports": [
+        "PrimePairSieveDonor"
+      ],
+      "warnings": 0,
+      "axioms": {
+        "Erdos884.prime_pairs_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "graph": {
+        "root": "Erdos884.prime_pairs_bound",
+        "canonical_sha256": "b8744d90cc8e2fa9ac8e648d452adb52ddf0acd3102ce96d16a3bb8d0333886f",
+        "declarations": 278,
+        "outgoing_references": 22737,
+        "internal_references": 434
+      }
+    },
+    {
+      "stage": "FormalConjectures.ErdosProblems.980",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 4.005,
+      "source_sha256": "b040b1fa34844eb4e13d485fa16c3fe9ea07fa0ac6a34c1937e8950b1349cf07",
+      "log": "logs/FormalConjectures.ErdosProblems.980.log",
+      "log_sha256": "d249b9693af041304147e2da7d7dbaa775837ecc47871bc7c400d071926d1624",
+      "private_imports": [],
+      "warnings": 2,
+      "axioms": {}
+    },
+    {
+      "stage": "Original980Donor",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 71.424,
+      "source_sha256": "f6c823602d7f9d14ee5669a55399606a6b93ae2d19391c05348405b6d21a44a9",
+      "log": "logs/Original980Donor.log",
+      "log_sha256": "5994d7f867eae2b589b899c9d1980d298e25d0d4fca7bc80c31806b7ef4c4605",
+      "private_imports": [
+        "FormalConjectures.ErdosProblems.980"
+      ],
+      "warnings": 30,
+      "axioms": {}
+    },
+    {
+      "stage": "PntGraphFull",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 6.957,
+      "source_sha256": "1b683e87514cc6634d0d3196c9951f59f71cad70d7022f2c1bdb5f3b19b7d0ae",
+      "log": "logs/PntGraphFull.log.gz",
+      "log_sha256": "669ac9fd3d2755bc2573effa076a3a9b3f6299743c66a74a6d238f581f7d8b97",
+      "private_imports": [
+        "Original980Donor"
+      ],
+      "warnings": 0,
+      "axioms": {
+        "OMAPNT.tendsto_primeCounting_div": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "graph": {
+        "root": "OMAPNT.tendsto_primeCounting_div",
+        "canonical_sha256": "87085c1649bbefed68419600317616d28c6c7795254a2e30ccd0964eaa51f805",
+        "declarations": 83,
+        "outgoing_references": 10275,
+        "internal_references": 137
+      }
+    },
+    {
+      "stage": "PntGraphExtracted",
+      "action": "compile",
+      "exit": 0,
+      "seconds": 6.493,
+      "source_sha256": "1e4b75ddb9a90747e8eef7322c6e1c37abe51ff9fbe5dc78a11305d8ea761346",
+      "log": "logs/PntGraphExtracted.log.gz",
+      "log_sha256": "669ac9fd3d2755bc2573effa076a3a9b3f6299743c66a74a6d238f581f7d8b97",
+      "private_imports": [
+        "PrimeNumberTheoremDonor"
+      ],
+      "warnings": 0,
+      "axioms": {
+        "OMAPNT.tendsto_primeCounting_div": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "graph": {
+        "root": "OMAPNT.tendsto_primeCounting_div",
+        "canonical_sha256": "87085c1649bbefed68419600317616d28c6c7795254a2e30ccd0964eaa51f805",
+        "declarations": 83,
+        "outgoing_references": 10275,
+        "internal_references": 137
+      }
+    },
+    {
+      "stage": "finite_control",
+      "action": "enumerate",
+      "exit": 0,
+      "seconds": 0.926,
+      "source_sha256": "b12e61986b9c533b57af962ceb59861bdbdadf46d4cfe8f459d9ba3ad1055b63",
+      "log": "logs/finite_control.log",
+      "log_sha256": "46aeb9ba2570cb2dea77d9bd5215e3612fc4f7f29b82ad1b4981b18eefa1fcf2",
+      "cases": 18555
+    }
+  ],
+  "threads": 1,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "driver_sha256": "9d6d3907074541c34426010e20868d4ee837667bf9b3ae6595d7a34dd12d1c6a",
+  "provenance_sha256": "a290d3d73332cd7ec22d72f8c39e553b609c00e92e72520ded257efe496b418b",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "finished_utc": "2026-11-30T14:04:42+00:00",
+  "seconds": 269.072
+}

@@ -1,0 +1,51 @@
+{
+  "n_range": [
+    0,
+    512
+  ],
+  "rational_cutoffs": 18555,
+  "nonempty_pair_cutoffs": 6392,
+  "empty_witness_cutoffs": 5033,
+  "tested_increasing_pairs_with_cutoff": 470326,
+  "closed_upper_prime_examples": 720,
+  "gap_cap_below_two": 7346,
+  "examples": {
+    "n39_cutoff2": {
+      "prime_witnesses": [
+        7,
+        11,
+        13
+      ],
+      "occupied_bins": [
+        3,
+        5
+      ],
+      "increasing_pairs": [
+        [
+          11,
+          13
+        ]
+      ]
+    },
+    "all_four_bin_histograms_at_moments_6_3": [
+      {
+        "counts": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "occupied": 3
+      },
+      {
+        "counts": [
+          1,
+          1,
+          1,
+          3
+        ],
+        "occupied": 4
+      }
+    ]
+  }
+}
