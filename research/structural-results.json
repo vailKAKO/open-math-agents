@@ -212,6 +212,17 @@
         "semiprime_countermodel"
       ],
       "scope": "Constructed semiprime28222585 satisfies B,squarefreeness,n=1mod12 and actual-order coprimality, but fails A. Refutes only a weakened semiprime criterion, not A190638."
+    },
+    {
+      "file": "oeis-a190638-prime-chains.lean",
+      "sha256": "dd031044d9d80a6675499674d7f8e2f97d9707b81477a939376c8dadd2c06999",
+      "checked_declarations": [
+        "oneSeed_cubic_bound",
+        "prime_cube_conclusion",
+        "semiprime_counterexample_bound",
+        "semiprime_quadratic_range_conclusion"
+      ],
+      "scope": "One-seed chain cubic bound. Every prime cube satisfies the12k+5 conclusion; semiprimes p<=q with q+2<4p^2 do too. General composite case remains unresolved."
     }
   ]
 }

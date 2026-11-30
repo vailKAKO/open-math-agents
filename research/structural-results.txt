@@ -186,3 +186,14 @@ The construction follows the order chain5->11->683 and uses binary modular
 power certificates plus CRT. It refutes replacing A by order coprimality
 even for semiprimes; it is not an original-conjecture counterexample. Root
 independently reviewed and compiled the complete conjunction, allowed3axioms.
+
+A190638 — oeis-a190638-prime-chains.lean
+An explicit one-seed hypothesis and3 not dividing2n-1 force4p^3<=n+2p.
+The proof follows dependencies between complementary primes and their products.
+For every primep, isTerm(p^3) implies p^3=12k+5; this is a residue theorem,
+not exclusion of every cube. For primesp<=q, a possible semiprime exception
+must satisfy4p^2<=q+2. Thusq+2<4p^2 gives the full12k+5 conclusion, extending
+the priorq<2p range. Root independently read and compiled all four audited
+results with allowed axioms, and source isTerm matches the pinned predicate.
+The proof uses B and the credited R1/R2 mechanism; it does not settle the
+remaining unbalanced semiprimes or all prime powers using the actual A equation.
