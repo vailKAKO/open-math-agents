@@ -223,6 +223,29 @@
         "semiprime_quadratic_range_conclusion"
       ],
       "scope": "One-seed chain cubic bound. Every prime cube satisfies the12k+5 conclusion; semiprimes p<=q with q+2<4p^2 do too. General composite case remains unresolved."
+    },
+    {
+      "file": "oeis-a117339-mixed-short-returns.lean",
+      "sha256": "530c6124376445a5349c7bbc947032f6ede635770162e5ae4308c1485119389d",
+      "checked_declarations": [
+        "state_after_reset",
+        "short_return_potential_decrease",
+        "short_returns_reach_cycle",
+        "short_returns_periodic"
+      ],
+      "scope": "Primitive resets satisfying an explicit orbit-wide short-return condition above exponent2 reach a known six-cycle within5*potential+29. No unrestricted long-return or global periodicity claim."
+    },
+    {
+      "file": "oeis-a000959-third-pivot-prefix.lean",
+      "sha256": "db2714433c0127c4b2b1bed0c3279979ef5c914e408cfcecc03ee04c6f049e28",
+      "checked_declarations": [
+        "alternating_window_budget",
+        "five_merge_budget",
+        "normalized_budget_all_third_pivots",
+        "H2_through_first_change",
+        "H2_original_three_stage_prefix"
+      ],
+      "scope": "For m>=3 and odd q>2m+1, H2 holds through indexq-3 after exact positional pivots3,2m+1,q. No later third-stage bands or arbitrary-stage preservation claim."
     }
   ]
 }

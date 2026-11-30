@@ -197,3 +197,25 @@ the priorq<2p range. Root independently read and compiled all four audited
 results with allowed axioms, and source isTerm matches the pinned predicate.
 The proof uses B and the credited R1/R2 mechanism; it does not settle the
 remaining unbalanced semiprimes or all prime powers using the actual A equation.
+
+A117339 — oeis-a117339-mixed-short-returns.lean
+A valid primitive reset(b,3^k), whose orbit has first odd divisor3 returns
+in3,4or5 updates whenever the reset exponent is at least3, reaches either
+known six-cycle by5*Phi+29<=15k+44 updates. Phi=3k+2[b even]+[b!=2].
+Three- and four-step returns lower this potential; five-step returns strictly
+lower the exponent. A finite kernel-checked basin covers exponents1and2,
+including the known13-step3->9 increase. The orbit-wide ShortReturns premise
+is explicit and unproved in general; longer excursions remain uncontrolled.
+Root independently reviewed the integration, checked the exact embedding of
+all four frozen components, and compiled30 audit outputs with allowed axioms.
+
+A000959 — oeis-a000959-third-pivot-prefix.lean
+For everym>=3 and everyoddq>2m+1, the exact modified survivor after positional
+pivots[3,2m+1,q] satisfiesH2 for all indicesi<=q-3. The first affected gap is
+handled by a3/4/5 case split. In the largest case, an explicit finite pulse
+provides two distinct higher-row right-edge cells in the unchanged prefix.
+The formal bridge applies the source modifications after the three stages.
+Root independently reviewed the budget and source bridge and compiled36
+audit outputs. Prior two-stage results are credited, not claimed new. The
+general lucky diagonal and all later third-stage indices remain unresolved;
+the known arbitrary-pivot counterexample prevents unjustified induction.
