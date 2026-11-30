@@ -337,3 +337,20 @@ connected action is finite. Root reviewed this chain and the exact source
 consumer, then compiled all15 permitted-axiom audits (one axiom-free).
 @thehalvo's prior integer-lift projection idea is credited. A general H2
 candidate has no proved such cover; unrestricted H2 remains open.
+
+A117339 — actual return constraints, six-cycle classification and S-unit reduction
+
+oeis-a117339-realizability.lean
+Positive primitive nondecreasing first odd divisor-three returns from 3^k, k>=3, have every earlier divisor-three output at least12. Actual small even outputs force exponent loss; exact continuant order is also proved when divisor-three count lies strictly between0 andk. No bound on the count or size of larger even events, and no global periodicity.
+Reviewed actual denominator count and signed determinant, endpoint coprimality, exact-order exclusions, all20 small-tail cases, source shift/first-return consumer and retained counterexample vetoes. Root compiled all26 permitted-axiom audits.
+
+oeis-a117339-six-cycles.lean
+All positive coprime seed pairs with at least one odd entry that return after six updates are precisely the12 adjacent pairs of the two known six-cycles (2,3,5,4,3,7) and (2,5,7,4,11,3). No numerical seed/divisor cutoff or least-period premise. Does not establish eventual entry or exclude longer cycles.
+Reviewed six-step determinant identity, unbounded ordered-variable classification, prime filtering, coprimality scale, actual largest-factor realizability, rotations and separate minimal-period consumer. Root compiled all15 permitted-axiom audits.
+
+oeis-a117339-sunit-conditional.lean
+EXPLICIT RationalSUnitFiniteness hypothesis plus eventually bounded actual divisors implies eventual periodicity for positive coprime seeds. The S-unit finiteness theorem and eventual divisor bound are not proved here; axiom auditing does not discharge these parameters. No odd-reset or return-gap premise.
+Reviewed positive rational S-unit definition, late-even smoothness, two-block elimination, bounded gcd, finite ratio fibers, finite states, pair repetition and tail translation. Classical background: Evertse, Gyory, Stewart, Tijdeman, Invent.math.92(1988)461-477, introduction; Evertse-Gyory arXiv1107.5756. Root read primary references. Root compiled all7 permitted-axiom audits.
+
+S-unit primary reference: https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/bf01393743.pdf
+The finiteness premise remains explicit in Lean; the original conjecture is not solved.

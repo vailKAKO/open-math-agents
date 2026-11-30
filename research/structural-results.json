@@ -521,6 +521,81 @@
       "scope": "No infinite strongly connected tight graph admits an outgoing local cover of a finite regular tournament. Covers need no periodicity, bandwidth, additive labels, invertibility or incoming bijections. Existence of such a cover is an explicit additional hypothesis, unproved for general H2 candidates.",
       "validation": "Root independently compiled15 allowed-axiom audits (one axiom-free), matched literal source definitions, reviewed the projection cardinality argument, constructed action, pairwise loop absorption, canonical path normalization, finite strong action and source-facing consumer.",
       "credits": "Archr MSE4941096 CC BY-SA4.0; R2 @DavidAGRG; earlier integer-voltage tournament projection idea @thehalvo. No claim of solving unrestricted H2."
+    },
+    {
+      "file": "oeis-a117339-realizability.lean",
+      "sha256": "0667290403275621b77817d46672f5b649a067dc89cdcca4bdf383d141e4309a",
+      "checked_declarations": [
+        "first_coordinate_identity",
+        "transfer_determinant",
+        "exact_matrix_return",
+        "actual_return_exact_orders",
+        "nondecreasing_return_exact_continuant",
+        "denominator_exact_threeCount",
+        "nondecreasing_return_exact_by_count",
+        "first_odd_count_decomposition",
+        "even_three_output_smooth",
+        "first_odd_even_three_spacing",
+        "seven_four_no_odd_reset",
+        "arbitrarily_late_even_three_events",
+        "future_odd_reset_avoids_seven_four",
+        "reset_state_without_future_odd",
+        "even_three_neighbor_constraints",
+        "small_even_first_odd_gap_le_four",
+        "small_even_event_forces_odd_tail",
+        "small_even_event_forces_value_three",
+        "small_even_event_forces_exponent_one",
+        "nondecreasing_first_return_even_outputs_ge_six",
+        "even_event_le_eight_forces_small_return",
+        "even_event_le_eight_forces_exponent_le_two",
+        "nondecreasing_first_return_even_outputs_ge_twelve",
+        "even_output_loop_before_odd",
+        "even_three_exponent_gain",
+        "nondecreasing_return_count_ge_height_example"
+      ],
+      "scope": "Positive primitive nondecreasing first odd divisor-three returns from 3^k, k>=3, have every earlier divisor-three output at least12. Actual small even outputs force exponent loss; exact continuant order is also proved when divisor-three count lies strictly between0 andk. No bound on the count or size of larger even events, and no global periodicity.",
+      "validation": "Root independently compiled pinned Lean4.33.1; all26 audits use only permitted axioms; exact recurrence definitions match frozen source. Reviewed actual denominator count and signed determinant, endpoint coprimality, exact-order exclusions, all20 small-tail cases, source shift/first-return consumer and retained counterexample vetoes.",
+      "credits": "OEIS A117339 largest-prime-factor recurrence; source reduction machinery @ehsanmok, existing parent formalization @vailKAKO. The known cycles and classical S-unit finiteness are not claimed new."
+    },
+    {
+      "file": "oeis-a117339-six-cycles.lean",
+      "sha256": "f9b6086fb2186d0c4769f2efdceee47f3135802c9aff78960d188cd30b706f9f",
+      "checked_declarations": [
+        "six_cycle_signature_equation",
+        "canonicalOne_complete",
+        "canonicalTwoA_complete",
+        "canonicalTwoB_complete",
+        "canonicalTwoC_complete",
+        "signature_candidates",
+        "even_trace_signature_candidates",
+        "candidate_realizability",
+        "even_trace_classification",
+        "primitive_six_cycle_iff",
+        "primitive_six_cycle_rotations",
+        "primitive_six_cycle_minimal",
+        "known_cycle_checks",
+        "signature_equation_not_sufficient",
+        "unrestricted_thirteen_step_growth"
+      ],
+      "scope": "All positive coprime seed pairs with at least one odd entry that return after six updates are precisely the12 adjacent pairs of the two known six-cycles (2,3,5,4,3,7) and (2,5,7,4,11,3). No numerical seed/divisor cutoff or least-period premise. Does not establish eventual entry or exclude longer cycles.",
+      "validation": "Root independently compiled pinned Lean4.33.1; all15 audits use only permitted axioms; exact recurrence definitions match frozen source. Reviewed six-step determinant identity, unbounded ordered-variable classification, prime filtering, coprimality scale, actual largest-factor realizability, rotations and separate minimal-period consumer.",
+      "credits": "OEIS A117339 largest-prime-factor recurrence; source reduction machinery @ehsanmok, existing parent formalization @vailKAKO. The known cycles and classical S-unit finiteness are not claimed new."
+    },
+    {
+      "file": "oeis-a117339-sunit-conditional.lean",
+      "sha256": "3000296272336766070cd77b3ed385288643e6fd12ee3651fcf370ca2729b815",
+      "checked_declarations": [
+        "ratio_fiber_finite",
+        "smooth_pairs_finite_conditional",
+        "phase_pair_mem",
+        "sampled_states_bounded_conditional",
+        "bounded_divisors_periodic_conditional",
+        "eventually_bounded_divisors_periodic_conditional",
+        "nonperiodic_divisors_unbounded_conditional"
+      ],
+      "scope": "EXPLICIT RationalSUnitFiniteness hypothesis plus eventually bounded actual divisors implies eventual periodicity for positive coprime seeds. The S-unit finiteness theorem and eventual divisor bound are not proved here; axiom auditing does not discharge these parameters. No odd-reset or return-gap premise.",
+      "validation": "Root independently compiled pinned Lean4.33.1; all7 audits use only permitted axioms; exact recurrence definitions match frozen source. Reviewed positive rational S-unit definition, late-even smoothness, two-block elimination, bounded gcd, finite ratio fibers, finite states, pair repetition and tail translation. Classical background: Evertse, Gyory, Stewart, Tijdeman, Invent.math.92(1988)461-477, introduction; Evertse-Gyory arXiv1107.5756. Root read primary references.",
+      "credits": "OEIS A117339 largest-prime-factor recurrence; source reduction machinery @ehsanmok, existing parent formalization @vailKAKO. The known cycles and classical S-unit finiteness are not claimed new."
     }
   ]
 }
