@@ -1,0 +1,469 @@
+{
+  "source_files_sha256": {
+    "plan.json": "1629c8ec01a0875a345967736b4f1e54ab4d0550cdd669dcad7cc752a50f3cfd",
+    "all-evaluators.json": "55add7a5034d0a2798c06a31fbc14f42a7eef3f2d5afd2d0a7b22776cbd4ec01",
+    "heavy-row.json": "979adb6452ed7415946bf68f8184ce4953823b01ffead93f91709da604e4911f",
+    "whole-rows.log": "2d5784903be40ba1e4ddc9359ad0d948550916f96012731417b5e0b93e8ba951",
+    "final-rank-check.json": "c7e6cbe81ebcee044f18e8e3084c0f3651306548f63ff352ffd8cbddd3c5dc69",
+    "METRICS.json": "9cfd0092b2b6ddee3859e90ff8677ea38f35615bac9ff0f4d028f3467d920169"
+  },
+  "sampling_rule": "Two equal strata by k2/d6 in each fixed pair, each split at median d6. Select the row nearest the d6 and k2 stratum means by fractional L1 distance, ties lexicographic in third/fourth.",
+  "rows": [
+    {
+      "key": "b156s0",
+      "stratum": "sparse/shallower",
+      "prefix": [
+        160,
+        156,
+        148,
+        121
+      ],
+      "population": 162,
+      "d6": 955,
+      "k2": 5024,
+      "d7": 13225,
+      "area": 9469952,
+      "total_d6": 156416,
+      "total_k2": 811888,
+      "total_d7": 2200705,
+      "total_area": 1551451136,
+      "seconds": {
+        "tuned": 0.293,
+        "window": 0.40700000000000003,
+        "median": 0.296,
+        "flagged": 0.369
+      }
+    },
+    {
+      "key": "b156s1",
+      "stratum": "sparse/deeper",
+      "prefix": [
+        160,
+        156,
+        153,
+        133
+      ],
+      "population": 162,
+      "d6": 1557,
+      "k2": 9134,
+      "d7": 25010,
+      "area": 16288768,
+      "total_d6": 250358,
+      "total_k2": 1522169,
+      "total_d7": 3959445,
+      "total_area": 2612246528,
+      "seconds": {
+        "tuned": 0.551,
+        "window": 0.8130000000000001,
+        "median": 0.601,
+        "flagged": 0.84
+      }
+    },
+    {
+      "key": "b156s2",
+      "stratum": "dense/shallower",
+      "prefix": [
+        160,
+        156,
+        132,
+        126
+      ],
+      "population": 162,
+      "d6": 1242,
+      "k2": 18782,
+      "d7": 20738,
+      "area": 12439552,
+      "total_d6": 197634,
+      "total_k2": 3234006,
+      "total_d7": 3356287,
+      "total_area": 2003841024,
+      "seconds": {
+        "tuned": 0.764,
+        "window": 0.666,
+        "median": 0.8300000000000001,
+        "flagged": 0.623
+      }
+    },
+    {
+      "key": "b156s3",
+      "stratum": "dense/deeper",
+      "prefix": [
+        160,
+        156,
+        142,
+        140
+      ],
+      "population": 162,
+      "d6": 2039,
+      "k2": 45363,
+      "d7": 40581,
+      "area": 21823488,
+      "total_d6": 345854,
+      "total_k2": 7364180,
+      "total_d7": 6686015,
+      "total_area": 3743917056,
+      "seconds": {
+        "tuned": 1.83,
+        "window": 1.48,
+        "median": 1.9,
+        "flagged": 1.35
+      }
+    },
+    {
+      "key": "b157s0",
+      "stratum": "sparse/shallower",
+      "prefix": [
+        160,
+        157,
+        134,
+        121
+      ],
+      "population": 171,
+      "d6": 952,
+      "k2": 3737,
+      "d7": 13482,
+      "area": 9609216,
+      "total_d6": 161505,
+      "total_k2": 629912,
+      "total_d7": 2242052,
+      "total_area": 1597762560,
+      "seconds": {
+        "tuned": 0.255,
+        "window": 0.406,
+        "median": 0.28400000000000003,
+        "flagged": 0.384
+      }
+    },
+    {
+      "key": "b157s1",
+      "stratum": "sparse/deeper",
+      "prefix": [
+        160,
+        157,
+        149,
+        131
+      ],
+      "population": 172,
+      "d6": 1449,
+      "k2": 6948,
+      "d7": 22122,
+      "area": 15034368,
+      "total_d6": 250168,
+      "total_k2": 1179638,
+      "total_d7": 3853084,
+      "total_area": 2594064384,
+      "seconds": {
+        "tuned": 0.482,
+        "window": 0.737,
+        "median": 0.548,
+        "flagged": 0.7000000000000001
+      }
+    },
+    {
+      "key": "b157s2",
+      "stratum": "dense/shallower",
+      "prefix": [
+        160,
+        157,
+        148,
+        128
+      ],
+      "population": 171,
+      "d6": 1295,
+      "k2": 11955,
+      "d7": 20078,
+      "area": 13255680,
+      "total_d6": 223810,
+      "total_k2": 2141617,
+      "total_d7": 3649851,
+      "total_area": 2293019648,
+      "seconds": {
+        "tuned": 0.5670000000000001,
+        "window": 0.649,
+        "median": 0.6960000000000001,
+        "flagged": 0.582
+      }
+    },
+    {
+      "key": "b157s3",
+      "stratum": "dense/deeper",
+      "prefix": [
+        160,
+        157,
+        150,
+        144
+      ],
+      "population": 172,
+      "d6": 2343,
+      "k2": 32561,
+      "d7": 44575,
+      "area": 25717760,
+      "total_d6": 378772,
+      "total_k2": 5487849,
+      "total_d7": 7083024,
+      "total_area": 4122212352,
+      "seconds": {
+        "tuned": 1.52,
+        "window": 1.62,
+        "median": 1.52,
+        "flagged": 1.5
+      }
+    },
+    {
+      "key": "b158s0",
+      "stratum": "sparse/shallower",
+      "prefix": [
+        160,
+        158,
+        132,
+        121
+      ],
+      "population": 181,
+      "d6": 921,
+      "k2": 4698,
+      "d7": 13180,
+      "area": 9422848,
+      "total_d6": 166295,
+      "total_k2": 842931,
+      "total_d7": 2333865,
+      "total_area": 1674765312,
+      "seconds": {
+        "tuned": 0.28800000000000003,
+        "window": 0.40800000000000003,
+        "median": 0.293,
+        "flagged": 0.365
+      }
+    },
+    {
+      "key": "b158s1",
+      "stratum": "sparse/deeper",
+      "prefix": [
+        160,
+        158,
+        139,
+        131
+      ],
+      "population": 181,
+      "d6": 1417,
+      "k2": 8997,
+      "d7": 21909,
+      "area": 14867456,
+      "total_d6": 267360,
+      "total_k2": 1602470,
+      "total_d7": 4236437,
+      "total_area": 2834799616,
+      "seconds": {
+        "tuned": 0.503,
+        "window": 0.718,
+        "median": 0.517,
+        "flagged": 0.667
+      }
+    },
+    {
+      "key": "b158s2",
+      "stratum": "dense/shallower",
+      "prefix": [
+        160,
+        158,
+        138,
+        128
+      ],
+      "population": 181,
+      "d6": 1289,
+      "k2": 18261,
+      "d7": 22163,
+      "area": 13293568,
+      "total_d6": 226213,
+      "total_k2": 3287910,
+      "total_d7": 3870883,
+      "total_area": 2349544448,
+      "seconds": {
+        "tuned": 0.714,
+        "window": 0.734,
+        "median": 0.7010000000000001,
+        "flagged": 0.677
+      }
+    },
+    {
+      "key": "b158s3",
+      "stratum": "dense/deeper",
+      "prefix": [
+        160,
+        158,
+        144,
+        140
+      ],
+      "population": 182,
+      "d6": 2034,
+      "k2": 47080,
+      "d7": 40938,
+      "area": 22290432,
+      "total_d6": 395513,
+      "total_k2": 8184747,
+      "total_d7": 7719277,
+      "total_area": 4376592384,
+      "seconds": {
+        "tuned": 1.91,
+        "window": 1.55,
+        "median": 1.9,
+        "flagged": 1.36
+      }
+    },
+    {
+      "key": "b159s0",
+      "stratum": "sparse/shallower",
+      "prefix": [
+        160,
+        159,
+        133,
+        121
+      ],
+      "population": 191,
+      "d6": 919,
+      "k2": 3674,
+      "d7": 12828,
+      "area": 9408512,
+      "total_d6": 173457,
+      "total_k2": 713518,
+      "total_d7": 2401175,
+      "total_area": 1744905216,
+      "seconds": {
+        "tuned": 0.255,
+        "window": 0.406,
+        "median": 0.325,
+        "flagged": 0.367
+      }
+    },
+    {
+      "key": "b159s1",
+      "stratum": "sparse/deeper",
+      "prefix": [
+        160,
+        159,
+        135,
+        131
+      ],
+      "population": 191,
+      "d6": 1421,
+      "k2": 6859,
+      "d7": 21395,
+      "area": 14908416,
+      "total_d6": 273125,
+      "total_k2": 1342506,
+      "total_d7": 4237271,
+      "total_area": 2886617088,
+      "seconds": {
+        "tuned": 0.41000000000000003,
+        "window": 0.712,
+        "median": 0.514,
+        "flagged": 0.661
+      }
+    },
+    {
+      "key": "b159s2",
+      "stratum": "dense/shallower",
+      "prefix": [
+        160,
+        159,
+        143,
+        128
+      ],
+      "population": 191,
+      "d6": 1294,
+      "k2": 11949,
+      "d7": 22095,
+      "area": 13435904,
+      "total_d6": 248503,
+      "total_k2": 2410585,
+      "total_d7": 4040515,
+      "total_area": 2598806528,
+      "seconds": {
+        "tuned": 0.5730000000000001,
+        "window": 0.743,
+        "median": 0.648,
+        "flagged": 0.648
+      }
+    },
+    {
+      "key": "b159s3",
+      "stratum": "dense/deeper",
+      "prefix": [
+        160,
+        159,
+        148,
+        146
+      ],
+      "population": 192,
+      "d6": 2428,
+      "k2": 34254,
+      "d7": 46963,
+      "area": 27250688,
+      "total_d6": 427892,
+      "total_k2": 6548171,
+      "total_d7": 8077303,
+      "total_area": 4756711424,
+      "seconds": {
+        "tuned": 1.57,
+        "window": 1.7,
+        "median": 1.82,
+        "flagged": 1.61
+      }
+    }
+  ],
+  "reported_projections": {
+    "row_count": {
+      "tuned": 2199.785,
+      "window": 2431.712,
+      "median": 2363.598,
+      "flagged": 2245.155,
+      "best_observed": 1988.946
+    },
+    "depth_six": {
+      "tuned": 2196.029,
+      "window": 2419.693,
+      "median": 2356.526,
+      "flagged": 2232.215,
+      "best_observed": 1975.5
+    },
+    "terminal_checks": {
+      "tuned": 2197.742,
+      "window": 2434.847,
+      "median": 2364.674,
+      "flagged": 2248.461,
+      "best_observed": 1989.892
+    },
+    "depth_seven": {
+      "tuned": 2168.961,
+      "window": 2396.162,
+      "median": 2329.208,
+      "flagged": 2210.875,
+      "best_observed": 1953.709
+    },
+    "lane_area": {
+      "tuned": 2200.529,
+      "window": 2421.937,
+      "median": 2360.765,
+      "flagged": 2234.007,
+      "best_observed": 1977.735
+    }
+  },
+  "raw_profile_log_sha256": {
+    "aux/max160_budget/kernel/Probe156tuned.log": "005fd084b48e7b520a86b194891e7f50798c8f69e7188cfc820f52a260e49985",
+    "aux/max160_budget/kernel/Probe156window.log": "bafca6b3ae53cb95a827052ce68f2c9f3a9759305e5921e2a9a53273b8ad96aa",
+    "aux/max160_budget/kernel/Probe156median.log": "8ab9077502cdde2b16e78f692e31e1f134c63ac375bcd3dd26e5db44ad6b810d",
+    "logs/flagged156.log": "44320b126247d882b9376de8994886a3ec3b0e29eadac42c61cce2fb5f883a2f",
+    "aux/max160_budget/kernel/Probe157tuned.log": "cef02c16eae105742425cb8de210616be405fadfcd85893c63eafb5203413c71",
+    "aux/max160_budget/kernel/Probe157window.log": "00a7f92e4d888ace7585d7759a413157e6721eea02a88ec784c4bcc6d0a14e63",
+    "aux/max160_budget/kernel/Probe157median.log": "1b04825dcb603f8d51e3595b6944a384cee8f62e5700fbd807bbacbffba884ff",
+    "logs/flagged157.log": "d45862b15e1d0459c97be7f7000b9cab18eaed38cc777984c2d438dee7cb8b3d",
+    "aux/max160_budget/kernel/Probe158tuned.log": "bcc87ad5431f390e3c36d2a735470df7678e46cb368953b5d7fd4624e03f1612",
+    "aux/max160_budget/kernel/Probe158window.log": "8f5758c94ea6b812a8c6f7023cb8c118fdbf1d68c9e849bb5758df09ef5d9c17",
+    "aux/max160_budget/kernel/Probe158median.log": "fb0074fc38aeedc00bbe388e9ff415cab9a46231f9ab39eefed0129197878957",
+    "logs/flagged158.log": "2058566b5d699d3b95fb4811f64adda2e536c554cd469d70b04912ec6c5c06e6",
+    "aux/max160_budget/kernel/Probe159tuned.log": "2f1d15fab3286225ccfbb195f4df453732177ff57bbea733655ad0aff7ea6ca4",
+    "aux/max160_budget/kernel/Probe159window.log": "e49dc31363617219ac5e4f1cc33309991a0b10d96dba8ca45949bb674dc9c715",
+    "aux/max160_budget/kernel/Probe159median.log": "1e530df3825b7b71496dd3106ebca75505d94fa8fa30bef470ff1c062df6e0d8",
+    "logs/flagged159.log": "ae405a5e21df98267e0b99af6a2232d1baef1824f5f2cb0e58a9873c9241bad3"
+  },
+  "observed_declarations_matched": 64
+}

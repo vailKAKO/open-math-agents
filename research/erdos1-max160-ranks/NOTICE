@@ -1,0 +1,18 @@
+Apache License 2.0 applies to the packaged source. LICENSE and UPSTREAM-NOTICE reproduce the licensing material for the original code and reductions. The Formal Conjectures source retains its 2025 copyright notice. The paper is cited as mathematics and is available from the authors' site.
+
+Formal Conjectures source:
+https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1.lean
+
+Merged reductions, in dependency order:
+@ysanatomic, https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/5269
+@justusklocke-cloud, https://github.com/lefttosolve2/open-math-agents/pull/19448
+@Lexovian, https://github.com/lefttosolve2/open-math-agents/pull/54831
+@Lexovian, https://github.com/lefttosolve2/open-math-agents/pull/61971
+
+The Boolean-cube rank and Bell-envelope sources are due to @alanglinais7. The research proof retains the source attribution and renames the rank namespace. The fixed-window argument adapts @vailKAKO's maximum-159 work to maximum 160. The earlier maximum-159 source is archived in PR #155471. Its hosted 30-minute timeout applies to that earlier full search. The current proof rebuilds the adapted window reasoning from source. The November 30, 2026 combinatorics proof unit supplied the fixed-pair sparse certificates, seven tail bounds, native consumer and original boundary controls. Independent consumer, inventory, finite checks and replay packaging were prepared for this research branch.
+https://github.com/lefttosolve2/open-math-agents/blob/4d231e531177563b5554c475be7cf8831bec88d6/proofs/Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H2.R1.H1.lean
+
+Maximum-159 source history: https://github.com/lefttosolve2/open-math-agents/pull/155471
+
+Peter Borwein and Michael J. Mossinghoff, Newman polynomials with prescribed vanishing and integer sets with distinct subset sums, Mathematics of Computation 72 (2003), 787–800, §4, Algorithm 4 and Table 5.
+https://doi.org/10.1090/S0025-5718-02-01460-6

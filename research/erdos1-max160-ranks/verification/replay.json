@@ -1,0 +1,408 @@
+{
+  "description": "Compact export of a single fresh all-source execution. The replay driver writes the complete per-run receipt, log files and declaration inventory.",
+  "run_id": "run-0sninwu9",
+  "status": "passed",
+  "started_utc": "2026-11-30T17:57:05+00:00",
+  "finished_utc": "2026-11-30T18:00:13+00:00",
+  "seconds": 187.983,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "toolchain_dependencies_reused": [
+    "installed Lean standard library",
+    "pinned Lake dependencies including Mathlib",
+    "FormalConjecturesUtil and FormalConjecturesForMathlib support modules"
+  ],
+  "driver_sha256": "2390125fe8edd9b16de627b2409d158ad0b4698d82128dbae954856aee0838c3",
+  "provenance_sha256": "f21b71e8f2737835cc50c2b779a4a356cc9c3ebf231cd4cab064be4a7249c16e",
+  "full_receipt_sha256": "c65effca477b9980b5ebe98f02734856c3475ce5e5077ed3058b65971e24839f",
+  "full_declaration_inventory_sha256": "542f83402c608adb1b4c3c541b90373c5cbccd7c35d9ed353e292cd22717be99",
+  "audit_log_sha256": "8c9083b4dd75992638028e951027c286307946a5f86662d83002aff1c35fd670",
+  "source_module_count": 10,
+  "source_bytes": 130472,
+  "named_axiom_sets": 34,
+  "kernel_constants_in_four_new_modules": 360,
+  "kinds": {
+    "theorem": 261,
+    "definition": 96,
+    "inductive": 1,
+    "recursor": 1,
+    "constructor": 1
+  },
+  "axiom_distributions": {
+    "Quot.sound,propext": 72,
+    "Classical.choice,Quot.sound,propext": 146,
+    "none": 116,
+    "propext": 26
+  },
+  "kernel_constants_named_private": 15,
+  "module_counts": {
+    "Max160Ranks": {
+      "kernel": 338,
+      "compiler_metadata": 182
+    },
+    "BoundaryControls": {
+      "kernel": 13,
+      "compiler_metadata": 31
+    },
+    "PositiveControl": {
+      "kernel": 3,
+      "compiler_metadata": 10
+    },
+    "ReviewConsumers": {
+      "kernel": 6,
+      "compiler_metadata": 9
+    }
+  },
+  "verified_project_routes": [
+    "OMA.Max160Ranks.collision_of_rank_failure",
+    "RankReview.lowSecond_collision",
+    "RankReview.literal",
+    "RankReview.parent"
+  ],
+  "separate_catalogue_sorryAx": "Erdos1.erdos_1.variants.least_N_9",
+  "source_modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.1",
+      "bytes": 12218,
+      "sha256": "c079552a2cd0ae51a3aa77c63694ce1fb9750e27afa26fbc0c7c881c4d68246f",
+      "compile_exit": 0,
+      "compile_seconds": 17.058,
+      "warnings": [
+        "54:8: declaration uses `sorry`",
+        "91:8: declaration uses `sorry`",
+        "104:8: declaration uses `sorry`",
+        "303:8: declaration uses `sorry`"
+      ],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "FormalConjecturesUtil": "<fc>/.lake/build/lib/lean/FormalConjecturesUtil.olean"
+      },
+      "dependency_log_sha256": "a19f580f24467f89806a79395ec4a7cc5426eb71bace5680f29b80dc818d353c",
+      "compiler_log_sha256": "fd2e5268a9e114f2dc82fcca2e4ceb3f8534cd0dc53ff8132c5eaa9ebcb1249b",
+      "named_axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2",
+      "bytes": 8996,
+      "sha256": "7581b29aa35589e796217403559f310f2c1bed7712b8a88f270c8d79b1ad30de",
+      "compile_exit": 0,
+      "compile_seconds": 17.063,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "FormalConjectures.ErdosProblems.1": "<run>/lib/FormalConjectures/ErdosProblems/1.olean",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Powerset": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Powerset.olean"
+      },
+      "dependency_log_sha256": "9ac4eb24a2d3f7d7fe6562aa3716ab4a920ee13079c89751d6dca1818b11c278",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1",
+      "bytes": 19549,
+      "sha256": "7731d0c4d965453c8f2abf1026c1d978d71cee463b814c1f2ac07dd1634696f7",
+      "compile_exit": 0,
+      "compile_seconds": 13.201,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2": "<run>/lib/OMAReductions/R_Erdos1_erdos_1_variants_least_N_9_R2.olean",
+        "Mathlib": "<fc>/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      },
+      "dependency_log_sha256": "1104ec981f179092ea9aea9dfe97f1a880f64fd6a36086e15c53c81f10970526",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1",
+      "bytes": 2538,
+      "sha256": "f43b73f8bf0452371f9ef8e94a18a5cada9b5f8cae8de518facbfd1045b9331a",
+      "compile_exit": 0,
+      "compile_seconds": 4.464,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1": "<run>/lib/OMAReductions/R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1.olean"
+      },
+      "dependency_log_sha256": "2ad100089943feb5fd56ca7d41efa2ce6b658e1305677a26b4ef0f5c3cfb6512",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_axioms": {}
+    },
+    {
+      "module": "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1",
+      "bytes": 2787,
+      "sha256": "12815d1ae1daf80b4f6f30179a94fe4662a78adc6f92029271cd7a18eadb2cee",
+      "compile_exit": 0,
+      "compile_seconds": 4.453,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1": "<run>/lib/OMAReductions/R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1.olean"
+      },
+      "dependency_log_sha256": "ccac4495b9effeabc3b987d90e661194c6e7f53f75ba07edf04ab78a82b39aff",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_axioms": {}
+    },
+    {
+      "module": "Max160Ranks",
+      "bytes": 75496,
+      "sha256": "c6aa10e30fce4981d291f72ff3e7095aa1dfd3bad63d30acacd222fe45cd7ea1",
+      "compile_exit": 0,
+      "compile_seconds": 101.012,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1": "<run>/lib/OMAReductions/R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1.olean"
+      },
+      "dependency_log_sha256": "3ec69fd1711ee4c9674672f1f8178cd08cc2993ea6b6e63f19428479b40141a6",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_axioms": {}
+    },
+    {
+      "module": "BoundaryControls",
+      "bytes": 2168,
+      "sha256": "ff2ae90a4758b5a0e1085968954494133a45646d52814476edda2de4f415eeba",
+      "compile_exit": 0,
+      "compile_seconds": 4.667,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1": "<run>/lib/OMAReductions/R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1.olean"
+      },
+      "dependency_log_sha256": "3ec69fd1711ee4c9674672f1f8178cd08cc2993ea6b6e63f19428479b40141a6",
+      "compiler_log_sha256": "0bafadec5525376c83883de38a23da580be642aaae962f5c2b5ba8a33bbb4652",
+      "named_axioms": {
+        "Max160Controls.lower_boundary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Max160Controls.fourth_boundary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Max160Controls.both_cutoffs_met": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Max160Controls.existential_witness_is_not_unique": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "PositiveControl",
+      "bytes": 550,
+      "sha256": "79b04cd52f6e30b268ed113fa795fd16eee4c2e11095f9abae893901c692b534",
+      "compile_exit": 0,
+      "compile_seconds": 15.925,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1": "<run>/lib/OMAReductions/R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1.olean"
+      },
+      "dependency_log_sha256": "3ec69fd1711ee4c9674672f1f8178cd08cc2993ea6b6e63f19428479b40141a6",
+      "compiler_log_sha256": "063bffc546ecb2aaa96e31eb7189e1926823b39e683d00818d541080ce1b63d0",
+      "named_axioms": {
+        "Max160Positive.subset_sums_distinct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "ReviewConsumers",
+      "bytes": 1652,
+      "sha256": "bf266bc74c5cacac2d649e3cca79fce2b78226a2a91af03a7d7ed9585bce1984",
+      "compile_exit": 0,
+      "compile_seconds": 4.533,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "Max160Ranks": "<run>/lib/Max160Ranks.olean",
+        "BoundaryControls": "<run>/lib/BoundaryControls.olean",
+        "PositiveControl": "<run>/lib/PositiveControl.olean"
+      },
+      "dependency_log_sha256": "6b2a4bcae4de9e4ae751047990acb7026786432709d8785d42d1958b9edc9d59",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_axioms": {}
+    },
+    {
+      "module": "ReviewAudit",
+      "bytes": 4518,
+      "sha256": "e2b131ad3fc132a8b476d1f11d09258ad0b2f8915356c956a255a507944ace9b",
+      "compile_exit": 0,
+      "compile_seconds": 5.023,
+      "warnings": [],
+      "resolved_direct_imports": {
+        "Init": "<toolchain>/lib/lean/Init.olean",
+        "ReviewConsumers": "<run>/lib/ReviewConsumers.olean",
+        "Lean": "<toolchain>/lib/lean/Lean.olean"
+      },
+      "dependency_log_sha256": "3f704c17457380626d271e9aa39a4a63a12510f41cd101c2107720f9b3b87f0c",
+      "compiler_log_sha256": "8c9083b4dd75992638028e951027c286307946a5f86662d83002aff1c35fd670",
+      "named_axioms": {
+        "OMA.Max160Ranks.fixedPairFloor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.checkTuple_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.levelSeven_sound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.levelSix_sound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.sevenCut": [],
+        "OMA.Max160Ranks.sixCut": [],
+        "OMA.Max160Ranks.tailSix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.tailSeven": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.checkedNext_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.fixedPairFloorStrong": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.checkStrong_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.tailBound2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.tailBound3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.tailBound3GapTwo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.tailBound4": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.tailBound4GapTwo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.tailBound5": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.tailBound5GapTwo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.largeTail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.collision_of_small_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.consumer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.fixed_tail_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.classify_native": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.collision_of_rank_failure": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OMA.Max160Ranks.native_of_ranked_remainder": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RankReview.literal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RankReview.parent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RankReview.lowSecond_native": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "RankReview.lowSecond_collision": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  ],
+  "regressions": [
+    {
+      "case": "mutated_core",
+      "exit": 1,
+      "stage": "integrity",
+      "all_preexisting_receipts_byte_identical": true
+    },
+    {
+      "case": "missing_reducer",
+      "exit": 1,
+      "stage": "integrity",
+      "all_preexisting_receipts_byte_identical": true
+    },
+    {
+      "case": "wrong_checkout",
+      "exit": 1,
+      "stage": "environment",
+      "all_preexisting_receipts_byte_identical": true
+    }
+  ],
+  "full_H4_search": "unrun",
+  "registered_H4_closed": false
+}
