@@ -1,0 +1,72 @@
+{
+  "lines": 32000,
+  "line_part_incidence_checks": 128000,
+  "by_part": [
+    {
+      "card": 7680,
+      "populated": 6720,
+      "private_track_points": 6400,
+      "all_degree_one_points": 6400,
+      "max_degree": 80
+    },
+    {
+      "card": 7680,
+      "populated": 7036,
+      "private_track_points": 6400,
+      "all_degree_one_points": 6408,
+      "max_degree": 80
+    },
+    {
+      "card": 7680,
+      "populated": 7352,
+      "private_track_points": 6400,
+      "all_degree_one_points": 6416,
+      "max_degree": 40
+    },
+    {
+      "card": 7680,
+      "populated": 7668,
+      "private_track_points": 6400,
+      "all_degree_one_points": 6424,
+      "max_degree": 27
+    }
+  ],
+  "private_track_points": 25600,
+  "retained_ceiling": 6400,
+  "lower_required": 8000,
+  "min_degree": "25/24",
+  "native_no_five_violation": [
+    [
+      0,
+      100000
+    ],
+    [
+      0,
+      100100
+    ],
+    [
+      0,
+      100200
+    ],
+    [
+      0,
+      100300
+    ],
+    [
+      0,
+      100400
+    ]
+  ],
+  "neighboring_positive_control": {
+    "c": "1/1920",
+    "degree": 1,
+    "required_lines": 7680,
+    "actual": 32000,
+    "support_sizes": [
+      6720,
+      7036,
+      7352,
+      7668
+    ]
+  }
+}

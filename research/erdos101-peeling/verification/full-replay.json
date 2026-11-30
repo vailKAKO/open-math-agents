@@ -1,0 +1,209 @@
+{
+  "run_id": "20261130T130538Z-h3ddqi8u",
+  "status": "passed",
+  "started_utc": "2026-11-30T13:05:38+00:00",
+  "mode": "all bundled sources",
+  "current_stage": "complete",
+  "driver_sha256": "104af2e6e702e85f7c1bdd6514fc0ea1ffec62eb16b14ca2b2509d4affc94536",
+  "provenance_sha256": "4ab7d5196acdb3ad25587d20ba5fd10d2b0170e1b7fa548391aba68cea6a0bfa",
+  "threads": 2,
+  "stages": [
+    {
+      "module": "FormalConjectures.ErdosProblems.101",
+      "source_sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+      "fresh_bundled_imports": [],
+      "seconds": 3.963,
+      "exit": 0,
+      "audits": {},
+      "warnings": 1,
+      "output": "<package>/src/FormalConjectures/ErdosProblems/101.lean:47:8: warning: declaration uses `sorry`\n",
+      "checks": []
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37",
+      "source_sha256": "2434c2a3d483505bbe08e7e9c68eb8484f7ea010102d89a66493dd816ec28587",
+      "fresh_bundled_imports": [
+        "FormalConjectures.ErdosProblems.101"
+      ],
+      "seconds": 6.939,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2",
+      "source_sha256": "af271009bb23ce5f957ed52d6d1071484c5d6582d2c0c8f9dbbcdf832acce9fb",
+      "fresh_bundled_imports": [
+        "OMAReductions.R_Erdos101_erdos_101_R37"
+      ],
+      "seconds": 5.358,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1",
+      "source_sha256": "779b9153edce74e7ac27230c91650cd992a37171401ffec76d6ede2f58624fb9",
+      "fresh_bundled_imports": [
+        "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2"
+      ],
+      "seconds": 6.351,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "PeelingCounterexample",
+      "source_sha256": "4b426f4e7927b8a77db0a52e83762214557a954946d302ad68245c747a423e25",
+      "fresh_bundled_imports": [
+        "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1"
+      ],
+      "seconds": 5.559,
+      "exit": 0,
+      "audits": {},
+      "warnings": 0,
+      "output": "",
+      "checks": []
+    },
+    {
+      "module": "ScopeAudit",
+      "source_sha256": "2dfabb5a5bd95c8e08a8ffe2405c71258acd768b8738f7d6cbc498993e5f8104",
+      "fresh_bundled_imports": [
+        "PeelingCounterexample"
+      ],
+      "seconds": 4.916,
+      "exit": 0,
+      "audits": {
+        "Erdos101Peeling.parts_ordered": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101Peeling.witness_has_five_collinear": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101Peeling.exact_counterexample": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101Peeling.mergedConsumer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos101Peeling.contradiction_of_private_points": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": 0,
+      "output": "'Erdos101Peeling.parts_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos101Peeling.witness_has_five_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos101Peeling.exact_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos101Peeling.mergedConsumer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos101Peeling.contradiction_of_private_points' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "checks": []
+    },
+    {
+      "module": "BoundaryControl",
+      "source_sha256": "d7314ad40f70728c9e14ed72e6e209bf296c8a6e51a007c66d5b3c7b8fbfdf61",
+      "fresh_bundled_imports": [
+        "PeelingCounterexample"
+      ],
+      "seconds": 5.114,
+      "exit": 0,
+      "audits": {
+        "IndependentPeeling.at_degree_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": 0,
+      "output": "'IndependentPeeling.at_degree_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "checks": []
+    }
+  ],
+  "coordinate_fixture": {
+    "lines": 32000,
+    "line_part_incidence_checks": 128000,
+    "by_part": [
+      {
+        "card": 7680,
+        "populated": 6720,
+        "private_track_points": 6400,
+        "all_degree_one_points": 6400,
+        "max_degree": 80
+      },
+      {
+        "card": 7680,
+        "populated": 7036,
+        "private_track_points": 6400,
+        "all_degree_one_points": 6408,
+        "max_degree": 80
+      },
+      {
+        "card": 7680,
+        "populated": 7352,
+        "private_track_points": 6400,
+        "all_degree_one_points": 6416,
+        "max_degree": 40
+      },
+      {
+        "card": 7680,
+        "populated": 7668,
+        "private_track_points": 6400,
+        "all_degree_one_points": 6424,
+        "max_degree": 27
+      }
+    ],
+    "private_track_points": 25600,
+    "retained_ceiling": 6400,
+    "lower_required": 8000,
+    "min_degree": "25/24",
+    "native_no_five_violation": [
+      [
+        0,
+        100000
+      ],
+      [
+        0,
+        100100
+      ],
+      [
+        0,
+        100200
+      ],
+      [
+        0,
+        100300
+      ],
+      [
+        0,
+        100400
+      ]
+    ],
+    "neighboring_positive_control": {
+      "c": "1/1920",
+      "degree": 1,
+      "required_lines": 7680,
+      "actual": 32000,
+      "support_sizes": [
+        6720,
+        7036,
+        7352,
+        7668
+      ]
+    }
+  },
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "finished_utc": "2026-11-30T13:06:17+00:00",
+  "seconds": 39.193
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "exact_step": "Erdos101.erdos_101.R37.H2.R2.H2.R1.H1",
+  "negated_declaration": "OMA.R_Erdos101_erdos_101_R37_H2_R2_H2_R1.H1",
+  "result": "Erdos101Peeling.exact_counterexample",
+  "scope": "Refutation of the universal peeling premise. The parent and the original asymptotic point-incidence problem remain unresolved by this witness.",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "upstream_reductions_commit": "0cf97b59e5dfdbf17d627701f0720c51202aacd7",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "host_file_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lakefile.toml": "ea5184da9e1c6c127a7fda214a211f4b68b43a0ecef5a31013d71089fade775f",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "FormalConjecturesUtil.lean": "3a73749a2b247a1ad08820de102f0d32353bf6e519eb954de53e08553cdbc663",
+    "FormalConjecturesForMathlib/Geometry/2d.lean": "16ed84f52b7486c493d268730d593fef7fc4a328a7b613b3eef3c34601804677",
+    "FormalConjectures/ErdosProblems/101.lean": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25"
+  },
+  "modules": [
+    {
+      "module": "FormalConjectures.ErdosProblems.101",
+      "file": "src/FormalConjectures/ErdosProblems/101.lean",
+      "role": "original",
+      "bytes": 1544,
+      "sha256": "1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25",
+      "git_blob_sha1": "1af1a3a211a0652f55b7fbecd48b0fa8d248b203",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/101.lean",
+      "credit": "The Formal Conjectures Authors"
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37",
+      "file": "src/OMAReductions/R_Erdos101_erdos_101_R37.lean",
+      "role": "first reduction",
+      "bytes": 11988,
+      "sha256": "2434c2a3d483505bbe08e7e9c68eb8484f7ea010102d89a66493dd816ec28587",
+      "git_blob_sha1": "b90b03f292ef89a05d3cc7af6e7dc677860f3144",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/0cf97b59e5dfdbf17d627701f0720c51202aacd7/reductions/Erdos101.erdos_101.R37.lean",
+      "credit": "@Hankyone"
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2",
+      "file": "src/OMAReductions/R_Erdos101_erdos_101_R37_H2_R2.lean",
+      "role": "parent reduction",
+      "bytes": 6654,
+      "sha256": "af271009bb23ce5f957ed52d6d1071484c5d6582d2c0c8f9dbbcdf832acce9fb",
+      "git_blob_sha1": "fdddecc64338bbbfb322c4bd6d53b9b079566e71",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/0cf97b59e5dfdbf17d627701f0720c51202aacd7/reductions/Erdos101.erdos_101.R37.H2.R2.lean",
+      "credit": "Left to Solve contributors"
+    },
+    {
+      "module": "OMAReductions.R_Erdos101_erdos_101_R37_H2_R2_H2_R1",
+      "file": "src/OMAReductions/R_Erdos101_erdos_101_R37_H2_R2_H2_R1.lean",
+      "role": "defining reduction",
+      "bytes": 13826,
+      "sha256": "779b9153edce74e7ac27230c91650cd992a37171401ffec76d6ede2f58624fb9",
+      "git_blob_sha1": "b8bee49293d4c56b46f144916be2f021eef8c721",
+      "upstream": "https://github.com/lefttosolve2/open-math-agents/blob/0cf97b59e5dfdbf17d627701f0720c51202aacd7/reductions/Erdos101.erdos_101.R37.H2.R2.H2.R1.lean",
+      "credit": "Left to Solve contributors"
+    },
+    {
+      "module": "PeelingCounterexample",
+      "file": "src/PeelingCounterexample.lean",
+      "role": "exact step negation",
+      "bytes": 15530,
+      "sha256": "4b426f4e7927b8a77db0a52e83762214557a954946d302ad68245c747a423e25",
+      "git_blob_sha1": "5514646524caf26642658698c4cf0b54dd45b902",
+      "credit": "Geometry proof unit and its independent grid-arithmetic contributor, 2026-11-30"
+    },
+    {
+      "module": "ScopeAudit",
+      "file": "src/ScopeAudit.lean",
+      "role": "counterexample, parent-consumer and scope audits",
+      "bytes": 2074,
+      "sha256": "2dfabb5a5bd95c8e08a8ffe2405c71258acd768b8738f7d6cbc498993e5f8104",
+      "git_blob_sha1": "f5ee962a42b05a6a8646b301dca8cd1567a29b61",
+      "credit": "Geometry proof unit scope control with additional audits of the packaged declarations, 2026-11-30"
+    },
+    {
+      "module": "BoundaryControl",
+      "file": "src/BoundaryControl.lean",
+      "role": "independent positive degree-one control",
+      "bytes": 2079,
+      "sha256": "d7314ad40f70728c9e14ed72e6e209bf296c8a6e51a007c66d5b3c7b8fbfdf61",
+      "git_blob_sha1": "23c8899c892bd61620b3476ca5d25d4c9181bf1e",
+      "credit": "Independent verifier, 2026-11-30"
+    }
+  ],
+  "literal_h1": {
+    "start_zero_based": 2062,
+    "end_exclusive": 2829,
+    "bytes": 767,
+    "sha256": "384367955cde4d99bb2732c66ff58ba159ad257a748aff489ce2dca0a44a7bf7",
+    "catalogue_text_matches_after_whitespace": true
+  },
+  "included_fragments": {
+    "grid_arithmetic": {
+      "artifact_file": "src/PeelingCounterexample.lean",
+      "offset": 391,
+      "bytes": 2217,
+      "sha256": "f84cd3b68fe70002eb01a1f826c33be30426d192d70ed6868b4b6b6bcb92910f",
+      "original_source_sha256": "77c1d9921aff48bd30bd70c7c5bc0ef5634a652a87e51cd06e0011aa0ef5b1cb"
+    },
+    "collinearity_scope": {
+      "artifact_file": "src/ScopeAudit.lean",
+      "offset": 118,
+      "bytes": 1848,
+      "sha256": "8fe6727604636867822c1e26e7f4916fe2c9418d798a4e9de21bc44d5f105690"
+    }
+  },
+  "coordinate_fixture": {
+    "file": "check_witness.py",
+    "sha256": "5cf1d05228aafe9fcecdda2959ea8c8d1f8e81b025b601704013d5da7b93009e",
+    "expected_file": "verification/incidences.json",
+    "expected_sha256": "0fb8f525a7cf7d93771b7733a2650f1229a11092fb730726e6a23e04ed89c90f"
+  },
+  "license": "Apache-2.0"
+}
