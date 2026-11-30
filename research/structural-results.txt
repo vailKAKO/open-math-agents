@@ -305,3 +305,22 @@ actual losing hypotheses but a winning restored position, excluding a
 generic transfer principle. It is not an interval counterexample.
 Root independently reviewed the statements and consumers, rebuilt nine
 credited dependency modules and checked all13 standard-axiom audits.
+
+MSE4941096 — certified width-four case and width-five control
+For any actual source graph with arc bound W<=4, a globally minimum-degree
+vertex with sink-free out-neighborhood has outdegree<=3. Periodicity is not
+assumed. The exact bridge preserves first and strict-second neighborhoods.
+The finite SAT certificate is expanded into ordinary Lean propositional
+proof terms; every used input clause follows from edge and count semantics.
+The solver is not trusted. Root independently compiled the 21,888,153-byte
+Mathlib-only file and all47 audits, reviewed the exact source bridge and
+final finite-window consumer. This large research artifact is not a full
+H2 solution or an upstream proof submission. Prior SAT evidence is credited
+to @vidvudsc, source to Archr and reduction to @DavidAGRG.
+
+The companion known forward triangle-block chain has exact width5 and
+first/strict-second degrees4, with sink-free neighborhoods. It is proved
+not strongly connected, so it is not an H2 counterexample. It satisfies
+the same connectivity-free local encoding at width5, exposing precisely
+why the width4 method cannot simply scale. Root read and compiled all12
+audits. General H2 for W>=5 remains unresolved.
