@@ -9,6 +9,7 @@ open Turing Turing.BusyBeaver
 
 theorem OMA.solution : type_of% @BusyBeaver.sanity_check := by
   intro n _
+  classical
   let S := {k : ℕ | ∃ C : BusyBeaver.Candidate n, C.M.haltingNumber = ↑k}
   let T := {t | ∃ (M : Machine (Fin 2) (Fin n)) (_ : M.IsHalting), M.haltingNumber = t}
   have he : T = (fun k : ℕ => (k : ℕ∞)) '' S := by
@@ -33,25 +34,22 @@ theorem OMA.solution : type_of% @BusyBeaver.sanity_check := by
         rintro ⟨_ | q, tape⟩; rfl
         simp only [cfg, Option.map_some, Machine.step, M', Tape.map_fst, Equiv.symm_apply_apply]
         rcases C.M q tape.head with _ | ⟨q', ⟨s, d⟩⟩; rfl
-        simp [cfg, Tape.map_move, Tape.map_write]
+        simp [Tape.map_move, Tape.map_write]
       have runs (m : ℕ) : M'.multiStep (Machine.init []) m =
           (C.M.multiStep (Machine.init []) m).map cfg := by
         induction m with
         | zero => simp [cfg, Machine.init, hΛ, Tape.map_mk₁]
         | succ m ih =>
-          rw [Machine.multiStep_succ, Machine.multiStep_succ, ih]
-          cases C.M.multiStep (Machine.init []) m with
-          | none => rfl
-          | some c => exact hstep c
+          simp [Machine.multiStep_succ, ih, Option.bind_map, Option.map_bind, hstep]
       have hhalts (m : ℕ) : M'.HaltsAfter (Machine.init []) m ↔
           C.M.HaltsAfter (Machine.init []) m := by
-        simp only [Machine.HaltsAfter, runs, Option.map_eq_none_iff]
+        simp [Machine.HaltsAfter, runs, hstep]
       refine ⟨M', ?_, ?_⟩
-      · simpa only [Machine.isHalting_iff_exists_haltsAt, hhalts] using C.M_isHalting
-      · simpa only [Machine.haltingNumber, hhalts] using hC
-  have : Finite (Stmt (Fin 2)) := Finite.of_surjective
-    (fun p : Fin 2 × Bool => Stmt.write p.1 (if p.2 then Dir.left else Dir.right))
-    (by rintro ⟨a, d⟩; cases d <;> first | exact ⟨(a, true), rfl⟩ | exact ⟨(a, false), rfl⟩)
+      · simpa [Machine.isHalting_iff_exists_haltsAt, hhalts] using C.M_isHalting
+      · simpa [Machine.haltingNumber, hhalts] using hC
+  let : Fintype (Stmt (Fin 2)) :=
+    ⟨{⟨0, .left⟩, ⟨0, .right⟩, ⟨1, .left⟩, ⟨1, .right⟩},
+      by rintro ⟨a, d⟩; fin_cases a <;> cases d <;> simp⟩
   have : Finite (Machine (Fin 2) (Fin n)) := by unfold Machine; infer_instance
   have hfin : T.Finite := (Set.finite_range fun M : Machine (Fin 2) (Fin n) =>
     M.haltingNumber).subset fun _ ⟨M, _, h⟩ => ⟨M, h⟩
